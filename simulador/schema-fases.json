@@ -1,0 +1,381 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reinos da Fauna — phase-analysis v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "kind",
+    "date",
+    "engineSha256",
+    "cardsSha256",
+    "strategiesSha256",
+    "sources",
+    "parameters",
+    "counts",
+    "phases",
+    "cards",
+    "keys",
+    "echoes",
+    "archetypes",
+    "counterfactuals",
+    "raw",
+    "champions",
+    "strategyOutcomes"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "kind": {
+      "const": "phase-analysis"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "engineSha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "cardsSha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "strategiesSha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "sources": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/hash"
+      }
+    },
+    "parameters": {
+      "type": "object",
+      "required": [
+        "games",
+        "seedStart",
+        "phaseBoundaries",
+        "cfSnapshotsPerCardPhase",
+        "cfSeedsPerSide",
+        "bootstrapLobbies"
+      ],
+      "properties": {
+        "rules": {
+          "$ref": "#/$defs/rules"
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "games",
+        "playerTurns",
+        "combats",
+        "rounds",
+        "tiebreaks",
+        "counterfactualCombats",
+        "alerts"
+      ],
+      "additionalProperties": {
+        "$ref": "#/$defs/count"
+      }
+    },
+    "phases": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "playerTurns",
+          "combatTurns",
+          "ghostTurns",
+          "championTurns",
+          "lowerBodyTurns",
+          "lowerBodyWins",
+          "lowerBodyTies"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/phase"
+          }
+        }
+      }
+    },
+    "cards": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/card"
+      }
+    },
+    "keys": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "firstFieldUses",
+          "pivotCandidates",
+          "pivotObservable",
+          "pivotConverted",
+          "pivotDied",
+          "pivotCensored"
+        ]
+      }
+    },
+    "echoes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "phase",
+          "id",
+          "turns",
+          "usableTurns",
+          "withoutTargets"
+        ],
+        "properties": {
+          "phase": {
+            "$ref": "#/$defs/phase"
+          },
+          "id": {
+            "enum": [
+              "sagui",
+              "tatu",
+              "panda",
+              "cervo"
+            ]
+          }
+        }
+      }
+    },
+    "archetypes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "phase",
+          "id",
+          "combatTurns",
+          "score",
+          "ci95"
+        ],
+        "properties": {
+          "score": {
+            "$ref": "#/$defs/rate"
+          },
+          "ci95": {
+            "$ref": "#/$defs/interval"
+          }
+        }
+      }
+    },
+    "counterfactuals": {
+      "type": "object",
+      "required": [
+        "fights",
+        "effects",
+        "normalized"
+      ],
+      "properties": {
+        "fights": {
+          "$ref": "#/$defs/count"
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/paired"
+          }
+        },
+        "normalized": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/paired"
+          }
+        }
+      }
+    },
+    "raw": {
+      "type": "object",
+      "required": [
+        "file",
+        "sha256"
+      ],
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "phase": {
+      "enum": [
+        "early",
+        "mid",
+        "late"
+      ]
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "rate": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "interval": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "number",
+        "minimum": -1,
+        "maximum": 1
+      }
+    },
+    "card": {
+      "type": "object",
+      "required": [
+        "phase",
+        "id",
+        "name",
+        "family",
+        "tier",
+        "boardTurns",
+        "copyTurns",
+        "handTurns",
+        "combatTurns",
+        "combatScore",
+        "combatCi95",
+        "adjustedScoreDelta",
+        "matchedCoverage",
+        "championTurns",
+        "championPresence",
+        "nonChampionPresence",
+        "championLobbies",
+        "championAbsentAtFinal",
+        "retainedBuffs",
+        "retainedChampionBuffs"
+      ],
+      "properties": {
+        "phase": {
+          "$ref": "#/$defs/phase"
+        },
+        "tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "boardTurns": {
+          "$ref": "#/$defs/count"
+        },
+        "combatScore": {
+          "$ref": "#/$defs/rate"
+        },
+        "combatCi95": {
+          "$ref": "#/$defs/interval"
+        },
+        "championPresence": {
+          "$ref": "#/$defs/rate"
+        },
+        "nonChampionPresence": {
+          "$ref": "#/$defs/rate"
+        },
+        "matchedCoverage": {
+          "$ref": "#/$defs/rate"
+        },
+        "adjustedScoreDelta": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": -1,
+          "maximum": 1
+        }
+      }
+    },
+    "paired": {
+      "type": "object",
+      "required": [
+        "phase",
+        "population",
+        "snapshots",
+        "lobbies",
+        "full",
+        "delta",
+        "ci95"
+      ],
+      "properties": {
+        "phase": {
+          "$ref": "#/$defs/phase"
+        },
+        "population": {
+          "$ref": "#/$defs/count"
+        },
+        "snapshots": {
+          "$ref": "#/$defs/count"
+        },
+        "lobbies": {
+          "$ref": "#/$defs/count"
+        },
+        "full": {
+          "$ref": "#/$defs/rate"
+        },
+        "without": {
+          "$ref": "#/$defs/rate"
+        },
+        "normal": {
+          "$ref": "#/$defs/rate"
+        },
+        "delta": {
+          "type": "number",
+          "minimum": -1,
+          "maximum": 1
+        },
+        "ci95": {
+          "$ref": "#/$defs/interval"
+        }
+      }
+    },
+    "rules": {
+      "type": "object",
+      "description": "Adicionado na 2.8.0; ausente em históricos significa sete vagas e sem tempo. Validadores devem conferir cada formação contra maxBoard.",
+      "required": [
+        "maxBoard",
+        "recruitSeconds"
+      ],
+      "properties": {
+        "maxBoard": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 10,
+          "default": 7
+        },
+        "recruitSeconds": {
+          "type": "integer",
+          "enum": [
+            0,
+            60,
+            120
+          ],
+          "default": 0
+        }
+      }
+    }
+  }
+}

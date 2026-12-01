@@ -1,0 +1,645 @@
+{
+  "schema": 1,
+  "dataSha256": "d8ee3b0a3e292894f912b01f0835b2e53757a9ba02f44f1449814bc578133f7c",
+  "toolSha256": "ae2280e913e127817e10e91959e6dd5c6d8b25bb8d5881b9f84de57a26c5b09f",
+  "engineSha256": "2da21ba37c4e460bd218a96bceedda187c843da24f549e03b52e0172ebc8207b",
+  "selectedAt": 448,
+  "lobbiesPerVersion": 112,
+  "entriesPerVersion": 448,
+  "preferences": [
+    {
+      "id": "felinos-jogar",
+      "name": "Caçada coordenada",
+      "family": "felinos",
+      "plan": "ao jogar",
+      "core": [
+        "dente-sabre",
+        "leoa",
+        "tigre",
+        "sucuarana",
+        "sagui",
+        "guepardo"
+      ],
+      "cycle": [
+        "lince",
+        "pantera",
+        "tigre",
+        "gato-deserto"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 6.3125,
+        "meanPoints": -47.1875
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 6.03125,
+        "meanPoints": -36.09375
+      }
+    },
+    {
+      "id": "felinos-morte",
+      "name": "Legado dos espíritos",
+      "family": "felinos",
+      "plan": "morte",
+      "core": [
+        "leao",
+        "onca",
+        "leoa",
+        "dente-sabre",
+        "tatu",
+        "sucuarana"
+      ],
+      "cycle": [
+        "lince",
+        "tigre",
+        "gato-deserto"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 5.8125,
+        "meanPoints": -34.21875
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.65625,
+        "meanPoints": -26.875
+      }
+    },
+    {
+      "id": "canideos-turno",
+      "name": "Matilha crescente",
+      "family": "canideos",
+      "plan": "fim do turno e descobertas",
+      "core": [
+        "lobo-ancestral",
+        "lobo-alfa",
+        "fenrir",
+        "cerbero",
+        "panda",
+        "cervo"
+      ],
+      "cycle": [
+        "husky",
+        "chacal",
+        "filhote"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 6.0625,
+        "meanPoints": -39.21875
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.75,
+        "meanPoints": -30.46875
+      }
+    },
+    {
+      "id": "canideos-morte",
+      "name": "Matilha ancestral",
+      "family": "canideos",
+      "plan": "invocação",
+      "core": [
+        "lobo-ancestral",
+        "coiote",
+        "raposa-artica",
+        "dingo",
+        "tatu",
+        "fenrir"
+      ],
+      "cycle": [
+        "filhote",
+        "chacal",
+        "husky"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 5.59375,
+        "meanPoints": -25.78125
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.1875,
+        "meanPoints": -14.0625
+      }
+    },
+    {
+      "id": "insetos-enxame",
+      "name": "Enxame nutrido",
+      "family": "insetos",
+      "plan": "invocação",
+      "core": [
+        "rainha",
+        "rainha",
+        "escaravelho",
+        "casulo",
+        "tatu",
+        "vaga-lume"
+      ],
+      "cycle": [
+        "cupim",
+        "libelula",
+        "ornitorrinco"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.65625,
+        "meanPoints": -30.78125
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.5625,
+        "meanPoints": -25.3125
+      }
+    },
+    {
+      "id": "insetos-carapaca",
+      "name": "Carapaça venenosa",
+      "family": "insetos",
+      "plan": "escudo, peçonha e início do combate",
+      "core": [
+        "casulo",
+        "besouro",
+        "aranha",
+        "louva-deus",
+        "mariposa",
+        "cervo"
+      ],
+      "cycle": [
+        "cupim",
+        "libelula",
+        "ornitorrinco"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 3,
+        "meanRank": 5.03125,
+        "meanPoints": -11.5625
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 2,
+        "meanRank": 5.40625,
+        "meanPoints": -24.375
+      }
+    },
+    {
+      "id": "aquaticos-jogar",
+      "name": "Marés de crescimento",
+      "family": "aquaticos",
+      "plan": "ao jogar",
+      "core": [
+        "kraken",
+        "arraia",
+        "orca",
+        "tubarao",
+        "leviata",
+        "sagui"
+      ],
+      "cycle": [
+        "peixe",
+        "pelicano",
+        "orca"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 2,
+        "meanRank": 5.5625,
+        "meanPoints": -26.40625
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 5.03125,
+        "meanPoints": -14.21875
+      }
+    },
+    {
+      "id": "aquaticos-morte",
+      "name": "Profundezas explosivas",
+      "family": "aquaticos",
+      "plan": "morte",
+      "core": [
+        "leviata",
+        "baleia",
+        "polvo",
+        "moreia",
+        "tatu",
+        "kraken"
+      ],
+      "cycle": [
+        "peixe",
+        "pelicano",
+        "orca"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 5.5,
+        "meanPoints": -24.0625
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 6.03125,
+        "meanPoints": -38.28125
+      }
+    },
+    {
+      "id": "aves-ataque",
+      "name": "Asas de assalto",
+      "family": "aves",
+      "plan": "escudos e menagerie",
+      "core": [
+        "roc",
+        "aguia",
+        "pavao",
+        "garca",
+        "cervo",
+        "sagui"
+      ],
+      "cycle": [
+        "beija-flor",
+        "coruja",
+        "pardal"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 5.3125,
+        "meanPoints": -19.0625
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 6.09375,
+        "meanPoints": -38.125
+      }
+    },
+    {
+      "id": "aves-retorno",
+      "name": "Ciclo das plumas",
+      "family": "aves",
+      "plan": "renascer e menagerie",
+      "core": [
+        "garca",
+        "abutre",
+        "flamingo",
+        "rainha",
+        "tatu",
+        "escaravelho"
+      ],
+      "cycle": [
+        "beija-flor",
+        "coruja",
+        "elefante"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.375,
+        "meanPoints": -18.125
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 5.5625,
+        "meanPoints": -27.96875
+      }
+    },
+    {
+      "id": "dragoes-turno",
+      "name": "Ninhada ancestral",
+      "family": "dragoes",
+      "plan": "fim do turno e geração de cartas",
+      "core": [
+        "dragon-esmeralda",
+        "dragon-coral",
+        "dragon-ancestral",
+        "cervo",
+        "panda",
+        "dragon-rubi"
+      ],
+      "cycle": [
+        "dragon-cobre",
+        "dragon-musgo",
+        "dragon-ancestral"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 5.875,
+        "meanPoints": -32.96875
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 6.09375,
+        "meanPoints": -38.28125
+      }
+    },
+    {
+      "id": "dragoes-misto",
+      "name": "Prisma dos reinos",
+      "family": "dragoes",
+      "plan": "ao jogar, início do combate e menagerie",
+      "core": [
+        "dragon-rubi",
+        "dragon-prismatico",
+        "dragon-tempestade",
+        "cervo",
+        "roc",
+        "ornitorrinco"
+      ],
+      "cycle": [
+        "beija-flor",
+        "pelicano",
+        "elefante"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 2,
+        "meanRank": 5.53125,
+        "meanPoints": -23.125
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 2,
+        "meanRank": 5.40625,
+        "meanPoints": -22.03125
+      }
+    },
+    {
+      "id": "neutros-turno",
+      "name": "Jardim dos ecos",
+      "family": "neutros",
+      "plan": "fim do turno, economia e menagerie",
+      "core": [
+        "panda",
+        "dragon-coral",
+        "dragon-ancestral",
+        "capivara",
+        "lobo-alfa",
+        "ornitorrinco"
+      ],
+      "cycle": [
+        "elefante",
+        "coruja",
+        "beija-flor"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.3125,
+        "meanPoints": -18.90625
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.28125,
+        "meanPoints": -20
+      }
+    },
+    {
+      "id": "neutros-morte",
+      "name": "Pacto dos retornos",
+      "family": "neutros",
+      "plan": "morte e menagerie",
+      "core": [
+        "bisao",
+        "casulo",
+        "tatu",
+        "rainha",
+        "baleia",
+        "flamingo"
+      ],
+      "cycle": [
+        "beija-flor",
+        "coruja",
+        "elefante"
+      ],
+      "initial": {
+        "entries": 32,
+        "wins": 0,
+        "meanRank": 6.125,
+        "meanPoints": -38.4375
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.875,
+        "meanPoints": -34.6875
+      }
+    }
+  ],
+  "dominance": [
+    {
+      "family": "felinos",
+      "initial": {
+        "entries": 39,
+        "wins": 0,
+        "meanRank": 6.230769230769231,
+        "meanPoints": -40.76923076923077
+      },
+      "trained": {
+        "entries": 43,
+        "wins": 1,
+        "meanRank": 5.674418604651163,
+        "meanPoints": -25.813953488372093
+      }
+    },
+    {
+      "family": "canideos",
+      "initial": {
+        "entries": 45,
+        "wins": 1,
+        "meanRank": 5.488888888888889,
+        "meanPoints": -24.444444444444443
+      },
+      "trained": {
+        "entries": 48,
+        "wins": 2,
+        "meanRank": 5.541666666666667,
+        "meanPoints": -26.041666666666668
+      }
+    },
+    {
+      "family": "insetos",
+      "initial": {
+        "entries": 59,
+        "wins": 5,
+        "meanRank": 4.966101694915254,
+        "meanPoints": -12.796610169491526
+      },
+      "trained": {
+        "entries": 55,
+        "wins": 3,
+        "meanRank": 5.363636363636363,
+        "meanPoints": -21.09090909090909
+      }
+    },
+    {
+      "family": "aquaticos",
+      "initial": {
+        "entries": 45,
+        "wins": 1,
+        "meanRank": 5.2,
+        "meanPoints": -17.444444444444443
+      },
+      "trained": {
+        "entries": 46,
+        "wins": 0,
+        "meanRank": 5.608695652173913,
+        "meanPoints": -28.369565217391305
+      }
+    },
+    {
+      "family": "aves",
+      "initial": {
+        "entries": 30,
+        "wins": 1,
+        "meanRank": 5.5,
+        "meanPoints": -24.833333333333332
+      },
+      "trained": {
+        "entries": 32,
+        "wins": 1,
+        "meanRank": 5.21875,
+        "meanPoints": -19.6875
+      }
+    },
+    {
+      "family": "dragoes",
+      "initial": {
+        "entries": 64,
+        "wins": 2,
+        "meanRank": 5.53125,
+        "meanPoints": -25.78125
+      },
+      "trained": {
+        "entries": 77,
+        "wins": 3,
+        "meanRank": 5.259740259740259,
+        "meanPoints": -19.48051948051948
+      }
+    },
+    {
+      "family": "neutros",
+      "initial": {
+        "entries": 24,
+        "wins": 1,
+        "meanRank": 5.416666666666667,
+        "meanPoints": -21.458333333333332
+      },
+      "trained": {
+        "entries": 18,
+        "wins": 0,
+        "meanRank": 5.722222222222222,
+        "meanPoints": -27.77777777777778
+      }
+    },
+    {
+      "family": "misto",
+      "initial": {
+        "entries": 142,
+        "wins": 0,
+        "meanRank": 6.084507042253521,
+        "meanPoints": -37.570422535211264
+      },
+      "trained": {
+        "entries": 129,
+        "wins": 0,
+        "meanRank": 6.116279069767442,
+        "meanPoints": -39.14728682170543
+      }
+    }
+  ],
+  "actions": [
+    {
+      "type": "buy",
+      "initial": 9744,
+      "trained": 10015,
+      "initialPerTurn": 1.9570194818236595,
+      "trainedPerTurn": 1.9958150657632523
+    },
+    {
+      "type": "play",
+      "initial": 8639,
+      "trained": 8832,
+      "initialPerTurn": 1.7350873669411528,
+      "trainedPerTurn": 1.7600637704264648
+    },
+    {
+      "type": "end",
+      "initial": 4979,
+      "trained": 5018,
+      "initialPerTurn": 1,
+      "trainedPerTurn": 1
+    },
+    {
+      "type": "upgrade",
+      "initial": 1799,
+      "trained": 1800,
+      "initialPerTurn": 0.36131753364129343,
+      "trainedPerTurn": 0.35870864886408926
+    },
+    {
+      "type": "reorder",
+      "initial": 10363,
+      "trained": 13903,
+      "initialPerTurn": 2.081341634866439,
+      "trainedPerTurn": 2.770625747309685
+    },
+    {
+      "type": "discover",
+      "initial": 277,
+      "trained": 325,
+      "initialPerTurn": 0.055633661377786706,
+      "trainedPerTurn": 0.06476683937823834
+    },
+    {
+      "type": "sell",
+      "initial": 5008,
+      "trained": 5151,
+      "initialPerTurn": 1.0058244627435229,
+      "trainedPerTurn": 1.0265045834994022
+    },
+    {
+      "type": "sellHand",
+      "initial": 1707,
+      "trained": 1945,
+      "initialPerTurn": 0.34283992769632454,
+      "trainedPerTurn": 0.3876046233559187
+    },
+    {
+      "type": "refresh",
+      "initial": 918,
+      "trained": 1073,
+      "initialPerTurn": 0.1843743723639285,
+      "trainedPerTurn": 0.21383021123953766
+    },
+    {
+      "type": "freeze",
+      "initial": 19,
+      "trained": 26,
+      "initialPerTurn": 0.0038160273147218315,
+      "trainedPerTurn": 0.0051813471502590676
+    }
+  ],
+  "forcedEnds": {
+    "initial": 52,
+    "trained": 71
+  },
+  "method": "Agregação dos logs compactos do teste já realizado, sem nova simulação. Preferência inicial não equivale a estratégia aprendida. Predominância não equivale a combo."
+}

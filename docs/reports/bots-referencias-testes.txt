@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: named references preserve four original snapshots and cannot be silently replaced
+ok 1 - named references preserve four original snapshots and cannot be silently replaced
+  ---
+  duration_ms: 27.0043
+  type: 'test'
+  ...
+# Subtest: unknown IDs and mixed card revisions fail instead of silently falling back
+ok 2 - unknown IDs and mixed card revisions fail instead of silently falling back
+  ---
+  duration_ms: 2.164
+  type: 'test'
+  ...
+# Subtest: reproducing historical bots does not load the editable game engine
+ok 3 - reproducing historical bots does not load the editable game engine
+  ---
+  duration_ms: 91.0742
+  type: 'test'
+  ...
+# Subtest: CLI rejects misspelled options, missing values and invalid seeds before running
+ok 4 - CLI rejects misspelled options, missing values and invalid seeds before running
+  ---
+  duration_ms: 1.6786
+  type: 'test'
+  ...
+# Subtest: named v2 controllers reproduce the previously published seed with inverted seats
+ok 5 - named v2 controllers reproduce the previously published seed with inverted seats
+  ---
+  duration_ms: 5085.1507
+  type: 'test'
+  ...
+# Subtest: v1 still plays complete deterministic lobbies after the current cards have changed
+ok 6 - v1 still plays complete deterministic lobbies after the current cards have changed
+  ---
+  duration_ms: 4073.5747
+  type: 'test'
+  ...
+# Subtest: A and B remain separately measurable when selecting the same reference on both sides
+ok 7 - A and B remain separately measurable when selecting the same reference on both sides
+  ---
+  duration_ms: 619.1118
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10023.5765

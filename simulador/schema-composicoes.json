@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reinos da Fauna — composição observada, schema 1",
+  "type": "object",
+  "required": ["schema", "kind", "engineSha256", "detectorSha256", "toolSha256", "counts", "catalog", "phases", "overlaps", "finals", "matchups", "transitions", "examples"],
+  "properties": {
+    "schema": {"const": 1}, "kind": {"const": "composition-analysis"},
+    "engineSha256": {"$ref": "#/$defs/hash"}, "detectorSha256": {"$ref": "#/$defs/hash"}, "toolSha256": {"$ref": "#/$defs/hash"},
+    "counts": {"type":"object","required":["games","players","playerTurns","combats","alerts","tiebreaks"],"additionalProperties":{"type":"integer","minimum":0}},
+    "catalog": {"type":"array","items":{"type":"object","required":["id","name","mechanism","family","menagerie","keys"],"properties":{"id":{"type":"string"},"name":{"type":"string"},"mechanism":{"type":"string"},"family":{"type":["string","null"]},"menagerie":{"type":"boolean"},"keys":{"type":"array","items":{"type":"string"}}},"allOf":[{"if":{"properties":{"menagerie":{"const":true}}},"then":{"properties":{"family":{"type":"null"}}}}]}},
+    "phases": {"type":"array","items":{"$ref":"#/$defs/phaseRow"}},
+    "overlaps": {"type":"array","items":{"$ref":"#/$defs/phaseRow"}},
+    "finals": {"type":"array","items":{"type":"object","required":["id","entries","wins","championShare","conditionalWinRate","meanPlacement"],"properties":{"id":{"type":"string"},"entries":{"type":"integer","minimum":0},"wins":{"type":"integer","minimum":0},"championShare":{"$ref":"#/$defs/rate"},"conditionalWinRate":{"$ref":"#/$defs/rate"},"meanPlacement":{"type":["number","null"],"minimum":1,"maximum":8}}}},
+    "matchups": {"type":"array","items":{"type":"object","required":["phase","a","b","combatTurns","score"]}},
+    "transitions": {"type":"array","items":{"type":"object","required":["id","players","medianFirstRound","fromDifferentComp","retainedFinal","champions"]}},
+    "examples": {"type":"array","items":{"type":"object","required":["seed","round","primary","tags","body","topShare","board"]}}
+  },
+  "$defs": {
+    "hash":{"type":"string","pattern":"^[a-f0-9]{64}$"},
+    "rate":{"type":["number","null"],"minimum":0,"maximum":1},
+    "phaseRow":{"type":"object","required":["phase","id","turns","combatTurns","wins","ties","score","ci95","lobbies"],"properties":{"phase":{"enum":["early","mid","late"]},"id":{"type":"string"},"turns":{"type":"integer","minimum":0},"combatTurns":{"type":"integer","minimum":0},"score":{"$ref":"#/$defs/rate"},"ci95":{"oneOf":[{"type":"null"},{"type":"array","minItems":2,"maxItems":2,"items":{"type":"number","minimum":0,"maximum":1}}]}}}
+  }
+}

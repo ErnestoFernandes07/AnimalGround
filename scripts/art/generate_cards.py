@@ -1,0 +1,116 @@
+from pathlib import Path
+import re
+import xml.etree.ElementTree as ET
+
+PROJECT=Path(__file__).resolve().parents[2]
+ROOT=PROJECT/'art'/'legacy'
+OUT=ROOT/'cards'
+OUT.mkdir(exist_ok=True)
+BASE={p.stem:p.read_text(encoding='utf8') for p in (PROJECT/'assets').glob('*.svg')}
+MARK='<g filter="url(#shadow)">'
+
+def make(id,family,art=None,recolors=None,extra=''):
+    original=BASE[family]
+    pre,body=original.split(MARK,1)
+    body=body.rsplit('</g><path d="M0 259H320"',1)[0]
+    data=pre+MARK+(body if art is None else art)+extra+'</g></svg>'
+    for old,new in (recolors or {}).items(): data=data.replace(old,new)
+    data=data.replace('aria-label="'+family+'"','aria-label="'+id+'"')
+    (OUT/(id+'.svg')).write_text(data,encoding='utf8')
+
+def eyes(x,y,space=52,color='#ddc878',r=7):
+    return f'<g fill="#193330"><ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r+2}"/><ellipse cx="{x+space}" cy="{y}" rx="{r}" ry="{r+2}"/></g><g fill="{color}"><circle cx="{x-2}" cy="{y-3}" r="2.2"/><circle cx="{x+space-2}" cy="{y-3}" r="2.2"/></g>'
+
+def mammal(head,ears,body='#aa8155',face='#d4bd89',add=''):
+    return f'<path d="M79 260Q80 210 114 192Q160 175 204 194Q241 214 245 260Z" fill="{body}"/><path d="M115 215Q160 246 204 214L197 260H126Z" fill="{face}"/>{ears}<path d="{head}" fill="{body}"/>{add}'
+
+# Felines: kitten, snow lynx, panther, tiger, lion and saber tooth.
+make('lince','felinos',recolors={'#eab36c':'#d0c8ad','#b7753e':'#9a9c94','#74452d':'#696f6a','#c38e53':'#b2b39b'})
+cat=mammal('M96 107L92 58L130 78Q158 65 191 78L227 58L225 110Q234 165 200 189Q161 216 121 188Q87 164 96 107Z','',body='#d49e66',face='#ecd4a3',add='<path d="M101 75L110 108L129 87Z M215 75L192 88L213 108Z" fill="#aa6d60"/><path d="M112 157Q137 151 160 164Q185 149 211 157Q204 197 162 202Q121 196 112 157Z" fill="#ecd4a3"/>'+eyes(128,135,64,r=11)+'<path d="M149 163L173 163L161 175Z" fill="#a66d61"/><path d="M161 175V184M161 184L150 189M161 184L172 189" stroke="#674b3e" fill="none" stroke-width="2"/><path d="M108 171L66 166M108 180L67 183M213 171L254 166M213 180L254 184" stroke="#e9c99b"/><path d="M147 79L153 109M165 78L168 108M186 82L183 103" stroke="#ac7146" stroke-width="5"/>')
+make('gatinho','felinos',cat)
+make('pantera','felinos',recolors={'#eab36c':'#52646b','#b7753e':'#283c45','#74452d':'#142b34','#e2c995':'#51636a','#e3c99b':'#52636a','#c38e53':'#3c555f','#68472f':'#122932','#c6d483':'#94e8a2','#654831':'#162c34','#513c34':'#162c34'})
+stripe='<g fill="#3d3c2c"><path d="M94 113L126 119L99 125M91 132L121 141L96 145M222 113L193 119L219 126M225 133L196 143L219 147M112 78L137 104L121 98M204 78L180 105L196 98M85 220L117 235L86 235M219 217L201 237L235 229"/></g>'
+make('tigre','felinos',extra=stripe,recolors={'#eab36c':'#f4b05f','#b7753e':'#d58a40','#e3c99b':'#ecdab0'})
+lion=mammal('M92 116Q94 72 133 59Q174 46 206 76Q235 103 223 151Q217 190 161 213Q106 193 92 153Z','<path d="M160 30L182 46L207 39L217 63L240 69L237 92L258 108L246 130L260 153L242 169L245 193L220 200L208 226L184 222L161 243L136 224L110 231L98 206L75 198L79 175L60 153L75 132L61 109L83 95L80 72L106 66L116 43L141 49Z" fill="#84512f" stroke="#c59751" stroke-width="3"/>',body='#d0a364',face='#d9b982',add='<path d="M103 109Q127 91 148 118L161 134L179 117Q198 95 218 111L211 151L182 158L161 181L138 158L108 151Z" fill="#b78248"/>'+eyes(129,126,65,r=8)+'<path d="M127 154Q146 142 161 159Q178 143 196 154L192 177L161 195L131 178Z" fill="#ecd4a2"/><path d="M145 154L178 154L161 170Z" fill="#4c3d31"/><path d="M161 169V181" stroke="#584431" stroke-width="2"/>')
+make('leao','felinos',lion)
+make('dente-sabre','felinos',extra=stripe+'<path d="M137 181L143 217Q153 202 151 182M173 183Q168 204 180 218L185 181" fill="#f6e7bb" stroke="#c4b385"/>',recolors={'#eab36c':'#c9b986','#b7753e':'#a39368'})
+
+# Dogs and wolves.
+make('lobo','canideos')
+make('husky','canideos',recolors={'#ccd4d2':'#e3e2ce','#7d9da5':'#8b9695','#3e626c':'#4b5b61','#efc97c':'#7fd7e2','#4f7782':'#485964'})
+make('lobo-alfa','canideos',recolors={'#ccd4d2':'#adbbb8','#7d9da5':'#667e84','#3e626c':'#344f5b'},extra='<path d="M141 56L148 75L159 61L170 75L179 55L177 83H143Z" fill="url(#gold)"/>')
+make('fenrir','canideos',recolors={'#ccd4d2':'#cbd7e9','#7d9da5':'#869cc8','#3e626c':'#465d91','#efc97c':'#a9eaf2'},extra='<path d="M155 88L165 88L170 102L160 114L150 102Z" fill="#d6eaf3"/><path d="M52 95Q27 70 47 47Q28 55 26 76Q27 98 52 103" fill="#cbdbe6"/>')
+dog=mammal('M101 91Q127 68 162 73Q198 68 221 96L219 152Q209 193 162 213Q110 192 101 153Z','<path d="M107 86Q72 63 70 96L64 164Q71 184 91 169L117 119Z M212 87Q244 63 251 94L260 161Q252 183 233 169L208 121Z" fill="#75523c"/>',body='#ba9261',face='#e2c598',add='<path d="M160 74L147 113L153 154L163 163L175 155L178 113Z" fill="#ecddba"/>'+eyes(126,128,70,r=9)+'<ellipse cx="162" cy="167" rx="38" ry="26" fill="#e4c799"/><path d="M146 153Q162 146 179 153L163 169Z" fill="#3e3c32"/><path d="M162 169V182M162 181L145 187M162 181L180 186" stroke="#70593e" fill="none" stroke-width="2"/><path d="M140 188Q159 194 179 188Q170 211 161 213Q149 209 140 188Z" fill="#b57766"/><path d="M161 195V209" stroke="#8f5d57" stroke-width="2"/>')
+make('cao','canideos',dog)
+wolfbody=BASE['canideos'].split(MARK,1)[1].rsplit('</g><path d="M0 259H320"',1)[0]
+make('cerbero','canideos','<g transform="translate(-21 61) scale(.66)">'+wolfbody+'</g><g transform="translate(137 61) scale(.66)">'+wolfbody+'</g><g transform="translate(48 19) scale(.7)">'+wolfbody+'</g>',recolors={'#efc97c':'#efaa6c','#7d9da5':'#817a88','#3e626c':'#4b475c'})
+
+# Neutral woodland allies.
+make('tartaruga','neutros')
+fox=mammal('M94 102L77 38L128 70Q159 58 193 71L244 38L225 109L230 139L201 166L160 207L118 168L88 140Z','',body='#cc8452',face='#e4cfaa',add='<path d="M88 53L104 106L127 81Z M232 53L191 82L215 108Z" fill="#614d3e"/><path d="M101 127L124 152L159 173L194 152L219 127L215 160L160 205L108 161Z" fill="#edddba"/>'+eyes(125,127,73,r=6)+'<path d="M147 172Q160 166 174 172L161 185Z" fill="#3d3c32"/><path d="M161 183V191" stroke="#6e5e47"/><path d="M110 211L160 234L212 210" fill="none" stroke="#53654b" stroke-width="10"/><path d="M153 232L162 226L172 232L162 246Z" fill="url(#gold)"/>')
+make('raposa','neutros',fox)
+capy=mammal('M91 113Q83 82 119 69Q163 54 210 78Q232 91 225 117L233 163Q230 198 189 214L133 211Q95 194 91 163Z','<ellipse cx="107" cy="80" rx="19" ry="22" fill="#90744d"/><ellipse cx="208" cy="82" rx="18" ry="21" fill="#90744d"/><ellipse cx="108" cy="81" rx="10" ry="13" fill="#6e5940"/><ellipse cx="208" cy="83" rx="10" ry="13" fill="#6e5940"/>',body='#ad9367',face='#c5ae83',add=eyes(122,126,79,r=5)+'<path d="M111 148Q160 136 213 148L216 178Q206 203 161 206Q117 201 108 178Z" fill="#c4ab7c"/><path d="M136 154Q160 145 186 155L181 167H142Z" fill="#786448"/><path d="M160 165V182M160 181L142 189M160 181L179 189" stroke="#6f6247" stroke-width="2" fill="none"/><path d="M106 166L72 162M108 174L74 180M214 165L246 163M213 175L246 182" stroke="#d4c098"/>')
+make('capivara','neutros',capy)
+elephant='<path d="M79 260Q72 219 102 188H216Q248 221 240 260Z" fill="#7f9996"/><path d="M108 83Q62 57 37 101Q23 146 57 183L101 191L137 126Z M208 82Q257 57 282 102Q293 146 260 184L218 192L184 127Z" fill="#849c96" stroke="#b7bba2" stroke-width="3"/><path d="M100 93Q64 78 50 109Q40 143 66 166L95 174L119 121Z M218 94Q250 77 268 109Q278 143 252 167L224 174L201 121Z" fill="#a7afa2"/><path d="M100 117Q96 67 155 59Q216 62 222 108L208 165L181 191L139 192L109 164Z" fill="#9bada4"/>'+eyes(126,129,65,r=7)+'<path d="M144 137Q159 128 178 138L181 200Q180 224 199 222Q215 220 214 207Q231 236 204 247Q166 257 151 222Z" fill="#9bada4" stroke="#708f8a" stroke-width="2"/><path d="M147 159H178M149 176H180M151 195H180M157 214L182 210" stroke="#6d8984" stroke-width="2"/><path d="M125 155Q114 183 129 205Q135 185 140 165M188 161Q193 185 203 199Q213 180 198 152" fill="#eee0b7"/><path d="M146 75L159 66L173 76L161 92Z" fill="url(#gold)"/>'
+make('elefante','neutros',elephant)
+panda=mammal('M91 123Q91 77 128 66Q166 54 201 74Q230 94 230 127L222 173Q208 201 159 211Q114 201 97 173Z','<circle cx="104" cy="71" r="25" fill="#2f403a"/><circle cx="213" cy="72" r="25" fill="#2f403a"/>',body='#ded8b9',face='#e9e1c1',add='<ellipse cx="124" cy="127" rx="21" ry="29" transform="rotate(28 124 127)" fill="#35473e"/><ellipse cx="197" cy="127" rx="21" ry="29" transform="rotate(-28 197 127)" fill="#35473e"/>'+eyes(127,128,67,color='#eff0d4',r=7)+'<ellipse cx="160" cy="167" rx="32" ry="24" fill="#e9e1c3"/><path d="M148 156Q160 152 174 156L162 169Z" fill="#35473e"/><path d="M162 168V180M162 180L150 186M162 180L173 186" fill="none" stroke="#6f7760" stroke-width="2"/><path d="M80 260Q74 217 111 207L134 260M241 260Q248 217 211 207L189 260" fill="#35473e"/><path d="M227 260L257 177" stroke="#8b9e55" stroke-width="8"/><path d="M242 218Q223 188 214 196Q220 215 242 218M248 204Q279 194 280 179Q260 180 248 204" fill="#81a16a"/>')
+make('panda','neutros',panda)
+stag=mammal('M117 100Q130 79 160 79Q191 79 204 102L202 148L180 195L160 217L138 195L116 147Z','<path d="M122 109Q77 111 76 80Q114 73 132 99M192 107Q239 109 243 79Q205 73 187 99" fill="#a38960"/><path d="M128 94L107 65L99 24M109 66L79 48L72 22M106 53L124 32M194 95L216 63L223 22M216 64L245 46L251 21M219 50L202 30" fill="none" stroke="#ccb78a" stroke-linecap="round" stroke-width="7"/>',body='#af8e60',face='#d7c495',add='<path d="M135 122L159 136L185 121L178 177L160 198L143 177Z" fill="#d1b581"/>'+eyes(136,125,48,r=5)+'<path d="M148 178Q161 171 174 178L161 191Z" fill="#4c4c38"/><path d="M160 96L154 111L161 121L168 111Z" fill="#e5cf90"/><path d="M119 211Q159 235 202 211" fill="none" stroke="#55764c" stroke-width="8"/>')
+make('cervo','neutros',stag)
+
+# Bird silhouettes and plumage.
+make('coruja','aves')
+sparrow='<path d="M94 205L74 246L108 229L119 244L129 211Z" fill="#7f7458"/><ellipse cx="160" cy="167" rx="61" ry="70" fill="#b49b72"/><path d="M126 125Q104 157 118 196Q141 224 187 214Q209 181 201 158Z" fill="#dfc9a1"/><path d="M151 144Q94 130 91 178Q98 212 139 212L165 167Z" fill="#8e7c5e"/><path d="M104 177L140 183M110 190L140 195" stroke="#b7a27a" stroke-width="3"/><path d="M129 112Q119 72 158 60Q194 48 213 81Q222 106 200 125L169 142Z" fill="#a18661"/><path d="M131 84Q161 64 193 74L211 89L202 103L172 86L135 99Z" fill="#e3d0a6"/><path d="M147 108Q174 125 202 112L180 136L160 139Z" fill="#554f3d"/><path d="M210 91L237 103L211 113Z" fill="#c1a065"/><circle cx="193" cy="90" r="7" fill="#2a3931"/><circle cx="191" cy="88" r="2" fill="#f1ddad"/><path d="M146 226L142 244L130 247M174 228L176 244L189 245" fill="none" stroke="#b6a16d" stroke-width="4"/>'
+make('pardal','aves',sparrow)
+pelican='<path d="M95 209Q69 182 87 149Q117 119 163 131Q201 143 203 184L187 215Z" fill="#d3d7c1"/><path d="M95 155Q122 142 162 161L180 194Q151 210 116 199Z" fill="#9fae9e"/><path d="M173 165Q156 137 172 111L193 85Q192 62 215 57Q244 55 250 77L244 100Q210 116 211 143L225 185L201 208Z" fill="#e0dec1"/><path d="M237 80L304 105L236 111L222 101Z" fill="#ddb97a" stroke="#ad9665" stroke-width="2"/><path d="M229 104L287 106Q265 147 232 129Z" fill="#c6a56c"/><circle cx="226" cy="78" r="5" fill="#273c35"/><circle cx="224" cy="76" r="1.5" fill="#fff1c3"/><path d="M117 211L113 232L91 241L120 240L129 231M174 214L174 234L153 242L184 239" fill="none" stroke="#b7a46c" stroke-width="4"/><path d="M78 178L57 197L85 201" fill="#adb6a0"/>'
+make('pelicano','aves',pelican)
+eagle='<path d="M124 141L85 79L24 55L47 97L26 94L63 138L39 130L81 172L66 170L114 206Z M198 140L237 79L297 55L275 96L297 94L260 138L282 130L240 172L255 169L209 205Z" fill="#816c4f" stroke="#b49a6b" stroke-width="2"/><path d="M113 135Q107 180 129 221L161 247L194 221Q214 180 207 138Z" fill="#927950"/><path d="M124 150L151 177L142 221M198 151L173 177L181 220" fill="none" stroke="#c1a174" stroke-width="4"/><path d="M125 109Q120 66 159 56Q201 55 208 94L201 137L162 160L128 137Z" fill="#e0d7b6"/><path d="M132 104L151 110M175 110L197 102" stroke="#756c50" stroke-width="6"/><circle cx="143" cy="115" r="5" fill="#253b31"/><circle cx="186" cy="114" r="5" fill="#253b31"/><path d="M150 123L165 115L182 127L170 146L159 139L161 131Z" fill="#d9b265"/><path d="M143 219L136 240L123 243M180 218L188 240L202 243" stroke="#cfb16c" stroke-width="5" fill="none"/>'
+make('aguia','aves',eagle)
+make('roc','aves',eagle,recolors={'#816c4f':'#627b9d','#b49a6b':'#a2bbce','#927950':'#8198b5','#c1a174':'#c7d9d8','#e0d7b6':'#e3e5ce'},extra='<path d="M160 28L164 40L178 44L164 48L160 62L156 48L143 44L156 40Z" fill="#dbe9d6"/>')
+make('fenix','aves',eagle,recolors={'#816c4f':'#b95c45','#b49a6b':'#efbf72','#927950':'#ce824e','#c1a174':'#f1c982','#e0d7b6':'#e4b166'},extra='<path d="M129 214Q109 236 107 258Q140 246 150 226L163 258L177 226Q188 248 212 258Q203 230 192 214" fill="#de874b"/><path d="M139 79Q133 52 150 29L155 63L172 31L174 66L194 44L185 82Z" fill="#edc177"/>')
+
+# Marine animals, each with its own body, fins, and markings.
+clown='<path d="M223 129L286 95L281 159L227 148Z" fill="#dca269" stroke="#f0d59a" stroke-width="2"/><path d="M59 134Q92 91 151 95Q200 94 240 136Q205 177 147 178Q92 179 59 143Z" fill="#df9752"/><path d="M102 104L118 98Q137 139 117 173L101 168Q117 136 102 104M171 96L187 104Q203 136 188 166L172 174Q183 136 171 96M223 120L238 132L238 142L223 155Z" fill="#eee1bb" stroke="#41504a" stroke-width="3"/><path d="M123 95L146 72L174 95M126 178L150 200L172 176" fill="#d18d4c" stroke="#3e5149" stroke-width="2"/><circle cx="80" cy="132" r="8" fill="#2c3d36"/><circle cx="78" cy="130" r="2.5" fill="#f4e0ad"/><path d="M134 132L158 123L150 151Z" fill="#edbd7c" stroke="#ad7444"/> '
+make('peixe','aquaticos',clown)
+make('token-peixe','aquaticos',clown,recolors={'#df9752':'#87bba8','#dca269':'#a0cabc','#d18d4c':'#81b2a1'})
+crab='<g fill="none" stroke="#c38362" stroke-width="9" stroke-linecap="round"><path d="M103 162L69 174L44 202M106 178L78 197L64 227M213 162L248 173L277 201M210 179L244 199L258 225M107 141L74 127L62 92M210 142L246 127L256 92"/></g><path d="M89 160Q87 120 122 105L197 105Q233 121 230 162L216 189Q158 218 103 189Z" fill="#bc7b5d" stroke="#d4ac7a" stroke-width="3"/><path d="M104 143Q161 105 216 144L207 172Q155 196 112 172Z" fill="#d59a71"/><path d="M126 113L121 89M194 113L199 89" stroke="#c78c64" stroke-width="8"/><circle cx="119" cy="87" r="10" fill="#2e4842"/><circle cx="201" cy="87" r="10" fill="#2e4842"/><circle cx="117" cy="84" r="2.5" fill="#f2ddb5"/><circle cx="199" cy="84" r="2.5" fill="#f2ddb5"/><path d="M58 105Q21 99 28 65L48 79L52 47Q78 51 83 77Q89 94 69 106Z M256 105Q289 101 293 67L273 79L271 48Q245 52 238 77Q233 97 249 106Z" fill="#d99c6d" stroke="#ebc68a" stroke-width="2"/><path d="M145 174Q159 180 175 173" fill="none" stroke="#966246" stroke-width="3"/>'
+make('caranguejo','aquaticos',crab)
+fishbody='<path d="M219 133L284 80L272 136L297 170L227 155Z" fill="{color}"/><path d="M52 142Q86 107 151 104Q202 106 239 143Q200 181 146 181Q92 181 52 152Z" fill="{color}"/><path d="M106 159Q161 180 227 153Q196 184 146 187Q94 181 70 163Z" fill="{belly}"/><path d="M143 109L173 54L187 113Z" fill="{color}"/><path d="M146 167L128 215L184 178Z" fill="{color}"/><circle cx="81" cy="137" r="6" fill="#132f35"/><circle cx="79" cy="135" r="2" fill="#ecdfb4"/>'
+make('tubarao','aquaticos',fishbody.format(color='#7399a1',belly='#d2d8bd')+'<path d="M59 157L95 162L119 155" fill="none" stroke="#354f54" stroke-width="3"/><path d="M79 160L83 168L88 161L93 168L98 160L103 165L107 158" fill="#eee4c5"/><path d="M109 132L105 152M119 132L116 153M129 133L127 151" stroke="#52767c" stroke-width="2"/>')
+make('orca','aquaticos',fishbody.format(color='#264951',belly='#d7dfc9')+'<ellipse cx="102" cy="129" rx="16" ry="8" transform="rotate(-16 102 129)" fill="#e8e3c6"/><path d="M179 114Q199 120 218 139L195 145Z" fill="#90ada5"/>')
+whale='<path d="M225 146Q261 111 285 110L277 140L301 152Q275 173 235 168Z" fill="#678eaa"/><path d="M37 138Q35 105 84 98Q145 83 205 117L249 155Q198 195 133 197Q73 194 45 172Z" fill="#7b9fb5"/><path d="M42 154Q123 193 221 164Q189 195 129 199Q67 194 42 170Z" fill="#b7cbbb"/><path d="M126 164L146 218Q174 213 172 182Z" fill="#638da5"/><path d="M62 172Q119 197 168 185M61 180Q114 201 155 191" fill="none" stroke="#7b9d9e" stroke-width="2"/><circle cx="72" cy="143" r="6" fill="#183541"/><circle cx="70" cy="141" r="2" fill="#e5e8c9"/><path d="M77 98Q69 75 53 65M77 98Q81 73 97 60M77 98L77 57" stroke="#abcfc7" stroke-width="4" stroke-linecap="round" fill="none"/><g fill="#c9d7be"><path d="M142 118L145 126L154 128L145 131L142 141L139 131L131 128L139 125Z"/><circle cx="178" cy="142" r="3"/><circle cx="115" cy="139" r="2"/></g>'
+make('baleia','aquaticos',whale)
+leviathan='<path d="M54 202Q60 159 107 164Q176 181 180 142Q183 114 211 98Q242 82 270 99L289 122L267 137L235 133Q214 155 228 179Q237 214 202 235Q154 259 114 216Q87 193 76 224Z" fill="#427b81" stroke="#87a99a" stroke-width="2"/><path d="M69 205Q86 178 119 193Q164 226 196 199Q210 187 199 169L202 141L222 118L246 112L265 124L237 125Q212 152 225 178Q235 211 200 233Q151 248 117 214Q88 191 75 225Z" fill="#9db59d"/><path d="M112 171L112 148L137 173L151 143L164 167L183 141L190 155M210 106L205 77L230 95L244 64L257 94L279 79L272 104" fill="#bcae7b"/><circle cx="253" cy="107" r="7" fill="#243e45"/><circle cx="254" cy="106" r="3" fill="#d3d98e"/><path d="M257 131L266 148L270 134M240 132L248 145L252 133" fill="#e9ddba"/><path d="M154 217L154 245L178 230M220 178L248 173L230 201" fill="#4e7e7a"/>'
+make('leviata','aquaticos',leviathan)
+
+# Insects and larvae.
+make('besouro','insetos',recolors={'#8fc68f':'#d1bc7e','#379d88':'#ad8e46','#14535c':'#5b6647','#71ae7f':'#9e9a66'})
+legs='<g fill="none" stroke="{leg}" stroke-width="6" stroke-linecap="round"><path d="M137 139L101 121L80 91M183 139L218 121L240 91M135 158L97 160L69 190M185 158L225 160L251 190M141 182L117 205L109 236M180 182L203 206L212 237"/></g>'
+ant=legs.format(leg='#aa7e59')+'<ellipse cx="161" cy="189" rx="33" ry="41" fill="#98704e"/><path d="M132 185Q160 198 189 183M132 201Q161 211 187 199" stroke="#c09c6a" stroke-width="3" fill="none"/><ellipse cx="160" cy="144" rx="21" ry="26" fill="#b18b5e"/><path d="M128 96Q128 66 158 64Q190 63 194 96Q189 127 161 128Q133 125 128 96Z" fill="#bd986a"/><path d="M143 70L129 49L107 43M177 71L194 49L215 42" stroke="#ba9867" stroke-width="5" fill="none"/>'+eyes(142,95,36,r=8)+'<path d="M145 118L136 134L151 127M175 119L185 133L169 128" fill="#d1b178"/>'
+make('formiga','insetos',ant)
+make('token-soldado','insetos',ant,recolors={'#98704e':'#698e65','#b18b5e':'#7fa36e','#bd986a':'#91b67d','#aa7e59':'#628b61'},extra='<path d="M130 70L138 59L158 67L181 59L191 71" fill="url(#gold)"/>')
+wings='<g fill="#c8e2c4" fill-opacity=".55" stroke="#c5dcab" stroke-width="2"><path d="M144 132Q81 102 69 58Q74 36 99 49Q138 83 151 123Z"/><path d="M176 132Q238 102 250 58Q246 37 221 49Q181 83 170 123Z"/></g>'
+bee=wings+legs.format(leg='#5e694b')+'<ellipse cx="160" cy="169" rx="40" ry="56" fill="#d9bc6b"/><path d="M123 144Q162 158 198 143L200 164Q161 179 120 165Z M125 187Q160 201 194 185L186 207Q161 220 139 208Z" fill="#525f46"/><path d="M154 222L160 239L167 222" fill="#384e3d"/><circle cx="160" cy="104" r="33" fill="#bba96a"/>'+eyes(143,102,35,r=9)+'<path d="M147 74L132 52M175 74L187 52" stroke="#7e895b" stroke-width="5"/><circle cx="130" cy="48" r="5" fill="#c7ca89"/><circle cx="189" cy="48" r="5" fill="#c7ca89"/>'
+make('abelha','insetos',bee)
+make('rainha','insetos',bee,recolors={'#d9bc6b':'#c7c78e','#bba96a':'#9eae72','#525f46':'#49694f'},extra='<path d="M134 76L126 48L145 57L160 34L175 57L193 48L186 76Z" fill="url(#gold)" stroke="#e3d69b" stroke-width="2"/><circle cx="160" cy="61" r="5" fill="#598e72"/>')
+firefly=wings+legs.format(leg='#56846b')+'<ellipse cx="160" cy="185" rx="43" ry="49" fill="#cfd58b"/><ellipse cx="160" cy="190" rx="29" ry="36" fill="#e5e5a3"/><path d="M120 164Q125 117 153 116L153 182Z M168 117Q197 118 202 163L168 182Z" fill="#548d76" stroke="#a0c08b" stroke-width="2"/><ellipse cx="160" cy="100" rx="31" ry="27" fill="#6ba484"/>'+eyes(144,99,32,r=7)+'<path d="M147 76L137 52M174 76L185 52" stroke="#88b58b" stroke-width="4"/><g fill="#e5e6a1"><circle cx="84" cy="165" r="3"/><circle cx="240" cy="166" r="3"/><circle cx="214" cy="215" r="2"/><circle cx="101" cy="225" r="2"/></g>'
+make('vaga-lume','insetos',firefly)
+mantis='<path d="M140 156L107 188L91 232M181 156L215 188L231 232" stroke="#71a57b" stroke-width="7" fill="none"/><path d="M149 133L137 201L160 234L182 202L172 132Z" fill="#629b76" stroke="#bed39a" stroke-width="2"/><path d="M159 145L160 224" stroke="#b2cc90" stroke-width="3"/><path d="M139 125L103 143L80 102L109 83L96 116L111 127L139 109M180 126L215 144L240 102L211 83L225 116L209 126L180 109" fill="#77ab7c" stroke="#c0d39b" stroke-width="2"/><path d="M129 80L161 68L195 81L177 112L160 126L142 111Z" fill="#9fc18b"/><ellipse cx="133" cy="83" rx="13" ry="15" fill="#497662"/><ellipse cx="190" cy="83" rx="13" ry="15" fill="#497662"/><circle cx="134" cy="81" r="4" fill="#d3dfa4"/><circle cx="189" cy="81" r="4" fill="#d3dfa4"/><path d="M147 73L129 46L125 29M175 72L193 47L197 29" fill="none" stroke="#99bc86" stroke-width="3"/><path d="M152 111L161 104L171 111L160 117Z" fill="#d2d49a"/>'
+make('louva-deus','insetos',mantis)
+larva='<path d="M75 177Q60 151 77 136Q96 118 120 135Q135 108 160 116Q184 108 200 130Q223 120 239 139Q257 162 240 189Q219 215 185 206Q158 221 132 209Q100 216 80 195Z" fill="#b7c995" stroke="#829c6a" stroke-width="3"/><path d="M118 139Q106 168 121 199M160 125Q147 169 158 210M201 135Q185 168 196 201" stroke="#8faa76" stroke-width="3" fill="none"/>'+eyes(211,152,21,r=5)+'<path d="M215 173Q226 181 235 171" fill="none" stroke="#5e7f57" stroke-width="2"/>'
+make('token-larva','insetos',larva)
+
+# Dragons retain the established silhouette, with distinct gem colors and crowns.
+make('dragon-ametista','dragoes')
+make('dragonete','dragoes',recolors={'#bb99ce':'#dca177','#776092':'#b97850','#3e3a66':'#744736','#5b4d73':'#8d624d','#a888ac':'#d3a27a','#9e88ad':'#c28c64','#b8dfba':'#ece19a'})
+make('dragon-cobre','dragoes',recolors={'#bb99ce':'#d4a474','#776092':'#a4774d','#3e3a66':'#6c503c','#5b4d73':'#8b6d4b','#a888ac':'#c4a06e','#9e88ad':'#b68e62','#b8dfba':'#c4d9ac'})
+make('dragon-coral','dragoes',recolors={'#bb99ce':'#e0ac98','#776092':'#c08682','#3e3a66':'#835c6d','#5b4d73':'#8c7180','#a888ac':'#d7a397','#9e88ad':'#c29690','#b8dfba':'#a8d8d2'})
+make('dragon-esmeralda','dragoes',recolors={'#bb99ce':'#9fc7a2','#776092':'#579681','#3e3a66':'#2f5e5d','#5b4d73':'#4d7d6f','#a888ac':'#a2bfa0','#9e88ad':'#7dab92','#b8dfba':'#d7dfa2'})
+make('dragon-ancestral','dragoes',recolors={'#bb99ce':'#d1cba3','#776092':'#a59d72','#3e3a66':'#6a715a','#5b4d73':'#7a8665','#a888ac':'#c5c59a','#9e88ad':'#b7b18b','#b8dfba':'#d7efc1'},extra='<path d="M130 57L120 34L146 43L161 17L177 43L202 34L192 57L174 68L160 62L146 68Z" fill="url(#gold)"/><path d="M154 39L161 29L168 39L161 50Z" fill="#77a79a"/>')
+
+engine=(PROJECT/'src'/'engine.js').read_text(encoding='utf8')
+expected=re.findall(r"card\('([^']+)'",engine)
+missing=[id for id in expected if not (OUT/(id+'.svg')).exists() and not (ROOT/'portraits'/(id+'.webp')).exists()]
+assert not missing,missing
+for path in OUT.glob('*.svg'): ET.parse(path)
+print(f'Validated {len(expected)} card references. This legacy generator only rebuilds the original SVG portraits; the game uses assets/portraits/*.webp.')

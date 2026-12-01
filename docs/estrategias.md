@@ -1,0 +1,51 @@
+# Estratégias de fim de jogo
+
+**Cartas e bots 2.8.0:** as listas abaixo descrevem combinações possíveis, mas já não forçam as compras do computador. Os bots avaliam a mesa inteira, investigam substituições e duas compras consecutivas, simulam combates, decidem evolução/congelamento e podem mudar de composição. Consulte [como a busca funciona](bots.md) e [a comparação com os bots antigos](reports/bots.md).
+
+Estas listas também orientam o prior inicial do [laboratório de aprendizado](../aprendizado/README.md). Os quatro aprendizes ajustam decisões por PPO; os quatro adversários mantêm a política tradicional. A referência publicada ainda usa o motor 2.4.3, com bônus automáticos; resultados dessa disputa histórica ficam no [relatório próprio](../aprendizado/resultados/index.html) e não alteram as recomendações ou demonstram equilíbrio humano.
+
+Desde a versão 2.5.0, as famílias não dão bônus por quantidade. As combinações abaixo dependem exclusivamente das habilidades das cartas.
+
+Cada família tem pelo menos duas linhas possíveis; a classificação estatística detalha 19 composições e um estado “Em formação”. São pontos de partida para escolher cartas oferecidas pela loja, não receitas obrigatórias. *Menagerie* significa combinar famílias diferentes para aproveitar efeitos de diversidade. Os núcleos completos e as cartas de rotação aparecem no dicionário do jogo e em `STRATEGIES`, no motor.
+
+No padrão de sete vagas, uma composição pode guardar seis peças e usar a sétima vaga para jogar e vender apoios. Com a mesa cheia, venda antes de jogar. Comprar custa três ouros, vender devolve um e renovar custa um; três ciclos com uma renovação cada gastam nove ouros líquidos. Na partida, encontrar as cartas certas pode custar mais renovações.
+
+| Família | Linha | Peças e funcionamento |
+| --- | --- | --- |
+| Felinos | Caçada coordenada | Suçuarana fortalece o grupo ao jogar felinos; Sagui repete entradas de Lince e Tigre. Lince e Pantera direcionam os buffs; Dente-de-Sabre é a única Varredura, enquanto Guepardo ataca duas vezes. Leoa valoriza as melhorias de recrutamento. |
+| Felinos | Legado dos espíritos | Leão e Onça distribuem atributos ao morrer; Tatu repete seus efeitos. Leoa converte suas melhorias permanentes em buffs durante as mortes. Onça também ajuda formações mistas. |
+| Canídeos | Matilha crescente | Lobo Alfa fortalece os vizinhos canídeos e Panda repete esse fim de turno. Cérbero fortalece vizinhos no início e Cervo repete o efeito. Fenrir fornece descobertas; Lobo Ancestral mantém presença com invocações. |
+| Canídeos | Matilha ancestral | Dingo melhora as invocações de Coiote e Lobo Ancestral; Raposa Ártica fortalece a matilha quando outro canídeo morre. Tatu repete os suspiros, com Fenrir fornecendo descobertas de canídeos. |
+| Insetos | Enxame nutrido | Rainha cria Soldados que herdam seus buffs permanentes; Escaravelho concede atributos e Escudo. Tatu repete a Rainha. Cupim dá atributos e Libélula descobre outro Inseto T1–2; Vaga-lume fornece insetos para jogar, combinar ou vender. |
+| Insetos | Carapaça venenosa | Aranha concede Escudo e Peçonha ao inseto imediatamente à direita; Mariposa melhora os demais e dá Renascer aos que têm Escudo ou Peçonha. Besouro, Casulo e Louva-a-deus completam a defesa. Cervo repete a preparação; palavras-chave não acumulam cargas. |
+| Aquáticos | Marés de crescimento | Kraken e Arraia reagem ao jogar aquáticos. Sagui repete entradas de Peixe, Pelicano e Orca. Os atributos acumulados sustentam os atacantes e o dano do Leviatã. |
+| Aquáticos | Profundezas explosivas | Leviatã causa dano em área baseado na vida de recrutamento; Polvo fortalece sobreviventes e Baleia invoca Peixinhos. Tatu repete os suspiros e Moreia reage às mortes. |
+| Aves | Asas de assalto · menagerie | Pavão transforma novas aves em buffs para aliados com Escudo ou Ataque duplo. Roc concede Escudo, +3/+3 e Ataque duplo às duas primeiras outras Aves; Águia e o próprio Roc também têm Ataque duplo. Garça e Cervo acrescentam proteção e Renascer a outras famílias. Coruja busca Aves T1–2; Beija-Flor oferece renovação e recompensa diversidade. |
+| Aves | Ciclo das plumas · menagerie | Garça dá Renascer e atributos a dois aliados de outras famílias distintas; Abutre fortalece quem retorna ou é invocado. Rainha e Escaravelho combinam com Flamingo e Tatu. |
+| Dragões | Ninhada ancestral | Esmeralda gera dragões; Ancestral melhora os outros Dragões ao jogar e no fim do turno; Coral cresce por outros Dragões, até dois. Panda repete o fim do turno. Rubi pressiona no início, repetido por Cervo. Use os dragões recebidos para entradas, triplas e vendas. |
+| Dragões | Prisma dos reinos · menagerie | Tempestade e Prismático reagem a cartas de outras famílias. Rubi converte diversidade em dano inicial; Cervo repete o início do combate, e Roc e Ornitorrinco sustentam uma mesa mista. |
+| Neutros | Jardim dos ecos · menagerie | Panda repete o crescimento de Coral, o suporte coletivo de Ancestral e o buff posicional do Lobo Alfa. Capivara financia compras até o limite de 15 de ouro; depois de alcançar o limite, sua vaga pode ser substituída. Ornitorrinco facilita os encaixes. |
+| Neutros | Pacto dos retornos · menagerie | Bisão distribui atributos quando um aliado morre. Casulo, Rainha, Baleia e Flamingo alimentam o ciclo; Tatu repete os efeitos próprios de morte. |
+
+## Estatísticas por composição
+
+O [painel de composições](../simulador/resultados/composicoes.html) usa mecanismo / família: Ao jogar / Felinos, Ao morrer / Canídeos, Início do combate / Insetos etc. **Menagerie tem categoria própria**, com indicação de quem fornece seu motor: Dragões, Aves ou suportes de famílias diferentes. A família impressa de um Sagui não torna o campo uma composição de Neutros.
+
+Também é possível buscar **Ao jogar / Insetos**: Sagui repete o buff do Cupim e as descobertas da Libélula para abastecer carregadores com Escudo, Peçonha ou Renascer, enquanto Vaga-lume fornece cartas de ciclagem. É uma possibilidade a medir; pouca presença dos bots não prova inviabilidade. O detector pede Sagui, Vaga-lume, pelo menos três insetos e uma peça carregadora. Neutros são suportes dessas composições; não se confundem com menagerie.
+
+Campos híbridos recebem uma categoria principal para evitar contagem dupla e tags adicionais. A escolha usa chaves e parceiros, sem considerar o maior somatório de atributos. O [protocolo](../simulador/COMPOSICOES.md) expõe todas as condições. A [implementação numerada](propostas/implementacao-v1.md) explica os novos efeitos.
+
+## Posicionamento e limites
+
+- Proteja Sagui, Tatu e as auras frágeis. Se o Tatu morrer junto com o invocador, o suspiro não é duplicado.
+- Ponha Varredura ou Ataque duplo cedo na ordem de ataque. Coloque canídeos ao lado de Lobo Alfa e Cérbero; o buff não procura alvos distantes. Para Aranha, confirme qual inseto está imediatamente à direita. Um Besouro que ainda não tem Peçonha costuma aproveitar melhor o efeito que um Louva-a-deus.
+- Garça prefere alvos que ainda não têm Renascer e que representam outras famílias. Ela não concede múltiplas cargas de Renascer ao mesmo animal.
+- Invocações só entram se houver espaço. Uma Rainha com Tatu pode perder parte do potencial se a mesa continuar lotada.
+- Ornitorrinco e Quimera facilitam os encaixes, mas cada um conta como um único representante para diversidade. Eles têm atributos baixos por essa flexibilidade e não invocam Larvas por essa identidade.
+- Crescimento de recrutamento permanece; buffs de combate desaparecem. Investir na Rainha aumenta seus futuros Soldados; investir no Leviatã aumenta seu dano de morte. Renascer não preserva os buffs da criatura.
+
+As [medições atuais](balanceamento.md) usam partidas com ofertas reais, incluindo ouro, geração de cartas, escolhas, ecos e a fila de ataques corrigida. As medições antigas estão identificadas como históricas. Não há garantia de que uma dessas listas vença qualquer adversário; adapte-se à loja e às ameaças.
+
+## Economia 2.8.0
+
+Coruja/Libélula oferecem escolhas imediatas; Água-Viva/Areia trocam dano direto por descoberta futura ao morrer. Corpos reduzidos compensam o recurso, mas a amostra atual não isola causalmente o efeito dessas trocas. O bot atribui às descobertas de morte valor econômico futuro, sem contá-las como dano atual. Veja [antes/depois](propostas/economia-2.8.0.md). Todas as estatísticas de referência usam sete vagas; campos maiores abrem espaço para mais motores e menores tornam a ocupação mais cara.

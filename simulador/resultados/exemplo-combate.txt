@@ -1,0 +1,9 @@
+SEED 8200001 · último combate do campeão bot-4 · lado B
+  A a1=louva-deus:4/4P a2=louva-deus:3/4P a3=lobo-ancestral:8/9 a4=lobo-ancestral:5/7 a5=abutre:3/4 a6=bisao:3/6 a7=tatu:2/5
+  B b1=louva-deus:3/4P b2=dente-sabre:5/6SC b3=lobo-ancestral*:12/16 b4=dragon-tempestade*:169/173 b5=garca:4/6 b6=bisao:3/6 b7=bisao:3/6
+  E +b1[garca:5/5,reborn] +b2[garca:5/5,reborn] b1>a5(6,0) xa5 +a1[bisao:3/4] +a3[bisao:3/4] a1>b4(-161,0) xa1 +a2[bisao:3/4] +a4[bisao:3/4] xb4 +b1[bisao:6/8]
+    +b2[bisao:6/8] +b3[bisao:6/8] +b5[bisao:6/8] S-b2 b2>a6(19,-10) xa4 Na8=token-espirito:7/7<a4 Na9=token-espirito:7/7<a4 xa6 xa7 a2>b6(5,0) xb6
+    +b1[bisao:3/4] +b2[bisao:3/4] +b3[bisao:3/4] +b5[bisao:3/4] b3>a9(21,-14) xa9 a3>b1(0,7) xa3 +a10[inherit:lobo-ancestral:3/2] Na10=token-espirito:10/9<a3
+    +a11[inherit:lobo-ancestral:3/2] Na11=token-espirito:10/9<a3 b5>a10(8,-4) xa10 a11>b1(0,-3) xa11 xb1 +b2[bisao:3/4] +b3[bisao:3/4] +b5[bisao:3/4]
+    Rb8=louva-deus:3/1<? b8>a8(-6,0) xa8 xb8 +b2[bisao:3/4] +b3[bisao:3/4] +b5[bisao:3/4] a2>b5(-14,0) xa2 xb5 +b2[bisao:3/4] +b3[bisao:3/4]
+  F loss dano=24 ataques=10 invocações=4 alertas=0

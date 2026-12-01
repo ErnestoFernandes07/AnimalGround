@@ -1,0 +1,5 @@
+# Hashes de fontes e evidências precisam sobreviver ao checkout byte a byte.
+* -text
+*.png binary
+*.webp binary
+*.jpg binary

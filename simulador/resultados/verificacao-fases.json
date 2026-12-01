@@ -1,0 +1,33 @@
+{
+  "htmlSha256": "834eacad2abba7e34e84ce48450da839ad53f21734f9a64d811f8d5e62fb6cb4",
+  "dataSha256": "eb56d57a170ecb964fa7d44f9727e09caf70da3b3166bb2e10234549a8280d35",
+  "checks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "phases": true,
+      "all84Cards": true,
+      "keysAndFamilyFilter": true,
+      "search": true,
+      "adjustedSort": true,
+      "examples": true,
+      "noOverflow": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "phases": true,
+      "all84Cards": true,
+      "keysAndFamilyFilter": true,
+      "search": true,
+      "adjustedSort": true,
+      "examples": true,
+      "noOverflow": true
+    }
+  ],
+  "errors": []
+}

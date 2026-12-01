@@ -1,0 +1,3946 @@
+{
+  "schema": 1,
+  "kind": "conventional-bot-comparison",
+  "date": "2026-11-30",
+  "engineSha256": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
+  "baselineSha256": "b0ee6100aa6be04157533ed6becca9f2e67197fd5212a8b67c6b08a1c719db4a",
+  "sources": {
+    "balance/bots-compare.cjs": "2fd4aff3e929569e74add08ff53425749a1c649f26377299a1ce6d5822eb189b",
+    "balance/bots-report.cjs": "f8ad9e919ca505d7b5549b6314584a8c26e6bc0df1dbe0cb155901675c2c31d3",
+    "simulador/fases-metricas.cjs": "d9eccae91a7c06373610e38a7b837824a21e2b0ee92d5d22f708fffffe72b1d1"
+  },
+  "parameters": {
+    "pairs": 12,
+    "seed": 8800001,
+    "crossover": true,
+    "trace": true,
+    "positionSeedsPerSide": 24
+  },
+  "raw": {
+    "file": "outputs/bots/validacao-8800001-12.json",
+    "sha256": "69169eab8337d5b16a59440653de3ee2f599bd55db2a16886d7a7ce970e80c89"
+  },
+  "counts": {
+    "lobbies": 24,
+    "seedPairs": 12,
+    "rounds": 347,
+    "actualCombats": 1095,
+    "auditedCombats": 1095,
+    "alerts": 0,
+    "tiebreaks": 0,
+    "searchTurns": 1229,
+    "searchCombats": 93544,
+    "evaluations": 437133,
+    "buys": 2880,
+    "rolls": 1897,
+    "upgrades": 468,
+    "twoPurchases": 411,
+    "freezes": 371,
+    "unspentWithFreeze": 101,
+    "safetyLimits": 0,
+    "orderChanges": 242,
+    "detectedPlanChanges": 146
+  },
+  "stats": {
+    "search": {
+      "entries": 96,
+      "placement": 2.7916666666666665,
+      "wins": 24,
+      "top4": 80,
+      "goldLeft": 0.09275834011391375,
+      "goldWithoutFreeze": 0,
+      "turns": 1229,
+      "msMean": 20.462331082180643,
+      "msP95": 55.68209999999999,
+      "msMax": 110.91179999999986
+    },
+    "legacy": {
+      "entries": 96,
+      "placement": 6.208333333333333,
+      "wins": 0,
+      "top4": 16,
+      "goldLeft": 1.2194570135746607,
+      "goldWithoutFreeze": 663,
+      "turns": 884,
+      "msMean": 0.7060418552035874,
+      "msP95": 3.0659000000014203,
+      "msMax": 8.28069999999991
+    }
+  },
+  "placementImprovement": {
+    "mean": 3.4166666666666665,
+    "ci95": [
+      3.1875,
+      3.625
+    ]
+  },
+  "position": {
+    "snapshots": 24,
+    "changed": 14,
+    "combats": 2304,
+    "newScore": 0.7035590277777777,
+    "legacyScore": 0.6979166666666666,
+    "delta": 0.005642361111111112,
+    "ci95": [
+      -0.007378472222222223,
+      0.02604166666666667
+    ]
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "search": {
+        "n": 96,
+        "level": 1,
+        "goldLeft": 0,
+        "body": 4.125
+      },
+      "legacy": {
+        "n": 96,
+        "level": 1,
+        "goldLeft": 0,
+        "body": 4.75
+      }
+    },
+    {
+      "round": 2,
+      "search": {
+        "n": 96,
+        "level": 2,
+        "goldLeft": 0,
+        "body": 4.260416666666667
+      },
+      "legacy": {
+        "n": 96,
+        "level": 1,
+        "goldLeft": 1,
+        "body": 9.729166666666666
+      }
+    },
+    {
+      "round": 3,
+      "search": {
+        "n": 96,
+        "level": 2,
+        "goldLeft": 0.2916666666666667,
+        "body": 10.697916666666666
+      },
+      "legacy": {
+        "n": 96,
+        "level": 1.1770833333333333,
+        "goldLeft": 1.6875,
+        "body": 15.427083333333334
+      }
+    },
+    {
+      "round": 4,
+      "search": {
+        "n": 96,
+        "level": 2.0729166666666665,
+        "goldLeft": 0,
+        "body": 23.375
+      },
+      "legacy": {
+        "n": 96,
+        "level": 1.9895833333333333,
+        "goldLeft": 0.8125,
+        "body": 22.572916666666668
+      }
+    },
+    {
+      "round": 5,
+      "search": {
+        "n": 96,
+        "level": 2.9583333333333335,
+        "goldLeft": 0.041666666666666664,
+        "body": 34.5
+      },
+      "legacy": {
+        "n": 96,
+        "level": 2.9270833333333335,
+        "goldLeft": 1.1458333333333333,
+        "body": 24.65625
+      }
+    },
+    {
+      "round": 6,
+      "search": {
+        "n": 96,
+        "level": 3.5208333333333335,
+        "goldLeft": 0.052083333333333336,
+        "body": 44.791666666666664
+      },
+      "legacy": {
+        "n": 96,
+        "level": 3,
+        "goldLeft": 1.8541666666666667,
+        "body": 38.802083333333336
+      }
+    },
+    {
+      "round": 7,
+      "search": {
+        "n": 96,
+        "level": 4.385416666666667,
+        "goldLeft": 0.08333333333333333,
+        "body": 56.322916666666664
+      },
+      "legacy": {
+        "n": 96,
+        "level": 4,
+        "goldLeft": 0.5625,
+        "body": 45.927083333333336
+      }
+    },
+    {
+      "round": 8,
+      "search": {
+        "n": 96,
+        "level": 5.083333333333333,
+        "goldLeft": 0.0625,
+        "body": 69.27083333333333
+      },
+      "legacy": {
+        "n": 83,
+        "level": 4,
+        "goldLeft": 1.819277108433735,
+        "body": 59.855421686746986
+      }
+    },
+    {
+      "round": 9,
+      "search": {
+        "n": 95,
+        "level": 5.6947368421052635,
+        "goldLeft": 0.08421052631578947,
+        "body": 82.30526315789474
+      },
+      "legacy": {
+        "n": 65,
+        "level": 4,
+        "goldLeft": 1.9692307692307693,
+        "body": 69.8923076923077
+      }
+    },
+    {
+      "round": 10,
+      "search": {
+        "n": 90,
+        "level": 5.9,
+        "goldLeft": 0.15555555555555556,
+        "body": 102.82222222222222
+      },
+      "legacy": {
+        "n": 40,
+        "level": 5,
+        "goldLeft": 1.725,
+        "body": 79.075
+      }
+    },
+    {
+      "round": 11,
+      "search": {
+        "n": 78,
+        "level": 5.9743589743589745,
+        "goldLeft": 0.19230769230769232,
+        "body": 126.58974358974359
+      },
+      "legacy": {
+        "n": 18,
+        "level": 5,
+        "goldLeft": 2.111111111111111,
+        "body": 95.16666666666667
+      }
+    },
+    {
+      "round": 12,
+      "search": {
+        "n": 67,
+        "level": 5.985074626865671,
+        "goldLeft": 0.1044776119402985,
+        "body": 148.65671641791045
+      },
+      "legacy": {
+        "n": 5,
+        "level": 5,
+        "goldLeft": 2.4,
+        "body": 125.2
+      }
+    },
+    {
+      "round": 13,
+      "search": {
+        "n": 52,
+        "level": 6,
+        "goldLeft": 0.19230769230769232,
+        "body": 173.90384615384616
+      },
+      "legacy": {
+        "n": 1,
+        "level": 6,
+        "goldLeft": 2,
+        "body": 165
+      }
+    },
+    {
+      "round": 14,
+      "search": {
+        "n": 45,
+        "level": 6,
+        "goldLeft": 0.15555555555555556,
+        "body": 181.37777777777777
+      },
+      "legacy": {
+        "n": 0,
+        "level": null,
+        "goldLeft": null,
+        "body": null
+      }
+    },
+    {
+      "round": 15,
+      "search": {
+        "n": 26,
+        "level": 6,
+        "goldLeft": 0.038461538461538464,
+        "body": 160.34615384615384
+      },
+      "legacy": {
+        "n": 0,
+        "level": null,
+        "goldLeft": null,
+        "body": null
+      }
+    },
+    {
+      "round": 16,
+      "search": {
+        "n": 8,
+        "level": 6,
+        "goldLeft": 0.125,
+        "body": 168.25
+      },
+      "legacy": {
+        "n": 0,
+        "level": null,
+        "goldLeft": null,
+        "body": null
+      }
+    }
+  ],
+  "finalPlans": {
+    "insetos-carapaca": 5,
+    "menagerie-aves-retorno": 15,
+    "insetos-enxame": 19,
+    "menagerie-dragoes-inicio": 2,
+    "formacao": 4,
+    "menagerie-dragoes-jogar": 16,
+    "menagerie-morte": 21,
+    "aves-retorno": 2,
+    "aquaticos-jogar": 2,
+    "dragoes-turno": 1,
+    "aves-ataque": 2,
+    "canideos-morte": 4,
+    "canideos-turno": 1,
+    "canideos-inicio": 2
+  },
+  "games": [
+    {
+      "seed": 8800001,
+      "flip": 0,
+      "rounds": 15,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "felinos-jogar",
+          "rank": 1,
+          "level": 6,
+          "plan": "insetos-carapaca",
+          "board": [
+            "rainha",
+            "escaravelho",
+            "mariposa",
+            "cervo",
+            "formiga",
+            "escaravelho",
+            "rainha"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "felinos-morte",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "coiote",
+            "baleia",
+            "lobo-ancestral",
+            "lobo-ancestral",
+            "garca",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "canideos-turno",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "dragon-tempestade",
+            "lobo-ancestral",
+            "garca",
+            "moreia",
+            "cupim",
+            "bisao",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "canideos-morte",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "dragonete",
+            "coiote",
+            "cao",
+            "lobo-ancestral",
+            "fenrir",
+            "dingo",
+            "besouro"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "insetos-enxame",
+          "rank": 7,
+          "level": 5,
+          "board": [
+            "louva-deus",
+            "louva-deus",
+            "dragonete",
+            "besouro",
+            "vaga-lume",
+            "tatu",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "insetos-carapaca",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "aranha",
+            "besouro",
+            "dragon-coral",
+            "vaga-lume",
+            "vaga-lume",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "aquaticos-jogar",
+          "rank": 6,
+          "level": 5,
+          "board": [
+            "dragonete",
+            "tubarao",
+            "tubarao",
+            "orca",
+            "orca",
+            "arraia",
+            "caranguejo"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "aquaticos-morte",
+          "rank": 5,
+          "level": 5,
+          "plan": "insetos-enxame",
+          "board": [
+            "guepardo",
+            "abelha",
+            "abelha",
+            "dragon-coral",
+            "louva-deus",
+            "casulo",
+            "escaravelho"
+          ]
+        }
+      ],
+      "position": {
+        "round": 5,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.8645833333333334,
+        "legacyScore": 0.8645833333333334,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800001,
+      "flip": 1,
+      "rounds": 13,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "felinos-jogar",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "gato-deserto",
+            "cao",
+            "dragon-coral",
+            "pantera",
+            "dragon-coral",
+            "tigre",
+            "capivara"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "felinos-morte",
+          "rank": 6,
+          "level": 5,
+          "board": [
+            "gatinho",
+            "pica-pau",
+            "dragon-coral",
+            "lince",
+            "gato-deserto",
+            "dragon-ametista",
+            "quimera"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "canideos-turno",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "husky",
+            "pardal",
+            "lobo",
+            "filhote",
+            "formiga",
+            "caranguejo"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "canideos-morte",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-dragoes-inicio",
+          "board": [
+            "lobo-ancestral",
+            "garca",
+            "moreia",
+            "dragon-rubi",
+            "cervo",
+            "casulo",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "insetos-enxame",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "leviata",
+            "lobo-ancestral",
+            "garca",
+            "dragon-prismatico",
+            "arraia",
+            "jaguatirica",
+            "louva-deus"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "insetos-carapaca",
+          "rank": 5,
+          "level": 6,
+          "plan": "formacao",
+          "board": [
+            "dente-sabre",
+            "filhote",
+            "lobo-ancestral",
+            "coiote",
+            "onca",
+            "leao",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "aquaticos-jogar",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "coiote",
+            "abelha",
+            "dragon-prismatico",
+            "baleia",
+            "flamingo",
+            "abutre",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "aquaticos-morte",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "tubarao",
+            "cavalo-marinho",
+            "orca",
+            "peixe",
+            "tatu",
+            "caranguejo",
+            "caranguejo"
+          ]
+        }
+      ],
+      "position": {
+        "round": 10,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0,
+        "legacyScore": 0,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800002,
+      "flip": 0,
+      "rounds": 16,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "aves-ataque",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "rainha",
+            "lobo-ancestral",
+            "rainha",
+            "abutre",
+            "bisao",
+            "abutre",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "aves-retorno",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "dragon-prismatico",
+            "abelha",
+            "baleia",
+            "baleia",
+            "dragon-ancestral",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "dragoes-turno",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragon-ametista",
+            "dragon-esmeralda",
+            "escaravelho",
+            "dragon-musgo",
+            "dragon-rubi",
+            "dragonete",
+            "vaga-lume"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "dragoes-misto",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragon-coral",
+            "raposa",
+            "pica-pau",
+            "dragon-ametista",
+            "dragon-esmeralda",
+            "dragon-coral",
+            "dragonete"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "neutros-turno",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "cao",
+            "lobo-alfa",
+            "ornitorrinco",
+            "quimera",
+            "dragon-coral",
+            "dragon-coral",
+            "elefante"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "neutros-morte",
+          "rank": 6,
+          "level": 5,
+          "board": [
+            "dragonete",
+            "dragon-ametista",
+            "aguia",
+            "flamingo",
+            "polvo",
+            "panda",
+            "flamingo"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "felinos-jogar",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "lobo-ancestral",
+            "rainha",
+            "moreia",
+            "abutre",
+            "bisao",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "felinos-morte",
+          "rank": 4,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "dragon-tempestade",
+            "abelha",
+            "baleia",
+            "abelha",
+            "escaravelho",
+            "escaravelho",
+            "tatu"
+          ]
+        }
+      ],
+      "position": {
+        "round": 12,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.8333333333333334,
+        "legacyScore": 0.8125,
+        "delta": 0.020833333333333332,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800002,
+      "flip": 1,
+      "rounds": 12,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "aves-ataque",
+          "rank": 5,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "dragon-ametista",
+            "pica-pau",
+            "baleia",
+            "tubarao",
+            "pardal",
+            "ornitorrinco"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "aves-retorno",
+          "rank": 6,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "gato-deserto",
+            "dragon-ametista",
+            "aguia",
+            "aguia",
+            "escaravelho",
+            "flamingo"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "dragoes-turno",
+          "rank": 2,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "rainha",
+            "abelha",
+            "abelha",
+            "escaravelho",
+            "abutre",
+            "tatu",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "dragoes-misto",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "dragon-tempestade",
+            "dente-sabre",
+            "lobo-ancestral",
+            "rainha",
+            "abutre",
+            "bisao",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "neutros-turno",
+          "rank": 4,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "rainha",
+            "abelha",
+            "abelha",
+            "abutre",
+            "abutre",
+            "escaravelho",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "neutros-morte",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "dente-sabre",
+            "abelha",
+            "lobo-ancestral",
+            "garca",
+            "escaravelho",
+            "escaravelho",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "felinos-jogar",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "gatinho",
+            "guepardo",
+            "gato-deserto",
+            "gato-deserto",
+            "besouro",
+            "pavao",
+            "jaguatirica"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "felinos-morte",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "louva-deus",
+            "cao",
+            "pardal",
+            "jaguatirica",
+            "flamingo",
+            "dragon-musgo"
+          ]
+        }
+      ],
+      "position": {
+        "round": 10,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 1,
+        "legacyScore": 0.9895833333333334,
+        "delta": 0.010416666666666666,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800003,
+      "flip": 0,
+      "rounds": 12,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "canideos-turno",
+          "rank": 2,
+          "level": 6,
+          "plan": "insetos-carapaca",
+          "board": [
+            "aranha",
+            "rainha",
+            "aranha",
+            "rainha",
+            "abutre",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "canideos-morte",
+          "rank": 3,
+          "level": 5,
+          "board": [
+            "louva-deus",
+            "louva-deus",
+            "pica-pau",
+            "dragon-coral",
+            "dragon-nevoa",
+            "dragon-coral",
+            "raposa-artica"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "insetos-enxame",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "cupim",
+            "dragon-nevoa",
+            "javali",
+            "escaravelho",
+            "besouro",
+            "pavao",
+            "cupim"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "insetos-carapaca",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "capivara",
+            "cervo",
+            "vaga-lume",
+            "capivara",
+            "pica-pau",
+            "quimera",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "aquaticos-jogar",
+          "rank": 6,
+          "level": 5,
+          "board": [
+            "arraia",
+            "dragon-coral",
+            "tubarao",
+            "orca",
+            "peixe",
+            "capivara",
+            "caranguejo"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "aquaticos-morte",
+          "rank": 4,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "dragon-tempestade",
+            "dingo",
+            "bisao",
+            "lobo-ancestral",
+            "coiote",
+            "garca",
+            "lobo-ancestral"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "aves-ataque",
+          "rank": 5,
+          "level": 6,
+          "plan": "aves-retorno",
+          "board": [
+            "flamingo",
+            "abelha",
+            "onca",
+            "flamingo",
+            "aranha",
+            "casulo",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "aves-retorno",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "dente-sabre",
+            "garca",
+            "rainha",
+            "dragon-esmeralda",
+            "dragon-prismatico",
+            "elefante",
+            "bisao"
+          ]
+        }
+      ],
+      "position": {
+        "round": 11,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.9791666666666666,
+        "legacyScore": 1,
+        "delta": -0.020833333333333332,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800003,
+      "flip": 1,
+      "rounds": 15,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "canideos-turno",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "lobo",
+            "cerbero",
+            "lobo",
+            "dragonete",
+            "dragon-coral",
+            "dragon-coral",
+            "cervo"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "canideos-morte",
+          "rank": 2,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "abelha",
+            "rainha",
+            "rainha",
+            "escaravelho",
+            "escaravelho",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "insetos-enxame",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "baleia",
+            "rainha",
+            "lobo-ancestral",
+            "abutre",
+            "bisao",
+            "bisao",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "insetos-carapaca",
+          "rank": 3,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "dragon-tempestade",
+            "rainha",
+            "rainha",
+            "garca",
+            "garca",
+            "escaravelho",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "aquaticos-jogar",
+          "rank": 5,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "dragon-tempestade",
+            "dragon-ametista",
+            "louva-deus",
+            "cerbero",
+            "moreia",
+            "onca",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "aquaticos-morte",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "arraia",
+            "aguia",
+            "tubarao",
+            "dragon-ametista",
+            "orca",
+            "caranguejo"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "aves-ataque",
+          "rank": 6,
+          "level": 4,
+          "board": [
+            "guepardo",
+            "tubarao",
+            "guepardo",
+            "pardal",
+            "besouro",
+            "lobo-alfa",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "aves-retorno",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "pelicano",
+            "pardal",
+            "pavao",
+            "pardal",
+            "lobo-alfa",
+            "panda"
+          ]
+        }
+      ],
+      "position": {
+        "round": 8,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.6770833333333334,
+        "legacyScore": 0.6770833333333334,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800004,
+      "flip": 0,
+      "rounds": 13,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "dragoes-turno",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "aguia",
+            "aguia",
+            "dragon-tempestade",
+            "cao",
+            "husky",
+            "cao"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "dragoes-misto",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "gatinho",
+            "pica-pau",
+            "dragon-musgo",
+            "dragonete",
+            "dragonete",
+            "quimera"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "neutros-turno",
+          "rank": 6,
+          "level": 4,
+          "board": [
+            "ornitorrinco",
+            "lobo-alfa",
+            "dragonete",
+            "dragon-ametista",
+            "capivara",
+            "escaravelho",
+            "capivara"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "neutros-morte",
+          "rank": 5,
+          "level": 4,
+          "board": [
+            "tubarao",
+            "dragonete",
+            "dragonete",
+            "tigre",
+            "vaga-lume",
+            "tartaruga",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "felinos-jogar",
+          "rank": 4,
+          "level": 6,
+          "plan": "aquaticos-jogar",
+          "board": [
+            "aranha",
+            "abelha",
+            "arraia",
+            "louva-deus",
+            "moreia",
+            "polvo",
+            "arraia"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "felinos-morte",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "dente-sabre",
+            "dragon-prismatico",
+            "lobo-ancestral",
+            "flamingo",
+            "roc",
+            "bisao",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "canideos-turno",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "dragon-tempestade",
+            "coiote",
+            "flamingo",
+            "garca",
+            "aranha",
+            "quimera",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "canideos-morte",
+          "rank": 3,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "baleia",
+            "baleia",
+            "aranha",
+            "abelha",
+            "abutre",
+            "tatu",
+            "escaravelho"
+          ]
+        }
+      ],
+      "position": {
+        "round": 8,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 1,
+        "legacyScore": 1,
+        "delta": 0,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800004,
+      "flip": 1,
+      "rounds": 14,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "dragoes-turno",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "louva-deus",
+            "dragon-prismatico",
+            "lobo-ancestral",
+            "moreia",
+            "lobo-ancestral",
+            "bisao",
+            "coiote"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "dragoes-misto",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "dragon-tempestade",
+            "louva-deus",
+            "lobo-ancestral",
+            "fenix",
+            "fenix",
+            "baleia",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "neutros-turno",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "dragon-tempestade",
+            "lobo-ancestral",
+            "baleia",
+            "rainha",
+            "rainha",
+            "bisao",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "neutros-morte",
+          "rank": 6,
+          "level": 5,
+          "plan": "formacao",
+          "board": [
+            "tubarao",
+            "fenix",
+            "tubarao",
+            "formiga",
+            "javali",
+            "javali",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "felinos-jogar",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "dragon-tempestade",
+            "pantera",
+            "dragon-ametista",
+            "gatinho",
+            "besouro",
+            "lince",
+            "quimera"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "felinos-morte",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "gato-deserto",
+            "guepardo",
+            "guepardo",
+            "gatinho",
+            "sucuarana",
+            "jaguatirica",
+            "capivara"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "canideos-turno",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "aguia",
+            "cao",
+            "gato-deserto",
+            "capivara",
+            "dragon-musgo"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "canideos-morte",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "cao",
+            "cerbero",
+            "dingo",
+            "cerbero",
+            "lobo-alfa",
+            "tatu",
+            "panda"
+          ]
+        }
+      ],
+      "position": {
+        "round": 13,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.9583333333333334,
+        "legacyScore": 0.9895833333333334,
+        "delta": -0.03125,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800005,
+      "flip": 0,
+      "rounds": 14,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "insetos-enxame",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "cupim",
+            "abelha",
+            "escaravelho",
+            "vaga-lume",
+            "cupim",
+            "formiga",
+            "quimera"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "insetos-carapaca",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "dragon-ametista",
+            "rainha",
+            "dragon-coral",
+            "besouro",
+            "cervo",
+            "escaravelho",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "aquaticos-jogar",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "guepardo",
+            "besouro",
+            "sagui",
+            "besouro",
+            "lobo-alfa",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "aquaticos-morte",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "dragon-prismatico",
+            "abelha",
+            "flamingo",
+            "rainha",
+            "formiga",
+            "tatu",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "aves-ataque",
+          "rank": 2,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "baleia",
+            "rainha",
+            "rainha",
+            "mariposa",
+            "abelha",
+            "escaravelho",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "aves-retorno",
+          "rank": 6,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "javali",
+            "lobo",
+            "cerbero",
+            "lobo",
+            "louva-deus",
+            "dragon-tempestade",
+            "orca"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "dragoes-turno",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "dragon-tempestade",
+            "louva-deus",
+            "lobo-ancestral",
+            "lobo-ancestral",
+            "bisao",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "dragoes-misto",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "orca",
+            "dragon-tempestade",
+            "dragon-nevoa",
+            "dragonete",
+            "besouro",
+            "besouro",
+            "flamingo"
+          ]
+        }
+      ],
+      "position": {
+        "round": 10,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.07291666666666667,
+        "legacyScore": 0.09375,
+        "delta": -0.020833333333333332,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800005,
+      "flip": 1,
+      "rounds": 14,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "insetos-enxame",
+          "rank": 1,
+          "level": 6,
+          "plan": "dragoes-turno",
+          "board": [
+            "dragon-coral",
+            "dragon-coral",
+            "dragon-esmeralda",
+            "dragon-ancestral",
+            "dragon-ancestral",
+            "dragon-esmeralda",
+            "panda"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "insetos-carapaca",
+          "rank": 4,
+          "level": 5,
+          "plan": "aquaticos-jogar",
+          "board": [
+            "polvo",
+            "arraia",
+            "arraia",
+            "baleia",
+            "lobo-ancestral",
+            "orca",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "aquaticos-jogar",
+          "rank": 3,
+          "level": 6,
+          "plan": "insetos-carapaca",
+          "board": [
+            "louva-deus",
+            "louva-deus",
+            "aranha",
+            "aranha",
+            "mariposa",
+            "cervo",
+            "mariposa"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "aquaticos-morte",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "guepardo",
+            "gatinho",
+            "tigre",
+            "dragon-cobre",
+            "dragonete",
+            "agua-viva"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "aves-ataque",
+          "rank": 6,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "dragonete",
+            "pelicano",
+            "pavao",
+            "pavao",
+            "dragon-coral",
+            "elefante"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "aves-retorno",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "dragonete",
+            "pardal",
+            "guepardo",
+            "orca",
+            "pelicano",
+            "flamingo",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "dragoes-turno",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragon-tempestade",
+            "dragonete",
+            "guepardo",
+            "vaga-lume",
+            "escaravelho",
+            "dragon-musgo",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "dragoes-misto",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "dragon-rubi",
+            "lobo-ancestral",
+            "baleia",
+            "aranha",
+            "rainha",
+            "bisao",
+            "abutre"
+          ]
+        }
+      ],
+      "position": {
+        "round": 9,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 1,
+        "legacyScore": 1,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800006,
+      "flip": 0,
+      "rounds": 16,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "neutros-turno",
+          "rank": 6,
+          "level": 5,
+          "board": [
+            "dragonete",
+            "baleia",
+            "besouro",
+            "dragon-ametista",
+            "ornitorrinco",
+            "quimera",
+            "quimera"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "neutros-morte",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "louva-deus",
+            "gatinho",
+            "aguia",
+            "besouro",
+            "capivara",
+            "besouro",
+            "tartaruga"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "felinos-jogar",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "baleia",
+            "dragon-prismatico",
+            "rainha",
+            "lobo-ancestral",
+            "gatinho",
+            "bisao",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "felinos-morte",
+          "rank": 4,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "lobo-ancestral",
+            "rainha",
+            "rainha",
+            "bisao",
+            "abutre",
+            "abutre",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "canideos-turno",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "lobo-ancestral",
+            "baleia",
+            "lobo-ancestral",
+            "abutre",
+            "abutre",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "canideos-morte",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "louva-deus",
+            "arraia",
+            "dragon-tempestade",
+            "garca",
+            "bisao",
+            "bisao",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "insetos-enxame",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "louva-deus",
+            "formiga",
+            "escaravelho",
+            "vaga-lume",
+            "escaravelho",
+            "besouro",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "insetos-carapaca",
+          "rank": 7,
+          "level": 5,
+          "board": [
+            "fenix",
+            "aguia",
+            "dragon-coral",
+            "escaravelho",
+            "escaravelho",
+            "pardal",
+            "casulo"
+          ]
+        }
+      ],
+      "position": {
+        "round": 7,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.9270833333333334,
+        "legacyScore": 0.9479166666666666,
+        "delta": -0.020833333333333332,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800006,
+      "flip": 1,
+      "rounds": 16,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "neutros-turno",
+          "rank": 4,
+          "level": 6,
+          "plan": "formacao",
+          "board": [
+            "tubarao",
+            "jaguatirica",
+            "tubarao",
+            "javali",
+            "javali",
+            "dragon-esmeralda",
+            "sagui"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "neutros-morte",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "lobo-ancestral",
+            "abelha",
+            "baleia",
+            "dragon-coral",
+            "bisao",
+            "abutre",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "felinos-jogar",
+          "rank": 6,
+          "level": 5,
+          "board": [
+            "gato-deserto",
+            "tigre",
+            "leao",
+            "gatinho",
+            "lince",
+            "cao",
+            "elefante"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "felinos-morte",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "gatinho",
+            "gato-deserto",
+            "jaguatirica",
+            "tigre",
+            "sucuarana",
+            "sucuarana",
+            "jaguatirica"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "canideos-turno",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "pica-pau",
+            "husky",
+            "cao",
+            "dragon-coral",
+            "chacal",
+            "dingo"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "canideos-morte",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "cao",
+            "lobo-alfa",
+            "raposa-artica",
+            "coiote",
+            "coiote",
+            "dingo",
+            "lobo"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "insetos-enxame",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "filhote",
+            "rainha",
+            "baleia",
+            "abutre",
+            "abutre",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "insetos-carapaca",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "dragon-tempestade",
+            "lobo-ancestral",
+            "lobo-ancestral",
+            "rainha",
+            "abutre",
+            "abutre",
+            "tatu"
+          ]
+        }
+      ],
+      "position": {
+        "round": 11,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.5729166666666666,
+        "legacyScore": 0.53125,
+        "delta": 0.041666666666666664,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800007,
+      "flip": 0,
+      "rounds": 15,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "aquaticos-jogar",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "gatinho",
+            "guepardo",
+            "peixe",
+            "gatinho",
+            "cavalo-marinho",
+            "lobo",
+            "gato-deserto"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "aquaticos-morte",
+          "rank": 3,
+          "level": 6,
+          "plan": "aves-ataque",
+          "board": [
+            "roc",
+            "coiote",
+            "cervo",
+            "dragon-prismatico",
+            "garca",
+            "garca",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "aves-ataque",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "lobo-ancestral",
+            "rainha",
+            "leviata",
+            "abutre",
+            "bisao",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "aves-retorno",
+          "rank": 7,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "bisao",
+            "louva-deus",
+            "moreia",
+            "garca",
+            "onca",
+            "raposa-artica",
+            "dragon-tempestade"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "dragoes-turno",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "dente-sabre",
+            "lobo-ancestral",
+            "louva-deus",
+            "garca",
+            "dragon-rubi",
+            "bisao",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "dragoes-misto",
+          "rank": 6,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "guepardo",
+            "dragon-esmeralda",
+            "dragon-coral",
+            "dragon-coral",
+            "dragon-nevoa",
+            "ornitorrinco"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "neutros-turno",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "ornitorrinco",
+            "lobo-alfa",
+            "ornitorrinco",
+            "escaravelho",
+            "javali",
+            "panda",
+            "tartaruga"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "neutros-morte",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "aguia",
+            "dragonete",
+            "dragon-ametista",
+            "dragon-coral",
+            "cervo",
+            "elefante",
+            "casulo"
+          ]
+        }
+      ],
+      "position": {
+        "round": 15,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.2708333333333333,
+        "legacyScore": 0.0625,
+        "delta": 0.20833333333333334,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800007,
+      "flip": 1,
+      "rounds": 15,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "aquaticos-jogar",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "rainha",
+            "lobo-ancestral",
+            "baleia",
+            "abutre",
+            "tatu",
+            "bisao",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "aquaticos-morte",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "dragonete",
+            "cao",
+            "arraia",
+            "tubarao",
+            "moreia",
+            "dragon-coral",
+            "polvo"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "aves-ataque",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "aranha",
+            "quimera",
+            "pica-pau",
+            "pelicano",
+            "orca",
+            "pelicano"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "aves-retorno",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "cao",
+            "pardal",
+            "agua-viva",
+            "caranguejo",
+            "caranguejo",
+            "tartaruga"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "dragoes-turno",
+          "rank": 6,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "aguia",
+            "lobo",
+            "dragon-cobre",
+            "besouro",
+            "besouro",
+            "pavao"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "dragoes-misto",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "dragon-tempestade",
+            "louva-deus",
+            "lobo-ancestral",
+            "garca",
+            "leviata",
+            "bisao",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "neutros-turno",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "coiote",
+            "abutre",
+            "rainha",
+            "aranha",
+            "abelha",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "neutros-morte",
+          "rank": 5,
+          "level": 5,
+          "plan": "insetos-enxame",
+          "board": [
+            "abelha",
+            "abelha",
+            "dragon-ametista",
+            "coiote",
+            "flamingo",
+            "casulo",
+            "escaravelho"
+          ]
+        }
+      ],
+      "position": {
+        "round": 5,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 1,
+        "legacyScore": 1,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800008,
+      "flip": 0,
+      "rounds": 15,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "felinos-jogar",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "leviata",
+            "rainha",
+            "lobo-ancestral",
+            "garca",
+            "abutre",
+            "tatu",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "felinos-morte",
+          "rank": 5,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "guepardo",
+            "dragon-tempestade",
+            "tubarao",
+            "abelha",
+            "abelha",
+            "dingo",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "canideos-turno",
+          "rank": 4,
+          "level": 6,
+          "plan": "insetos-carapaca",
+          "board": [
+            "dragon-tempestade",
+            "dente-sabre",
+            "louva-deus",
+            "rainha",
+            "abelha",
+            "leviata",
+            "mariposa"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "canideos-morte",
+          "rank": 2,
+          "level": 6,
+          "plan": "canideos-morte",
+          "board": [
+            "dingo",
+            "coiote",
+            "lobo-ancestral",
+            "lobo-ancestral",
+            "abutre",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "insetos-enxame",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "guepardo",
+            "vaga-lume",
+            "dragon-coral",
+            "capivara",
+            "vaga-lume",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "insetos-carapaca",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "dragonete",
+            "abutre",
+            "sucuarana",
+            "lobo",
+            "cao",
+            "elefante"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "aquaticos-jogar",
+          "rank": 6,
+          "level": 5,
+          "board": [
+            "dragonete",
+            "aguia",
+            "aguia",
+            "guepardo",
+            "guepardo",
+            "dragon-ametista",
+            "quimera"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "aquaticos-morte",
+          "rank": 3,
+          "level": 5,
+          "board": [
+            "dente-sabre",
+            "orca",
+            "dragon-coral",
+            "moreia",
+            "polvo",
+            "peixe",
+            "caranguejo"
+          ]
+        }
+      ],
+      "position": {
+        "round": 6,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 1,
+        "legacyScore": 1,
+        "delta": 0,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800008,
+      "flip": 1,
+      "rounds": 14,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "felinos-jogar",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "cupim",
+            "guepardo",
+            "pantera",
+            "guepardo",
+            "lince",
+            "sucuarana",
+            "fenrir"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "felinos-morte",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragon-musgo",
+            "pica-pau",
+            "dragon-cobre",
+            "pardal",
+            "capivara",
+            "dragon-musgo",
+            "caranguejo"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "canideos-turno",
+          "rank": 6,
+          "level": 4,
+          "board": [
+            "husky",
+            "lobo-alfa",
+            "lobo-alfa",
+            "aguia",
+            "capivara",
+            "dragonete",
+            "polvo"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "canideos-morte",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "aguia",
+            "cao",
+            "dragon-coral",
+            "dragon-coral",
+            "lobo",
+            "dingo"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "insetos-enxame",
+          "rank": 3,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "rainha",
+            "abelha",
+            "abelha",
+            "abutre",
+            "escaravelho",
+            "escaravelho",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "insetos-carapaca",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "dente-sabre",
+            "lobo-ancestral",
+            "rainha",
+            "abutre",
+            "bisao",
+            "bisao",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "aquaticos-jogar",
+          "rank": 5,
+          "level": 6,
+          "plan": "aves-retorno",
+          "board": [
+            "coiote",
+            "baleia",
+            "moreia",
+            "flamingo",
+            "filhote",
+            "abutre",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "aquaticos-morte",
+          "rank": 2,
+          "level": 6,
+          "plan": "canideos-morte",
+          "board": [
+            "dragon-tempestade",
+            "coiote",
+            "coiote",
+            "lobo-ancestral",
+            "dingo",
+            "garca",
+            "tatu"
+          ]
+        }
+      ],
+      "position": {
+        "round": 5,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.8958333333333334,
+        "legacyScore": 0.8958333333333334,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800009,
+      "flip": 0,
+      "rounds": 14,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "aves-ataque",
+          "rank": 3,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "rainha",
+            "abelha",
+            "rainha",
+            "besouro",
+            "tatu",
+            "abutre",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "aves-retorno",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "filhote",
+            "dragon-tempestade",
+            "lobo-ancestral",
+            "dragon-tempestade",
+            "abutre",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "dragoes-turno",
+          "rank": 4,
+          "level": 6,
+          "plan": "canideos-turno",
+          "board": [
+            "dragon-tempestade",
+            "panda",
+            "lobo",
+            "cerbero",
+            "lobo-ancestral",
+            "lobo-alfa",
+            "lobo-ancestral"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "dragoes-misto",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "gatinho",
+            "dragon-nevoa",
+            "raposa",
+            "lobo",
+            "dragon-musgo",
+            "dragon-musgo"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "neutros-turno",
+          "rank": 6,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "dragon-ametista",
+            "dragon-ametista",
+            "besouro",
+            "ornitorrinco",
+            "quimera",
+            "tartaruga"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "neutros-morte",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "pica-pau",
+            "dragon-musgo",
+            "dragon-nevoa",
+            "pica-pau",
+            "cavalo-marinho",
+            "gato-deserto",
+            "cavalo-marinho"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "felinos-jogar",
+          "rank": 5,
+          "level": 4,
+          "board": [
+            "gatinho",
+            "gato-deserto",
+            "guepardo",
+            "lince",
+            "gato-deserto",
+            "tigre",
+            "lince"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "felinos-morte",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "filhote",
+            "rainha",
+            "bisao",
+            "rainha",
+            "escaravelho",
+            "abutre",
+            "abutre"
+          ]
+        }
+      ],
+      "position": {
+        "round": 5,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 1,
+        "legacyScore": 1,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800009,
+      "flip": 1,
+      "rounds": 15,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "aves-ataque",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "cao",
+            "cao",
+            "gatinho",
+            "cupim",
+            "arraia",
+            "pica-pau",
+            "cupim"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "aves-retorno",
+          "rank": 6,
+          "level": 4,
+          "board": [
+            "pardal",
+            "escaravelho",
+            "pardal",
+            "beija-flor",
+            "flamingo",
+            "escaravelho",
+            "tartaruga"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "dragoes-turno",
+          "rank": 4,
+          "level": 4,
+          "board": [
+            "dragon-nevoa",
+            "dragon-ametista",
+            "dragon-tempestade",
+            "dragon-nevoa",
+            "dragon-musgo",
+            "dragonete",
+            "tartaruga"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "dragoes-misto",
+          "rank": 1,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "coiote",
+            "rainha",
+            "rainha",
+            "tatu",
+            "abutre",
+            "abutre",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "neutros-turno",
+          "rank": 5,
+          "level": 3,
+          "plan": "formacao",
+          "board": [
+            "dragon-areia",
+            "filhote",
+            "tubarao",
+            "tubarao",
+            "javali",
+            "javali",
+            "dragon-nevoa"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "neutros-morte",
+          "rank": 3,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "abelha",
+            "rainha",
+            "lobo-ancestral",
+            "abelha",
+            "escaravelho",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "felinos-jogar",
+          "rank": 2,
+          "level": 6,
+          "plan": "canideos-morte",
+          "board": [
+            "dingo",
+            "lobo-ancestral",
+            "lobo-ancestral",
+            "coiote",
+            "abutre",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "felinos-morte",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "gato-deserto",
+            "pica-pau",
+            "cao",
+            "dragon-nevoa",
+            "jaguatirica",
+            "capivara",
+            "dragon-musgo"
+          ]
+        }
+      ],
+      "position": {
+        "round": 8,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.6666666666666666,
+        "legacyScore": 0.6666666666666666,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800010,
+      "flip": 0,
+      "rounds": 14,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "canideos-turno",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "cerbero",
+            "lobo-alfa",
+            "coiote",
+            "garca",
+            "dragon-tempestade",
+            "cupim",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "canideos-morte",
+          "rank": 6,
+          "level": 6,
+          "plan": "insetos-carapaca",
+          "board": [
+            "coiote",
+            "lobo-ancestral",
+            "baleia",
+            "aranha",
+            "abelha",
+            "abutre",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "insetos-enxame",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "guepardo",
+            "dragon-coral",
+            "capivara",
+            "vaga-lume",
+            "besouro",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "insetos-carapaca",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "dragon-tempestade",
+            "formiga",
+            "dragonete",
+            "cupim",
+            "formiga",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "aquaticos-jogar",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "arraia",
+            "dragonete",
+            "baleia",
+            "baleia",
+            "tubarao",
+            "orca",
+            "caranguejo"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "aquaticos-morte",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "dente-sabre",
+            "tubarao",
+            "baleia",
+            "baleia",
+            "peixe",
+            "moreia",
+            "caranguejo"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "aves-ataque",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "bisao",
+            "baleia",
+            "rainha",
+            "dragon-prismatico",
+            "bisao",
+            "abutre",
+            "lobo-ancestral"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "aves-retorno",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "rainha",
+            "lobo-ancestral",
+            "dragon-prismatico",
+            "rainha",
+            "bisao",
+            "abutre",
+            "tatu"
+          ]
+        }
+      ],
+      "position": {
+        "round": 9,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.9375,
+        "legacyScore": 0.9791666666666666,
+        "delta": -0.041666666666666664,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800010,
+      "flip": 1,
+      "rounds": 14,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "canideos-turno",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "cao",
+            "coiote",
+            "chacal",
+            "dingo",
+            "dingo",
+            "chacal",
+            "filhote"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "canideos-morte",
+          "rank": 6,
+          "level": 5,
+          "board": [
+            "louva-deus",
+            "aranha",
+            "quimera",
+            "tubarao",
+            "gato-deserto",
+            "raposa-artica",
+            "filhote"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "insetos-enxame",
+          "rank": 3,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "aranha",
+            "abelha",
+            "lobo-ancestral",
+            "dragon-tempestade",
+            "onca",
+            "leviata",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "insetos-carapaca",
+          "rank": 4,
+          "level": 6,
+          "plan": "menagerie-dragoes-inicio",
+          "board": [
+            "dragon-coral",
+            "baleia",
+            "lobo-ancestral",
+            "baleia",
+            "abelha",
+            "dragon-rubi",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "aquaticos-jogar",
+          "rank": 2,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "rainha",
+            "baleia",
+            "rainha",
+            "abutre",
+            "abutre",
+            "tatu",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "aquaticos-morte",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "aguia",
+            "fenrir",
+            "rainha",
+            "dragon-prismatico",
+            "bisao",
+            "leviata",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "aves-ataque",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "guepardo",
+            "cao",
+            "dragon-cobre",
+            "javali",
+            "pardal",
+            "peixe",
+            "pardal"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "aves-retorno",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "dragonete",
+            "aguia",
+            "aguia",
+            "baleia",
+            "abutre",
+            "flamingo",
+            "escaravelho"
+          ]
+        }
+      ],
+      "position": {
+        "round": 6,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.9791666666666666,
+        "legacyScore": 0.9791666666666666,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800011,
+      "flip": 0,
+      "rounds": 16,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "dragoes-turno",
+          "rank": 2,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "bisao",
+            "rainha",
+            "rainha",
+            "escaravelho",
+            "tatu",
+            "abutre",
+            "abelha"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "dragoes-misto",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "louva-deus",
+            "pica-pau",
+            "guepardo",
+            "dragon-coral",
+            "dragonete",
+            "dragon-coral",
+            "elefante"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "neutros-turno",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "aguia",
+            "dragon-ametista",
+            "capivara",
+            "capivara",
+            "ornitorrinco",
+            "aguia",
+            "elefante"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "neutros-morte",
+          "rank": 3,
+          "level": 6,
+          "board": [
+            "dragon-tempestade",
+            "dragon-coral",
+            "dragon-coral",
+            "baleia",
+            "rainha",
+            "tatu",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "felinos-jogar",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "pantera",
+            "lince",
+            "jaguatirica",
+            "jaguatirica",
+            "tartaruga",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "felinos-morte",
+          "rank": 4,
+          "level": 5,
+          "plan": "canideos-inicio",
+          "board": [
+            "coiote",
+            "lobo-alfa",
+            "cerbero",
+            "baleia",
+            "baleia",
+            "dragon-ametista",
+            "dragon-coral"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "canideos-turno",
+          "rank": 1,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "rainha",
+            "rainha",
+            "abelha",
+            "escaravelho",
+            "abutre",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "canideos-morte",
+          "rank": 6,
+          "level": 5,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "aranha",
+            "abelha",
+            "tubarao",
+            "dragon-tempestade",
+            "pelicano",
+            "agua-viva",
+            "flamingo"
+          ]
+        }
+      ],
+      "position": {
+        "round": 4,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0,
+        "legacyScore": 0,
+        "delta": 0,
+        "changed": false
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800011,
+      "flip": 1,
+      "rounds": 15,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "dragoes-turno",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "tubarao",
+            "dragon-cobre",
+            "dragon-nevoa",
+            "capivara",
+            "dragon-musgo",
+            "caranguejo"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "dragoes-misto",
+          "rank": 4,
+          "level": 6,
+          "plan": "aves-ataque",
+          "board": [
+            "roc",
+            "roc",
+            "baleia",
+            "fenix",
+            "leviata",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "neutros-turno",
+          "rank": 6,
+          "level": 5,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "garca",
+            "louva-deus",
+            "baleia",
+            "peixe",
+            "dragonete",
+            "cervo",
+            "capivara"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "neutros-morte",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "dragon-tempestade",
+            "baleia",
+            "lobo-ancestral",
+            "lobo-ancestral",
+            "coiote",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "felinos-jogar",
+          "rank": 2,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "rainha",
+            "abutre",
+            "casulo",
+            "tatu",
+            "rainha",
+            "escaravelho",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "felinos-morte",
+          "rank": 3,
+          "level": 5,
+          "board": [
+            "onca",
+            "dragon-coral",
+            "lince",
+            "tigre",
+            "dragon-coral",
+            "cao",
+            "lince"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "canideos-turno",
+          "rank": 7,
+          "level": 5,
+          "board": [
+            "baleia",
+            "cerbero",
+            "escaravelho",
+            "dragon-coral",
+            "lobo-alfa",
+            "panda",
+            "panda"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "canideos-morte",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "cao",
+            "cerbero",
+            "coiote",
+            "raposa-artica",
+            "dingo",
+            "husky",
+            "dingo"
+          ]
+        }
+      ],
+      "position": {
+        "round": 10,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.22916666666666666,
+        "legacyScore": 0.22916666666666666,
+        "delta": 0,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800012,
+      "flip": 0,
+      "rounds": 15,
+      "players": [
+        {
+          "id": "human",
+          "policy": "legacy",
+          "strategy": "insetos-enxame",
+          "rank": 7,
+          "level": 4,
+          "board": [
+            "dragon-coral",
+            "cupim",
+            "escaravelho",
+            "lobo-alfa",
+            "gatinho",
+            "elefante",
+            "casulo"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "legacy",
+          "strategy": "insetos-carapaca",
+          "rank": 6,
+          "level": 5,
+          "board": [
+            "dragonete",
+            "cupim",
+            "aguia",
+            "dragon-coral",
+            "dragon-ametista",
+            "dragon-ametista",
+            "abelha"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "legacy",
+          "strategy": "aquaticos-jogar",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "cavalo-marinho",
+            "dragon-coral",
+            "besouro",
+            "lobo-alfa",
+            "besouro",
+            "pavao",
+            "peixe"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "legacy",
+          "strategy": "aquaticos-morte",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "dragon-ametista",
+            "polvo",
+            "kraken",
+            "tatu",
+            "peixe",
+            "polvo",
+            "elefante"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "search",
+          "strategy": "aves-ataque",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-aves-retorno",
+          "board": [
+            "lobo",
+            "rainha",
+            "garca",
+            "dragon-prismatico",
+            "guepardo",
+            "bisao",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "search",
+          "strategy": "aves-retorno",
+          "rank": 5,
+          "level": 5,
+          "plan": "menagerie-dragoes-jogar",
+          "board": [
+            "dragonete",
+            "dragon-areia",
+            "dragon-tempestade",
+            "elefante",
+            "javali",
+            "vaga-lume",
+            "chacal"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "search",
+          "strategy": "dragoes-turno",
+          "rank": 2,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "abelha",
+            "rainha",
+            "rainha",
+            "abutre",
+            "abutre",
+            "tatu",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "search",
+          "strategy": "dragoes-misto",
+          "rank": 3,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "rainha",
+            "rainha",
+            "abutre",
+            "abutre",
+            "escaravelho",
+            "tatu",
+            "escaravelho"
+          ]
+        }
+      ],
+      "position": {
+        "round": 13,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 0.020833333333333332,
+        "legacyScore": 0.03125,
+        "delta": -0.010416666666666666,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    },
+    {
+      "seed": 8800012,
+      "flip": 1,
+      "rounds": 15,
+      "players": [
+        {
+          "id": "human",
+          "policy": "search",
+          "strategy": "insetos-enxame",
+          "rank": 1,
+          "level": 6,
+          "plan": "menagerie-morte",
+          "board": [
+            "filhote",
+            "dragon-coral",
+            "dragon-coral",
+            "louva-deus",
+            "leviata",
+            "mariposa",
+            "bisao"
+          ]
+        },
+        {
+          "id": "bot-1",
+          "policy": "search",
+          "strategy": "insetos-carapaca",
+          "rank": 2,
+          "level": 6,
+          "plan": "insetos-enxame",
+          "board": [
+            "rainha",
+            "rainha",
+            "abutre",
+            "escaravelho",
+            "tatu",
+            "escaravelho",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-2",
+          "policy": "search",
+          "strategy": "aquaticos-jogar",
+          "rank": 6,
+          "level": 6,
+          "plan": "canideos-morte",
+          "board": [
+            "tubarao",
+            "dingo",
+            "filhote",
+            "moreia",
+            "filhote",
+            "casulo",
+            "abutre"
+          ]
+        },
+        {
+          "id": "bot-3",
+          "policy": "search",
+          "strategy": "aquaticos-morte",
+          "rank": 3,
+          "level": 5,
+          "plan": "canideos-inicio",
+          "board": [
+            "louva-deus",
+            "elefante",
+            "filhote",
+            "cerbero",
+            "coiote",
+            "abutre",
+            "tatu"
+          ]
+        },
+        {
+          "id": "bot-4",
+          "policy": "legacy",
+          "strategy": "aves-ataque",
+          "rank": 8,
+          "level": 4,
+          "board": [
+            "dragonete",
+            "aguia",
+            "guepardo",
+            "javali",
+            "pelicano",
+            "pavao",
+            "vaga-lume"
+          ]
+        },
+        {
+          "id": "bot-5",
+          "policy": "legacy",
+          "strategy": "aves-retorno",
+          "rank": 7,
+          "level": 5,
+          "board": [
+            "aguia",
+            "dragon-ametista",
+            "dragon-coral",
+            "orca",
+            "pelicano",
+            "flamingo",
+            "escaravelho"
+          ]
+        },
+        {
+          "id": "bot-6",
+          "policy": "legacy",
+          "strategy": "dragoes-turno",
+          "rank": 5,
+          "level": 5,
+          "board": [
+            "dragon-tempestade",
+            "dragon-ametista",
+            "dragon-coral",
+            "dragonete",
+            "dragonete",
+            "dragon-coral",
+            "capivara"
+          ]
+        },
+        {
+          "id": "bot-7",
+          "policy": "legacy",
+          "strategy": "dragoes-misto",
+          "rank": 4,
+          "level": 5,
+          "board": [
+            "dragon-tempestade",
+            "dragon-coral",
+            "besouro",
+            "moreia",
+            "dragon-esmeralda",
+            "dragon-musgo",
+            "dragon-rubi"
+          ]
+        }
+      ],
+      "position": {
+        "round": 7,
+        "samples": 48,
+        "combats": 96,
+        "newScore": 1,
+        "legacyScore": 1,
+        "delta": 0,
+        "changed": true
+      },
+      "alerts": 0,
+      "tiebreak": false
+    }
+  ]
+}

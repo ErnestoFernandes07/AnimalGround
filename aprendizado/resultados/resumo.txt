@@ -1,0 +1,17 @@
+REINOS DA FAUNA · APRENDIZADO 4 × 4 · complete
+Referência histórica: este treino usa as regras anteriores à remoção dos bônus automáticos de família. Os pesos e resultados não estão validados para o jogo atual. Inicie um novo treino para a versão atual; a retomada incompatível é bloqueada.
+motor=2da21ba37c4e460bd218a96bceedda187c843da24f549e03b52e0172ebc8207b
+algoritmo=PPO residual, quatro redes actor-critic independentes, prior heurístico congelado, retorno terminal sem desconto (gamma=1).
+redes=4 parametros/rede=12155 parametros_total=48620
+lobbies_treino=512 participacoes_aprendizes=2048 decisoes=208369 lotes=32 amostras_gradiente_com_repeticao=196608
+validacao_inicial=5.6786 validacao_ultima=5.5313 melhor_checkpoint=448
+rl-1 parametros=12155 atualizacoes_Adam=768
+rl-2 parametros=12155 atualizacoes_Adam=768
+rl-3 parametros=12155 atualizacoes_Adam=768
+rl-4 parametros=12155 atualizacoes_Adam=768
+TESTE RESERVADO: N=112 ganho_colocacoes=0.0067 IC95=-0.1719..0.1853 inconclusivo nesta amostra
+Recompensa por posição: 100, 50, 25, 10, -10, -25, -50, -100
+Uma rede ator-crítico por aprendiz; prior heurístico fixo antes do RL. Quatro bots atuais não aprendem.
+Validação escolhe checkpoint; teste final usa sementes separadas. Não somar amostras nem inferir equilíbrio humano.
+Vitórias por participação = campeões / (4 × lobbies); vitórias do grupo = campeões / lobbies.
+Não há garantia de melhora. Todas as curvas são medições reais; nenhuma suavização ou ponto inventado.

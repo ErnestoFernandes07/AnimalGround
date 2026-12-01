@@ -1,0 +1,15 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{pathToFileURL}=require('node:url'),{root,sha}=require('../scripts/project-files.cjs');
+const args=process.argv.slice(2),i=args.indexOf('--playwright'),{chromium}=require(i<0?'playwright':args[i+1]),data=require('./resultados/composicoes.json'),out=path.join(root,'outputs/interface/composicoes');fs.mkdirSync(out,{recursive:true});
+async function main(){const executablePath=[chromium.executablePath(),...['ProgramFiles','ProgramFiles(x86)'].flatMap(k=>process.env[k]?[path.join(process.env[k],'Microsoft/Edge/Application/msedge.exe')]:[])].find(p=>fs.existsSync(p)),browser=await chromium.launch({headless:true,executablePath}),errors=[],checks=[];
+try{for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){const page=await browser.newPage({viewport});page.on('pageerror',e=>errors.push(e.message));await page.goto(pathToFileURL(path.join(__dirname,'resultados/composicoes.html')).href);
+ assert.equal(await page.locator('#finals tr').count(),data.catalog.length);assert.equal(await page.locator('#phase-rows tr').count(),data.catalog.length);
+ for(const phase of ['early','mid','late']){await page.selectOption('#phase',phase);assert.equal(await page.locator('#phase-rows tr').count(),data.catalog.length);}
+ await page.selectOption('#kind','menagerie');assert.equal(await page.locator('#phase-rows tr').count(),data.catalog.filter(c=>c.menagerie).length);assert.ok((await page.locator('#finals').textContent()).includes('Menagerie'));
+ await page.selectOption('#kind','all');await page.fill('#search','canídeos');assert.equal(await page.locator('#phase-rows tr').count(),3);await page.fill('#search','');await page.check('#overlap');assert.equal(await page.locator('#phase-rows tr').count(),data.catalog.length-1);await page.uncheck('#overlap');
+ const chosen=data.examples.find(e=>e.tags.some(t=>t.startsWith('menagerie-')))||data.examples[0];await page.selectOption('#example',String(chosen.seed));assert.equal(await page.locator('#board article').count(),chosen.board.length);assert.ok(await page.locator('#board img').evaluateAll(images=>images.every(i=>i.complete&&i.naturalWidth>0)));
+ await page.selectOption('#match',chosen.primary);assert.equal(await page.locator('#matchups tr').count(),data.matchups.filter(r=>r.phase==='late'&&r.a===chosen.primary).length);
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<3));await page.screenshot({path:path.join(out,'composicoes-'+viewport.width+'.png'),fullPage:true});checks.push({viewport,phases:true,menagerieSeparate:true,search:true,overlaps:true,matchups:true,championBoard:true,images:true,noOverflow:true});await page.close();}
+ assert.deepEqual(errors,[]);fs.writeFileSync(path.join(__dirname,'resultados/verificacao-composicoes.json'),JSON.stringify({htmlSha256:sha('simulador/resultados/composicoes.html'),dataSha256:sha('simulador/resultados/composicoes.json'),checks,errors},null,2)+'\n');console.log(JSON.stringify({checks,errors}));
+}finally{await browser.close();}}
+main().catch(e=>{console.error(e);process.exitCode=1;});

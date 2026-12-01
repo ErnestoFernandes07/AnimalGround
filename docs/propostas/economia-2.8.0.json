@@ -1,0 +1,108 @@
+{
+  "version": "2.8.0",
+  "status": "implemented",
+  "authorization": "Mais habilidades econômicas, incluindo escolher uma entre três ao jogar ou ao morrer.",
+  "baseline": "balance/baselines/2.7.0.cjs",
+  "entries": [
+    {
+      "id": "coruja",
+      "before": {
+        "id": "coruja",
+        "name": "Coruja Sábia",
+        "family": "aves",
+        "tier": 2,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: um aliado de cada outra família recebe +1 de vida.",
+        "keywords": [],
+        "effect": "owl"
+      },
+      "after": {
+        "id": "coruja",
+        "name": "Coruja Sábia",
+        "family": "aves",
+        "tier": 2,
+        "attack": 1,
+        "health": 2,
+        "text": "Ao jogar: descubra uma Ave de até nível dois, exceto Coruja Sábia.",
+        "keywords": [],
+        "effect": "owl"
+      }
+    },
+    {
+      "id": "libelula",
+      "before": {
+        "id": "libelula",
+        "name": "Libélula das Pontes",
+        "family": "insetos",
+        "tier": 2,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: dois outros insetos recebem +1/+1.",
+        "keywords": [],
+        "effect": "dragonfly"
+      },
+      "after": {
+        "id": "libelula",
+        "name": "Libélula das Pontes",
+        "family": "insetos",
+        "tier": 2,
+        "attack": 1,
+        "health": 1,
+        "text": "Ao jogar: descubra um Inseto de até nível dois, exceto Libélula das Pontes.",
+        "keywords": [],
+        "effect": "dragonfly"
+      }
+    },
+    {
+      "id": "agua-viva",
+      "before": {
+        "id": "agua-viva",
+        "name": "Água-Viva Luminosa",
+        "family": "aquaticos",
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: causa 3 de dano a um inimigo aleatório.",
+        "keywords": [],
+        "effect": "jellyfish"
+      },
+      "after": {
+        "id": "agua-viva",
+        "name": "Água-Viva Luminosa",
+        "family": "aquaticos",
+        "tier": 2,
+        "attack": 2,
+        "health": 2,
+        "text": "Último suspiro: na próxima taverna, descubra um Aquático de até nível dois, exceto Água-Viva Luminosa.",
+        "keywords": [],
+        "effect": "jellyfish"
+      }
+    },
+    {
+      "id": "dragon-areia",
+      "before": {
+        "id": "dragon-areia",
+        "name": "Dragão de Areia",
+        "family": "dragoes",
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: causa 2 de dano ao inimigo sobrevivente com menor vida. Empates usam a ordem do campo.",
+        "keywords": [],
+        "effect": "sand"
+      },
+      "after": {
+        "id": "dragon-areia",
+        "name": "Dragão de Areia",
+        "family": "dragoes",
+        "tier": 2,
+        "attack": 2,
+        "health": 2,
+        "text": "Último suspiro: na próxima taverna, descubra um Dragão de até nível dois, exceto Dragão de Areia.",
+        "keywords": [],
+        "effect": "sand"
+      }
+    }
+  ]
+}

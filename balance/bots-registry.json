@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "rulesets": {
+    "sem-bonus-250": {
+      "name": "Cartas 2.5.0, sem bônus automáticos de família",
+      "source": "balance/baselines/2.6.0.cjs",
+      "sha256": "9a2d9936ce7fcd91d0dfd45cdb36e00d31235e079010e9c45893d9ba71f029c2"
+    },
+    "cartas-270": {
+      "name": "Cartas aprovadas 2.7.0, incluindo Alevino",
+      "source": "balance/baselines/2.7.0.cjs",
+      "sha256": "e6405856b5999671852bf8caadec26c72187a04c6f78c79730300cc77e19145a"
+    }
+  },
+  "bots": [
+    {
+      "id": "iniciante-v1",
+      "name": "Bot Iniciante v1",
+      "policy": "legacy",
+      "policyVersion": "tradicional-250",
+      "ruleset": "sem-bonus-250",
+      "source": "balance/baselines/2.5.0.cjs",
+      "sha256": "38f6129ffff9edef08ae2dc7af734a5a12f1e6240bbafef8a1d15b7ad0845a31"
+    },
+    {
+      "id": "intermediario-v1",
+      "name": "Bot Intermediário v1",
+      "policy": "search",
+      "policyVersion": "search-v1",
+      "ruleset": "sem-bonus-250",
+      "source": "balance/baselines/2.6.0.cjs",
+      "sha256": "9a2d9936ce7fcd91d0dfd45cdb36e00d31235e079010e9c45893d9ba71f029c2"
+    },
+    {
+      "id": "iniciante-v2",
+      "name": "Bot Iniciante v2",
+      "policy": "legacy",
+      "policyVersion": "tradicional-cartas-270",
+      "ruleset": "cartas-270",
+      "source": "balance/baselines/cartas-v1-controle.cjs",
+      "sha256": "62d6e0f321c7649c9ceb47955ee85a62a64377e5e553bdf15e52650d30b5c6da"
+    },
+    {
+      "id": "intermediario-v2",
+      "name": "Bot Intermediário v2",
+      "policy": "search",
+      "policyVersion": "search-v2-cards",
+      "ruleset": "cartas-270",
+      "source": "balance/baselines/2.7.0.cjs",
+      "sha256": "e6405856b5999671852bf8caadec26c72187a04c6f78c79730300cc77e19145a"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+REINOS DA FAUNA · SIMULAÇÃO · 2026-11-30
+engine=54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89
+N=28 seeds=8200001..8200028 rodadas=396 combates=1291 auditados=1291 alertas=0 desempates35=0
+CAMPEÕES: total permanente médio=279.1 mediana=295 p10/p90=77.1/423.8
+PREDOMINÂNCIA: felinos=0 canideos=6 insetos=1 aquaticos=1 aves=0 dragoes=4 neutros=8 misto=8
+Não prova ausência de bugs nem equilíbrio humano. Taxas por carta têm viés de seleção.
+
+seed=8200001 R=14 campeão=bot-4 comp=menagerie-aves-retorno nucleos=menagerie-aves-retorno,menagerie-morte,menagerie-dragoes-jogar identidadeInicial=canideos-turno dominante=neutros A/V=199/217 soma=416 douradas=2 alertas=0
+seed=8200002 R=14 campeão=bot-7 comp=menagerie-dragoes-jogar nucleos=menagerie-dragoes-jogar,menagerie-morte identidadeInicial=neutros-morte dominante=misto A/V=122/133 soma=255 douradas=0 alertas=0
+seed=8200003 R=15 campeão=bot-4 comp=menagerie-morte nucleos=menagerie-morte,menagerie-dragoes-jogar identidadeInicial=insetos-enxame dominante=neutros A/V=168/185 soma=353 douradas=0 alertas=0
+seed=8200004 R=14 campeão=bot-1 comp=menagerie-dragoes-jogar nucleos=menagerie-dragoes-jogar,menagerie-morte identidadeInicial=aves-retorno dominante=misto A/V=160/188 soma=348 douradas=0 alertas=0
+seed=8200005 R=14 campeão=bot-3 comp=menagerie-dragoes-jogar nucleos=menagerie-dragoes-jogar,menagerie-morte identidadeInicial=insetos-carapaca dominante=misto A/V=83/91 soma=174 douradas=0 alertas=0
+seed=8200006 R=14 campeão=bot-3 comp=insetos-enxame nucleos=insetos-enxame,aves-retorno identidadeInicial=neutros-morte dominante=misto A/V=26/39 soma=65 douradas=1 alertas=0
+seed=8200007 R=13 campeão=bot-3 comp=menagerie-dragoes-jogar nucleos=menagerie-dragoes-jogar,aquaticos-jogar identidadeInicial=aquaticos-morte dominante=aquaticos A/V=251/254 soma=505 douradas=3 alertas=0
+seed=8200008 R=17 campeão=bot-6 comp=menagerie-morte nucleos=menagerie-morte,menagerie-dragoes-jogar identidadeInicial=insetos-enxame dominante=neutros A/V=170/186 soma=356 douradas=1 alertas=0
+seed=8200009 R=13 campeão=bot-6 comp=menagerie-dragoes-jogar nucleos=menagerie-dragoes-jogar,menagerie-morte identidadeInicial=neutros-turno dominante=neutros A/V=181/194 soma=375 douradas=1 alertas=0
+seed=8200010 R=14 campeão=bot-1 comp=insetos-enxame nucleos=insetos-enxame,menagerie-morte identidadeInicial=felinos-morte dominante=insetos A/V=28/42 soma=70 douradas=1 alertas=0
+seed=8200011 R=13 campeão=bot-6 comp=menagerie-dragoes-jogar nucleos=menagerie-dragoes-jogar,menagerie-morte identidadeInicial=felinos-jogar dominante=dragoes A/V=192/214 soma=406 douradas=1 alertas=0
+seed=8200012 R=14 campeão=bot-2 comp=menagerie-morte nucleos=menagerie-morte,menagerie-aves-retorno identidadeInicial=insetos-enxame dominante=neutros A/V=110/128 soma=238 douradas=1 alertas=0
+seed=8200013 R=12 campeão=bot-2 comp=canideos-turno nucleos=canideos-turno,canideos-morte identidadeInicial=neutros-turno dominante=canideos A/V=150/169 soma=319 douradas=5 alertas=0
+seed=8200014 R=15 campeão=human comp=menagerie-morte nucleos=menagerie-morte identidadeInicial=insetos-enxame dominante=misto A/V=88/111 soma=199 douradas=0 alertas=0
+seed=8200015 R=14 campeão=bot-5 comp=menagerie-morte nucleos=menagerie-morte identidadeInicial=canideos-morte dominante=misto A/V=30/45 soma=75 douradas=1 alertas=0
+seed=8200016 R=14 campeão=bot-3 comp=menagerie-aves-retorno nucleos=menagerie-aves-retorno,menagerie-dragoes-jogar,menagerie-morte identidadeInicial=aves-retorno dominante=dragoes A/V=149/166 soma=315 douradas=2 alertas=0
+seed=8200017 R=15 campeão=bot-1 comp=canideos-turno nucleos=canideos-turno,canideos-morte identidadeInicial=felinos-morte dominante=canideos A/V=192/217 soma=409 douradas=5 alertas=0
+seed=8200018 R=13 campeão=bot-1 comp=menagerie-morte nucleos=menagerie-morte,menagerie-aves-retorno,menagerie-dragoes-jogar,canideos-morte,canideos-turno identidadeInicial=aves-retorno dominante=canideos A/V=129/147 soma=276 douradas=1 alertas=0
+seed=8200019 R=16 campeão=bot-5 comp=menagerie-dragoes-jogar nucleos=menagerie-dragoes-jogar,menagerie-morte identidadeInicial=aquaticos-morte dominante=canideos A/V=213/229 soma=442 douradas=1 alertas=0
+seed=8200020 R=15 campeão=bot-4 comp=canideos-morte nucleos=canideos-morte,canideos-turno identidadeInicial=felinos-jogar dominante=canideos A/V=95/107 soma=202 douradas=1 alertas=0
+seed=8200021 R=15 campeão=bot-5 comp=menagerie-morte nucleos=menagerie-morte identidadeInicial=aves-retorno dominante=misto A/V=108/121 soma=229 douradas=1 alertas=0
+seed=8200022 R=14 campeão=bot-2 comp=canideos-morte nucleos=canideos-morte identidadeInicial=felinos-jogar dominante=canideos A/V=45/61 soma=106 douradas=2 alertas=0
+seed=8200023 R=15 campeão=bot-1 comp=menagerie-morte nucleos=menagerie-morte,menagerie-dragoes-jogar identidadeInicial=aquaticos-morte dominante=neutros A/V=140/154 soma=294 douradas=0 alertas=0
+seed=8200024 R=15 campeão=bot-5 comp=menagerie-aves-retorno nucleos=menagerie-aves-retorno,menagerie-morte,menagerie-dragoes-jogar identidadeInicial=insetos-carapaca dominante=neutros A/V=185/219 soma=404 douradas=2 alertas=0
+seed=8200025 R=14 campeão=bot-5 comp=menagerie-aves-retorno nucleos=menagerie-aves-retorno,menagerie-dragoes-jogar,menagerie-morte,menagerie-dragoes-inicio identidadeInicial=neutros-morte dominante=dragoes A/V=138/158 soma=296 douradas=1 alertas=0
+seed=8200026 R=13 campeão=bot-1 comp=menagerie-aves-retorno nucleos=menagerie-aves-retorno,menagerie-morte identidadeInicial=canideos-morte dominante=misto A/V=53/73 soma=126 douradas=2 alertas=0
+seed=8200027 R=12 campeão=bot-5 comp=menagerie-dragoes-inicio nucleos=menagerie-dragoes-inicio,menagerie-aves-retorno,menagerie-morte identidadeInicial=felinos-morte dominante=neutros A/V=27/51 soma=78 douradas=1 alertas=0
+seed=8200028 R=15 campeão=bot-5 comp=menagerie-dragoes-jogar nucleos=menagerie-dragoes-jogar,menagerie-dragoes-inicio,menagerie-morte identidadeInicial=aves-retorno dominante=dragoes A/V=229/254 soma=483 douradas=0 alertas=0
+

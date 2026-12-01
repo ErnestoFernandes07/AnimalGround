@@ -1,0 +1,2178 @@
+{
+  "schema": 1,
+  "status": "implemented",
+  "date": "2026-11-30",
+  "version": "2.7.0",
+  "authorization": "Gostei, pode fazer as mudanças",
+  "proposal": "cartas-v1.json",
+  "engineSha256": "e6405856b5999671852bf8caadec26c72187a04c6f78c79730300cc77e19145a",
+  "counts": {
+    "kept": 56,
+    "changed": 34,
+    "added": 1,
+    "recruits": 84,
+    "tokens": 7
+  },
+  "entries": [
+    {
+      "number": 1,
+      "id": "gatinho",
+      "name": "Gatinho do Bosque",
+      "decision": "mudar",
+      "before": {
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: outro felino recebe +1 de ataque.",
+        "effect": "catSmall",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: escolha um Felino para receber +1 de ataque. Pode escolher este animal.",
+        "effect": "catSmall",
+        "keywords": []
+      },
+      "reason": "Hoje o primeiro Gatinho não tem alvo. Poder escolher a si mesmo dá uma abertura 3/2 e conserva sua função de buff barato no late."
+    },
+    {
+      "number": 2,
+      "id": "gato-deserto",
+      "name": "Gato do Deserto",
+      "decision": "mudar",
+      "before": {
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: um aliado de outra família recebe +1/+1.",
+        "effect": "desertCat",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 2,
+        "health": 3,
+        "text": "Ao jogar: escolha um aliado de outra família para receber +1/+1.",
+        "effect": "desertCat",
+        "keywords": []
+      },
+      "reason": "O efeito continua exigindo outra família, mas o corpo 2/3 compensa a primeira compra. É a ponte dos Felinos para grupos mistos, com escolha do alvo."
+    },
+    {
+      "number": 3,
+      "id": "lince",
+      "name": "Lince das Neves",
+      "decision": "mudar",
+      "before": {
+        "tier": 2,
+        "attack": 3,
+        "health": 3,
+        "text": "Ao jogar: escolha outro felino para receber +2/+1.",
+        "effect": "catMedium",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Ao jogar: escolha outro Felino para receber +2/+2.",
+        "effect": "catMedium",
+        "keywords": []
+      },
+      "reason": "Trocar um ponto de corpo por um ponto de vida transferível mantém o orçamento total de atributos. A classe concentra seus buffs próprios em ataque e precisa sustentar os carregadores."
+    },
+    {
+      "number": 4,
+      "id": "jaguatirica",
+      "name": "Jaguatirica dos Ecos",
+      "decision": "mudar",
+      "before": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: um aliado de outra família recebe +2/+2 neste combate.",
+        "effect": "ocelot",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: o primeiro aliado sobrevivente à sua direita recebe +2/+2 neste combate.",
+        "effect": "ocelot",
+        "keywords": []
+      },
+      "reason": "Hoje exige outra família e escolhe aleatoriamente. O posicionamento passa a apoiar tanto a Leoa quanto uma composição mista; não salva aliados que morreram simultaneamente."
+    },
+    {
+      "number": 5,
+      "id": "pantera",
+      "name": "Pantera da Sombra",
+      "decision": "mudar",
+      "before": {
+        "tier": 3,
+        "attack": 4,
+        "health": 4,
+        "text": "Ao jogar: escolha outro aliado para receber +3 de ataque.",
+        "effect": "pantherGift",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 3,
+        "health": 3,
+        "text": "Ao jogar: escolha outro aliado para receber +3/+2.",
+        "effect": "pantherGift",
+        "keywords": []
+      },
+      "reason": "Hoje 4/4 transfere só ataque. O novo corpo menor paga os dois pontos extras de vida do buff, preservando a soma total e melhorando o alvo escolhido."
+    },
+    {
+      "number": 6,
+      "id": "guepardo",
+      "name": "Guepardo Veloz",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 4,
+        "health": 4,
+        "text": "Ataque duplo.",
+        "effect": null,
+        "keywords": [
+          "windfury"
+        ]
+      },
+      "after": {
+        "tier": 3,
+        "attack": 4,
+        "health": 4,
+        "text": "Ataque duplo.",
+        "effect": null,
+        "keywords": [
+          "windfury"
+        ]
+      },
+      "reason": "Ataque duplo 4/4 é um bom receptor de buffs de recrutamento e dos suspiros. Precisa dos apoios de vida propostos; não precisa ganhar também crescimento próprio."
+    },
+    {
+      "number": 7,
+      "id": "tigre",
+      "name": "Tigre da Aurora",
+      "decision": "mudar",
+      "before": {
+        "tier": 4,
+        "attack": 5,
+        "health": 5,
+        "text": "Ao jogar: outros felinos recebem +2 de ataque.",
+        "effect": "tiger",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 4,
+        "health": 4,
+        "text": "Ao jogar: seus outros Felinos recebem +2/+1.",
+        "effect": "tiger",
+        "keywords": []
+      },
+      "reason": "O buff atual só de ataque reforça uma abundância da família. Um ponto de vida coletiva melhora a sustentação; reduzir o corpo de 5/5 paga parte da ampliação."
+    },
+    {
+      "number": 8,
+      "id": "sucuarana",
+      "name": "Suçuarana Mentora",
+      "decision": "mudar",
+      "before": {
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Sempre que jogar um felino, dois outros felinos recebem +1/+1.",
+        "effect": "catMentor",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Depois que você jogar um Felino, dê +1/+1 aos dois outros Felinos com menor vida que já estavam no campo.",
+        "effect": "catMentor",
+        "keywords": []
+      },
+      "reason": "Hoje pode melhorar a carta recém-jogada que será vendida. Excluir essa carta e priorizar menor vida torna o crescimento útil e previsível, sem aumentar os números."
+    },
+    {
+      "number": 9,
+      "id": "leao",
+      "name": "Leão da Savana",
+      "decision": "mudar",
+      "before": {
+        "tier": 5,
+        "attack": 5,
+        "health": 6,
+        "text": "Último suspiro: seus felinos recebem +2/+2 neste combate.",
+        "effect": "lion",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 3,
+        "health": 6,
+        "text": "Último suspiro: seus Felinos recebem +3/+3 neste combate.",
+        "effect": "lion",
+        "keywords": []
+      },
+      "reason": "O +2/+2 atual é pequeno para T5 e inferior em vida ao Polvo T4. Retirar ataque do corpo e ampliar o rugido fortalece a rota de mortes."
+    },
+    {
+      "number": 10,
+      "id": "onca",
+      "name": "Onça dos Espíritos",
+      "decision": "mudar",
+      "before": {
+        "tier": 5,
+        "attack": 4,
+        "health": 6,
+        "text": "Último suspiro: dois aliados de famílias diferentes recebem +3/+3 neste combate.",
+        "effect": "jaguar",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 3,
+        "health": 5,
+        "text": "Último suspiro: dois aliados de famílias diferentes recebem +4/+4 neste combate.",
+        "effect": "jaguar",
+        "keywords": []
+      },
+      "reason": "Mantém a ponte para menagerie. Menos corpo próprio e mais valor transferido aos sobreviventes, sem espalhar o buff por todas as famílias."
+    },
+    {
+      "number": 11,
+      "id": "dente-sabre",
+      "name": "Dente-de-Sabre",
+      "decision": "mudar",
+      "before": {
+        "tier": 6,
+        "attack": 7,
+        "health": 7,
+        "text": "Escudo. Varredura.",
+        "effect": null,
+        "keywords": [
+          "shield",
+          "cleave"
+        ]
+      },
+      "after": {
+        "tier": 6,
+        "attack": 5,
+        "health": 6,
+        "text": "Escudo. Varredura. Ao jogar: descubra um Felino de nível três a cinco.",
+        "effect": "catDiscovery",
+        "keywords": [
+          "shield",
+          "cleave"
+        ]
+      },
+      "reason": "Hoje é frequentemente uma peça avulsa. A descoberta ajuda a encontrar Mentora, Tigre ou Leão para começar a transição; reduzir 7/7 para 5/6 cobra esse recurso. Não descobre outro Dente-de-Sabre."
+    },
+    {
+      "number": 12,
+      "id": "leoa",
+      "name": "Leoa Matriarca",
+      "decision": "manter",
+      "before": {
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Quando outro aliado morre, três outros felinos recebem um sexto do ataque e da vida de recrutamento desta Leoa, arredondado para cima.",
+        "effect": "lioness",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Quando outro aliado morre, três outros felinos recebem um sexto do ataque e da vida de recrutamento desta Leoa, arredondado para cima.",
+        "effect": "lioness",
+        "keywords": []
+      },
+      "reason": "Seu crescimento vem dos buffs permanentes recebidos: cada morte redistribui um sexto do seu ataque/vida a três Felinos. Com Lince/Pantera/Tigre dando vida, passa a ter alimentação coerente; manter 3/5 e a fração antes de testar novos aumentos."
+    },
+    {
+      "number": 13,
+      "id": "cao",
+      "name": "Cão de Guarda",
+      "decision": "mudar",
+      "before": {
+        "tier": 1,
+        "attack": 2,
+        "health": 3,
+        "text": "Um companheiro leal. Fica mais forte com a matilha.",
+        "effect": null,
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 3,
+        "health": 3,
+        "text": "Sem habilidade própria.",
+        "effect": null,
+        "keywords": []
+      },
+      "reason": "É a referência de tempo: bom primeiro corpo, pouco valor econômico e sem motor de late. O 2/3 atual oferece pouca compensação por não ter efeito."
+    },
+    {
+      "number": 14,
+      "id": "filhote",
+      "name": "Filhote da Matilha",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Último suspiro: invoca um Lobinho 2/2.",
+        "effect": "pup",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Último suspiro: invoca um Lobinho 2/2.",
+        "effect": "pup",
+        "keywords": []
+      },
+      "reason": "O suspiro funciona mesmo sozinho e fornece dois corpos sucessivos. Já mostrou bom early; conservar 1/2 e Lobinho 2/2, sem acrescentar renda."
+    },
+    {
+      "number": 15,
+      "id": "lobo",
+      "name": "Lobo Cinzento",
+      "decision": "mudar",
+      "before": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Fim do turno: receba 1 canídeo aleatório de até nível dois na próxima taverna.",
+        "effect": "wolfSupply",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Fim do turno: receba um Canídeo aleatório de nível um na próxima taverna.",
+        "effect": "wolfSupply",
+        "keywords": []
+      },
+      "reason": "Produção recorrente já é forte em T2. Limitar os presentes a T1 mantém ciclagem e ouro, deixando geração de peças melhores para Fenrir."
+    },
+    {
+      "number": 16,
+      "id": "chacal",
+      "name": "Chacal do Ocaso",
+      "decision": "manter",
+      "before": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: seus canídeos recebem +2 de ataque neste combate.",
+        "effect": "jackal",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: seus canídeos recebem +2 de ataque neste combate.",
+        "effect": "jackal",
+        "keywords": []
+      },
+      "reason": "2/3 e suspiro de +2 ataque à matilha criam um apoio barato de mortes. No T2 é razoável precisar de outro aliado; colocá-lo cedo na fila ajuda o restante do grupo."
+    },
+    {
+      "number": 17,
+      "id": "husky",
+      "name": "Husky das Montanhas",
+      "decision": "mudar",
+      "before": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: dois outros canídeos recebem +1/+1.",
+        "effect": "husky",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: seus até dois vizinhos Canídeos recebem +1/+1.",
+        "effect": "husky",
+        "keywords": []
+      },
+      "reason": "A posição permite alimentar Raposa Ártica e Lobo Ancestral em vez de desperdiçar buffs aleatórios. Mantém números e oferece uma decisão simples de encaixe."
+    },
+    {
+      "number": 18,
+      "id": "dingo",
+      "name": "Dingo Protetor",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 2,
+        "health": 3,
+        "text": "Seus canídeos invocados recebem +4/+4 neste combate.",
+        "effect": "dingo",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 2,
+        "health": 3,
+        "text": "Seus canídeos invocados recebem +4/+4 neste combate.",
+        "effect": "dingo",
+        "keywords": []
+      },
+      "reason": "O +4/+4 nas invocações é a peça intermediária que conecta Filhote/Coiote ao Lobo Ancestral. Corpo 2/3 cobra sua presença; depende de invocadores reais e de sobreviver até a invocação."
+    },
+    {
+      "number": 19,
+      "id": "lobo-alfa",
+      "name": "Lobo Alfa",
+      "decision": "manter",
+      "before": {
+        "tier": 4,
+        "attack": 2,
+        "health": 4,
+        "text": "Fim do turno: seus vizinhos canídeos recebem +2/+2.",
+        "effect": "alpha",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 2,
+        "health": 4,
+        "text": "Fim do turno: seus vizinhos canídeos recebem +2/+2.",
+        "effect": "alpha",
+        "keywords": []
+      },
+      "reason": "O +2/+2 permanente dos vizinhos sustenta a rota de crescimento e exige posição. Corpo 2/4 e apenas dois alvos são custos claros; não ampliaria para toda a matilha."
+    },
+    {
+      "number": 20,
+      "id": "coiote",
+      "name": "Coiote dos Ecos",
+      "decision": "manter",
+      "before": {
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Último suspiro: invoca dois Lobinhos 3/3.",
+        "effect": "coyote",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Último suspiro: invoca dois Lobinhos 3/3.",
+        "effect": "coyote",
+        "keywords": []
+      },
+      "reason": "Dois Lobinhos 3/3 estabelecem a rota de invocação antes do T6. Recebem Dingo e herança dos buffs; aumentar a quantidade agravaria o problema de espaço."
+    },
+    {
+      "number": 21,
+      "id": "cerbero",
+      "name": "Cérbero Selvagem",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 5,
+        "health": 6,
+        "text": "Início do combate: seus vizinhos canídeos recebem +4/+4.",
+        "effect": "cerberus",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 5,
+        "health": 6,
+        "text": "Início do combate: seus vizinhos canídeos recebem +4/+4.",
+        "effect": "cerberus",
+        "keywords": []
+      },
+      "reason": "O início de combate com +4/+4 nos vizinhos funciona imediatamente e combina com Cervo. É preparação temporária, não substitui Lobo Alfa nem aumenta a herança permanente dos Lobos."
+    },
+    {
+      "number": 22,
+      "id": "raposa-artica",
+      "name": "Raposa Ártica",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 4,
+        "health": 6,
+        "text": "Quando outro canídeo morre, outros canídeos recebem um quarto do ataque e da vida de recrutamento desta Raposa, arredondado para cima.",
+        "effect": "arcticFox",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 4,
+        "health": 6,
+        "text": "Quando outro canídeo morre, outros canídeos recebem um quarto do ataque e da vida de recrutamento desta Raposa, arredondado para cima.",
+        "effect": "arcticFox",
+        "keywords": []
+      },
+      "reason": "Converte investimento permanente em buffs a cada morte de Canídeo. A fração de um quarto e o corpo 4/6 já definem um motor; melhorias recebidas durante o combate não devem alimentar uma recursão."
+    },
+    {
+      "number": 23,
+      "id": "fenrir",
+      "name": "Fenrir da Lua",
+      "decision": "mudar",
+      "before": {
+        "tier": 6,
+        "attack": 4,
+        "health": 6,
+        "text": "Fim do turno: prepare 1 descoberta de canídeo de até o nível da sua taverna. Escolha entre três na próxima taverna.",
+        "effect": "wolfDiscovery",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Ao jogar: descubra um Canídeo de nível três a seis, exceto Fenrir. Fim do turno: prepare a mesma descoberta para a próxima taverna.",
+        "effect": "wolfDiscovery",
+        "keywords": []
+      },
+      "reason": "Hoje só paga valor depois de esperar e pode oferecer peças baixas. Uma escolha imediata viabiliza transição, outra sustenta a rota; corpo 3/5 paga a seleção."
+    },
+    {
+      "number": 24,
+      "id": "lobo-ancestral",
+      "name": "Lobo Ancestral",
+      "decision": "manter",
+      "before": {
+        "tier": 6,
+        "attack": 5,
+        "health": 7,
+        "text": "Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar.",
+        "effect": "spiritWolf",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 5,
+        "health": 7,
+        "text": "Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar.",
+        "effect": "spiritWolf",
+        "keywords": []
+      },
+      "reason": "Já entrega dois 7/7 com Provocar, herda buffs e aproveita Dingo. É uma chave de invocação mesmo sem crescer sozinho; manter 5/7 e valorizar espaço livre e proteção do Tatu."
+    },
+    {
+      "number": 25,
+      "id": "formiga",
+      "name": "Formiga Operária",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Último suspiro: invoca uma Larva 1/1.",
+        "effect": "larva",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Último suspiro: invoca uma Larva 1/1.",
+        "effect": "larva",
+        "keywords": []
+      },
+      "reason": "Seu suspiro é útil na primeira compra e cresce com herança e auras de invocação. A larva agora é exclusiva da própria habilidade; conservar 1/2 mais uma Larva 1/1 para medir o início sem bônus automático."
+    },
+    {
+      "number": 26,
+      "id": "cupim",
+      "name": "Cupim Construtor",
+      "decision": "mudar",
+      "before": {
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Ao jogar: outro inseto recebe +1/+2.",
+        "effect": "termite",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Ao jogar: escolha um Inseto para receber +1/+1. Pode escolher este animal.",
+        "effect": "termite",
+        "keywords": []
+      },
+      "reason": "O efeito atual de +1/+2 some no primeiro campo. Autoalvo cria uma abertura 2/3; retirar um ponto do buff evita melhorar ainda mais a herança dos insetos no late."
+    },
+    {
+      "number": 27,
+      "id": "abelha",
+      "name": "Abelha Sentinela",
+      "decision": "manter",
+      "before": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: invoca duas Larvas 1/1.",
+        "effect": "larvae",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: invoca duas Larvas 1/1.",
+        "effect": "larvae",
+        "keywords": []
+      },
+      "reason": "Duas Larvas são uma ponte clara para o enxame e seus suportes. Seu limite é espaço no campo, não falta de mais corpos no texto."
+    },
+    {
+      "number": 28,
+      "id": "libelula",
+      "name": "Libélula das Pontes",
+      "decision": "manter",
+      "before": {
+        "tier": 2,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: dois outros insetos recebem +1/+1.",
+        "effect": "dragonfly",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: dois outros insetos recebem +1/+1.",
+        "effect": "dragonfly",
+        "keywords": []
+      },
+      "reason": "T2 já pode encontrar dois aliados; +1/+1 a dois Insetos permite preparar invocadores. Corpo 2/2 é o pagamento e não justifica um buff adicional antes de revisar as auras."
+    },
+    {
+      "number": 29,
+      "id": "besouro",
+      "name": "Besouro de Âmbar",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 2,
+        "health": 5,
+        "text": "Escudo: ignora o primeiro dano recebido.",
+        "effect": null,
+        "keywords": [
+          "shield"
+        ]
+      },
+      "after": {
+        "tier": 3,
+        "attack": 2,
+        "health": 5,
+        "text": "Escudo: ignora o primeiro dano recebido.",
+        "effect": null,
+        "keywords": [
+          "shield"
+        ]
+      },
+      "reason": "2/5 com Escudo é um suporte defensivo e receptor da Aranha. Não deve ganhar também Peçonha natural ou crescimento; isso apagaria a necessidade da combinação."
+    },
+    {
+      "number": 30,
+      "id": "casulo",
+      "name": "Casulo Guardião",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 1,
+        "health": 5,
+        "text": "Provocar. Renascer.",
+        "effect": null,
+        "keywords": [
+          "taunt",
+          "reborn"
+        ]
+      },
+      "after": {
+        "tier": 3,
+        "attack": 1,
+        "health": 5,
+        "text": "Provocar. Renascer.",
+        "effect": null,
+        "keywords": [
+          "taunt",
+          "reborn"
+        ]
+      },
+      "reason": "Provocar e Renascer com ataque baixo organizam as mortes e protegem suportes. Continua funcionando com auras de invocação, mas já perdeu a Larva automática; manter 1/5."
+    },
+    {
+      "number": 31,
+      "id": "vaga-lume",
+      "name": "Vaga-lume Solar",
+      "decision": "manter",
+      "before": {
+        "tier": 4,
+        "attack": 2,
+        "health": 4,
+        "text": "Fim do turno: receba 1 inseto aleatório de até nível três na próxima taverna.",
+        "effect": "insectSupply",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 2,
+        "health": 4,
+        "text": "Fim do turno: receba 1 inseto aleatório de até nível três na próxima taverna.",
+        "effect": "insectSupply",
+        "keywords": []
+      },
+      "reason": "A geração de um Inseto até T3 financia a classe e busca cópias/apoios, mas demora uma rodada e ocupa espaço. Não precisa ganhar um buff de atributos junto."
+    },
+    {
+      "number": 32,
+      "id": "escaravelho",
+      "name": "Escaravelho Nutriz",
+      "decision": "manter",
+      "before": {
+        "tier": 4,
+        "attack": 2,
+        "health": 4,
+        "text": "Seus insetos invocados recebem +7/+7 e Escudo neste combate.",
+        "effect": "scarab",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 2,
+        "health": 4,
+        "text": "Seus insetos invocados recebem +7/+7 e Escudo neste combate.",
+        "effect": "scarab",
+        "keywords": []
+      },
+      "reason": "Manter +7/+7 e Escudo às invocações por enquanto. A remoção das Larvas automáticas já restringiu muito seus alvos: índice late 48,5% nos grupos que o usam. Ele deve continuar sendo uma chave do enxame com Formiga, Abelha e Rainha; não cortá-lo junto com a Mariposa."
+    },
+    {
+      "number": 33,
+      "id": "louva-deus",
+      "name": "Louva-a-deus Jade",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 3,
+        "health": 4,
+        "text": "Peçonha: qualquer dano letaliza o alvo.",
+        "effect": null,
+        "keywords": [
+          "poisonous"
+        ]
+      },
+      "after": {
+        "tier": 5,
+        "attack": 3,
+        "health": 4,
+        "text": "Peçonha: qualquer dano letaliza o alvo.",
+        "effect": null,
+        "keywords": [
+          "poisonous"
+        ]
+      },
+      "reason": "Peçonha é uma resposta deliberada a unidades gigantes. Corpo 3/4, possibilidade de perder para escudos e necessidade de proteger a peça já criam contrajogo; não lhe dar Escudo próprio."
+    },
+    {
+      "number": 34,
+      "id": "aranha",
+      "name": "Aranha Tecelã",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 4,
+        "health": 6,
+        "text": "Início do combate: o inseto à sua direita recebe Escudo e Peçonha.",
+        "effect": "spider",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 4,
+        "health": 6,
+        "text": "Início do combate: o inseto à sua direita recebe Escudo e Peçonha.",
+        "effect": "spider",
+        "keywords": []
+      },
+      "reason": "Escudo e Peçonha num único inseto à direita exigem posição e um alvo. Cervo não deve criar cargas adicionais dessas palavras-chave; reavaliar depois da Mariposa, sem cortar os dois apoios de uma vez."
+    },
+    {
+      "number": 35,
+      "id": "rainha",
+      "name": "Rainha do Enxame",
+      "decision": "manter",
+      "before": {
+        "tier": 6,
+        "attack": 5,
+        "health": 7,
+        "text": "Último suspiro: invoca três Soldados 4/4.",
+        "effect": "queen",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 5,
+        "health": 7,
+        "text": "Último suspiro: invoca três Soldados 4/4.",
+        "effect": "queen",
+        "keywords": []
+      },
+      "reason": "Três Soldados herdam os buffs permanentes da Rainha: ela já escala e viabiliza a rota de invocação. Sem Larvas automáticas, invocadores explícitos ficaram mais importantes; manter 5/7 e Soldados 4/4 nesta etapa."
+    },
+    {
+      "number": 36,
+      "id": "mariposa",
+      "name": "Mariposa de Jade",
+      "decision": "mudar",
+      "before": {
+        "tier": 6,
+        "attack": 2,
+        "health": 4,
+        "text": "Início do combate: outros insetos recebem +9/+9; aqueles com Escudo ou Peçonha também recebem Renascer.",
+        "effect": "moth",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 2,
+        "health": 4,
+        "text": "Início do combate: seus outros Insetos recebem +6/+6. Os que tiverem Escudo ou Peçonha também recebem Renascer.",
+        "effect": "moth",
+        "keywords": []
+      },
+      "reason": "Mesmo sem bônus de família, formações com ela têm índice late de 81,6%; retirar seu efeito nos snapshots pareados reduz 57,3 pontos. Proponho testar primeiro +9/+9 para +6/+6, conservando o Renascer e o corpo 2/4. Não cortar simultaneamente as duas funções nem o Escaravelho; a chegada da classe ao late está mais difícil."
+    },
+    {
+      "number": 37,
+      "id": "peixe",
+      "name": "Peixe-Palhaço",
+      "decision": "mudar",
+      "before": {
+        "tier": 1,
+        "attack": 1,
+        "health": 3,
+        "text": "Ao jogar: outro aquático recebe +1/+1.",
+        "effect": "fishSmall",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 1,
+        "health": 3,
+        "text": "Ao jogar: escolha um Aquático para receber +1/+1. Pode escolher este animal.",
+        "effect": "fishSmall",
+        "keywords": []
+      },
+      "reason": "O primeiro Peixe passa a ser 2/4, uma abertura defensiva. Continua sendo um buff barato para ciclagem; o ponto de corpo acima de alguns T1 deve ser conferido contra a fragilidade do novo Cavalo-Marinho."
+    },
+    {
+      "number": 38,
+      "id": "cavalo-marinho",
+      "name": "Cavalo-Marinho",
+      "decision": "mudar",
+      "before": {
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: outro aquático recebe +1 de ataque.",
+        "effect": "seahorse",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 2,
+        "health": 1,
+        "text": "Ao vender: adicione um Alevino 2/2 sem habilidade à sua mão.",
+        "effect": "sellFry",
+        "keywords": []
+      },
+      "reason": "Substitui um +1 ataque frequentemente morto por economia no estilo Sellemental. A venda ainda dá a moeda normal; o Alevino não gera outro ao ser vendido, impedindo uma cadeia infinita."
+    },
+    {
+      "number": 39,
+      "id": "caranguejo",
+      "name": "Caranguejo de Coral",
+      "decision": "manter",
+      "before": {
+        "tier": 2,
+        "attack": 2,
+        "health": 5,
+        "text": "Provocar.",
+        "effect": null,
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 5,
+        "text": "Provocar.",
+        "effect": null,
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "reason": "2/5 com Provocar faz o trabalho defensivo que a família de vida precisa. Bom alvo de melhorias; não precisa virar também gerador ou motor de crescimento."
+    },
+    {
+      "number": 40,
+      "id": "agua-viva",
+      "name": "Água-Viva Luminosa",
+      "decision": "manter",
+      "before": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: causa 3 de dano a um inimigo aleatório.",
+        "effect": "jellyfish",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: causa 3 de dano a um inimigo aleatório.",
+        "effect": "jellyfish",
+        "keywords": []
+      },
+      "reason": "Três de dano no suspiro ajudam a remover escudos e unidades pequenas no começo/meio. O alvo aleatório é aceitável numa carta ofensiva barata; não toda habilidade precisa ser direcionável."
+    },
+    {
+      "number": 41,
+      "id": "tubarao",
+      "name": "Tubarão de Recife",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 5,
+        "health": 4,
+        "text": "Quando outro aliado morre em combate, recebe +2 de ataque.",
+        "effect": "shark",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 5,
+        "health": 4,
+        "text": "Quando outro aliado morre em combate, recebe +2 de ataque.",
+        "effect": "shark",
+        "keywords": []
+      },
+      "reason": "5/4 ganha ataque nas mortes, enquanto Peixe, Polvo e a Orca proposta fornecem vida. Essa divisão de tarefas é coerente; evitar dar crescimento de vida próprio também."
+    },
+    {
+      "number": 42,
+      "id": "arraia",
+      "name": "Arraia da Maré",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Sempre que jogar outro aquático, recebe +1/+2.",
+        "effect": "ray",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Sempre que jogar outro aquático, recebe +1/+2.",
+        "effect": "ray",
+        "keywords": []
+      },
+      "reason": "É o receptor que cresce ao ciclar Aquáticos: +1/+2 por jogada. A nova economia do Cavalo-Marinho aumenta suas oportunidades, então não aumentaria os números simultaneamente."
+    },
+    {
+      "number": 43,
+      "id": "orca",
+      "name": "Orca dos Mares",
+      "decision": "mudar",
+      "before": {
+        "tier": 4,
+        "attack": 6,
+        "health": 7,
+        "text": "Ao jogar: dois outros aquáticos recebem +2 de vida.",
+        "effect": "orca",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 4,
+        "health": 5,
+        "text": "Ao jogar: escolha outro Aquático para receber +6 de vida.",
+        "effect": "orca",
+        "keywords": []
+      },
+      "reason": "Hoje carrega 6/7 no próprio corpo e distribui só quatro de vida. Transferir o poder para um alvo permite preparar Leviatã ou Tubarão; a soma corpo+buff cai de 17 para 15, compensando a precisão."
+    },
+    {
+      "number": 44,
+      "id": "polvo",
+      "name": "Polvo dos Abismos",
+      "decision": "manter",
+      "before": {
+        "tier": 4,
+        "attack": 3,
+        "health": 6,
+        "text": "Último suspiro: seus aquáticos recebem +2/+3 neste combate.",
+        "effect": "octopus",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 3,
+        "health": 6,
+        "text": "Último suspiro: seus aquáticos recebem +2/+3 neste combate.",
+        "effect": "octopus",
+        "keywords": []
+      },
+      "reason": "O +2/+3 temporário aos Aquáticos sustenta os sobreviventes e a linha de mortes. Diferencia-se da Orca permanente; não deve aumentar o dano calculado pela vida de recrutamento do Leviatã."
+    },
+    {
+      "number": 45,
+      "id": "baleia",
+      "name": "Baleia Estelar",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 5,
+        "health": 11,
+        "text": "Último suspiro: invoca dois Peixinhos 3/3.",
+        "effect": "whale",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 5,
+        "health": 11,
+        "text": "Último suspiro: invoca dois Peixinhos 3/3.",
+        "effect": "whale",
+        "keywords": []
+      },
+      "reason": "Manter 5/11 e dois Peixinhos 3/3. Já perdeu a vida automática de família; o índice late de 52,8% não sustenta outro corte neste momento. É uma peça de tempo e mortes que precisa de apoios para escalar."
+    },
+    {
+      "number": 46,
+      "id": "moreia",
+      "name": "Moreia das Profundezas",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 4,
+        "health": 6,
+        "text": "Quando outro aliado morre, causa 2 de dano a um inimigo aleatório.",
+        "effect": "moray",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 4,
+        "health": 6,
+        "text": "Quando outro aliado morre, causa 2 de dano a um inimigo aleatório.",
+        "effect": "moray",
+        "keywords": []
+      },
+      "reason": "Dois de dano por morte aliada valorizam invocações e ajudam contra enxames/escudos. Manter 4/6 e dano baixo por evento; aumentar muito essa reação pode iniciar limpezas em cadeia."
+    },
+    {
+      "number": 47,
+      "id": "leviata",
+      "name": "Leviatã Abissal",
+      "decision": "mudar",
+      "before": {
+        "tier": 6,
+        "attack": 4,
+        "health": 7,
+        "text": "Provocar. Último suspiro: causa a todos os inimigos dano igual a um quarto da sua vida de recrutamento, arredondado para cima.",
+        "effect": "leviathan",
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "after": {
+        "tier": 6,
+        "attack": 3,
+        "health": 9,
+        "text": "Provocar. Último suspiro: causa a todos os inimigos dano igual a um quarto da sua vida de recrutamento, arredondado para cima.",
+        "effect": "leviathan",
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "reason": "Redistribuir 4/7 para 3/9 dá três de dano base em vez de dois e reduz ataque. É um investimento de vida permanente alimentado por Orca/Kraken; buffs temporários, como os do Polvo, continuam fora do cálculo."
+    },
+    {
+      "number": 48,
+      "id": "kraken",
+      "name": "Kraken das Marés",
+      "decision": "mudar",
+      "before": {
+        "tier": 6,
+        "attack": 4,
+        "health": 6,
+        "text": "Sempre que jogar um aquático, dois outros aquáticos recebem +1/+1.",
+        "effect": "kraken",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Depois que você jogar um Aquático, seus Aquáticos que já estavam no campo recebem +1/+1.",
+        "effect": "kraken",
+        "keywords": []
+      },
+      "reason": "O T6 atual melhora só dois aliados, como a Mentora T4. Escalar o grupo anterior inteiro cria uma chave de classe; corpo 3/5 paga a ampliação e evita gastar o buff na carta de rotação."
+    },
+    {
+      "number": 49,
+      "id": "pardal",
+      "name": "Pardal Mensageiro",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 2,
+        "health": 3,
+        "text": "Ao jogar: outro aliado recebe +1 de vida.",
+        "effect": "birdSmall",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 2,
+        "health": 3,
+        "text": "Ao jogar: outro aliado recebe +1 de vida.",
+        "effect": "birdSmall",
+        "keywords": []
+      },
+      "reason": "Embora o Ao jogar não encontre alvo sozinho, 2/3 já é um corpo inicial competitivo e o +1 de vida genérico continua útil depois. Não fortalecer todos os T1 que têm um efeito condicional."
+    },
+    {
+      "number": 50,
+      "id": "pica-pau",
+      "name": "Pica-Pau Ritmista",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 3,
+        "health": 2,
+        "text": "Ao jogar: outro aliado recebe +1 de ataque.",
+        "effect": "woodpecker",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 3,
+        "health": 2,
+        "text": "Ao jogar: outro aliado recebe +1 de ataque.",
+        "effect": "woodpecker",
+        "keywords": []
+      },
+      "reason": "3/2 oferece ataque de tempo na primeira compra; +1 ataque a outro aliado é utilidade posterior. Dar economia além desse corpo forte deixaria aves com uma abertura excessivamente eficiente."
+    },
+    {
+      "number": 51,
+      "id": "coruja",
+      "name": "Coruja Sábia",
+      "decision": "manter",
+      "before": {
+        "tier": 2,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: um aliado de cada outra família recebe +1 de vida.",
+        "effect": "owl",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: um aliado de cada outra família recebe +1 de vida.",
+        "effect": "owl",
+        "keywords": []
+      },
+      "reason": "3/4 e +1 vida por outra família são uma entrada flexível de menagerie em T2. A limitação por corpos distintos evita multiplicar sete vezes um Ornitorrinco; conservar."
+    },
+    {
+      "number": 52,
+      "id": "beija-flor",
+      "name": "Beija-Flor Viajante",
+      "decision": "mudar",
+      "before": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Ao jogar: um aliado de cada outra família recebe +1 de ataque.",
+        "effect": "hummingbird",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Ao jogar: receba uma renovação gratuita. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +1 de ataque.",
+        "effect": "hummingbird",
+        "keywords": []
+      },
+      "reason": "Hoje é quase a cópia ofensiva da Coruja. A renovação ajuda a procurar peças de diversidade; o antigo buff passa a exigir o grupo misto, pagando a utilidade econômica."
+    },
+    {
+      "number": 53,
+      "id": "pelicano",
+      "name": "Pelicano Pescador",
+      "decision": "mudar",
+      "before": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: dois aquáticos recebem +1/+1.",
+        "effect": "pelican",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: escolha outro aliado para receber +2 de vida. Se ele for Aquático, também recebe +2 de ataque.",
+        "effect": "pelican",
+        "keywords": []
+      },
+      "reason": "Hoje uma Ave só ajuda dois Aquáticos. Um alvo útil em qualquer grupo dá sentido à carta na família de origem e mantém a recompensa extra para a ponte com Aquáticos."
+    },
+    {
+      "number": 54,
+      "id": "flamingo",
+      "name": "Flamingo das Lagoas",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 2,
+        "health": 4,
+        "text": "Último suspiro: invoca duas Plumas 3/2.",
+        "effect": "flamingo",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 2,
+        "health": 4,
+        "text": "Último suspiro: invoca duas Plumas 3/2.",
+        "effect": "flamingo",
+        "keywords": []
+      },
+      "reason": "As duas Plumas alimentam Abutre e a rota de retornos. Corpo 2/4 e limite de espaço já restringem o efeito; não precisa ganhar renda adicional."
+    },
+    {
+      "number": 55,
+      "id": "aguia",
+      "name": "Águia Real",
+      "decision": "manter",
+      "before": {
+        "tier": 4,
+        "attack": 5,
+        "health": 5,
+        "text": "Ataque duplo: ataca duas vezes em sua vez.",
+        "effect": null,
+        "keywords": [
+          "windfury"
+        ]
+      },
+      "after": {
+        "tier": 4,
+        "attack": 5,
+        "health": 5,
+        "text": "Ataque duplo: ataca duas vezes em sua vez.",
+        "effect": null,
+        "keywords": [
+          "windfury"
+        ]
+      },
+      "reason": "Ataque duplo 5/5 é a peça de dano intermediária que recebe buffs do Pavão. Não recebe mais Escudo automático; o Roc proposto pode protegê-la. Funciona como receptor, sem precisar também de crescimento próprio."
+    },
+    {
+      "number": 56,
+      "id": "pavao",
+      "name": "Pavão Inspirador",
+      "decision": "mudar",
+      "before": {
+        "tier": 4,
+        "attack": 2,
+        "health": 3,
+        "text": "Sempre que jogar outra ave, um aliado com Escudo ou Ataque duplo recebe +2/+2.",
+        "effect": "peacock",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 2,
+        "health": 3,
+        "text": "Depois que você jogar outra Ave, o aliado com menor vida que já estava no campo e tem Escudo ou Ataque duplo recebe +2/+2.",
+        "effect": "peacock",
+        "keywords": []
+      },
+      "reason": "Mantém o valor do buff, mas o direciona a um receptor vulnerável e exclui a carta de rotação. Também prepara os alvos do novo Roc em grupos de aves ou mistos."
+    },
+    {
+      "number": 57,
+      "id": "fenix",
+      "name": "Fênix do Alvorecer",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 6,
+        "health": 5,
+        "text": "Renascer: retorna uma vez com 1 de vida.",
+        "effect": null,
+        "keywords": [
+          "reborn"
+        ]
+      },
+      "after": {
+        "tier": 5,
+        "attack": 6,
+        "health": 5,
+        "text": "Renascer: retorna uma vez com 1 de vida.",
+        "effect": null,
+        "keywords": [
+          "reborn"
+        ]
+      },
+      "reason": "Renascer reutiliza o ataque 6 e, com Abutre, retorna mais forte. Ela é uma peça de retorno, não deve ter crescimento próprio obrigatório; a combinação dá sentido ao T5."
+    },
+    {
+      "number": 58,
+      "id": "abutre",
+      "name": "Abutre do Retorno",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 3,
+        "health": 4,
+        "text": "Quando outro aliado é invocado ou renasce, ele e este recebem +6/+4 neste combate.",
+        "effect": "vulture",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 3,
+        "health": 4,
+        "text": "Quando outro aliado é invocado ou renasce, ele e este recebem +6/+4 neste combate.",
+        "effect": "vulture",
+        "keywords": []
+      },
+      "reason": "O +6/+4 a si e ao invocado/renascido já sustenta a rota de retornos. Corpo 3/4 é vulnerável e a formação precisa gerar eventos; não aumentar esse motor enquanto se revisam os concorrentes."
+    },
+    {
+      "number": 59,
+      "id": "roc",
+      "name": "Roc Celestial",
+      "decision": "mudar",
+      "before": {
+        "tier": 6,
+        "attack": 7,
+        "health": 7,
+        "text": "Escudo. Ataque duplo.",
+        "effect": null,
+        "keywords": [
+          "shield",
+          "windfury"
+        ]
+      },
+      "after": {
+        "tier": 6,
+        "attack": 4,
+        "health": 6,
+        "text": "Ataque duplo. Início do combate: as duas primeiras outras Aves, da esquerda para a direita, recebem Escudo, +3/+3 e Ataque duplo neste combate.",
+        "effect": "roc",
+        "keywords": [
+          "windfury"
+        ]
+      },
+      "reason": "O 7/7 atual se parece com uma Águia maior. Sem proteção automática de família, proponho que esta carta seja a fonte explícita: prepara dois atacantes para um pivô de Aves. Perde Escudo próprio e quatro pontos de corpo; Cervo repete os atributos dos mesmos alvos, sem criar cargas de Escudo."
+    },
+    {
+      "number": 60,
+      "id": "garca",
+      "name": "Garça dos Ciclos",
+      "decision": "manter",
+      "before": {
+        "tier": 6,
+        "attack": 4,
+        "health": 6,
+        "text": "Início do combate: dois aliados de outras famílias diferentes recebem Renascer e +5/+5.",
+        "effect": "heron",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 4,
+        "health": 6,
+        "text": "Início do combate: dois aliados de outras famílias diferentes recebem Renascer e +5/+5.",
+        "effect": "heron",
+        "keywords": []
+      },
+      "reason": "Dois aliados de outras famílias recebem +5/+5 e Renascer: já é uma chave real de menagerie e retorno. Manter 4/6, exigência de famílias distintas e limite de alvos; alto efeito isolado não implica nerf numa linha ainda mediana."
+    },
+    {
+      "number": 61,
+      "id": "dragonete",
+      "name": "Dragonete de Brasa",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 1,
+        "health": 3,
+        "text": "Fim do turno: recebe +1 de ataque.",
+        "effect": "emberGrow",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 1,
+        "health": 3,
+        "text": "Fim do turno: recebe +1 de ataque.",
+        "effect": "emberGrow",
+        "keywords": []
+      },
+      "reason": "O primeiro fim do turno já o transforma de 1/3 em 2/3. Cresce sem depender de outro animal, mas só em ataque; ótima referência de T1 com identidade de classe."
+    },
+    {
+      "number": 62,
+      "id": "dragon-musgo",
+      "name": "Dragão de Musgo",
+      "decision": "mudar",
+      "before": {
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: outro dragão recebe +1 de vida.",
+        "effect": "moss",
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 1,
+        "health": 3,
+        "text": "Ao jogar: receba uma renovação gratuita.",
+        "effect": "moss",
+        "keywords": []
+      },
+      "reason": "O +1 de vida em outro Dragão é perdido na primeira compra. Uma renovação funciona mesmo com zero ouro e ajuda a preparar a loja seguinte; corpo 1/3 paga a economia."
+    },
+    {
+      "number": 63,
+      "id": "dragon-cobre",
+      "name": "Dragão de Cobre",
+      "decision": "mudar",
+      "before": {
+        "tier": 2,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: outro dragão recebe +3 de ataque.",
+        "effect": "copper",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 3,
+        "health": 3,
+        "text": "Ao jogar: escolha outro Dragão para receber +2/+2.",
+        "effect": "copper",
+        "keywords": []
+      },
+      "reason": "Hoje 3/4 transfere só +3 ataque. Corpo menor e buff de ataque/vida mantêm dez pontos no total e dão sustentação a receptores da classe."
+    },
+    {
+      "number": 64,
+      "id": "dragon-areia",
+      "name": "Dragão de Areia",
+      "decision": "mudar",
+      "before": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: causa 2 de dano a um inimigo aleatório.",
+        "effect": "sand",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: causa 2 de dano ao inimigo sobrevivente com menor vida. Empates usam a ordem do campo.",
+        "effect": "sand",
+        "keywords": []
+      },
+      "reason": "Hoje perde a comparação com Água-Viva, que dá três de dano. A precisão de finalização justifica o dano menor e reduz RNG, sem criar outra Varredura."
+    },
+    {
+      "number": 65,
+      "id": "dragon-ametista",
+      "name": "Dragão de Ametista",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 4,
+        "health": 5,
+        "text": "Escudo.",
+        "effect": null,
+        "keywords": [
+          "shield"
+        ]
+      },
+      "after": {
+        "tier": 3,
+        "attack": 4,
+        "health": 5,
+        "text": "Escudo.",
+        "effect": null,
+        "keywords": [
+          "shield"
+        ]
+      },
+      "reason": "4/5 com Escudo é um receptor de buffs que já tem utilidade imediata. Não precisa de cristais, crescimento automático ou outra palavra-chave; a habilidade defensiva é sua função."
+    },
+    {
+      "number": 66,
+      "id": "dragon-nevoa",
+      "name": "Dragão de Névoa",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: escolha um aliado de outra família para receber +2/+2.",
+        "effect": "mist",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: escolha um aliado de outra família para receber +2/+2.",
+        "effect": "mist",
+        "keywords": []
+      },
+      "reason": "O +2/+2 direcionado a outra família é uma ponte clara para menagerie e para os gatilhos de jogar cartas. Manter 3/4 e a restrição: não duplicar Cobre como buff tribal."
+    },
+    {
+      "number": 67,
+      "id": "dragon-coral",
+      "name": "Dragão de Coral",
+      "decision": "mudar",
+      "before": {
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Escudo. Fim do turno: recebe +1/+1 por outro dragão ou aquático aliado, até três aliados.",
+        "effect": "coral",
+        "keywords": [
+          "shield"
+        ]
+      },
+      "after": {
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Escudo. Fim do turno: recebe +1/+1 por outro Dragão aliado, até dois.",
+        "effect": "coral",
+        "keywords": [
+          "shield"
+        ]
+      },
+      "reason": "Hoje cresce com Dragões ou Aquáticos até três e funciona bem como gigante avulso. Restringir a Dragões e reduzir o teto preserva o carregador tribal, sem retirar Escudo de imediato."
+    },
+    {
+      "number": 68,
+      "id": "dragon-tempestade",
+      "name": "Dragão da Tempestade",
+      "decision": "manter",
+      "before": {
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Sempre que jogar um animal de outra família, recebe +2/+2.",
+        "effect": "storm",
+        "keywords": []
+      },
+      "after": {
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Sempre que jogar um animal de outra família, recebe +2/+2.",
+        "effect": "storm",
+        "keywords": []
+      },
+      "reason": "Seu +2/+2 exige jogar outra família e consumir recursos, diferentemente do crescimento passivo de Coral. Mantém um receptor claro de menagerie; tamanho grande por investimento não é motivo suficiente para nerfar."
+    },
+    {
+      "number": 69,
+      "id": "dragon-esmeralda",
+      "name": "Dragão de Esmeralda",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 3,
+        "health": 5,
+        "text": "Fim do turno: receba 1 dragão aleatório de até o nível da sua taverna na próxima rodada.",
+        "effect": "dragonSupply",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 3,
+        "health": 5,
+        "text": "Fim do turno: receba 1 dragão aleatório de até o nível da sua taverna na próxima rodada.",
+        "effect": "dragonSupply",
+        "keywords": []
+      },
+      "reason": "Gera um Dragão até o nível atual, mas só na próxima rodada e sem escolha. Isso sustenta ciclagem/triplas e custa um corpo 3/5; não juntaria buff de grupo e geração na mesma carta."
+    },
+    {
+      "number": 70,
+      "id": "dragon-rubi",
+      "name": "Dragão de Rubi",
+      "decision": "mudar",
+      "before": {
+        "tier": 5,
+        "attack": 4,
+        "health": 6,
+        "text": "Início do combate: causa 1 de dano a todos os inimigos por família diferente no grupo, até cinco famílias.",
+        "effect": "ruby",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 2,
+        "health": 5,
+        "text": "Início do combate: causa 1 de dano a todos os inimigos por família diferente no grupo, até cinco famílias.",
+        "effect": "ruby",
+        "keywords": []
+      },
+      "reason": "O efeito já mostrou contribuição alta e oferece a identidade de dano inicial. Reduzir 4/6 para 2/5 cobra esse poder no corpo, mantendo a recompensa por diversidade para testar primeiro."
+    },
+    {
+      "number": 71,
+      "id": "dragon-ancestral",
+      "name": "Dragão Ancestral",
+      "decision": "mudar",
+      "before": {
+        "tier": 6,
+        "attack": 6,
+        "health": 8,
+        "text": "Ao jogar: outros dragões recebem +2/+2. Fim do turno: recebe +2/+2.",
+        "effect": "ancient",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 3,
+        "health": 6,
+        "text": "Ao jogar: seus outros Dragões recebem +2/+2. Fim do turno: seus outros Dragões recebem +1/+1.",
+        "effect": "ancient",
+        "keywords": []
+      },
+      "reason": "Hoje o fim do turno aumenta só o próprio Ancestral. Passa a ser motor coletivo de uma composição de Dragões, com corpo menor e sem crescimento próprio automático."
+    },
+    {
+      "number": 72,
+      "id": "dragon-prismatico",
+      "name": "Dragão Prismático",
+      "decision": "mudar",
+      "before": {
+        "tier": 6,
+        "attack": 5,
+        "health": 7,
+        "text": "Sempre que jogar um animal de outra família, dois aliados de famílias diferentes recebem +1/+1.",
+        "effect": "prismatic",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Depois que você jogar um animal de outra família, dê +1/+1 a um aliado que já estava no campo de cada família diferente, até cinco aliados.",
+        "effect": "prismatic",
+        "keywords": []
+      },
+      "reason": "Hoje o T6 distribui o mesmo total que a Tempestade T4 recebe sozinha. Recompensar diversidade real faz dele a chave da linha mista; excluir a carta recém-jogada evita desperdício."
+    },
+    {
+      "number": 73,
+      "id": "tartaruga",
+      "name": "Tartaruga Anciã",
+      "decision": "mudar",
+      "before": {
+        "tier": 1,
+        "attack": 1,
+        "health": 4,
+        "text": "Provocar. Protege os aliados.",
+        "effect": null,
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "after": {
+        "tier": 1,
+        "attack": 1,
+        "health": 3,
+        "text": "Provocar. Ao jogar: reduza em 1 o custo da evolução atual da sua taverna, até o mínimo de zero.",
+        "effect": "upgradeDiscount",
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "reason": "Adapta o desconto do Deck Swabbie para uma carta neutra acessível a todas as classes. Corpo menor paga a aceleração; o desconto não vira ouro nem passa à evolução seguinte."
+    },
+    {
+      "number": 74,
+      "id": "raposa",
+      "name": "Raposa Mercadora",
+      "decision": "manter",
+      "before": {
+        "tier": 2,
+        "attack": 3,
+        "health": 3,
+        "text": "Ao vender: recebe 2 moedas extras.",
+        "effect": "merchant",
+        "keywords": []
+      },
+      "after": {
+        "tier": 2,
+        "attack": 3,
+        "health": 3,
+        "text": "Ao vender: recebe 2 moedas extras.",
+        "effect": "merchant",
+        "keywords": []
+      },
+      "reason": "Venda por três moedas no total torna a compra/ciclagem gratuita, fora o custo de procurar outra. É economia universal já existente; manter 3/3 e não adicionar mais renda ao efeito."
+    },
+    {
+      "number": 75,
+      "id": "ornitorrinco",
+      "name": "Ornitorrinco Curioso",
+      "decision": "manter",
+      "before": {
+        "tier": 2,
+        "attack": 1,
+        "health": 1,
+        "text": "Todas as famílias. Conta como uma criatura para diversidade.",
+        "effect": null,
+        "keywords": [
+          "allFamilies"
+        ]
+      },
+      "after": {
+        "tier": 2,
+        "attack": 1,
+        "health": 1,
+        "text": "Todas as famílias. Conta como uma criatura para diversidade.",
+        "effect": null,
+        "keywords": [
+          "allFamilies"
+        ]
+      },
+      "reason": "Todas as famílias já ativam muitas combinações com um único slot. Corpo 1/1 paga a flexibilidade; não aumentar atributos por parecer pequeno, nem contar o mesmo corpo como sete famílias na diversidade."
+    },
+    {
+      "number": 76,
+      "id": "capivara",
+      "name": "Capivara Amigável",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 2,
+        "health": 3,
+        "text": "Fim do turno: aumente seu limite de ouro em 1, até quinze. O ouro adicional é reposto nas próximas rodadas.",
+        "effect": "goldReserve",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 2,
+        "health": 3,
+        "text": "Fim do turno: aumente seu limite de ouro em 1, até quinze. O ouro adicional é reposto nas próximas rodadas.",
+        "effect": "goldReserve",
+        "keywords": []
+      },
+      "reason": "O limite de ouro até quinze serve à transição mesmo quando a carta sai do campo final. Manter 2/3 e deixar a venda após completar a função ser uma decisão correta; a frequência por turno captura seu uso melhor que apenas o board campeão."
+    },
+    {
+      "number": 77,
+      "id": "javali",
+      "name": "Javali dos Encontros",
+      "decision": "manter",
+      "before": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Quando outro aliado morre, um aliado de outra família recebe +2/+1 neste combate.",
+        "effect": "boar",
+        "keywords": []
+      },
+      "after": {
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Quando outro aliado morre, um aliado de outra família recebe +2/+1 neste combate.",
+        "effect": "boar",
+        "keywords": []
+      },
+      "reason": "A reação de +2/+1 a outra família é o apoio intermediário de menagerie/mortes. Manter 3/4 e o ganho temporário; transformar tudo em permanente favoreceria acumulação excessiva."
+    },
+    {
+      "number": 78,
+      "id": "elefante",
+      "name": "Elefante Guardião",
+      "decision": "manter",
+      "before": {
+        "tier": 4,
+        "attack": 3,
+        "health": 7,
+        "text": "Provocar. Ao jogar: escolha outro aliado para receber Provocar e +2 de vida.",
+        "effect": "elephant",
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "after": {
+        "tier": 4,
+        "attack": 3,
+        "health": 7,
+        "text": "Provocar. Ao jogar: escolha outro aliado para receber Provocar e +2 de vida.",
+        "effect": "elephant",
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "reason": "Provocar concedido a um alvo e +2 vida viabilizam proteger suportes ou provocar um suspiro. A carta já resolve uma necessidade transversal; manter 3/7 e o alvo escolhido."
+    },
+    {
+      "number": 79,
+      "id": "quimera",
+      "name": "Quimera dos Reinos",
+      "decision": "mudar",
+      "before": {
+        "tier": 4,
+        "attack": 3,
+        "health": 3,
+        "text": "Todas as famílias. Conta como uma criatura para diversidade.",
+        "effect": null,
+        "keywords": [
+          "allFamilies"
+        ]
+      },
+      "after": {
+        "tier": 4,
+        "attack": 3,
+        "health": 4,
+        "text": "Todas as famílias. Provocar. Conta como uma criatura para diversidade.",
+        "effect": null,
+        "keywords": [
+          "allFamilies",
+          "taunt"
+        ]
+      },
+      "reason": "Hoje é basicamente um Ornitorrinco maior, dois tiers acima. Provocar cria a função de tanque universal; ainda tem corpo pequeno em comparação com tanques comuns."
+    },
+    {
+      "number": 80,
+      "id": "panda",
+      "name": "Panda dos Ecos",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 2,
+        "health": 4,
+        "text": "Seus efeitos de fim do turno ativam duas vezes. Apenas o maior multiplicador se aplica.",
+        "effect": "echoEnd",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 2,
+        "health": 4,
+        "text": "Seus efeitos de fim do turno ativam duas vezes. Apenas o maior multiplicador se aplica.",
+        "effect": "echoEnd",
+        "keywords": []
+      },
+      "reason": "Dobrar fim do turno já é uma habilidade de composição. Manter T5 2/4, máximo multiplicador sem acumular cópias; equilibrar seus parceiros em vez de acrescentar atributos ao multiplicador."
+    },
+    {
+      "number": 81,
+      "id": "cervo",
+      "name": "Cervo da Alvorada",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 2,
+        "health": 5,
+        "text": "Seus efeitos de início do combate ativam duas vezes. Apenas o maior multiplicador se aplica.",
+        "effect": "echoStart",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 2,
+        "health": 5,
+        "text": "Seus efeitos de início do combate ativam duas vezes. Apenas o maior multiplicador se aplica.",
+        "effect": "echoStart",
+        "keywords": []
+      },
+      "reason": "Dobrar início do combate já sustenta aberturas de várias famílias. Manter T5 2/5; repetição de uma palavra-chave não cria uma carga extra."
+    },
+    {
+      "number": 82,
+      "id": "sagui",
+      "name": "Sagui dos Ecos",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 2,
+        "health": 4,
+        "text": "Seus efeitos Ao jogar ativam duas vezes. Apenas o maior multiplicador se aplica.",
+        "effect": "echoPlay",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 2,
+        "health": 4,
+        "text": "Seus efeitos Ao jogar ativam duas vezes. Apenas o maior multiplicador se aplica.",
+        "effect": "echoPlay",
+        "keywords": []
+      },
+      "reason": "Baixo desempenho observado não prova que o multiplicador é fraco: faltam bons alvos e execução de ciclagem. Manter T5 2/4 e melhorar o pacote de Ao jogar; ele não deve repetir também todo “Sempre que jogar”."
+    },
+    {
+      "number": 83,
+      "id": "tatu",
+      "name": "Tatu Ancestral",
+      "decision": "manter",
+      "before": {
+        "tier": 5,
+        "attack": 2,
+        "health": 5,
+        "text": "Seus Últimos suspiros ativam duas vezes enquanto este aliado vive. Apenas o maior multiplicador se aplica.",
+        "effect": "echoDeath",
+        "keywords": []
+      },
+      "after": {
+        "tier": 5,
+        "attack": 2,
+        "health": 5,
+        "text": "Seus Últimos suspiros ativam duas vezes enquanto este aliado vive. Apenas o maior multiplicador se aplica.",
+        "effect": "echoDeath",
+        "keywords": []
+      },
+      "reason": "Dobrar suspiros é chave real, mas depende de sobreviver e de espaço para invocações. Manter T5 2/5; não repetir Renascer ou reações a mortes como se fossem suspiros próprios."
+    },
+    {
+      "number": 84,
+      "id": "bisao",
+      "name": "Bisão das Alianças",
+      "decision": "manter",
+      "before": {
+        "tier": 6,
+        "attack": 3,
+        "health": 6,
+        "text": "Quando outro aliado morre, um aliado de cada outra família recebe +3/+4 neste combate.",
+        "effect": "bison",
+        "keywords": []
+      },
+      "after": {
+        "tier": 6,
+        "attack": 3,
+        "health": 6,
+        "text": "Quando outro aliado morre, um aliado de cada outra família recebe +3/+4 neste combate.",
+        "effect": "bison",
+        "keywords": []
+      },
+      "reason": "Manter 3/6 e +3/+4 a um aliado de cada outra família por morte. A contribuição da chave é alta, mas a linha de mortes mistas tem índice late de 49,2% após a remoção dos bônus automáticos. Uma chave forte pode ser necessária para sustentar uma composição; não a cortar apenas por seu ganho marginal."
+    },
+    {
+      "number": 85,
+      "id": "token-larva",
+      "name": "Larva",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 1,
+        "health": 1,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 1,
+        "health": 1,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "reason": "Manter base 1/1, gerada por Formiga ou Abelha e suas repetições. Douradas dessas cartas criam Larvas 2/2; herança e auras acrescentam seus próprios bônus. Não existe mais Larva automática por família."
+    },
+    {
+      "number": 86,
+      "id": "token-peixe",
+      "name": "Peixinho",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 3,
+        "health": 3,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 3,
+        "health": 3,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "reason": "Manter 3/3 para a invocação da Baleia. Não reutilizar este ID para o Alevino da venda: funções e atributos diferentes precisam permanecer claros."
+    },
+    {
+      "number": 87,
+      "id": "token-soldado",
+      "name": "Soldado do Enxame",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 4,
+        "health": 4,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 4,
+        "health": 4,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "reason": "Manter 4/4. A Rainha e seus buffs herdados já determinam a escala; aumentar a ficha junto com mudanças de aura confundiria a avaliação."
+    },
+    {
+      "number": 88,
+      "id": "token-lobinho",
+      "name": "Lobinho",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "reason": "Manter base 2/2 do Filhote e a versão invocada 3/3 do Coiote. Ambos recebem os mesmos apoios, mas conservam o salto de tier dos invocadores."
+    },
+    {
+      "number": 89,
+      "id": "token-espirito",
+      "name": "Lobo Espiritual",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 7,
+        "health": 7,
+        "text": "Invocação. Provocar.",
+        "effect": null,
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "after": {
+        "tier": 1,
+        "attack": 7,
+        "health": 7,
+        "text": "Invocação. Provocar.",
+        "effect": null,
+        "keywords": [
+          "taunt"
+        ]
+      },
+      "reason": "Manter 7/7 e Provocar. Fornece proteção/tempo à matilha e recebe a herança do Lobo Ancestral; não acrescentar Renascer natural."
+    },
+    {
+      "number": 90,
+      "id": "token-pluma",
+      "name": "Pluma",
+      "decision": "manter",
+      "before": {
+        "tier": 1,
+        "attack": 3,
+        "health": 2,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "after": {
+        "tier": 1,
+        "attack": 3,
+        "health": 2,
+        "text": "Invocação.",
+        "effect": null,
+        "keywords": []
+      },
+      "reason": "Manter 3/2. Seu valor é multiplicar eventos de invocação e receber Abutre, sem virar um atacante grande por atributos impressos."
+    },
+    {
+      "number": 91,
+      "id": "token-alevino",
+      "name": "Alevino",
+      "decision": "adicionar",
+      "before": null,
+      "after": {
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Criatura gerada na mão. Sem habilidade. Não aparece na loja.",
+        "effect": null,
+        "keywords": []
+      },
+      "reason": "Ficha distinta gerada ao vender Cavalo-Marinho. Pode ser jogada, vendida por uma moeda ou combinada; nunca gera outra ficha na venda."
+    }
+  ]
+}

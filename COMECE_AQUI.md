@@ -1,0 +1,54 @@
+# Comece aqui — continuidade do projeto
+
+**01/12/2026 · versão 2.9.3.** Leia [AGENTS.md](AGENTS.md), [manutenção](docs/MANUTENCAO.md) e o último [progress log](docs/PROGRESS_LOG.md). Esta versão compacta as estatísticas, preserva sua preferência de exibição e separa composições em uma aba com obrigatórias/suplementares, preservando a espionagem da formação conhecida, prévias de posição, resumo de combate e reprodução 1×/2×/4× com avanço por ataque. Regras, cartas e política dos bots permanecem idênticas à 2.8.0; as estatísticas dessa referência foram preservadas.
+
+## Jogar
+
+- Offline: [index.html](index.html) ou [JOGAR.cmd](JOGAR.cmd), sem servidor.
+- Online: [SERVIDOR.cmd](SERVIDOR.cmd), depois http://localhost:3000 → Jogar online com amigos. Criar/buscar sala, informar nome, esperar amigos e iniciar; vagas restantes são bots. [Conexão pela rede/internet e limitações](docs/online.md).
+- Campo de 5 a 10 animais, padrão 7. Recrutamento de 60 s, 120 s ou sem tempo, padrão. Escolhas expiradas são resolvidas automaticamente. [Regras e estimador](docs/opcoes-e-combate.md).
+
+A revisão de movimento 2.9.2 foi preservada; seu [relatório dirigido](docs/reports/verificacao-movimento.json) é histórico. A 2.9.3 reexecuta os cinco protocolos integrais de interface, incluindo a nova consulta.
+
+Esta atualização inclui filtro por nível, estatísticas recolhíveis na mesa e seleção de Ao jogar diretamente no campo com seta curva/cancelamento. Consulte [interface](docs/interface.md).
+
+## O que mudou
+
+**Interface 2.9.0:** Espiar troca a loja pela formação conhecida no início da rodada, mantendo seu campo editável. Bônus de posição aparecem durante o arraste. O resumo de cinco segundos destaca fontes de dano, invocações e habilidades e pode ser reaberto no Menu. Há 1×/2×/4×, pausa real e próximo ataque. Ouro acima do orçamento já funcionava; o exemplo 10 + quatro vendas = 14, retornando a 10, agora tem regressão online/offline e texto explícito. [Guia, definições e limites](docs/tatica.md). Motor sem alterações; nenhuma nova coleta de equilíbrio.
+
+**Regras 2.8.0, preservadas:**
+
+Coruja e Libélula descobrem ao jogar; Água-Viva e Dragão de Areia preparam descobertas ao morrer para a próxima taverna. Sempre escolher uma entre três, até T2 da família, sem a própria geradora. Douradas/eco repetem escolhas e respeitam dez vagas de mão. [Antes/depois das quatro cartas](docs/propostas/economia-2.8.0.md). Mantidos 84 recrutáveis + sete fichas; as outras 87 definições não mudaram. A [revisão v1](docs/propostas/implementacao-v1.md) e a [comparação 2.5→2.7](docs/reports/cartas-comparacao.md) são históricas.
+
+Imagens têm espaço reservado; descrições longas são prévias com “Ler carta”. Clique/toque abre o texto inteiro e as origens dos buffs. As dez auras aprovadas permanecem. Em combate, o canto esquerdo mostra chances e menor/maior soma mobilizada observada em 256 simulações, incluindo invocações e buffs. Não são limites garantidos, dano causado nem soma permanente.
+
+O servidor Node usa o mesmo motor. Compras, recursos, prazos e resultados são autoritativos; mão/loja/descobertas ficam privadas. Pessoas têm borda dourada, bots têm fundo uniforme. Atualizar a página reconecta; sair entrega a vaga a um bot. Salas são mantidas em memória; reiniciar o processo as encerra. O save offline não é sobrescrito.
+
+## Evidências atuais — protocolos separados
+
+| Protocolo | Amostra |
+| --- | --- |
+| [Fases e composições](simulador/resultados/analise-fases.md) | 80 lobbies, seeds 8400001–8400080; 7.223 jogador/rodadas, 1.131 rodadas e 3.710 combates. Zero alertas; 13.936 diagnósticos separados. |
+| [Lobbies auditados](simulador/resultados/index.html) | 28 lobbies, seeds 8200001–8200028; 396 rodadas e 1.291 combates integralmente auditados, zero alertas/desempates. |
+| [Limites 5–10](docs/reports/limites-campo.json) | Quatro lobbies por limite, 24 no total, seeds 9000001–9000024; 1.116 combates auditados, zero alertas. Cobertura funcional. |
+| [Bots 4 × 4](docs/reports/bots.md) | 12 pares de seeds 8800001–8800012, 24 lobbies; regras iguais, 1.095 combates auditados. 24 campeões adaptativos, zero tradicionais. Amostra menor que a histórica; não demonstra equilíbrio entre classes. |
+| [Focal](docs/reports/partidas-completas.json) | 64 partidas, seeds 8600001–8600064; 738 rodadas, zero estados inválidos/desempates. Encerra na colocação do observador. |
+| [Testes](docs/reports/testes.txt) | 230 testes passaram. Incluem partidas online completas, privacidade, prazos, reconexão, capacidades, regras de cartas e estimador. |
+| [Tática](docs/reports/verificacao-tatica.json) | Quatro telas; espionagem sem revelar mudanças, reordenação, prévia por mouse/toque emulado, cancelamento, 1×/2×/4× e passos, resumo e reabertura. |
+| [Interface/online](docs/reports/verificacao-opcoes-online.json) | Quatro tamanhos; dez cartas, imagens uniformes, texto integral, chances e duas sessões reais de navegador. Sem erro JS/overflow nos cenários. |
+
+64/80 campeões foram menagerie (80%). Soma campeã média 251,1; ainda há concentração. Os números não provam melhora causada pelas quatro descobertas nem equilíbrio humano. A amostra usa sete vagas; variantes 5–10 só têm validação funcional. [Painel](simulador/resultados/composicoes.html) separa mecanismo/família, menagerie e núcleos híbridos; [cartas por fase](simulador/resultados/fases.html) inclui participação antes da venda.
+
+## Arquivos e reprodução
+
+Motor atual, inalterado na interface 2.9.0: [snapshot 2.8.0](balance/baselines/2.8.0.cjs). O SHA está nos relatórios. Baseline tradicional com as mesmas regras: [2.8.0-tradicional.cjs](balance/baselines/2.8.0-tradicional.cjs). Não misturar com o controle histórico 2.7.0.
+
+Brutos locais: `simulador/execucoes/regras-280-8200001-28`, `regras-280-8400001-80`, `limites-280-9000001`; comparação de bots em `outputs/bots/validacao-8800001-12.json`. Cada coleta conserva o motor executado. [Método](simulador/METODO.md), [fases](simulador/FASES.md) e [composições](simulador/COMPOSICOES.md) descrevem formatos e denominadores. [Histórico 2.7.0](docs/reports/historico/2.7.0/README.md) preserva as amostras maiores anteriores.
+
+Ferramentas: `node --test tests/*.test.cjs`, `node balance/verify-rule-lobbies.cjs`, `node balance/verify-options.cjs --playwright CAMINHO`, verificadores de UI/feedback/áudio, `node scripts/docs-check.cjs`. Depois da revisão documental: `node scripts/docs-check.cjs --write` e `node scripts/package.cjs`. Catálogo/histogramas: `node balance/turn-report.cjs` e `python balance/plots.py --revision turns`. Interpretação atual: `node balance/release-report.cjs`.
+
+O [PPO](aprendizado/CONTINUIDADE.md) continua histórico 2.4.3, sem novo treino. Pesos antigos não são atuais. Servidor e simulador não compartilham o estado das partidas reais; a previsão não concede recompensas. O próximo chat deve começar pelos resumos, preservar históricos e não interpretar os novos testes como autorização para outras mudanças de balanceamento.
+
+Não foi configurado acesso público, túnel, domínio ou firewall. Teste real entre redes/provedores continua dependente da conexão escolhida pelo usuário. O código e o iniciador estão prontos para hospedar; [instruções](docs/online.md). Originais, replays, experimentos e pesos históricos permanecem locais, fora do pacote limpo do GitHub.
+
+Envio ao GitHub: [guia passo a passo](docs/github.md); use a pasta original com `.gitignore` para Git e `dist/upload` para upload manual. Auditoria: `node scripts/github-check.cjs`.

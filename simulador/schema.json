@@ -1,0 +1,801 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reinos da Fauna — resultados de lobbies completos",
+  "type": "object",
+  "required": [
+    "schema",
+    "date",
+    "engineSha256",
+    "toolSha256",
+    "auditorSha256",
+    "parameters",
+    "method",
+    "stats",
+    "games"
+  ],
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "engineSha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "toolSha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "auditorSha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "method": {
+      "type": "string"
+    },
+    "parameters": {
+      "type": "object",
+      "required": [
+        "games",
+        "seedStart",
+        "traceGames",
+        "roundFilter"
+      ],
+      "properties": {
+        "games": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "seedStart": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "traceGames": {
+          "$ref": "#/$defs/count"
+        },
+        "roundFilter": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 35
+        },
+        "rules": {
+          "$ref": "#/$defs/rules"
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "required": [
+        "games",
+        "players",
+        "rounds",
+        "combats",
+        "auditedCombats",
+        "events",
+        "attacks",
+        "summons",
+        "alerts",
+        "tiebreaks",
+        "championStats",
+        "strategies",
+        "dominance",
+        "cards"
+      ],
+      "properties": {
+        "games": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "players": {
+          "$ref": "#/$defs/count"
+        },
+        "rounds": {
+          "$ref": "#/$defs/count"
+        },
+        "combats": {
+          "$ref": "#/$defs/count"
+        },
+        "auditedCombats": {
+          "$ref": "#/$defs/count"
+        },
+        "events": {
+          "$ref": "#/$defs/count"
+        },
+        "attacks": {
+          "$ref": "#/$defs/count"
+        },
+        "summons": {
+          "$ref": "#/$defs/count"
+        },
+        "alerts": {
+          "$ref": "#/$defs/count"
+        },
+        "tiebreaks": {
+          "$ref": "#/$defs/count"
+        },
+        "championStats": {
+          "type": "object",
+          "required": [
+            "attack",
+            "health",
+            "total",
+            "diversity",
+            "goldens",
+            "tier",
+            "hp"
+          ],
+          "additionalProperties": {
+            "$ref": "#/$defs/distribution"
+          }
+        },
+        "strategies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/strategy"
+          }
+        },
+        "dominance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "family",
+              "wins",
+              "share",
+              "body"
+            ],
+            "properties": {
+              "family": {
+                "type": "string"
+              },
+              "wins": {
+                "$ref": "#/$defs/count"
+              },
+              "share": {
+                "$ref": "#/$defs/rate"
+              },
+              "body": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/distribution"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "cards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "name",
+              "family",
+              "finalBoards",
+              "championBoards",
+              "championShare",
+              "conditionalWinRate",
+              "top4Boards"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "family": {
+                "type": "string"
+              },
+              "finalBoards": {
+                "$ref": "#/$defs/count"
+              },
+              "championBoards": {
+                "$ref": "#/$defs/count"
+              },
+              "championShare": {
+                "$ref": "#/$defs/rate"
+              },
+              "conditionalWinRate": {
+                "$ref": "#/$defs/rate"
+              },
+              "top4Boards": {
+                "$ref": "#/$defs/count"
+              }
+            }
+          }
+        }
+      }
+    },
+    "games": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/game"
+      }
+    }
+  },
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "rate": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "distribution": {
+      "type": "object",
+      "required": [
+        "n",
+        "mean",
+        "median",
+        "p10",
+        "p90",
+        "min",
+        "max"
+      ],
+      "properties": {
+        "n": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "mean": {
+          "type": "number"
+        },
+        "median": {
+          "type": "number"
+        },
+        "p10": {
+          "type": "number"
+        },
+        "p90": {
+          "type": "number"
+        },
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      }
+    },
+    "strategy": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "family",
+        "entries",
+        "wins",
+        "winRate",
+        "ci95",
+        "meanPlacement",
+        "top4"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "family": {
+          "type": "string"
+        },
+        "entries": {
+          "$ref": "#/$defs/count"
+        },
+        "wins": {
+          "$ref": "#/$defs/count"
+        },
+        "winRate": {
+          "$ref": "#/$defs/rate"
+        },
+        "ci95": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/rate"
+          }
+        },
+        "meanPlacement": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 8
+        },
+        "top4": {
+          "$ref": "#/$defs/count"
+        }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "attack",
+        "health",
+        "total",
+        "dominant",
+        "leaders",
+        "votes",
+        "universal",
+        "diversity",
+        "goldens",
+        "synergies"
+      ],
+      "properties": {
+        "attack": {
+          "$ref": "#/$defs/count"
+        },
+        "health": {
+          "$ref": "#/$defs/count"
+        },
+        "total": {
+          "$ref": "#/$defs/count"
+        },
+        "dominant": {
+          "type": "string"
+        },
+        "leaders": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "votes": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/count"
+          }
+        },
+        "universal": {
+          "$ref": "#/$defs/count"
+        },
+        "diversity": {
+          "$ref": "#/$defs/count"
+        },
+        "goldens": {
+          "$ref": "#/$defs/count"
+        },
+        "synergies": {
+          "description": "Bônus automáticos históricos; vazio a partir do motor 2.5.0.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "family",
+              "count",
+              "level"
+            ],
+            "properties": {
+              "family": {
+                "type": "string"
+              },
+              "count": {
+                "$ref": "#/$defs/count"
+              },
+              "level": {
+                "$ref": "#/$defs/count"
+              }
+            }
+          }
+        },
+        "composition": {
+          "type": "string",
+          "description": "Composição principal observada; campo aditivo desde 2.7.0."
+        },
+        "compositionTags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Núcleos sobrepostos; não somar como amostras independentes."
+        }
+      }
+    },
+    "buff": {
+      "type": "object",
+      "required": [
+        "source",
+        "label",
+        "reason",
+        "scope",
+        "attack",
+        "health",
+        "keywords"
+      ],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "scope": {
+          "enum": [
+            "permanent",
+            "combat"
+          ]
+        },
+        "attack": {
+          "type": "integer"
+        },
+        "health": {
+          "type": "integer"
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "required": [
+        "cardId",
+        "attack",
+        "health",
+        "golden",
+        "keywords"
+      ],
+      "properties": {
+        "cardId": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "family": {
+          "type": "string"
+        },
+        "tier": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "attack": {
+          "$ref": "#/$defs/count"
+        },
+        "health": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "golden": {
+          "type": "boolean"
+        },
+        "allFamilies": {
+          "type": "boolean"
+        },
+        "keywords": {
+          "type": "string"
+        },
+        "buffHistory": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/buff"
+          }
+        }
+      }
+    },
+    "champion": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/summary"
+        },
+        {
+          "type": "object",
+          "required": [
+            "id",
+            "name",
+            "preferredFamily",
+            "strategy",
+            "hp",
+            "tier",
+            "goldCap",
+            "board",
+            "lastCombat"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "name": {
+              "type": "string"
+            },
+            "preferredFamily": {
+              "type": "string"
+            },
+            "strategy": {
+              "type": "string"
+            },
+            "hp": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 40
+            },
+            "tier": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 6
+            },
+            "goldCap": {
+              "type": "integer",
+              "minimum": 10,
+              "maximum": 15
+            },
+            "board": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 10,
+              "items": {
+                "$ref": "#/$defs/unit"
+              }
+            },
+            "lastCombat": {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/summary"
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "result",
+                    "side",
+                    "opponent",
+                    "survivors"
+                  ],
+                  "properties": {
+                    "result": {
+                      "enum": [
+                        "win",
+                        "loss",
+                        "tie"
+                      ]
+                    },
+                    "side": {
+                      "enum": [
+                        "A",
+                        "B"
+                      ]
+                    },
+                    "opponent": {
+                      "type": "string"
+                    },
+                    "survivors": {
+                      "type": "array",
+                      "maxItems": 10,
+                      "items": {
+                        "$ref": "#/$defs/unit"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "issue": {
+      "type": "object",
+      "required": [
+        "code",
+        "severity",
+        "seed",
+        "round",
+        "left",
+        "right",
+        "event",
+        "detail"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "severity": {
+          "enum": [
+            "erro",
+            "revisar"
+          ]
+        },
+        "seed": {
+          "type": "integer"
+        },
+        "round": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 35
+        },
+        "left": {
+          "type": "string"
+        },
+        "right": {
+          "type": "string"
+        },
+        "event": {
+          "type": "integer",
+          "minimum": -1
+        },
+        "detail": {
+          "type": "string"
+        }
+      }
+    },
+    "game": {
+      "type": "object",
+      "required": [
+        "seed",
+        "rounds",
+        "tiebreak",
+        "champion",
+        "players",
+        "roundRows",
+        "issues",
+        "combats",
+        "audited",
+        "events",
+        "attacks",
+        "summons"
+      ],
+      "properties": {
+        "seed": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "rounds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 35
+        },
+        "tiebreak": {
+          "type": "boolean"
+        },
+        "champion": {
+          "$ref": "#/$defs/champion"
+        },
+        "players": {
+          "type": "array",
+          "minItems": 8,
+          "maxItems": 8,
+          "items": {
+            "allOf": [
+              {
+                "$ref": "#/$defs/summary"
+              },
+              {
+                "type": "object",
+                "required": [
+                  "id",
+                  "family",
+                  "strategy",
+                  "rank",
+                  "cards"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "family": {
+                    "type": "string"
+                  },
+                  "strategy": {
+                    "type": "string"
+                  },
+                  "rank": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 8
+                  },
+                  "cards": {
+                    "type": "array",
+                    "maxItems": 10,
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "roundRows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "round",
+              "alive",
+              "combats",
+              "alerts"
+            ],
+            "properties": {
+              "round": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 35
+              },
+              "alive": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 8
+              },
+              "combats": {
+                "$ref": "#/$defs/count"
+              },
+              "alerts": {
+                "$ref": "#/$defs/count"
+              }
+            }
+          }
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/issue"
+          }
+        },
+        "combats": {
+          "$ref": "#/$defs/count"
+        },
+        "audited": {
+          "$ref": "#/$defs/count"
+        },
+        "events": {
+          "$ref": "#/$defs/count"
+        },
+        "attacks": {
+          "$ref": "#/$defs/count"
+        },
+        "summons": {
+          "$ref": "#/$defs/count"
+        }
+      }
+    },
+    "rules": {
+      "type": "object",
+      "description": "Adicionado na 2.8.0; ausente em históricos significa sete vagas e sem tempo. Validadores devem conferir cada formação contra maxBoard.",
+      "required": [
+        "maxBoard",
+        "recruitSeconds"
+      ],
+      "properties": {
+        "maxBoard": {
+          "type": "integer",
+          "minimum": 5,
+          "maximum": 10,
+          "default": 7
+        },
+        "recruitSeconds": {
+          "type": "integer",
+          "enum": [
+            0,
+            60,
+            120
+          ],
+          "default": 0
+        }
+      }
+    }
+  }
+}

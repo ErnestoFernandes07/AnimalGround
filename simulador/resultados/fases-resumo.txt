@@ -1,0 +1,135 @@
+ANÁLISE POR FASES 2026-11-30 | schema=1
+motor=54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89
+N=80 seeds=8400001..8400080 jogador-turnos=7223 combates=3710 diagnósticos=13936
+Motor fixo durante a coleta; comparar versões pelo hash. score=(vitórias+0.5*empates)/combates. pp=pontos percentuais.
+
+Early · R1–4: turnos=2560 vivos=1280 ecos=0 campeão-turnos=320 taverna=1.8
+Menor soma: W=110/1030 (10.7%) D=228; >=25% menor: W=52/641 (8.1%).
+Mais frequentes no percurso campeão: id | %turnos campeão | %demais | score% | n combates | ajuste pp | usou e saiu do final
+filhote | 26.6 | 20.6 | 59.7 | 547 | 12.6 | 32/35
+cavalo-marinho | 25.9 | 28.3 | 28.2 | 718 | -30.3 | 39/39
+dragonete | 21.3 | 23.2 | 56.8 | 588 | 7.9 | 25/25
+lobo | 16.9 | 10.4 | 42.7 | 288 | -6.1 | 31/34
+agua-viva | 16.3 | 9.2 | 38.4 | 259 | -16.2 | 32/32
+abelha | 15.0 | 12.9 | 69.8 | 336 | 27.2 | 18/29
+dragon-areia | 15.0 | 11.2 | 42.4 | 298 | -7.2 | 30/30
+cao | 11.9 | 10.4 | 64.7 | 272 | 17.7 | 20/20
+beija-flor | 10.6 | 10.9 | 61.2 | 278 | 11.8 | 24/24
+libelula | 9.4 | 6.6 | 69.2 | 177 | 21.5 | 19/19
+
+Mid · R5–9: turnos=3138 vivos=1549 ecos=40 campeão-turnos=400 taverna=4.1
+Menor soma: W=434/1510 (28.7%) D=142; >=25% menor: W=117/594 (19.7%).
+Mais frequentes no percurso campeão: id | %turnos campeão | %demais | score% | n combates | ajuste pp | usou e saiu do final
+lobo | 53.5 | 37.2 | 49.8 | 1219 | -1.9 | 47/51
+abelha | 34.0 | 40.8 | 52.3 | 1239 | 4.9 | 23/35
+dragon-areia | 31.5 | 30.7 | 51.7 | 957 | 2.4 | 36/36
+filhote | 30.8 | 30.4 | 52.8 | 943 | 3.7 | 34/37
+cavalo-marinho | 29.5 | 31.4 | 40.7 | 976 | -17.0 | 52/52
+agua-viva | 29.0 | 19.7 | 45.7 | 655 | -5.7 | 40/40
+dragonete | 27.3 | 34.3 | 46.7 | 1040 | -4.4 | 31/31
+dragon-tempestade | 21.3 | 14.7 | 61.5 | 473 | 13.8 | 2/25
+capivara | 18.8 | 12.7 | 45.5 | 419 | -6.5 | 27/27
+javali | 16.5 | 15.8 | 48.9 | 491 | -0.1 | 22/23
+
+Late · R10+: turnos=1525 vivos=684 ecos=157 campeão-turnos=411 taverna=5.8
+Menor soma: W=285/678 (42.0%) D=30; >=25% menor: W=193/497 (38.8%).
+Mais frequentes no percurso campeão: id | %turnos campeão | %demais | score% | n combates | ajuste pp | usou e saiu do final
+bisao | 57.4 | 28.9 | 60.5 | 502 | 14.1 | 4/60
+lobo-ancestral | 54.5 | 34.9 | 58.6 | 543 | 9.2 | 7/56
+rainha | 35.8 | 30.7 | 52.1 | 426 | -2.7 | 7/42
+garca | 35.5 | 22.5 | 62.3 | 351 | 12.0 | 12/44
+dragon-prismatico | 33.6 | 9.4 | 67.3 | 214 | 18.6 | 10/39
+abutre | 31.6 | 40.3 | 48.4 | 516 | -5.1 | 0/32
+dragon-tempestade | 30.7 | 30.8 | 50.4 | 416 | 1.8 | 1/25
+tatu | 26.5 | 38.1 | 44.5 | 470 | -10.0 | 5/30
+louva-deus | 25.1 | 15.7 | 56.6 | 259 | 6.8 | 16/33
+baleia | 24.8 | 22.6 | 53.2 | 325 | 3.0 | 15/36
+
+ECOS LATE: id | presença campeão% | score% | n | oportunidade proxy/turnos
+sagui | 0.5 | 20.0 | 5 | 6/7
+tatu | 26.5 | 44.5 | 470 | 533/533
+panda | 8.5 | 55.3 | 57 | 63/64
+cervo | 15.8 | 67.5 | 120 | 134/135
+
+NÚCLEOS LATE: id | score% | IC95% | n | score com menor soma% / n
+felinos-jogar | 0.0 | 0.0..0.0 | 6 | 0.0/4
+felinos-morte | 50.0 | 0.0..100.0 | 2 | 0.0/1
+canideos-turno | 43.1 | 32.7..53.3 | 108 | 31.1/37
+canideos-morte | 44.9 | 36.2..53.6 | 118 | 41.0/61
+insetos-enxame | 41.0 | 36.1..46.5 | 290 | 38.3/206
+insetos-carapaca | 53.0 | 46.6..58.9 | 164 | 54.0/113
+aquaticos-jogar | 28.3 | 6.3..46.2 | 30 | 10.0/10
+aquaticos-morte | 34.4 | 16.0..51.2 | 32 | 14.3/14
+aves-ataque | 56.8 | 47.5..67.1 | 73 | 50.0/23
+aves-retorno | 52.2 | 48.6..56.5 | 412 | 44.1/246
+dragoes-turno | 53.4 | 44.0..61.7 | 88 | 54.2/12
+dragoes-misto | 57.4 | 55.1..60.0 | 694 | 54.8/221
+neutros-turno | 48.9 | 31.9..66.0 | 44 | 28.6/7
+neutros-morte | 52.5 | 50.0..54.8 | 688 | 45.0/382
+
+T6: id | primeiras entradas | mediana rodada | pivôs/observáveis | censurados
+dente-sabre | 65 | 10 | 1/61 | 3
+fenrir | 51 | 9 | 8/34 | 0
+rainha | 164 | 11 | 21/117 | 9
+leviata | 71 | 10 | 1/58 | 4
+roc | 39 | 11 | 4/29 | 5
+dragon-ancestral | 17 | 9 | 1/9 | 0
+leoa | 9 | 10 | 0/7 | 1
+lobo-ancestral | 206 | 10 | 16/150 | 3
+mariposa | 51 | 10 | 12/27 | 1
+kraken | 17 | 10 | 1/13 | 2
+garca | 150 | 10 | 9/137 | 8
+dragon-prismatico | 84 | 10 | 3/66 | 5
+bisao | 187 | 11 | 0/0 | 0
+
+EFEITOS LATE: id | delta pp | IC95 pp | snapshots/lobbies
+mariposa | 38.3 | 17.2..60.2 | 8/8
+lobo-ancestral | 37.5 | 25.8..52.3 | 8/7
+cervo | 32.0 | 14.3..47.7 | 8/7
+bisao | 28.1 | 9.7..55.4 | 8/7
+garca | 25.8 | 10.9..41.4 | 8/8
+rainha | 25.8 | 12.5..43.0 | 8/8
+dragon-rubi | 23.4 | -3.6..50.0 | 8/7
+escaravelho | 21.9 | 6.3..42.2 | 8/8
+leviata | 18.8 | 7.0..31.3 | 8/8
+abutre | 17.2 | 4.7..28.9 | 8/8
+dente-sabre | 15.6 | 6.3..25.0 | 8/7
+raposa-artica | 13.3 | 0.0..33.6 | 8/8
+baleia | 12.5 | 4.5..20.3 | 8/7
+louva-deus | 11.7 | -3.1..27.3 | 8/8
+dragon-coral | 10.9 | 3.6..17.4 | 8/7
+coiote | 10.2 | 2.3..19.5 | 8/8
+roc | 10.2 | -0.8..23.4 | 8/8
+abelha | 9.4 | 1.6..17.2 | 8/8
+filhote | 9.4 | 2.3..17.2 | 8/8
+besouro | 8.6 | 2.1..13.2 | 8/6
+polvo | 7.0 | 1.6..14.8 | 8/8
+formiga | 7.0 | 0.8..18.0 | 8/8
+casulo | 7.0 | 0.0..14.1 | 8/7
+dingo | 6.3 | 0.0..14.8 | 8/8
+fenix | 4.7 | 0.8..10.2 | 8/8
+tatu | 4.7 | -2.3..12.5 | 8/8
+onca | 4.7 | -0.8..9.4 | 8/8
+quimera | 4.7 | -3.1..12.5 | 8/8
+tartaruga | 4.7 | -12.5..23.4 | 4/4
+aranha | 3.1 | -0.8..8.6 | 8/8
+leao | 3.1 | 0.0..10.7 | 8/7
+aguia | 3.1 | -3.1..9.4 | 8/8
+elefante | 3.1 | 0.0..9.4 | 4/4
+tubarao | 2.3 | 0.0..4.9 | 8/7
+flamingo | 2.3 | -1.6..7.0 | 8/8
+cerbero | 1.6 | 0.0..3.5 | 8/6
+javali | 1.6 | 0.0..3.5 | 8/5
+guepardo | 1.6 | 0.0..4.7 | 8/8
+moreia | 1.6 | -8.6..14.8 | 8/8
+chacal | 0.8 | 0.0..2.3 | 8/8
+jaguatirica | 0.0 | 0.0..0.0 | 8/8
+leoa | 0.0 | 0.0..0.0 | 7/6
+agua-viva | 0.0 | 0.0..0.0 | 8/8
+dragon-ametista | 0.0 | -2.3..2.3 | 8/8
+dragon-areia | 0.0 | 0.0..0.0 | 8/8
+caranguejo | -5.5 | -13.8..2.7 | 8/7
+
+Campeões: dragão maior=33/80; dragão >50%=17/80; soma média=251.1, sem maior=150.4.
+Limites: associação não causal; núcleos legados sobrepostos; política identificada pelo motor; fases por rodada; sem livro-caixa de jogadas. Remoção de efeito somente no combate, não mede Ao jogar/fim do turno/economia. Sagui usa proxy de buff retido, não ativação medida. Intervalos por lobby, sem correção de múltiplas comparações.
+Consultar composicoes-resumo.txt para mecanismos/famílias e menageries separados; FASES.md, analise-fases.md e fases.json para cartas. Brutos locais reproduzíveis; não anexar todos os replays ao contexto.

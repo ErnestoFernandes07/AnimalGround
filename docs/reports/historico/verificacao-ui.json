@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 980
+      },
+      "overflow": 0,
+      "minimumArtHeight": 83,
+      "recruits": 84,
+      "dragonFilter": 14,
+      "tokens": 6
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "overflow": 0,
+      "minimumArtHeight": 100,
+      "recruits": 84,
+      "dragonFilter": 14,
+      "tokens": 6
+    },
+    {
+      "viewport": {
+        "width": 360,
+        "height": 640
+      },
+      "overflow": 0,
+      "minimumArtHeight": 66,
+      "recruits": 84,
+      "dragonFilter": 14,
+      "tokens": 6
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "overflow": 0,
+      "minimumArtHeight": 94,
+      "recruits": 84,
+      "dragonFilter": 14,
+      "tokens": 6
+    },
+    {
+      "catalog": 90,
+      "dragonFilter": 14,
+      "endTurnFilter": 11,
+      "consoleErrors": 0
+    }
+  ],
+  "errors": []
+}

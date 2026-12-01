@@ -1,0 +1,377 @@
+{
+  "date": "2026-11-30",
+  "engineSha256": "38f6129ffff9edef08ae2dc7af734a5a12f1e6240bbafef8a1d15b7ad0845a31",
+  "samples": 128,
+  "seedStart": 1600001,
+  "games": 1792,
+  "rounds": 22541,
+  "tiebreaks": 0,
+  "invalidStates": 0,
+  "method": "Partidas desde a rodada 1, ofertas reais aleatórias, ouro normal, evolução, triplas e descobertas. O jogador focal usa a mesma heurística dos sete bots, com preferência por uma composição. Sementes pareadas entre as 14 preferências. Mede esta política de compra; não simula um jogador experiente nem garante montar a composição. Intervalo normal de 95% da colocação média.",
+  "strategies": [
+    {
+      "id": "felinos-jogar",
+      "name": "Caçada coordenada",
+      "games": 128,
+      "placement": {
+        "mean": 5.09375,
+        "ci95": [
+          4.7658848469828,
+          5.4216151530172
+        ]
+      },
+      "wins": 2,
+      "top4": 50,
+      "meanFinalLevel": 5.21875,
+      "meanCoreFraction": 0.42187499999999994,
+      "placements": {
+        "1": 2,
+        "2": 10,
+        "3": 20,
+        "4": 18,
+        "5": 21,
+        "6": 19,
+        "7": 25,
+        "8": 13
+      }
+    },
+    {
+      "id": "felinos-morte",
+      "name": "Legado dos espíritos",
+      "games": 128,
+      "placement": {
+        "mean": 4.796875,
+        "ci95": [
+          4.440070542156756,
+          5.153679457843244
+        ]
+      },
+      "wins": 9,
+      "top4": 53,
+      "meanFinalLevel": 5.2890625,
+      "meanCoreFraction": 0.3593749999999997,
+      "placements": {
+        "1": 9,
+        "2": 13,
+        "3": 14,
+        "4": 17,
+        "5": 27,
+        "6": 14,
+        "7": 22,
+        "8": 12
+      }
+    },
+    {
+      "id": "canideos-turno",
+      "name": "Matilha crescente",
+      "games": 128,
+      "placement": {
+        "mean": 3.7890625,
+        "ci95": [
+          3.372209536500994,
+          4.2059154634990055
+        ]
+      },
+      "wins": 26,
+      "top4": 82,
+      "meanFinalLevel": 5.5703125,
+      "meanCoreFraction": 0.49479166666666663,
+      "placements": {
+        "1": 26,
+        "2": 30,
+        "3": 11,
+        "4": 15,
+        "5": 9,
+        "6": 10,
+        "7": 15,
+        "8": 12
+      }
+    },
+    {
+      "id": "canideos-morte",
+      "name": "Matilha ancestral",
+      "games": 128,
+      "placement": {
+        "mean": 3.7109375,
+        "ci95": [
+          3.3293035859422924,
+          4.092571414057708
+        ]
+      },
+      "wins": 21,
+      "top4": 90,
+      "meanFinalLevel": 5.5859375,
+      "meanCoreFraction": 0.536458333333333,
+      "placements": {
+        "1": 21,
+        "2": 25,
+        "3": 25,
+        "4": 19,
+        "5": 8,
+        "6": 7,
+        "7": 13,
+        "8": 10
+      }
+    },
+    {
+      "id": "insetos-enxame",
+      "name": "Enxame nutrido",
+      "games": 128,
+      "placement": {
+        "mean": 5.1171875,
+        "ci95": [
+          4.741501972766404,
+          5.492873027233596
+        ]
+      },
+      "wins": 7,
+      "top4": 47,
+      "meanFinalLevel": 5.1484375,
+      "meanCoreFraction": 0.4179687499999999,
+      "placements": {
+        "1": 7,
+        "2": 12,
+        "3": 19,
+        "4": 9,
+        "5": 18,
+        "6": 21,
+        "7": 21,
+        "8": 21
+      }
+    },
+    {
+      "id": "insetos-carapaca",
+      "name": "Carapaça venenosa",
+      "games": 128,
+      "placement": {
+        "mean": 5.046875,
+        "ci95": [
+          4.64315037271041,
+          5.45059962728959
+        ]
+      },
+      "wins": 12,
+      "top4": 50,
+      "meanFinalLevel": 5.171875,
+      "meanCoreFraction": 0.4531250000000001,
+      "placements": {
+        "1": 12,
+        "2": 13,
+        "3": 14,
+        "4": 11,
+        "5": 14,
+        "6": 19,
+        "7": 22,
+        "8": 23
+      }
+    },
+    {
+      "id": "aquaticos-jogar",
+      "name": "Marés de crescimento",
+      "games": 128,
+      "placement": {
+        "mean": 4.453125,
+        "ci95": [
+          4.0791807224510395,
+          4.8270692775489605
+        ]
+      },
+      "wins": 9,
+      "top4": 67,
+      "meanFinalLevel": 5.375,
+      "meanCoreFraction": 0.49739583333333365,
+      "placements": {
+        "1": 9,
+        "2": 22,
+        "3": 19,
+        "4": 17,
+        "5": 16,
+        "6": 15,
+        "7": 18,
+        "8": 12
+      }
+    },
+    {
+      "id": "aquaticos-morte",
+      "name": "Profundezas explosivas",
+      "games": 128,
+      "placement": {
+        "mean": 4.4140625,
+        "ci95": [
+          4.027888772127215,
+          4.800236227872785
+        ]
+      },
+      "wins": 13,
+      "top4": 70,
+      "meanFinalLevel": 5.3828125,
+      "meanCoreFraction": 0.4179687499999999,
+      "placements": {
+        "1": 13,
+        "2": 17,
+        "3": 24,
+        "4": 16,
+        "5": 10,
+        "6": 15,
+        "7": 22,
+        "8": 11
+      }
+    },
+    {
+      "id": "aves-ataque",
+      "name": "Asas de assalto",
+      "games": 128,
+      "placement": {
+        "mean": 4.6796875,
+        "ci95": [
+          4.345047736408279,
+          5.014327263591721
+        ]
+      },
+      "wins": 6,
+      "top4": 63,
+      "meanFinalLevel": 5.3359375,
+      "meanCoreFraction": 0.35937499999999994,
+      "placements": {
+        "1": 6,
+        "2": 13,
+        "3": 15,
+        "4": 29,
+        "5": 23,
+        "6": 16,
+        "7": 13,
+        "8": 13
+      }
+    },
+    {
+      "id": "aves-retorno",
+      "name": "Ciclo das plumas",
+      "games": 128,
+      "placement": {
+        "mean": 4.609375,
+        "ci95": [
+          4.221548243082809,
+          4.997201756917191
+        ]
+      },
+      "wins": 18,
+      "top4": 59,
+      "meanFinalLevel": 5.3203125,
+      "meanCoreFraction": 0.35546874999999983,
+      "placements": {
+        "1": 18,
+        "2": 7,
+        "3": 18,
+        "4": 16,
+        "5": 22,
+        "6": 12,
+        "7": 22,
+        "8": 13
+      }
+    },
+    {
+      "id": "dragoes-turno",
+      "name": "Ninhada ancestral",
+      "games": 128,
+      "placement": {
+        "mean": 3.9296875,
+        "ci95": [
+          3.5322610326286465,
+          4.3271139673713535
+        ]
+      },
+      "wins": 29,
+      "top4": 71,
+      "meanFinalLevel": 5.453125,
+      "meanCoreFraction": 0.45052083333333326,
+      "placements": {
+        "1": 29,
+        "2": 15,
+        "3": 15,
+        "4": 12,
+        "5": 21,
+        "6": 15,
+        "7": 12,
+        "8": 9
+      }
+    },
+    {
+      "id": "dragoes-misto",
+      "name": "Prisma dos reinos",
+      "games": 128,
+      "placement": {
+        "mean": 4.25,
+        "ci95": [
+          3.80498849877731,
+          4.69501150122269
+        ]
+      },
+      "wins": 32,
+      "top4": 67,
+      "meanFinalLevel": 5.3515625,
+      "meanCoreFraction": 0.3567708333333332,
+      "placements": {
+        "1": 32,
+        "2": 11,
+        "3": 11,
+        "4": 13,
+        "5": 14,
+        "6": 12,
+        "7": 17,
+        "8": 18
+      }
+    },
+    {
+      "id": "neutros-turno",
+      "name": "Jardim dos ecos",
+      "games": 128,
+      "placement": {
+        "mean": 5.0546875,
+        "ci95": [
+          4.67919859728547,
+          5.43017640271453
+        ]
+      },
+      "wins": 9,
+      "top4": 50,
+      "meanFinalLevel": 5.1875,
+      "meanCoreFraction": 0.42447916666666663,
+      "placements": {
+        "1": 9,
+        "2": 12,
+        "3": 11,
+        "4": 18,
+        "5": 20,
+        "6": 18,
+        "7": 19,
+        "8": 21
+      }
+    },
+    {
+      "id": "neutros-morte",
+      "name": "Pacto dos retornos",
+      "games": 128,
+      "placement": {
+        "mean": 4.6328125,
+        "ci95": [
+          4.248267699026872,
+          5.017357300973128
+        ]
+      },
+      "wins": 15,
+      "top4": 58,
+      "meanFinalLevel": 5.2890625,
+      "meanCoreFraction": 0.3763020833333332,
+      "placements": {
+        "1": 15,
+        "2": 13,
+        "3": 12,
+        "4": 18,
+        "5": 23,
+        "6": 16,
+        "7": 15,
+        "8": 16
+      }
+    }
+  ]
+}

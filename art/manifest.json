@@ -1,0 +1,1099 @@
+{
+  "format": "WebP",
+  "quality": 88,
+  "maxSize": 768,
+  "cards": [
+    {
+      "id": "gatinho",
+      "source": "art/originals/gatinho.png",
+      "sourceSha256": "6fad6df65efbf6a1877cb2f1b614e2bb53753147547e0044cd399fedab23508d",
+      "gameFile": "assets/portraits/gatinho.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 160110,
+      "sha256": "8581aa89c76de9f1eafec574c949703ffb93a4bb4bd048b8b1642171bd0efa50"
+    },
+    {
+      "id": "cao",
+      "source": "art/originals/cao.png",
+      "sourceSha256": "7b3a2eb3de72f753340c6f9c2ac5973f4e19e8b6ccc6a36018c2f5a315a43cbe",
+      "gameFile": "assets/portraits/cao.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 147808,
+      "sha256": "1b0790adf564c42d059ba9fedc508ff3d991d3881ab59095e4ed4818f4c8b2d6"
+    },
+    {
+      "id": "formiga",
+      "source": "art/originals/formiga.png",
+      "sourceSha256": "448bbbbd7207121c383e323a05d859c2c2152f371ced3bf7ec39bb1e050b6e12",
+      "gameFile": "assets/portraits/formiga.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 139094,
+      "sha256": "71b2a6add5c77cf37adbb0dc199fd3bd0bef99678ed59195fc9785d9d727d7a9"
+    },
+    {
+      "id": "peixe",
+      "source": "art/originals/peixe.png",
+      "sourceSha256": "e8f6437fb7f76b821e22bc78f1f724cca33d5b2e36f9f37e1bf25706fa476833",
+      "gameFile": "assets/portraits/peixe.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 124440,
+      "sha256": "bd8bcbe0a23ed7106cb0ff21ab1e7fe00b538a99e8dfd0813647dad8729ffecb"
+    },
+    {
+      "id": "pardal",
+      "source": "art/originals/pardal.png",
+      "sourceSha256": "4632867923cf1f3de00cf584ee9b7668ec9f1a2720abbc667d6e1c54e43e2873",
+      "gameFile": "assets/portraits/pardal.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 130802,
+      "sha256": "74335c695a1ba84be5bcbf9f85a64e7341098435a6851c8b033c76503085e9ba"
+    },
+    {
+      "id": "dragonete",
+      "source": "art/originals/dragonete.png",
+      "sourceSha256": "74584b45e6fca5acfd7f4eabcc0e05c9af9f59b437a8fee7fdf42bd004c5603f",
+      "gameFile": "assets/portraits/dragonete.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 117708,
+      "sha256": "71608dee708c20eddfc86c0eadd9e2337429be9a99eb7021f72a7d7b2193907e"
+    },
+    {
+      "id": "tartaruga",
+      "source": "art/originals/tartaruga.png",
+      "sourceSha256": "4cb13c6598cffda884805b338d59fddcfb5a265f2a314c2522e56ab93b18dcde",
+      "gameFile": "assets/portraits/tartaruga.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 160766,
+      "sha256": "a5693348b647dde2ac963bee6139978c57a16b9007f75a4e825f1b953d13786f"
+    },
+    {
+      "id": "lince",
+      "source": "art/originals/lince.png",
+      "sourceSha256": "f4bf84789b68e6b78c4049c06a07cd02787b6d0d597eeed110f9386e2fbb3048",
+      "gameFile": "assets/portraits/lince.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 159852,
+      "sha256": "47f9276c0efa05ace4b378ecd0dfa8f62c83a35894c37f649d0875c2cf214c7a"
+    },
+    {
+      "id": "lobo",
+      "source": "art/originals/lobo.png",
+      "sourceSha256": "b2db5cb19c5058a897ebcc4b780f838715cb3b4ac4892a5cf87d85a511abf67e",
+      "gameFile": "assets/portraits/lobo.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 128724,
+      "sha256": "c011b9d2a3ca4fa173f0daeebc1c28c4d64942878fc0808e3c25ce5dd2aa97ef"
+    },
+    {
+      "id": "abelha",
+      "source": "art/originals/abelha.png",
+      "sourceSha256": "6d5df4347657721773bdffe1638ce3bcc098df0e46feb094dcd5057aafaa8bb3",
+      "gameFile": "assets/portraits/abelha.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 143644,
+      "sha256": "70d6be7423f4111f796673b72ff607717b222adf86a20926692ac16209b25cef"
+    },
+    {
+      "id": "caranguejo",
+      "source": "art/originals/caranguejo.png",
+      "sourceSha256": "39d2540c823037a996a87a4de92b48e8152417e18cd5dc9eb717b4608d477c74",
+      "gameFile": "assets/portraits/caranguejo.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 178968,
+      "sha256": "53db9e5b9779612070cd1d1d1685f70e27edae671d966301f66beb76579171e6"
+    },
+    {
+      "id": "coruja",
+      "source": "art/originals/coruja.png",
+      "sourceSha256": "940a61abab996de1c429fff9755d1fe11dc02de43d3de32be88416f4dc99fa29",
+      "gameFile": "assets/portraits/coruja.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 133032,
+      "sha256": "f035e23f45e8e57edd19c4c5e7cf6e3606ed0aa9daf5beb9d14a9aa29131094b"
+    },
+    {
+      "id": "dragon-cobre",
+      "source": "art/originals/dragon-cobre.png",
+      "sourceSha256": "6969d55c8853d45beaf259cbf01ad70db0328eacdae5cdc4314508c355dca8b0",
+      "gameFile": "assets/portraits/dragon-cobre.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 126406,
+      "sha256": "05444b7601566028015277bf1b6ab0b0f6338dffd7ad546c438082db381b0c94"
+    },
+    {
+      "id": "raposa",
+      "source": "art/originals/raposa.png",
+      "sourceSha256": "69d063efe505c209719bab8b4bf9f0375469254326a9fbd27c1684fc5239c292",
+      "gameFile": "assets/portraits/raposa.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 151994,
+      "sha256": "898ef4401a1faa6e119e76f6e086c6b01f4fe9ed6cc979e7fb112d0b51ae3610"
+    },
+    {
+      "id": "pantera",
+      "source": "art/originals/pantera.png",
+      "sourceSha256": "25990215a63af03c66fb8d9fbd61b514d69c0a66313d2d8cc7c450a18cce1936",
+      "gameFile": "assets/portraits/pantera.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 134006,
+      "sha256": "b933d6af0e6ace11d8a12df3f044803ca53dc0652fc23289813939a20ee6be54"
+    },
+    {
+      "id": "husky",
+      "source": "art/originals/husky.png",
+      "sourceSha256": "3aa718f3ccf979c589df319e1bbc08a6aee7a11414cbaa0c9886f600393fd70a",
+      "gameFile": "assets/portraits/husky.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 154938,
+      "sha256": "78e691e3244a8c0b3bf1eed5449f6192f04588ddb89ef361cc3d12ac0054f581"
+    },
+    {
+      "id": "besouro",
+      "source": "art/originals/besouro.png",
+      "sourceSha256": "9166c44aafdcb67d27a6ef677e24d71a998b2d336d54922710fdf3acc394d185",
+      "gameFile": "assets/portraits/besouro.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 183788,
+      "sha256": "14618102365eb9c1339cf58c416584ee371845ce6aff5b0fdd26b275d88b6f0f"
+    },
+    {
+      "id": "tubarao",
+      "source": "art/originals/tubarao.png",
+      "sourceSha256": "d542eb89f69e613c483d34b8b75775b6b78c18b33141701c8edde6801acf845f",
+      "gameFile": "assets/portraits/tubarao.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 163482,
+      "sha256": "7532a274b4f498e1a1b77f314ea7d32552915f2b9755644139c6973258702b39"
+    },
+    {
+      "id": "pelicano",
+      "source": "art/originals/pelicano.png",
+      "sourceSha256": "4b6ca4245b575dde398b0a4541f6241e729e2990879b3e79f11635bd1efcefbd",
+      "gameFile": "assets/portraits/pelicano.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 200556,
+      "sha256": "c4db14ac1bf58b74b8cb7b066a26f32245df615cc8c80ecad6a38fca07c910b6"
+    },
+    {
+      "id": "dragon-ametista",
+      "source": "art/originals/dragon-ametista.png",
+      "sourceSha256": "1ab8fc0a795688209fe86a9cbeed08c77c63f55ddc415b3189e25220962778ff",
+      "gameFile": "assets/portraits/dragon-ametista.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 96776,
+      "sha256": "d26fbfb8ab9ec6c9a25636b22445c354e16454bbaeb3cd704da46454247d7e51"
+    },
+    {
+      "id": "capivara",
+      "source": "art/originals/capivara.png",
+      "sourceSha256": "352119cd2eb06f636ff357e720cce7fc1bc14744d9a2c8e0acab206d82241afe",
+      "gameFile": "assets/portraits/capivara.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 190488,
+      "sha256": "b5fc0d9af5f90694d84670995550e145fe2eb1f38823395aa8ac01fb0a663b74"
+    },
+    {
+      "id": "tigre",
+      "source": "art/originals/tigre.png",
+      "sourceSha256": "1143e7f82108a4869450780e429fae54f055fc5c27c891878f92dacf965282ab",
+      "gameFile": "assets/portraits/tigre.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 187688,
+      "sha256": "9b53269e055290aa899f2a9f40c54442cfdf0caf04760cd0eac5bad360cda992"
+    },
+    {
+      "id": "lobo-alfa",
+      "source": "art/originals/lobo-alfa.png",
+      "sourceSha256": "a89b3f65d3df071124664ed7c7f87f419cbfdb604a65da26f3465556f25a4f4e",
+      "gameFile": "assets/portraits/lobo-alfa.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 142224,
+      "sha256": "5655723bc8647b92dbe943693a5a6ec37a74af4575ada5419dec43c70dacb89c"
+    },
+    {
+      "id": "vaga-lume",
+      "source": "art/originals/vaga-lume.png",
+      "sourceSha256": "d2d794e137d6396fe13164868d08e99a284cf487c6d55b82a7644a585eea3227",
+      "gameFile": "assets/portraits/vaga-lume.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 137752,
+      "sha256": "a5797df70ae0e7ab44aea1fb41b4732b06c831d2c097be8dea38dd747255d707"
+    },
+    {
+      "id": "orca",
+      "source": "art/originals/orca.png",
+      "sourceSha256": "96026e4345a60515f021cf1e01e654133d50de592ddd7d74413d48a7452f8b43",
+      "gameFile": "assets/portraits/orca.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 187852,
+      "sha256": "0e348f702116da00834aef66420dd382b5776d8b35ff0235ab408c429e7de3b6"
+    },
+    {
+      "id": "aguia",
+      "source": "art/originals/aguia.png",
+      "sourceSha256": "19a0a16695b9d041d753aef85e965ecfc050c5def929c02b35908f88164822dd",
+      "gameFile": "assets/portraits/aguia.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 151786,
+      "sha256": "02032167d311b9d0c3c38eb672c5f693530dcc645eb4ef7d6799e77194849a23"
+    },
+    {
+      "id": "dragon-coral",
+      "source": "art/originals/dragon-coral.png",
+      "sourceSha256": "bdace1645ca71063c37552773a833bea84384c3043613c49f2f384223383bf97",
+      "gameFile": "assets/portraits/dragon-coral.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 127796,
+      "sha256": "cc47d10106382c2400a389c4c3f68f08efc899a91183fab25c478c441f6c83e0"
+    },
+    {
+      "id": "elefante",
+      "source": "art/originals/elefante.png",
+      "sourceSha256": "cd1af5a475703bce11446c211e7bda81bbbb07b7f6207d6199e2e9cfe6befc16",
+      "gameFile": "assets/portraits/elefante.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 194936,
+      "sha256": "e80f7054eb34b39c919d8efd4514d8b23519203debd48c0cb01f6b4410695419"
+    },
+    {
+      "id": "leao",
+      "source": "art/originals/leao.png",
+      "sourceSha256": "5beb4bdb7fbc7ffe27e75051d183c99d85e0fc4d7e7fdcf26bc3874901cd8c6c",
+      "gameFile": "assets/portraits/leao.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 138702,
+      "sha256": "96254cba4ab0968aaa39e802634f308a504d247e3aceae8f4c016c316a39ac8c"
+    },
+    {
+      "id": "cerbero",
+      "source": "art/originals/cerbero.png",
+      "sourceSha256": "43d63786ce9b0de620c3f34bc45df6f8a7811bf6105fb744404c110adc066d81",
+      "gameFile": "assets/portraits/cerbero.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 137942,
+      "sha256": "4f2165e47db027fb1b5e0712b13d07d959f0ee5cfe24c156999c462cfa285c61"
+    },
+    {
+      "id": "louva-deus",
+      "source": "art/originals/louva-deus.png",
+      "sourceSha256": "dfee984a7f9efe507a125865285530a6835b5e9778edec4b0c7fdc9c5b15c4dc",
+      "gameFile": "assets/portraits/louva-deus.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 129794,
+      "sha256": "f036cdf7691b3e8c419bf899644e453354a71a75c44ac105713e3677179c4471"
+    },
+    {
+      "id": "baleia",
+      "source": "art/originals/baleia.png",
+      "sourceSha256": "9db972fde9999d1e2f02577721ba27bab5d1a3ce1ca3a7dee2cd20fdacdbef62",
+      "gameFile": "assets/portraits/baleia.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 133506,
+      "sha256": "73cde62848c4beda02c029daeeb8e99072626b4cea6a3eb08b2e79a351be1c3f"
+    },
+    {
+      "id": "fenix",
+      "source": "art/originals/fenix.png",
+      "sourceSha256": "d895b0e5299f28889a67da259f9b0745a35ee4b081bcee3514fb006866032f22",
+      "gameFile": "assets/portraits/fenix.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 188878,
+      "sha256": "ebc5f7afc6329d635a9f9d26b48e9dd66c44b77d32423ddfaca55ac664a0aab5"
+    },
+    {
+      "id": "dragon-esmeralda",
+      "source": "art/originals/dragon-esmeralda.png",
+      "sourceSha256": "e36159510726f17e034dde53745429ff627051cc92143caa39ea202e8e8d3f28",
+      "gameFile": "assets/portraits/dragon-esmeralda.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 150200,
+      "sha256": "a2ad807d89803c01f66364431adc729de0e8493877a16e4211285a97999f4220"
+    },
+    {
+      "id": "panda",
+      "source": "art/originals/panda.png",
+      "sourceSha256": "274084922b12ec2e685bd1407386f92b74936506cc49c67a3894605038bc9137",
+      "gameFile": "assets/portraits/panda.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 179494,
+      "sha256": "dd42d906a6ca1f39530f894b1bf8709c57ab7f2d4730b730413c3f809f2849d9"
+    },
+    {
+      "id": "dente-sabre",
+      "source": "art/originals/dente-sabre.png",
+      "sourceSha256": "e0439cdddb2ec0c5f985d66f6148328bd553a2f2b1b800022e85ad72d704c59b",
+      "gameFile": "assets/portraits/dente-sabre.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 168024,
+      "sha256": "ba98a06b0bea6451eaaaebfa7673adbf14fe9d89fa60e35f41ed4c27707c6b98"
+    },
+    {
+      "id": "fenrir",
+      "source": "art/originals/fenrir.png",
+      "sourceSha256": "e2b131804993b90df37a22b6d911a54f17fe62f0dcc4bb443f7fb6728e153dc9",
+      "gameFile": "assets/portraits/fenrir.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 141094,
+      "sha256": "25f40d7aaa081e2b70624544f3c061ed32a51f2e21c4a9f1818d9e56c83188da"
+    },
+    {
+      "id": "rainha",
+      "source": "art/originals/rainha.png",
+      "sourceSha256": "ba67f61ae756592a5d6ee7076d601080f7a28eb61af19e6cbcdb0255bd97cb20",
+      "gameFile": "assets/portraits/rainha.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 200084,
+      "sha256": "50bc2485f120bbf79f8e8d5d3ea00a14a332b6964a2a74468c29cdcd49e58976"
+    },
+    {
+      "id": "leviata",
+      "source": "art/originals/leviata.png",
+      "sourceSha256": "ec124d444de50a341504307ef0ba31ffe5abc6fe6e42f8c09439b28109985b6e",
+      "gameFile": "assets/portraits/leviata.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 121410,
+      "sha256": "225f153d19e31941ce96d716004e75dc72baa76483e5077801a3016dcb1aa358"
+    },
+    {
+      "id": "roc",
+      "source": "art/originals/roc.png",
+      "sourceSha256": "7ae6bd310b75536abc16831c16252258aa4a210c9d4a649c7f99653d4bf22ee2",
+      "gameFile": "assets/portraits/roc.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 199016,
+      "sha256": "fe609f04f2af49539c378e2762e78c13cd06fd0737ffb7c6e9136e74d5f53c8d"
+    },
+    {
+      "id": "dragon-ancestral",
+      "source": "art/originals/dragon-ancestral.png",
+      "sourceSha256": "53419f24b27789564cf6f53cfe50986066237ff1a521e733d57401551746f908",
+      "gameFile": "assets/portraits/dragon-ancestral.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 130172,
+      "sha256": "c0d1c83ede7730d23d495032cb11516bf8a25d319c83e46b27bd96927421c358"
+    },
+    {
+      "id": "cervo",
+      "source": "art/originals/cervo.png",
+      "sourceSha256": "15c4f549e7a93fa51619a10d24b9d38cfece4aac4fd10566a06e585c66aad052",
+      "gameFile": "assets/portraits/cervo.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 206072,
+      "sha256": "009054e956fe756bc6e492cc6df11c7c94b79706df950964d27d2844b134c7f7"
+    },
+    {
+      "id": "gato-deserto",
+      "source": "art/originals/gato-deserto.png",
+      "sourceSha256": "31c4d5ea1e2e7d82d34a90d9e8d9a0cc0480e45d781ebc6dae4fc7ef1c88cdb9",
+      "gameFile": "assets/portraits/gato-deserto.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 128432,
+      "sha256": "f318d1b8bded642a81a3a90e68390767f2df0182dec5142089190c5dd5a3b2cb"
+    },
+    {
+      "id": "jaguatirica",
+      "source": "art/originals/jaguatirica.png",
+      "sourceSha256": "55c38a19b4d897d5c386ffaf166051fc0d059f0421bb28efb854c34354e04031",
+      "gameFile": "assets/portraits/jaguatirica.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 124900,
+      "sha256": "492c24a8a62c424c7ccfe9e50330db1186f3f3b73e230f7178c83f15a0c4ecc1"
+    },
+    {
+      "id": "guepardo",
+      "source": "art/originals/guepardo.png",
+      "sourceSha256": "2a9eb6e4321e381340458874f380ea20179c85ee87ce2def6bde9d7780da2eb4",
+      "gameFile": "assets/portraits/guepardo.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 175678,
+      "sha256": "abdfc931e69facde10524b2d24d33b2c1759f82f9ed29ba2b9b7e5dc38d3c52c"
+    },
+    {
+      "id": "sucuarana",
+      "source": "art/originals/sucuarana.png",
+      "sourceSha256": "664e0cd277d5d14ba64d449aed4296f9deeeed5ca4233f913beacf156266c5bf",
+      "gameFile": "assets/portraits/sucuarana.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 177988,
+      "sha256": "e034457caefc944fcdbf534742fe89b8bc471b94a129e2f34ab70a4b890dd2bd"
+    },
+    {
+      "id": "onca",
+      "source": "art/originals/onca.png",
+      "sourceSha256": "1c9f77404159b70323c0caacc66104982189568d76256315c4da053339e4c434",
+      "gameFile": "assets/portraits/onca.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 174326,
+      "sha256": "9d5d9a5db008eb37cee06d8b78cb62e360ddbdcee2c9fc4717d6134bea0090ef"
+    },
+    {
+      "id": "leoa",
+      "source": "art/originals/leoa.png",
+      "sourceSha256": "d60d05e1b012b4d873f2e46aa074d1c95fd5988bf727955a8a9d60b8757f29b1",
+      "gameFile": "assets/portraits/leoa.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 140152,
+      "sha256": "97b7c293b9771983ede8fbb958115fb8b381d620d74d3fe51a9e1dadad6b7896"
+    },
+    {
+      "id": "filhote",
+      "source": "art/originals/filhote.png",
+      "sourceSha256": "cc0ae8bd2b1a8536132a74962d2ce86d38c349af62f6b93a85a9571e3e7be6ee",
+      "gameFile": "assets/portraits/filhote.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 177902,
+      "sha256": "5bf1d16b59319e5e404d7fc4347977f4f3f6556a72b6d3ed6c58ae63c5787d90"
+    },
+    {
+      "id": "chacal",
+      "source": "art/originals/chacal.png",
+      "sourceSha256": "1f98654ac55c6b9f18077324e08d6ca041c1d6e597731a8e75c224bb02446353",
+      "gameFile": "assets/portraits/chacal.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 156830,
+      "sha256": "c122e7ea11bec08a5d6e5b7dfb95e8cd7597b01192f80d6c368160c2b21fc8b8"
+    },
+    {
+      "id": "dingo",
+      "source": "art/originals/dingo.png",
+      "sourceSha256": "57c780ebf6e7602eac778dcac396d18b18cf572d014dab72fcae7ae00f4d5626",
+      "gameFile": "assets/portraits/dingo.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 173368,
+      "sha256": "c39238ee256504ab3c6bfa37b720bc00f35be87a369b0efdf0c485c789946aad"
+    },
+    {
+      "id": "coiote",
+      "source": "art/originals/coiote.png",
+      "sourceSha256": "93ded15d2535dd6f42a3b575f45d07d65d9a603530e4e0fcaa80f11c9b77a4c5",
+      "gameFile": "assets/portraits/coiote.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 119020,
+      "sha256": "b8348b57ff984b9f26e637b5f7229a997c44e1aded6ec2bb96839062c368c2ce"
+    },
+    {
+      "id": "raposa-artica",
+      "source": "art/originals/raposa-artica.png",
+      "sourceSha256": "d9b2744b4712cb0eadbc308720257a8db1190edff033745735b9852373ee6666",
+      "gameFile": "assets/portraits/raposa-artica.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 158964,
+      "sha256": "9987fb629b5f86d23d79228099e3749c522a7e187d618e498a7468e713381a25"
+    },
+    {
+      "id": "lobo-ancestral",
+      "source": "art/originals/lobo-ancestral.png",
+      "sourceSha256": "2d1de7c5ee5a10e17d4d26dd0866211297a04c5d08f0e265fd2d9422d484d416",
+      "gameFile": "assets/portraits/lobo-ancestral.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 145086,
+      "sha256": "fd92c34fe7fac598eaac6af22dcd9591b507790428515b15b10edd75844a6ae4"
+    },
+    {
+      "id": "cupim",
+      "source": "art/originals/cupim.png",
+      "sourceSha256": "fd65377b861aee535c05d8a252e67a5dadca3e00edd3b954453840c6f14705f4",
+      "gameFile": "assets/portraits/cupim.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 137744,
+      "sha256": "90c64899ab3efa36628816ed7f5cfe20e458385c5256a0100d23e761eb55042c"
+    },
+    {
+      "id": "libelula",
+      "source": "art/originals/libelula.png",
+      "sourceSha256": "8cc89023edbd806fc5fc6aca0ab857df096a85cc67c4742ea67ab275e511abff",
+      "gameFile": "assets/portraits/libelula.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 151808,
+      "sha256": "be32c7dbff3df32e4024a81fe6b98e24300f5c479c61bf9e4405beb9befc9359"
+    },
+    {
+      "id": "casulo",
+      "source": "art/originals/casulo.png",
+      "sourceSha256": "be4fb1c8e30402635aeb581d9a442d351520872d06151868b1fa1216071acdf2",
+      "gameFile": "assets/portraits/casulo.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 155196,
+      "sha256": "6d596726004894a4d3c11d9cd29ed509170db0165180a7ecd39a033359573e36"
+    },
+    {
+      "id": "escaravelho",
+      "source": "art/originals/escaravelho.png",
+      "sourceSha256": "af991c22102549c10230d3e1f64903793e960bd76942aa13994114019b49ac99",
+      "gameFile": "assets/portraits/escaravelho.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 163880,
+      "sha256": "6ea6459d6062315f9264e982a4e7181835bbbe7a9d6442487ce9395a21bb6598"
+    },
+    {
+      "id": "aranha",
+      "source": "art/originals/aranha.png",
+      "sourceSha256": "9b17b7888688d665f831eaf8b243cc434ce94199f1846dfab2f36a2fed91fd00",
+      "gameFile": "assets/portraits/aranha.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 171150,
+      "sha256": "8a268ae2c95ca42e99f37ffdc558cdf57baa3968f09eca0f5f2f3eb56a7f1e98"
+    },
+    {
+      "id": "mariposa",
+      "source": "art/originals/mariposa.png",
+      "sourceSha256": "eec63a3f6b5f8d8db95e22e1e5e83d691ba1e4e7235eee4ee70a3573154768c5",
+      "gameFile": "assets/portraits/mariposa.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 178630,
+      "sha256": "7c52ec1db35609a242c18cd7abc2828effba22129a2d5deaea041e4a4af51d29"
+    },
+    {
+      "id": "cavalo-marinho",
+      "source": "art/originals/cavalo-marinho.png",
+      "sourceSha256": "70207a139d50d9b82975be0a7f9a73b2e9fdf2fbbc4e229b2a6e96e8b7534560",
+      "gameFile": "assets/portraits/cavalo-marinho.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 139232,
+      "sha256": "2da35991d2f5ef6d0d84f0d97e6f8c32b62518a891b4dc8ead0f6ea006cfaaeb"
+    },
+    {
+      "id": "agua-viva",
+      "source": "art/originals/agua-viva.png",
+      "sourceSha256": "a09d328ff799b02c04a17f71340f267e5c48a0906b8ddf681ea5ab4d48e178c9",
+      "gameFile": "assets/portraits/agua-viva.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 101572,
+      "sha256": "fa16420774fde680aeaeddbe5961dcf1760420005f88ed0e71b8f3c183396a40"
+    },
+    {
+      "id": "arraia",
+      "source": "art/originals/arraia.png",
+      "sourceSha256": "55c9d7a6c87fb64980f9d1dc1030da3467e8fd6d37b870f2305fcf784ffee270",
+      "gameFile": "assets/portraits/arraia.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 166290,
+      "sha256": "fd738687bdc270a942e597a7201d9c525769d2ff22ceaf3920f3b5fdff281073"
+    },
+    {
+      "id": "polvo",
+      "source": "art/originals/polvo.png",
+      "sourceSha256": "38102b96de51d4b1ccfd083fee123836e323e6eac6f8c3415b077762810f764b",
+      "gameFile": "assets/portraits/polvo.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 175152,
+      "sha256": "95ab4c3d844a237d9546a71d4ebc88e9398514d113737e84fb86f7cc3731e006"
+    },
+    {
+      "id": "moreia",
+      "source": "art/originals/moreia.png",
+      "sourceSha256": "f4ba08407aa8f734d6f83138259d4cc85d31a058ae71e804770366aa06b52987",
+      "gameFile": "assets/portraits/moreia.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 150996,
+      "sha256": "af6934733c1e8996ac8c49234b88d67c9feae25f1d6427d2a869f0001562e7f2"
+    },
+    {
+      "id": "kraken",
+      "source": "art/originals/kraken.png",
+      "sourceSha256": "f81300d3d908aa61545f347ea890aac4dfc0933eefd33d4b29b04077dbc36e27",
+      "gameFile": "assets/portraits/kraken.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 169726,
+      "sha256": "10db615bd9c859ade42f9ebd74075dd8d3df146a1f89be5e19181d464157483c"
+    },
+    {
+      "id": "pica-pau",
+      "source": "art/originals/pica-pau.png",
+      "sourceSha256": "e7a0338bf78a9bb31fda3b487b7f54eadb9ce03ccf2b3b3419459557fc1adc3a",
+      "gameFile": "assets/portraits/pica-pau.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 151426,
+      "sha256": "2558a3cdceed0f4fc399f9d8d15b2813296e8f8b834580dbd4985a100f26f83e"
+    },
+    {
+      "id": "beija-flor",
+      "source": "art/originals/beija-flor.png",
+      "sourceSha256": "800d7abdc4b7e33a95315177fea3e260428f78b8364a2c862b13a577027ff9d9",
+      "gameFile": "assets/portraits/beija-flor.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 112044,
+      "sha256": "76222739141bd3ff0a544bbdd9fe8fdb1b04d7c3c0afce7bdce472cfe53368fe"
+    },
+    {
+      "id": "flamingo",
+      "source": "art/originals/flamingo.png",
+      "sourceSha256": "b0d9552dab84ee7df0909054d47aa5602e0655c54d083c034305bdf9ad9a52f0",
+      "gameFile": "assets/portraits/flamingo.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 159800,
+      "sha256": "7d96c7ad0c2b8794a8f0ebc51b9d4b96765b1fca654c24bcee6e71bba6f0d13b"
+    },
+    {
+      "id": "pavao",
+      "source": "art/originals/pavao.png",
+      "sourceSha256": "311d22d843a42fb3971deb98480896931aa83511e3a7944fc7cc6ecbad6df5f2",
+      "gameFile": "assets/portraits/pavao.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 176084,
+      "sha256": "0e5b8be26b0929d3f21a690210e2a4334f2ba5df4a94674bff3a1566f1e838b9"
+    },
+    {
+      "id": "abutre",
+      "source": "art/originals/abutre.png",
+      "sourceSha256": "ede0f187bbef552731ad97b1bc1dc2896c197f262114609ed59d7d2b6bb28820",
+      "gameFile": "assets/portraits/abutre.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 156136,
+      "sha256": "ff2ed098e2851ae88f65f76968fd153cc08620bd7a05d4d9c69c3eae0239d872"
+    },
+    {
+      "id": "garca",
+      "source": "art/originals/garca.png",
+      "sourceSha256": "e4467ee02f21940c4b338d45b7019b416121f914f87457404495724d2a7b8370",
+      "gameFile": "assets/portraits/garca.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 146654,
+      "sha256": "3a08a2a538f277694c4a5b051ca20f9926803f12534d676608baeda75cb4b78c"
+    },
+    {
+      "id": "dragon-musgo",
+      "source": "art/originals/dragon-musgo.png",
+      "sourceSha256": "9d13c22d9d14e6db98ba9f8fcddf1502299b3ee0c181aa0ef4edde00cfb58cd4",
+      "gameFile": "assets/portraits/dragon-musgo.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 172466,
+      "sha256": "16cb20ef3814dc29a96afee9cddaff156e3c4a981229903eb3e59d527df534ea"
+    },
+    {
+      "id": "dragon-areia",
+      "source": "art/originals/dragon-areia.png",
+      "sourceSha256": "63ef3f02bc6b08e42fd3a5fbf6a25317257dda53c032e13ae04f829be5ed56cc",
+      "gameFile": "assets/portraits/dragon-areia.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 110984,
+      "sha256": "cd14083135a10a85b21720a6debf38f37571a1a4ecccf69f56771b3e0947f60b"
+    },
+    {
+      "id": "dragon-nevoa",
+      "source": "art/originals/dragon-nevoa.png",
+      "sourceSha256": "feedeb0353837bfaf24823f801ab825ba9a1c12b5fdcf5766a4f281caf11e732",
+      "gameFile": "assets/portraits/dragon-nevoa.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 89492,
+      "sha256": "b9e4c97e3a76938b9569ad420bd7dcf980ac5b61acf0075c464f5555a9c0ea85"
+    },
+    {
+      "id": "dragon-tempestade",
+      "source": "art/originals/dragon-tempestade.png",
+      "sourceSha256": "f2f6a94cd520bc6b99a80130581ddf2183f98b1a69818bb54e6cf412e0b30e2e",
+      "gameFile": "assets/portraits/dragon-tempestade.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 116240,
+      "sha256": "55974b30ca656a446a5db08d4ae8c117d0b6a2249a0e638fbabef36253b7d470"
+    },
+    {
+      "id": "dragon-rubi",
+      "source": "art/originals/dragon-rubi.png",
+      "sourceSha256": "8b611a2770e124f5202d3f73e4b7d4072a189171231f3704ebd273da7acd13a4",
+      "gameFile": "assets/portraits/dragon-rubi.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 119326,
+      "sha256": "0c26546039bfec318fa5bc2e5673722e39c1c9dc83c9846dbe8e9912be73c27b"
+    },
+    {
+      "id": "dragon-prismatico",
+      "source": "art/originals/dragon-prismatico.png",
+      "sourceSha256": "69b8f0bd8c1c2e1fcffec8a101f442dc64c7b64243bac5ab20c249ba747490d9",
+      "gameFile": "assets/portraits/dragon-prismatico.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 145080,
+      "sha256": "ed2a58daf85d923f6ac53ea53919ea80f612d5149859c13407f510b86dea65f9"
+    },
+    {
+      "id": "ornitorrinco",
+      "source": "art/originals/ornitorrinco.png",
+      "sourceSha256": "b196b2ec09b0cca4ed8a856cbfa3819d456a5f9247d5391b8abf7c8199ffa33f",
+      "gameFile": "assets/portraits/ornitorrinco.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 146028,
+      "sha256": "9a864e34f869553fc7b46a1bc4898528a1ace554e3a8fd1fad510567395a2264"
+    },
+    {
+      "id": "javali",
+      "source": "art/originals/javali.png",
+      "sourceSha256": "10cbbfbbc9456a1284ab76fcf22c53be4228d8672dd8a9eeaf8472ca50bca76d",
+      "gameFile": "assets/portraits/javali.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 154342,
+      "sha256": "7d123dd99c22b27fd0271428f0651f4f8f1bbfdacf159e1e6c1ccec16884e621"
+    },
+    {
+      "id": "quimera",
+      "source": "art/originals/quimera.png",
+      "sourceSha256": "5d96ab02c7e49ff7b744bd6aa1e8596fd1980a7dc275eabaa13097c003881d7a",
+      "gameFile": "assets/portraits/quimera.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 172892,
+      "sha256": "45673a0feaf53bf9bd10fb142aee559268c980e6110acf651afaff26c1a042a1"
+    },
+    {
+      "id": "sagui",
+      "source": "art/originals/sagui.png",
+      "sourceSha256": "c60d6a2708da8d994a06a6e5395f335f135cfc2300ddc8c2b503b2f051898e7a",
+      "gameFile": "assets/portraits/sagui.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 159528,
+      "sha256": "58c6d18b37c5f93459f5406407e50dda0b0f23bf336251d3fb27fb0ab470a865"
+    },
+    {
+      "id": "tatu",
+      "source": "art/originals/tatu.png",
+      "sourceSha256": "02b5996826655cf53e08660bd7cbff971fc52a7d1318208796e289523d5b93cd",
+      "gameFile": "assets/portraits/tatu.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 181880,
+      "sha256": "156b4369d97a6e0d7256f9c48d9b699181796fd0406bd5e8e03528af7ea63ee3"
+    },
+    {
+      "id": "bisao",
+      "source": "art/originals/bisao.png",
+      "sourceSha256": "a40ed98033c9444d103c40b1c7aa6dc368dd64ebc7a15290b9a312653975982a",
+      "gameFile": "assets/portraits/bisao.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 151990,
+      "sha256": "7f7f63e0bd82495d3e47d54c0bb3998eb46602c418a798c68ba9780d71473623"
+    },
+    {
+      "id": "token-larva",
+      "source": "art/originals/token-larva.png",
+      "sourceSha256": "7db84f7bea7697fb7259383f6d0bec7d3a43f7eb6abedcde1a2758bda79da66c",
+      "gameFile": "assets/portraits/token-larva.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 101384,
+      "sha256": "a1aceaadae85222653e15e9b64d083d38f227b4ec627070b18b222a4e6a10b95"
+    },
+    {
+      "id": "token-peixe",
+      "source": "art/originals/token-peixe.png",
+      "sourceSha256": "f3ac911fe08b086edf8a1b81067cf3a512d3689f713bd411ec5f1bd6ded202d2",
+      "gameFile": "assets/portraits/token-peixe.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 104182,
+      "sha256": "a7cac157211583d88e69e2cd449c9bcaeb3c3f9dc5952b6a454ac725f3f96747"
+    },
+    {
+      "id": "token-soldado",
+      "source": "art/originals/token-soldado.png",
+      "sourceSha256": "b8317599c87167f1363a865fa528440ef10d1ad971bd25f408be0ff4b66d4c65",
+      "gameFile": "assets/portraits/token-soldado.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 134362,
+      "sha256": "8a2d2c443ccf22c1bb82ec5e9004a506fb6893685607cddada39d52ce44408af"
+    },
+    {
+      "id": "token-lobinho",
+      "source": "art/originals/token-lobinho.png",
+      "sourceSha256": "aacee40887ec84048df8325f35d4dd79a69b6585bea60bf8bacaba105f9c9e73",
+      "gameFile": "assets/portraits/token-lobinho.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 157422,
+      "sha256": "99351aef99635e5b40ae238faea462e78d3af129b28468f72d37705b572cb592"
+    },
+    {
+      "id": "token-espirito",
+      "source": "art/originals/token-espirito.png",
+      "sourceSha256": "b014d12db57540e6165dfbc8d6bbd06d6bff19be5c0a7df6ad4de2c4d7a3f698",
+      "gameFile": "assets/portraits/token-espirito.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 147836,
+      "sha256": "d2c99452fb9bdf6d0164a4e2605bc4c162b55907f495c8b8af56dd9b9ee42cc4"
+    },
+    {
+      "id": "token-pluma",
+      "source": "art/originals/token-pluma.png",
+      "sourceSha256": "afb3aadb822392480c7934c5d4c9601cbe79f073a4aded714dd96d7a545e39fc",
+      "gameFile": "assets/portraits/token-pluma.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 117538,
+      "sha256": "c12eca6e0c78354c6046aaf52e2a75b7ef514598703a868dd57133068b837e87"
+    },
+    {
+      "id": "token-alevino",
+      "source": "art/originals/token-alevino.png",
+      "sourceSha256": "7663e23dbb8fa0b09535b3f0d5fa0a1ff87aa5680458a0151e2c3e8d594a7cd6",
+      "gameFile": "assets/portraits/token-alevino.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 116648,
+      "sha256": "b0b2e08b59d27633be77699a9988c5bfa82de693a09114e43136bb316d4e6d00"
+    }
+  ]
+}

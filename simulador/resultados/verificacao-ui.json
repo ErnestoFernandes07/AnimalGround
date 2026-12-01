@@ -1,0 +1,27 @@
+{
+  "htmlSha256": "3fce8952a04306271751d8a3b1d3ceb64bbaf61c7c9001bf4664db6346a73072",
+  "dataSha256": "a8c327f6f6d5dd891aaacf25e150fd4ff849530f3a2353f2079eb207f1c1052c",
+  "checks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 980
+      },
+      "championFilter": true,
+      "boardStats": true,
+      "images": true,
+      "noOverflow": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "championFilter": true,
+      "boardStats": true,
+      "images": true,
+      "noOverflow": true
+    }
+  ],
+  "errors": []
+}

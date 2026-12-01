@@ -1,0 +1,6049 @@
+{
+  "version": "2.8.0",
+  "engineSha256": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
+  "toolSha256": "dbe6bccb6718b783238bc945507aa814fb39dcdec56fa4c07671eb76fe04e215",
+  "games": 24,
+  "combats": 1116,
+  "alerts": 0,
+  "cases": [
+    {
+      "maxBoard": 5,
+      "seed": 9000001,
+      "rounds": 16,
+      "combats": 49,
+      "audited": 49,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-2",
+        "name": "Bot 3",
+        "preferredFamily": "neutros",
+        "strategy": "neutros-turno",
+        "hp": 23,
+        "tier": 6,
+        "goldCap": 14,
+        "board": [
+          {
+            "cardId": "dragon-prismatico",
+            "name": "Dragão Prismático",
+            "family": "dragoes",
+            "tier": 6,
+            "attack": 47,
+            "health": 48,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 43,
+                "health": 43,
+                "keywords": []
+              },
+              {
+                "source": "pica-pau",
+                "label": "Pica-Pau Ritmista",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dente-sabre",
+            "name": "Dente-de-Sabre",
+            "family": "felinos",
+            "tier": 6,
+            "attack": 49,
+            "health": 49,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "SC",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 43,
+                "health": 43,
+                "keywords": []
+              },
+              {
+                "source": "pica-pau",
+                "label": "Pica-Pau Ritmista",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 40,
+            "health": 46,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "T",
+            "buffHistory": [
+              {
+                "source": "pelicano",
+                "label": "Pelicano Pescador",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 34,
+                "health": 34,
+                "keywords": []
+              },
+              {
+                "source": "elefante",
+                "label": "Elefante Guardião",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": [
+                  "taunt"
+                ]
+              },
+              {
+                "source": "cupim",
+                "label": "Cupim Construtor",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 46,
+            "health": 49,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 43,
+                "health": 43,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "baleia",
+            "name": "Baleia Estelar",
+            "family": "aquaticos",
+            "tier": 5,
+            "attack": 5,
+            "health": 11,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 187,
+        "health": 203,
+        "total": 390,
+        "dominant": "misto",
+        "leaders": [
+          "felinos",
+          "insetos",
+          "aquaticos",
+          "dragoes",
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 1,
+          "canideos": 0,
+          "insetos": 1,
+          "aquaticos": 1,
+          "aves": 0,
+          "dragoes": 1,
+          "neutros": 1
+        },
+        "universal": 0,
+        "composition": "menagerie-dragoes-jogar",
+        "compositionTags": [
+          "menagerie-dragoes-jogar",
+          "menagerie-morte"
+        ],
+        "diversity": 5,
+        "goldens": 0,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-4",
+          "survivors": [
+            {
+              "cardId": "dragon-prismatico",
+              "attack": 56,
+              "health": 39,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 45,
+              "health": 12,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "bisao",
+              "attack": 46,
+              "health": 3,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-peixe",
+              "attack": 3,
+              "health": 3,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-peixe",
+              "attack": 3,
+              "health": 3,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 153,
+          "health": 60,
+          "total": 213,
+          "dominant": "aquaticos",
+          "leaders": [
+            "aquaticos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 1,
+            "aquaticos": 2,
+            "aves": 0,
+            "dragoes": 1,
+            "neutros": 1
+          },
+          "universal": 0,
+          "composition": "menagerie-dragoes-jogar",
+          "compositionTags": [
+            "menagerie-dragoes-jogar",
+            "menagerie-morte"
+          ],
+          "diversity": 4,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 5,
+      "seed": 9000002,
+      "rounds": 14,
+      "combats": 48,
+      "audited": 48,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-3",
+        "name": "Bot 4",
+        "preferredFamily": "aquaticos",
+        "strategy": "aquaticos-morte",
+        "hp": 13,
+        "tier": 6,
+        "goldCap": 15,
+        "board": [
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "baleia",
+            "name": "Baleia Estelar",
+            "family": "aquaticos",
+            "tier": 5,
+            "attack": 9,
+            "health": 15,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "pelicano",
+                "label": "Pelicano Pescador",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 8,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "louva-deus",
+            "name": "Louva-a-deus Jade",
+            "family": "insetos",
+            "tier": 5,
+            "attack": 5,
+            "health": 8,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "TP",
+            "buffHistory": [
+              {
+                "source": "elefante",
+                "label": "Elefante Guardião",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": [
+                  "taunt"
+                ]
+              },
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 6,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          }
+        ],
+        "attack": 33,
+        "health": 54,
+        "total": 87,
+        "dominant": "misto",
+        "leaders": [
+          "canideos",
+          "insetos",
+          "aquaticos",
+          "aves",
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 1,
+          "aquaticos": 1,
+          "aves": 1,
+          "dragoes": 0,
+          "neutros": 1
+        },
+        "universal": 0,
+        "composition": "menagerie-aves-retorno",
+        "compositionTags": [
+          "menagerie-aves-retorno",
+          "menagerie-morte"
+        ],
+        "diversity": 5,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-1",
+          "survivors": [
+            {
+              "cardId": "baleia",
+              "attack": 17,
+              "health": 1,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "garca",
+              "attack": 62,
+              "health": 84,
+              "golden": true,
+              "keywords": "G"
+            },
+            {
+              "cardId": "bisao",
+              "attack": 6,
+              "health": 12,
+              "golden": true,
+              "keywords": "G"
+            }
+          ],
+          "attack": 85,
+          "health": 97,
+          "total": 182,
+          "dominant": "misto",
+          "leaders": [
+            "aquaticos",
+            "aves",
+            "neutros"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 0,
+            "aquaticos": 1,
+            "aves": 1,
+            "dragoes": 0,
+            "neutros": 1
+          },
+          "universal": 0,
+          "composition": "menagerie-aves-retorno",
+          "compositionTags": [
+            "menagerie-aves-retorno",
+            "menagerie-morte"
+          ],
+          "diversity": 3,
+          "goldens": 2,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 5,
+      "seed": 9000003,
+      "rounds": 14,
+      "combats": 49,
+      "audited": 49,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-7",
+        "name": "Bot 8",
+        "preferredFamily": "insetos",
+        "strategy": "insetos-carapaca",
+        "hp": 14,
+        "tier": 6,
+        "goldCap": 12,
+        "board": [
+          {
+            "cardId": "dente-sabre",
+            "name": "Dente-de-Sabre",
+            "family": "felinos",
+            "tier": 6,
+            "attack": 5,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "SC",
+            "buffHistory": []
+          },
+          {
+            "cardId": "coiote",
+            "name": "Coiote dos Ecos",
+            "family": "canideos",
+            "tier": 4,
+            "attack": 13,
+            "health": 16,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "lobo-alfa",
+                "label": "Lobo Alfa",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              },
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "louva-deus",
+            "name": "Louva-a-deus Jade",
+            "family": "insetos",
+            "tier": 5,
+            "attack": 4,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "P",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 7,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          }
+        ],
+        "attack": 33,
+        "health": 44,
+        "total": 77,
+        "dominant": "misto",
+        "leaders": [
+          "felinos",
+          "canideos",
+          "insetos",
+          "aves",
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 1,
+          "canideos": 1,
+          "insetos": 1,
+          "aquaticos": 0,
+          "aves": 1,
+          "dragoes": 0,
+          "neutros": 1
+        },
+        "universal": 0,
+        "composition": "menagerie-aves-retorno",
+        "compositionTags": [
+          "menagerie-aves-retorno",
+          "menagerie-morte"
+        ],
+        "diversity": 5,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-6",
+          "survivors": [
+            {
+              "cardId": "dente-sabre",
+              "attack": 5,
+              "health": 1,
+              "golden": false,
+              "keywords": "C"
+            },
+            {
+              "cardId": "coiote",
+              "attack": 30,
+              "health": 11,
+              "golden": true,
+              "keywords": "GR"
+            },
+            {
+              "cardId": "garca",
+              "attack": 16,
+              "health": 15,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 51,
+          "health": 27,
+          "total": 78,
+          "dominant": "misto",
+          "leaders": [
+            "felinos",
+            "canideos",
+            "aves"
+          ],
+          "votes": {
+            "felinos": 1,
+            "canideos": 1,
+            "insetos": 0,
+            "aquaticos": 0,
+            "aves": 1,
+            "dragoes": 0,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "menagerie-aves-retorno",
+          "compositionTags": [
+            "menagerie-aves-retorno"
+          ],
+          "diversity": 3,
+          "goldens": 1,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 5,
+      "seed": 9000004,
+      "rounds": 14,
+      "combats": 48,
+      "audited": 48,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-6",
+        "name": "Bot 7",
+        "preferredFamily": "neutros",
+        "strategy": "neutros-turno",
+        "hp": 20,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 6,
+            "health": 8,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "escaravelho",
+            "name": "Escaravelho Nutriz",
+            "family": "insetos",
+            "tier": 4,
+            "attack": 2,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 23,
+        "health": 33,
+        "total": 56,
+        "dominant": "insetos",
+        "leaders": [
+          "insetos"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 3,
+          "aquaticos": 0,
+          "aves": 1,
+          "dragoes": 0,
+          "neutros": 0
+        },
+        "universal": 0,
+        "composition": "insetos-enxame",
+        "compositionTags": [
+          "insetos-enxame"
+        ],
+        "diversity": 3,
+        "goldens": 1,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-2",
+          "survivors": [
+            {
+              "cardId": "token-soldado",
+              "attack": 23,
+              "health": 19,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 16,
+              "health": 2,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "abutre",
+              "attack": 78,
+              "health": 49,
+              "golden": true,
+              "keywords": "G"
+            }
+          ],
+          "attack": 117,
+          "health": 70,
+          "total": 187,
+          "dominant": "insetos",
+          "leaders": [
+            "insetos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 2,
+            "aquaticos": 0,
+            "aves": 1,
+            "dragoes": 0,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 2,
+          "goldens": 1,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 6,
+      "seed": 9000005,
+      "rounds": 13,
+      "combats": 46,
+      "audited": 46,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-4",
+        "name": "Bot 5",
+        "preferredFamily": "insetos",
+        "strategy": "insetos-enxame",
+        "hp": 1,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 6,
+            "health": 8,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 6,
+            "health": 8,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          }
+        ],
+        "attack": 32,
+        "health": 44,
+        "total": 76,
+        "dominant": "misto",
+        "leaders": [
+          "canideos",
+          "insetos",
+          "aves"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 2,
+          "insetos": 2,
+          "aquaticos": 0,
+          "aves": 2,
+          "dragoes": 0,
+          "neutros": 0
+        },
+        "universal": 0,
+        "composition": "formacao",
+        "compositionTags": [],
+        "diversity": 3,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-1",
+          "survivors": [
+            {
+              "cardId": "token-soldado",
+              "attack": 28,
+              "health": 14,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 28,
+              "health": 14,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 28,
+              "health": 11,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 28,
+              "health": 6,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "abutre",
+              "attack": 78,
+              "health": 39,
+              "golden": true,
+              "keywords": "G"
+            }
+          ],
+          "attack": 190,
+          "health": 84,
+          "total": 274,
+          "dominant": "insetos",
+          "leaders": [
+            "insetos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 4,
+            "aquaticos": 0,
+            "aves": 1,
+            "dragoes": 0,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 2,
+          "goldens": 1,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 6,
+      "seed": 9000006,
+      "rounds": 15,
+      "combats": 50,
+      "audited": 50,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-1",
+        "name": "Bot 2",
+        "preferredFamily": "aves",
+        "strategy": "aves-retorno",
+        "hp": 13,
+        "tier": 6,
+        "goldCap": 14,
+        "board": [
+          {
+            "cardId": "dragon-tempestade",
+            "name": "Dragão da Tempestade",
+            "family": "dragoes",
+            "tier": 4,
+            "attack": 165,
+            "health": 168,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "dragon-tempestade",
+                "label": "Dragão da Tempestade",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 158,
+                "health": 158,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abelha",
+            "name": "Abelha Sentinela",
+            "family": "insetos",
+            "tier": 2,
+            "attack": 17,
+            "health": 19,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "T",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 0,
+                "keywords": []
+              },
+              {
+                "source": "elefante",
+                "label": "Elefante Guardião",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 8,
+                "keywords": [
+                  "taunt"
+                ]
+              },
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "pica-pau",
+                "label": "Pica-Pau Ritmista",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              },
+              {
+                "source": "pantera",
+                "label": "Pantera da Sombra",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 6,
+                "health": 4,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "pantera",
+            "name": "Pantera da Sombra",
+            "family": "felinos",
+            "tier": 3,
+            "attack": 3,
+            "health": 3,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 7,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 199,
+        "health": 214,
+        "total": 413,
+        "dominant": "neutros",
+        "leaders": [
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 1,
+          "canideos": 0,
+          "insetos": 1,
+          "aquaticos": 0,
+          "aves": 1,
+          "dragoes": 1,
+          "neutros": 2
+        },
+        "universal": 0,
+        "composition": "menagerie-aves-retorno",
+        "compositionTags": [
+          "menagerie-aves-retorno",
+          "menagerie-morte",
+          "menagerie-dragoes-jogar"
+        ],
+        "diversity": 5,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "human",
+          "survivors": [
+            {
+              "cardId": "dragon-tempestade",
+              "attack": 191,
+              "health": 78,
+              "golden": true,
+              "keywords": "GR"
+            }
+          ],
+          "attack": 191,
+          "health": 78,
+          "total": 269,
+          "dominant": "dragoes",
+          "leaders": [
+            "dragoes"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 0,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 1,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 1,
+          "goldens": 1,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 6,
+      "seed": 9000007,
+      "rounds": 13,
+      "combats": 47,
+      "audited": 47,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-7",
+        "name": "Bot 8",
+        "preferredFamily": "aves",
+        "strategy": "aves-retorno",
+        "hp": 22,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "coiote",
+            "name": "Coiote dos Ecos",
+            "family": "canideos",
+            "tier": 4,
+            "attack": 30,
+            "health": 31,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "lobo-alfa",
+                "label": "Lobo Alfa",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 21,
+                "health": 21,
+                "keywords": []
+              },
+              {
+                "source": "husky",
+                "label": "Husky das Montanhas",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abelha",
+            "name": "Abelha Sentinela",
+            "family": "insetos",
+            "tier": 2,
+            "attack": 29,
+            "health": 29,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 24,
+                "health": 24,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-prismatico",
+            "name": "Dragão Prismático",
+            "family": "dragoes",
+            "tier": 6,
+            "attack": 28,
+            "health": 29,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 24,
+                "health": 24,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "leao",
+            "name": "Leão da Savana",
+            "family": "felinos",
+            "tier": 5,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 17,
+            "health": 18,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 14,
+                "health": 14,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 13,
+            "health": 14,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 10,
+                "health": 10,
+                "keywords": []
+              }
+            ]
+          }
+        ],
+        "attack": 120,
+        "health": 127,
+        "total": 247,
+        "dominant": "aves",
+        "leaders": [
+          "aves"
+        ],
+        "votes": {
+          "felinos": 1,
+          "canideos": 1,
+          "insetos": 1,
+          "aquaticos": 0,
+          "aves": 2,
+          "dragoes": 1,
+          "neutros": 0
+        },
+        "universal": 0,
+        "composition": "menagerie-dragoes-jogar",
+        "compositionTags": [
+          "menagerie-dragoes-jogar"
+        ],
+        "diversity": 5,
+        "goldens": 0,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-1",
+          "survivors": [
+            {
+              "cardId": "coiote",
+              "attack": 30,
+              "health": 5,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-larva",
+              "attack": 28,
+              "health": 22,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-larva",
+              "attack": 28,
+              "health": 4,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 86,
+          "health": 31,
+          "total": 117,
+          "dominant": "insetos",
+          "leaders": [
+            "insetos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 1,
+            "insetos": 2,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 0,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 2,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 6,
+      "seed": 9000008,
+      "rounds": 16,
+      "combats": 48,
+      "audited": 48,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-4",
+        "name": "Bot 5",
+        "preferredFamily": "felinos",
+        "strategy": "felinos-jogar",
+        "hp": 4,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "dragon-tempestade",
+            "name": "Dragão da Tempestade",
+            "family": "dragoes",
+            "tier": 4,
+            "attack": 53,
+            "health": 55,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-tempestade",
+                "label": "Dragão da Tempestade",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 50,
+                "health": 50,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "coiote",
+            "name": "Coiote dos Ecos",
+            "family": "canideos",
+            "tier": 4,
+            "attack": 8,
+            "health": 14,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "GT",
+            "buffHistory": [
+              {
+                "source": "lobo-alfa",
+                "label": "Lobo Alfa",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "elefante",
+                "label": "Elefante Guardião",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": [
+                  "taunt"
+                ]
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 6,
+            "health": 8,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "tatu",
+            "name": "Tatu Ancestral",
+            "family": "neutros",
+            "tier": 5,
+            "attack": 2,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 79,
+        "health": 96,
+        "total": 175,
+        "dominant": "insetos",
+        "leaders": [
+          "insetos"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 2,
+          "aquaticos": 0,
+          "aves": 1,
+          "dragoes": 1,
+          "neutros": 1
+        },
+        "universal": 0,
+        "composition": "menagerie-dragoes-jogar",
+        "compositionTags": [
+          "menagerie-dragoes-jogar",
+          "menagerie-morte"
+        ],
+        "diversity": 5,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-7",
+          "survivors": [
+            {
+              "cardId": "dragon-tempestade",
+              "attack": 53,
+              "health": 21,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 16,
+              "health": 12,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 16,
+              "health": 12,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "abutre",
+              "attack": 78,
+              "health": 27,
+              "golden": true,
+              "keywords": "G"
+            }
+          ],
+          "attack": 163,
+          "health": 72,
+          "total": 235,
+          "dominant": "insetos",
+          "leaders": [
+            "insetos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 2,
+            "aquaticos": 0,
+            "aves": 1,
+            "dragoes": 1,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "menagerie-dragoes-jogar",
+          "compositionTags": [
+            "menagerie-dragoes-jogar"
+          ],
+          "diversity": 3,
+          "goldens": 1,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 7,
+      "seed": 9000009,
+      "rounds": 15,
+      "combats": 49,
+      "audited": 49,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-1",
+        "name": "Bot 2",
+        "preferredFamily": "insetos",
+        "strategy": "insetos-carapaca",
+        "hp": 15,
+        "tier": 6,
+        "goldCap": 14,
+        "board": [
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 11,
+            "health": 11,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "pantera",
+                "label": "Pantera da Sombra",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 6,
+                "health": 4,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 8,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "leviata",
+            "name": "Leviatã Abissal",
+            "family": "aquaticos",
+            "tier": 6,
+            "attack": 3,
+            "health": 9,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "T",
+            "buffHistory": []
+          },
+          {
+            "cardId": "dragon-rubi",
+            "name": "Dragão de Rubi",
+            "family": "dragoes",
+            "tier": 5,
+            "attack": 2,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 6,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 38,
+        "health": 62,
+        "total": 100,
+        "dominant": "neutros",
+        "leaders": [
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 1,
+          "aquaticos": 1,
+          "aves": 1,
+          "dragoes": 1,
+          "neutros": 2
+        },
+        "universal": 0,
+        "composition": "menagerie-aves-retorno",
+        "compositionTags": [
+          "menagerie-aves-retorno",
+          "menagerie-morte",
+          "menagerie-dragoes-inicio"
+        ],
+        "diversity": 6,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-2",
+          "survivors": [
+            {
+              "cardId": "token-soldado",
+              "attack": 4,
+              "health": 4,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 4,
+              "health": 4,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 4,
+              "health": 4,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 4,
+              "health": 4,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 4,
+              "health": 4,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 4,
+              "health": 4,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "dragon-rubi",
+              "attack": 77,
+              "health": 98,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 101,
+          "health": 122,
+          "total": 223,
+          "dominant": "insetos",
+          "leaders": [
+            "insetos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 6,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 1,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 2,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 7,
+      "seed": 9000010,
+      "rounds": 14,
+      "combats": 47,
+      "audited": 47,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-6",
+        "name": "Bot 7",
+        "preferredFamily": "insetos",
+        "strategy": "insetos-enxame",
+        "hp": 28,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 18,
+            "health": 21,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 15,
+                "health": 15,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abelha",
+            "name": "Abelha Sentinela",
+            "family": "insetos",
+            "tier": 2,
+            "attack": 19,
+            "health": 20,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 15,
+                "health": 15,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-prismatico",
+            "name": "Dragão Prismático",
+            "family": "dragoes",
+            "tier": 6,
+            "attack": 18,
+            "health": 20,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 15,
+                "health": 15,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 7,
+            "health": 9,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "besouro",
+            "name": "Besouro de Âmbar",
+            "family": "insetos",
+            "tier": 3,
+            "attack": 2,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "S",
+            "buffHistory": []
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 24,
+            "health": 28,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 12,
+                "health": 12,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 14,
+            "health": 15,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 11,
+                "health": 11,
+                "keywords": []
+              }
+            ]
+          }
+        ],
+        "attack": 102,
+        "health": 118,
+        "total": 220,
+        "dominant": "misto",
+        "leaders": [
+          "canideos",
+          "insetos"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 2,
+          "insetos": 2,
+          "aquaticos": 0,
+          "aves": 1,
+          "dragoes": 1,
+          "neutros": 1
+        },
+        "universal": 0,
+        "composition": "menagerie-dragoes-jogar",
+        "compositionTags": [
+          "menagerie-dragoes-jogar",
+          "menagerie-morte"
+        ],
+        "diversity": 5,
+        "goldens": 1,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-2",
+          "survivors": [
+            {
+              "cardId": "token-espirito",
+              "attack": 28,
+              "health": 28,
+              "golden": false,
+              "keywords": "T"
+            }
+          ],
+          "attack": 28,
+          "health": 28,
+          "total": 56,
+          "dominant": "canideos",
+          "leaders": [
+            "canideos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 1,
+            "insetos": 0,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 0,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 1,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 7,
+      "seed": 9000011,
+      "rounds": 15,
+      "combats": 49,
+      "audited": 49,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-3",
+        "name": "Bot 4",
+        "preferredFamily": "aves",
+        "strategy": "aves-retorno",
+        "hp": 1,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 14,
+            "health": 13,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "pantera",
+                "label": "Pantera da Sombra",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 9,
+                "health": 6,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "baleia",
+            "name": "Baleia Estelar",
+            "family": "aquaticos",
+            "tier": 5,
+            "attack": 5,
+            "health": 17,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "orca",
+                "label": "Orca dos Mares",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 6,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "escaravelho",
+            "name": "Escaravelho Nutriz",
+            "family": "insetos",
+            "tier": 4,
+            "attack": 4,
+            "health": 8,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 40,
+        "health": 62,
+        "total": 102,
+        "dominant": "insetos",
+        "leaders": [
+          "insetos"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 3,
+          "aquaticos": 1,
+          "aves": 2,
+          "dragoes": 0,
+          "neutros": 0
+        },
+        "universal": 0,
+        "composition": "menagerie-aves-retorno",
+        "compositionTags": [
+          "menagerie-aves-retorno",
+          "insetos-enxame"
+        ],
+        "diversity": 4,
+        "goldens": 1,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "human",
+          "survivors": [
+            {
+              "cardId": "rainha",
+              "attack": 25,
+              "health": 8,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 24,
+              "health": 8,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 49,
+          "health": 16,
+          "total": 65,
+          "dominant": "insetos",
+          "leaders": [
+            "insetos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 2,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 0,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 1,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 7,
+      "seed": 9000012,
+      "rounds": 15,
+      "combats": 49,
+      "audited": 49,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-7",
+        "name": "Bot 8",
+        "preferredFamily": "aquaticos",
+        "strategy": "aquaticos-morte",
+        "hp": 18,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 41,
+            "health": 43,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 30,
+                "health": 30,
+                "keywords": []
+              },
+              {
+                "source": "pantera",
+                "label": "Pantera da Sombra",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 6,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "pelicano",
+                "label": "Pelicano Pescador",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 18,
+            "health": 21,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 15,
+                "health": 15,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abelha",
+            "name": "Abelha Sentinela",
+            "family": "insetos",
+            "tier": 2,
+            "attack": 20,
+            "health": 21,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "gato-deserto",
+                "label": "Gato do Deserto",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 16,
+                "health": 16,
+                "keywords": []
+              },
+              {
+                "source": "cupim",
+                "label": "Cupim Construtor",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-prismatico",
+            "name": "Dragão Prismático",
+            "family": "dragoes",
+            "tier": 6,
+            "attack": 33,
+            "health": 35,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 30,
+                "health": 30,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 14,
+            "health": 15,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 11,
+                "health": 11,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "tatu",
+            "name": "Tatu Ancestral",
+            "family": "neutros",
+            "tier": 5,
+            "attack": 7,
+            "health": 10,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 5,
+                "health": 5,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 136,
+        "health": 149,
+        "total": 285,
+        "dominant": "misto",
+        "leaders": [
+          "aves",
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 1,
+          "aquaticos": 0,
+          "aves": 2,
+          "dragoes": 1,
+          "neutros": 2
+        },
+        "universal": 0,
+        "composition": "menagerie-morte",
+        "compositionTags": [
+          "menagerie-morte",
+          "menagerie-dragoes-jogar"
+        ],
+        "diversity": 5,
+        "goldens": 0,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-2",
+          "survivors": [
+            {
+              "cardId": "lobo-ancestral",
+              "attack": 50,
+              "health": 12,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-larva",
+              "attack": 19,
+              "health": 16,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-larva",
+              "attack": 19,
+              "health": 19,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "dragon-prismatico",
+              "attack": 42,
+              "health": 8,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 130,
+          "health": 55,
+          "total": 185,
+          "dominant": "insetos",
+          "leaders": [
+            "insetos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 1,
+            "insetos": 2,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 1,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "menagerie-dragoes-jogar",
+          "compositionTags": [
+            "menagerie-dragoes-jogar"
+          ],
+          "diversity": 3,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 8,
+      "seed": 9000013,
+      "rounds": 16,
+      "combats": 54,
+      "audited": 54,
+      "alerts": 0,
+      "champion": {
+        "id": "human",
+        "name": "Bot 1",
+        "preferredFamily": "aves",
+        "strategy": "aves-ataque",
+        "hp": 18,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 8,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 14,
+            "health": 18,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "lobo-alfa",
+                "label": "Lobo Alfa",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-tempestade",
+            "name": "Dragão da Tempestade",
+            "family": "dragoes",
+            "tier": 4,
+            "attack": 121,
+            "health": 123,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-tempestade",
+                "label": "Dragão da Tempestade",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 110,
+                "health": 110,
+                "keywords": []
+              },
+              {
+                "source": "dragon-cobre",
+                "label": "Dragão de Cobre",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 8,
+                "health": 8,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 8,
+            "health": 9,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "pantera",
+                "label": "Pantera da Sombra",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 3,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "escaravelho",
+            "name": "Escaravelho Nutriz",
+            "family": "insetos",
+            "tier": 4,
+            "attack": 2,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 164,
+        "health": 183,
+        "total": 347,
+        "dominant": "misto",
+        "leaders": [
+          "canideos",
+          "insetos",
+          "aves"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 2,
+          "insetos": 2,
+          "aquaticos": 0,
+          "aves": 2,
+          "dragoes": 1,
+          "neutros": 1
+        },
+        "universal": 0,
+        "composition": "menagerie-aves-retorno",
+        "compositionTags": [
+          "menagerie-aves-retorno",
+          "menagerie-morte",
+          "menagerie-dragoes-jogar"
+        ],
+        "diversity": 5,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-7",
+          "survivors": [
+            {
+              "cardId": "dragon-tempestade",
+              "attack": 155,
+              "health": 22,
+              "golden": false,
+              "keywords": "R"
+            }
+          ],
+          "attack": 155,
+          "health": 22,
+          "total": 177,
+          "dominant": "dragoes",
+          "leaders": [
+            "dragoes"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 0,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 1,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 1,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 8,
+      "seed": 9000014,
+      "rounds": 12,
+      "combats": 42,
+      "audited": 42,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-4",
+        "name": "Bot 5",
+        "preferredFamily": "aquaticos",
+        "strategy": "aquaticos-jogar",
+        "hp": 40,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "agua-viva",
+            "name": "Água-Viva Luminosa",
+            "family": "aquaticos",
+            "tier": 2,
+            "attack": 62,
+            "health": 62,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 57,
+                "health": 57,
+                "keywords": []
+              },
+              {
+                "source": "peixe",
+                "label": "Peixe-Palhaço",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 61,
+            "health": 65,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 56,
+                "health": 56,
+                "keywords": []
+              },
+              {
+                "source": "pelicano",
+                "label": "Pelicano Pescador",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abelha",
+            "name": "Abelha Sentinela",
+            "family": "insetos",
+            "tier": 2,
+            "attack": 60,
+            "health": 62,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 56,
+                "health": 56,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-prismatico",
+            "name": "Dragão Prismático",
+            "family": "dragoes",
+            "tier": 6,
+            "attack": 38,
+            "health": 40,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 33,
+                "health": 33,
+                "keywords": []
+              },
+              {
+                "source": "dragon-cobre",
+                "label": "Dragão de Cobre",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "flamingo",
+            "name": "Flamingo das Lagoas",
+            "family": "aves",
+            "tier": 3,
+            "attack": 36,
+            "health": 38,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 34,
+                "health": 34,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-prismatico",
+            "name": "Dragão Prismático",
+            "family": "dragoes",
+            "tier": 6,
+            "attack": 27,
+            "health": 29,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 24,
+                "health": 24,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-coral",
+            "name": "Dragão de Coral",
+            "family": "dragoes",
+            "tier": 4,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "S",
+            "buffHistory": [
+              {
+                "source": "dragon-coral",
+                "label": "Dragão de Coral",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 27,
+            "health": 27,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 23,
+                "health": 23,
+                "keywords": []
+              },
+              {
+                "source": "pica-pau",
+                "label": "Pica-Pau Ritmista",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          }
+        ],
+        "attack": 316,
+        "health": 330,
+        "total": 646,
+        "dominant": "dragoes",
+        "leaders": [
+          "dragoes"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 1,
+          "aquaticos": 1,
+          "aves": 2,
+          "dragoes": 3,
+          "neutros": 0
+        },
+        "universal": 0,
+        "composition": "menagerie-dragoes-jogar",
+        "compositionTags": [
+          "menagerie-dragoes-jogar",
+          "dragoes-turno"
+        ],
+        "diversity": 5,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-6",
+          "survivors": [
+            {
+              "cardId": "abelha",
+              "attack": 60,
+              "health": 59,
+              "golden": true,
+              "keywords": "G"
+            },
+            {
+              "cardId": "dragon-prismatico",
+              "attack": 38,
+              "health": 36,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "flamingo",
+              "attack": 36,
+              "health": 38,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "dragon-prismatico",
+              "attack": 27,
+              "health": 25,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "dragon-coral",
+              "attack": 5,
+              "health": 7,
+              "golden": false,
+              "keywords": "S"
+            },
+            {
+              "cardId": "abutre",
+              "attack": 39,
+              "health": 35,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 205,
+          "health": 200,
+          "total": 405,
+          "dominant": "dragoes",
+          "leaders": [
+            "dragoes"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 1,
+            "aquaticos": 0,
+            "aves": 2,
+            "dragoes": 3,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "menagerie-dragoes-jogar",
+          "compositionTags": [
+            "menagerie-dragoes-jogar",
+            "dragoes-turno"
+          ],
+          "diversity": 3,
+          "goldens": 1,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 8,
+      "seed": 9000015,
+      "rounds": 13,
+      "combats": 43,
+      "audited": 43,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-5",
+        "name": "Bot 6",
+        "preferredFamily": "felinos",
+        "strategy": "felinos-morte",
+        "hp": 27,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "moreia",
+            "name": "Moreia das Profundezas",
+            "family": "aquaticos",
+            "tier": 5,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 9,
+            "health": 11,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "aranha",
+            "name": "Aranha Tecelã",
+            "family": "insetos",
+            "tier": 5,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "ornitorrinco",
+            "name": "Ornitorrinco Curioso",
+            "family": "neutros",
+            "tier": 2,
+            "attack": 1,
+            "health": 1,
+            "golden": false,
+            "allFamilies": true,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 6,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "tatu",
+            "name": "Tatu Ancestral",
+            "family": "neutros",
+            "tier": 5,
+            "attack": 2,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 34,
+        "health": 52,
+        "total": 86,
+        "dominant": "misto",
+        "leaders": [
+          "canideos",
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 2,
+          "insetos": 1,
+          "aquaticos": 1,
+          "aves": 1,
+          "dragoes": 0,
+          "neutros": 2
+        },
+        "universal": 1,
+        "composition": "menagerie-morte",
+        "compositionTags": [
+          "menagerie-morte",
+          "canideos-morte"
+        ],
+        "diversity": 6,
+        "goldens": 1,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-2",
+          "survivors": [
+            {
+              "cardId": "aranha",
+              "attack": 64,
+              "health": 51,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "abutre",
+              "attack": 99,
+              "health": 11,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 163,
+          "health": 62,
+          "total": 225,
+          "dominant": "misto",
+          "leaders": [
+            "insetos",
+            "aves"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 1,
+            "aquaticos": 0,
+            "aves": 1,
+            "dragoes": 0,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 2,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 8,
+      "seed": 9000016,
+      "rounds": 15,
+      "combats": 48,
+      "audited": 48,
+      "alerts": 0,
+      "champion": {
+        "id": "human",
+        "name": "Bot 1",
+        "preferredFamily": "insetos",
+        "strategy": "insetos-enxame",
+        "hp": 40,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "filhote",
+            "name": "Filhote da Matilha",
+            "family": "canideos",
+            "tier": 1,
+            "attack": 31,
+            "health": 29,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              },
+              {
+                "source": "pantera",
+                "label": "Pantera da Sombra",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 9,
+                "health": 6,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 19,
+                "health": 19,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 42,
+            "health": 46,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "T",
+            "buffHistory": [
+              {
+                "source": "pantera",
+                "label": "Pantera da Sombra",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 6,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 30,
+                "health": 30,
+                "keywords": []
+              },
+              {
+                "source": "elefante",
+                "label": "Elefante Guardião",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 4,
+                "keywords": [
+                  "taunt"
+                ]
+              },
+              {
+                "source": "cupim",
+                "label": "Cupim Construtor",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-prismatico",
+            "name": "Dragão Prismático",
+            "family": "dragoes",
+            "tier": 6,
+            "attack": 34,
+            "health": 36,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 31,
+                "health": 31,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dente-sabre",
+            "name": "Dente-de-Sabre",
+            "family": "felinos",
+            "tier": 6,
+            "attack": 27,
+            "health": 29,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "GSC",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 17,
+                "health": 17,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "onca",
+            "name": "Onça dos Espíritos",
+            "family": "felinos",
+            "tier": 5,
+            "attack": 20,
+            "health": 24,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 14,
+                "health": 14,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 15,
+            "health": 17,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 9,
+                "health": 9,
+                "keywords": []
+              },
+              {
+                "source": "husky",
+                "label": "Husky das Montanhas",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "tatu",
+            "name": "Tatu Ancestral",
+            "family": "neutros",
+            "tier": 5,
+            "attack": 31,
+            "health": 34,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 29,
+                "health": 29,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "leoa",
+            "name": "Leoa Matriarca",
+            "family": "felinos",
+            "tier": 6,
+            "attack": 3,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 203,
+        "health": 220,
+        "total": 423,
+        "dominant": "felinos",
+        "leaders": [
+          "felinos"
+        ],
+        "votes": {
+          "felinos": 3,
+          "canideos": 2,
+          "insetos": 1,
+          "aquaticos": 0,
+          "aves": 0,
+          "dragoes": 1,
+          "neutros": 1
+        },
+        "universal": 0,
+        "composition": "felinos-morte",
+        "compositionTags": [
+          "felinos-morte",
+          "menagerie-dragoes-jogar",
+          "menagerie-morte"
+        ],
+        "diversity": 5,
+        "goldens": 3,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-5",
+          "survivors": [
+            {
+              "cardId": "dente-sabre",
+              "attack": 31,
+              "health": 20,
+              "golden": true,
+              "keywords": "GC"
+            },
+            {
+              "cardId": "onca",
+              "attack": 24,
+              "health": 2,
+              "golden": true,
+              "keywords": "G"
+            },
+            {
+              "cardId": "lobo-ancestral",
+              "attack": 15,
+              "health": 6,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "tatu",
+              "attack": 31,
+              "health": 21,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 101,
+          "health": 49,
+          "total": 150,
+          "dominant": "felinos",
+          "leaders": [
+            "felinos"
+          ],
+          "votes": {
+            "felinos": 2,
+            "canideos": 1,
+            "insetos": 0,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 0,
+            "neutros": 1
+          },
+          "universal": 0,
+          "composition": "menagerie-morte",
+          "compositionTags": [
+            "menagerie-morte"
+          ],
+          "diversity": 3,
+          "goldens": 2,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 9,
+      "seed": 9000017,
+      "rounds": 12,
+      "combats": 40,
+      "audited": 40,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-7",
+        "name": "Bot 8",
+        "preferredFamily": "insetos",
+        "strategy": "insetos-carapaca",
+        "hp": 22,
+        "tier": 6,
+        "goldCap": 12,
+        "board": [
+          {
+            "cardId": "coiote",
+            "name": "Coiote dos Ecos",
+            "family": "canideos",
+            "tier": 4,
+            "attack": 11,
+            "health": 15,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "lobo-alfa",
+                "label": "Lobo Alfa",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 6,
+                "health": 6,
+                "keywords": []
+              },
+              {
+                "source": "gato-deserto",
+                "label": "Gato do Deserto",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "pelicano",
+                "label": "Pelicano Pescador",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 7,
+            "health": 9,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-rubi",
+            "name": "Dragão de Rubi",
+            "family": "dragoes",
+            "tier": 5,
+            "attack": 5,
+            "health": 10,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "aranha",
+            "name": "Aranha Tecelã",
+            "family": "insetos",
+            "tier": 5,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "mariposa",
+            "name": "Mariposa de Jade",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 4,
+            "health": 8,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "cervo",
+            "name": "Cervo da Alvorada",
+            "family": "neutros",
+            "tier": 5,
+            "attack": 2,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "mariposa",
+            "name": "Mariposa de Jade",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 2,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 43,
+        "health": 68,
+        "total": 111,
+        "dominant": "insetos",
+        "leaders": [
+          "insetos"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 5,
+          "aquaticos": 0,
+          "aves": 1,
+          "dragoes": 1,
+          "neutros": 1
+        },
+        "universal": 0,
+        "composition": "insetos-carapaca",
+        "compositionTags": [
+          "insetos-carapaca",
+          "menagerie-dragoes-inicio"
+        ],
+        "diversity": 5,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-6",
+          "survivors": [
+            {
+              "cardId": "coiote",
+              "attack": 11,
+              "health": 6,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "rainha",
+              "attack": 43,
+              "health": 36,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "dragon-rubi",
+              "attack": 5,
+              "health": 7,
+              "golden": true,
+              "keywords": "G"
+            },
+            {
+              "cardId": "rainha",
+              "attack": 41,
+              "health": 43,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "aranha",
+              "attack": 40,
+              "health": 42,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "mariposa",
+              "attack": 16,
+              "health": 20,
+              "golden": true,
+              "keywords": "GSRP"
+            },
+            {
+              "cardId": "cervo",
+              "attack": 2,
+              "health": 5,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "mariposa",
+              "attack": 26,
+              "health": 28,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "abutre",
+              "attack": 3,
+              "health": 1,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 187,
+          "health": 188,
+          "total": 375,
+          "dominant": "insetos",
+          "leaders": [
+            "insetos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 1,
+            "insetos": 5,
+            "aquaticos": 0,
+            "aves": 1,
+            "dragoes": 1,
+            "neutros": 1
+          },
+          "universal": 0,
+          "composition": "insetos-carapaca",
+          "compositionTags": [
+            "insetos-carapaca",
+            "menagerie-dragoes-inicio"
+          ],
+          "diversity": 5,
+          "goldens": 2,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 9,
+      "seed": 9000018,
+      "rounds": 13,
+      "combats": 44,
+      "audited": 44,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-6",
+        "name": "Bot 7",
+        "preferredFamily": "neutros",
+        "strategy": "neutros-turno",
+        "hp": 27,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 13,
+            "health": 13,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "pantera",
+                "label": "Pantera da Sombra",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 6,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "leviata",
+            "name": "Leviatã Abissal",
+            "family": "aquaticos",
+            "tier": 6,
+            "attack": 3,
+            "health": 9,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "T",
+            "buffHistory": []
+          },
+          {
+            "cardId": "dragon-areia",
+            "name": "Dragão de Areia",
+            "family": "dragoes",
+            "tier": 2,
+            "attack": 2,
+            "health": 2,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 6,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "tatu",
+            "name": "Tatu Ancestral",
+            "family": "neutros",
+            "tier": 5,
+            "attack": 2,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 42,
+        "health": 64,
+        "total": 106,
+        "dominant": "aves",
+        "leaders": [
+          "aves"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 1,
+          "aquaticos": 1,
+          "aves": 3,
+          "dragoes": 1,
+          "neutros": 2
+        },
+        "universal": 0,
+        "composition": "menagerie-aves-retorno",
+        "compositionTags": [
+          "menagerie-aves-retorno",
+          "menagerie-morte",
+          "aves-retorno"
+        ],
+        "diversity": 6,
+        "goldens": 1,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-5",
+          "survivors": [
+            {
+              "cardId": "token-soldado",
+              "attack": 4,
+              "health": 4,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 4,
+              "health": 4,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "lobo-ancestral",
+              "attack": 34,
+              "health": 35,
+              "golden": false,
+              "keywords": "R"
+            },
+            {
+              "cardId": "dragon-areia",
+              "attack": 2,
+              "health": 1,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 44,
+          "health": 44,
+          "total": 88,
+          "dominant": "insetos",
+          "leaders": [
+            "insetos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 1,
+            "insetos": 2,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 1,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 3,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 9,
+      "seed": 9000019,
+      "rounds": 14,
+      "combats": 46,
+      "audited": 46,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-5",
+        "name": "Bot 6",
+        "preferredFamily": "insetos",
+        "strategy": "insetos-carapaca",
+        "hp": 4,
+        "tier": 6,
+        "goldCap": 15,
+        "board": [
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "onca",
+            "name": "Onça dos Espíritos",
+            "family": "felinos",
+            "tier": 5,
+            "attack": 6,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "tigre",
+                "label": "Tigre da Aurora",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 1,
+                "keywords": []
+              },
+              {
+                "source": "sucuarana",
+                "label": "Suçuarana Mentora",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 10,
+            "health": 16,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "pelicano",
+                "label": "Pelicano Pescador",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "baleia",
+            "name": "Baleia Estelar",
+            "family": "aquaticos",
+            "tier": 5,
+            "attack": 5,
+            "health": 11,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "dragon-rubi",
+            "name": "Dragão de Rubi",
+            "family": "dragoes",
+            "tier": 5,
+            "attack": 2,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 6,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 43,
+        "health": 74,
+        "total": 117,
+        "dominant": "neutros",
+        "leaders": [
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 1,
+          "canideos": 1,
+          "insetos": 1,
+          "aquaticos": 1,
+          "aves": 1,
+          "dragoes": 1,
+          "neutros": 3
+        },
+        "universal": 0,
+        "composition": "menagerie-morte",
+        "compositionTags": [
+          "menagerie-morte",
+          "menagerie-dragoes-inicio"
+        ],
+        "diversity": 7,
+        "goldens": 2,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-7",
+          "survivors": [
+            {
+              "cardId": "rainha",
+              "attack": 38,
+              "health": 18,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "baleia",
+              "attack": 38,
+              "health": 34,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "abutre",
+              "attack": 48,
+              "health": 46,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 124,
+          "health": 98,
+          "total": 222,
+          "dominant": "misto",
+          "leaders": [
+            "insetos",
+            "aquaticos",
+            "aves"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 0,
+            "insetos": 1,
+            "aquaticos": 1,
+            "aves": 1,
+            "dragoes": 0,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 3,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 9,
+      "seed": 9000020,
+      "rounds": 14,
+      "combats": 49,
+      "audited": 49,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-1",
+        "name": "Bot 2",
+        "preferredFamily": "aves",
+        "strategy": "aves-retorno",
+        "hp": 17,
+        "tier": 6,
+        "goldCap": 15,
+        "board": [
+          {
+            "cardId": "baleia",
+            "name": "Baleia Estelar",
+            "family": "aquaticos",
+            "tier": 5,
+            "attack": 39,
+            "health": 44,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 33,
+                "health": 33,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "escaravelho",
+            "name": "Escaravelho Nutriz",
+            "family": "insetos",
+            "tier": 4,
+            "attack": 15,
+            "health": 18,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 13,
+                "health": 13,
+                "keywords": []
+              },
+              {
+                "source": "pardal",
+                "label": "Pardal Mensageiro",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 30,
+            "health": 33,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "T",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 22,
+                "health": 22,
+                "keywords": []
+              },
+              {
+                "source": "elefante",
+                "label": "Elefante Guardião",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": [
+                  "taunt"
+                ]
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              },
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "filhote",
+            "name": "Filhote da Matilha",
+            "family": "canideos",
+            "tier": 1,
+            "attack": 27,
+            "health": 29,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "pantera",
+                "label": "Pantera da Sombra",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 3,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "pelicano",
+                "label": "Pelicano Pescador",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 17,
+                "health": 17,
+                "keywords": []
+              },
+              {
+                "source": "lobo-alfa",
+                "label": "Lobo Alfa",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "coiote",
+            "name": "Coiote dos Ecos",
+            "family": "canideos",
+            "tier": 4,
+            "attack": 19,
+            "health": 20,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "husky",
+                "label": "Husky das Montanhas",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              },
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 12,
+                "health": 12,
+                "keywords": []
+              },
+              {
+                "source": "lobo-alfa",
+                "label": "Lobo Alfa",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 27,
+            "health": 33,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 20,
+                "health": 20,
+                "keywords": []
+              },
+              {
+                "source": "pardal",
+                "label": "Pardal Mensageiro",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 1,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "dragon-prismatico",
+            "name": "Dragão Prismático",
+            "family": "dragoes",
+            "tier": 6,
+            "attack": 32,
+            "health": 33,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "dragon-prismatico",
+                "label": "Dragão Prismático",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 28,
+                "health": 28,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "escaravelho",
+            "name": "Escaravelho Nutriz",
+            "family": "insetos",
+            "tier": 4,
+            "attack": 2,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 196,
+        "health": 221,
+        "total": 417,
+        "dominant": "insetos",
+        "leaders": [
+          "insetos"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 2,
+          "insetos": 4,
+          "aquaticos": 1,
+          "aves": 0,
+          "dragoes": 1,
+          "neutros": 1
+        },
+        "universal": 0,
+        "composition": "menagerie-dragoes-jogar",
+        "compositionTags": [
+          "menagerie-dragoes-jogar",
+          "menagerie-morte",
+          "insetos-enxame"
+        ],
+        "diversity": 5,
+        "goldens": 1,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-2",
+          "survivors": [
+            {
+              "cardId": "baleia",
+              "attack": 75,
+              "health": 85,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "token-soldado",
+              "attack": 55,
+              "health": 43,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "filhote",
+              "attack": 51,
+              "health": 40,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 181,
+          "health": 168,
+          "total": 349,
+          "dominant": "misto",
+          "leaders": [
+            "canideos",
+            "insetos",
+            "aquaticos"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 1,
+            "insetos": 1,
+            "aquaticos": 1,
+            "aves": 0,
+            "dragoes": 0,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "formacao",
+          "compositionTags": [],
+          "diversity": 3,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 10,
+      "seed": 9000021,
+      "rounds": 13,
+      "combats": 46,
+      "audited": 46,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-7",
+        "name": "Bot 8",
+        "preferredFamily": "aves",
+        "strategy": "aves-retorno",
+        "hp": 23,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "dragon-ametista",
+            "name": "Dragão de Ametista",
+            "family": "dragoes",
+            "tier": 3,
+            "attack": 25,
+            "health": 24,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "S",
+            "buffHistory": [
+              {
+                "source": "dragon-cobre",
+                "label": "Dragão de Cobre",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 14,
+                "health": 14,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 0,
+                "keywords": []
+              },
+              {
+                "source": "dragon-ancestral",
+                "label": "Dragão Ancestral",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "dragon-ancestral",
+                "label": "Dragão Ancestral",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abelha",
+            "name": "Abelha Sentinela",
+            "family": "insetos",
+            "tier": 2,
+            "attack": 12,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "cupim",
+                "label": "Cupim Construtor",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              },
+              {
+                "source": "dragon-nevoa",
+                "label": "Dragão de Névoa",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "baleia",
+            "name": "Baleia Estelar",
+            "family": "aquaticos",
+            "tier": 5,
+            "attack": 11,
+            "health": 22,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 6,
+            "health": 8,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "gato-deserto",
+                "label": "Gato do Deserto",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 6,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "rainha",
+            "name": "Rainha do Enxame",
+            "family": "insetos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 6,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "tatu",
+            "name": "Tatu Ancestral",
+            "family": "neutros",
+            "tier": 5,
+            "attack": 3,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          }
+        ],
+        "attack": 82,
+        "health": 109,
+        "total": 191,
+        "dominant": "insetos",
+        "leaders": [
+          "insetos"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 1,
+          "insetos": 3,
+          "aquaticos": 1,
+          "aves": 2,
+          "dragoes": 1,
+          "neutros": 2
+        },
+        "universal": 0,
+        "composition": "menagerie-morte",
+        "compositionTags": [
+          "menagerie-morte",
+          "menagerie-aves-retorno",
+          "insetos-enxame"
+        ],
+        "diversity": 6,
+        "goldens": 3,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "B",
+          "opponent": "bot-5",
+          "survivors": [
+            {
+              "cardId": "dragon-ametista",
+              "attack": 72,
+              "health": 46,
+              "golden": false,
+              "keywords": "R"
+            },
+            {
+              "cardId": "baleia",
+              "attack": 58,
+              "health": 34,
+              "golden": true,
+              "keywords": "GR"
+            },
+            {
+              "cardId": "lobo-ancestral",
+              "attack": 48,
+              "health": 3,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "garca",
+              "attack": 40,
+              "health": 48,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 218,
+          "health": 131,
+          "total": 349,
+          "dominant": "misto",
+          "leaders": [
+            "canideos",
+            "aquaticos",
+            "aves",
+            "dragoes"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 1,
+            "insetos": 0,
+            "aquaticos": 1,
+            "aves": 1,
+            "dragoes": 1,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "menagerie-aves-retorno",
+          "compositionTags": [
+            "menagerie-aves-retorno"
+          ],
+          "diversity": 4,
+          "goldens": 1,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 10,
+      "seed": 9000022,
+      "rounds": 12,
+      "combats": 42,
+      "audited": 42,
+      "alerts": 0,
+      "champion": {
+        "id": "human",
+        "name": "Bot 1",
+        "preferredFamily": "dragoes",
+        "strategy": "dragoes-turno",
+        "hp": 16,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "aranha",
+            "name": "Aranha Tecelã",
+            "family": "insetos",
+            "tier": 5,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "quimera",
+            "name": "Quimera dos Reinos",
+            "family": "neutros",
+            "tier": 4,
+            "attack": 8,
+            "health": 14,
+            "golden": false,
+            "allFamilies": true,
+            "keywords": "T",
+            "buffHistory": [
+              {
+                "source": "dragon-ancestral",
+                "label": "Dragão Ancestral",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              },
+              {
+                "source": "orca",
+                "label": "Orca dos Mares",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 6,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "dragon-areia",
+            "name": "Dragão de Areia",
+            "family": "dragoes",
+            "tier": 2,
+            "attack": 20,
+            "health": 20,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "dragon-cobre",
+                "label": "Dragão de Cobre",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 8,
+                "health": 8,
+                "keywords": []
+              },
+              {
+                "source": "dragon-ancestral",
+                "label": "Dragão Ancestral",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              },
+              {
+                "source": "dragon-ancestral",
+                "label": "Dragão Ancestral",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "beija-flor",
+                "label": "Beija-Flor Viajante",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 0,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "tatu",
+            "name": "Tatu Ancestral",
+            "family": "neutros",
+            "tier": 5,
+            "attack": 2,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 57,
+        "health": 79,
+        "total": 136,
+        "dominant": "neutros",
+        "leaders": [
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 0,
+          "canideos": 2,
+          "insetos": 1,
+          "aquaticos": 0,
+          "aves": 2,
+          "dragoes": 1,
+          "neutros": 3
+        },
+        "universal": 1,
+        "composition": "menagerie-morte",
+        "compositionTags": [
+          "menagerie-morte",
+          "aves-retorno",
+          "canideos-morte"
+        ],
+        "diversity": 6,
+        "goldens": 1,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-6",
+          "survivors": [
+            {
+              "cardId": "aranha",
+              "attack": 37,
+              "health": 36,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "lobo-ancestral",
+              "attack": 35,
+              "health": 18,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "dragon-areia",
+              "attack": 53,
+              "health": 45,
+              "golden": true,
+              "keywords": "G"
+            },
+            {
+              "cardId": "bisao",
+              "attack": 3,
+              "health": 2,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "abutre",
+              "attack": 30,
+              "health": 28,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 158,
+          "health": 129,
+          "total": 287,
+          "dominant": "misto",
+          "leaders": [
+            "canideos",
+            "insetos",
+            "aves",
+            "dragoes",
+            "neutros"
+          ],
+          "votes": {
+            "felinos": 0,
+            "canideos": 1,
+            "insetos": 1,
+            "aquaticos": 0,
+            "aves": 1,
+            "dragoes": 1,
+            "neutros": 1
+          },
+          "universal": 0,
+          "composition": "menagerie-morte",
+          "compositionTags": [
+            "menagerie-morte"
+          ],
+          "diversity": 5,
+          "goldens": 1,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 10,
+      "seed": 9000023,
+      "rounds": 12,
+      "combats": 40,
+      "audited": 40,
+      "alerts": 0,
+      "champion": {
+        "id": "bot-6",
+        "name": "Bot 7",
+        "preferredFamily": "dragoes",
+        "strategy": "dragoes-turno",
+        "hp": 30,
+        "tier": 6,
+        "goldCap": 15,
+        "board": [
+          {
+            "cardId": "dente-sabre",
+            "name": "Dente-de-Sabre",
+            "family": "felinos",
+            "tier": 6,
+            "attack": 5,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "SC",
+            "buffHistory": []
+          },
+          {
+            "cardId": "dragon-coral",
+            "name": "Dragão de Coral",
+            "family": "dragoes",
+            "tier": 4,
+            "attack": 19,
+            "health": 21,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "S",
+            "buffHistory": [
+              {
+                "source": "dragon-coral",
+                "label": "Dragão de Coral",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 12,
+                "health": 12,
+                "keywords": []
+              },
+              {
+                "source": "dragon-cobre",
+                "label": "Dragão de Cobre",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 4,
+                "health": 4,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "louva-deus",
+            "name": "Louva-a-deus Jade",
+            "family": "insetos",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "P",
+            "buffHistory": []
+          },
+          {
+            "cardId": "baleia",
+            "name": "Baleia Estelar",
+            "family": "aquaticos",
+            "tier": 5,
+            "attack": 5,
+            "health": 11,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 5,
+            "health": 7,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 6,
+            "health": 12,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": []
+          },
+          {
+            "cardId": "abutre",
+            "name": "Abutre do Retorno",
+            "family": "aves",
+            "tier": 5,
+            "attack": 3,
+            "health": 4,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 57,
+        "health": 83,
+        "total": 140,
+        "dominant": "aves",
+        "leaders": [
+          "aves"
+        ],
+        "votes": {
+          "felinos": 1,
+          "canideos": 1,
+          "insetos": 1,
+          "aquaticos": 1,
+          "aves": 3,
+          "dragoes": 1,
+          "neutros": 2
+        },
+        "universal": 0,
+        "composition": "menagerie-aves-retorno",
+        "compositionTags": [
+          "menagerie-aves-retorno",
+          "aves-retorno",
+          "menagerie-morte"
+        ],
+        "diversity": 7,
+        "goldens": 1,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-2",
+          "survivors": [
+            {
+              "cardId": "dente-sabre",
+              "attack": 52,
+              "health": 59,
+              "golden": false,
+              "keywords": "RC"
+            },
+            {
+              "cardId": "dragon-coral",
+              "attack": 66,
+              "health": 66,
+              "golden": false,
+              "keywords": "R"
+            },
+            {
+              "cardId": "lobo-ancestral",
+              "attack": 47,
+              "health": 44,
+              "golden": false,
+              "keywords": ""
+            },
+            {
+              "cardId": "garca",
+              "attack": 43,
+              "health": 36,
+              "golden": false,
+              "keywords": ""
+            }
+          ],
+          "attack": 208,
+          "health": 205,
+          "total": 413,
+          "dominant": "misto",
+          "leaders": [
+            "felinos",
+            "canideos",
+            "aves",
+            "dragoes"
+          ],
+          "votes": {
+            "felinos": 1,
+            "canideos": 1,
+            "insetos": 0,
+            "aquaticos": 0,
+            "aves": 1,
+            "dragoes": 1,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "menagerie-aves-retorno",
+          "compositionTags": [
+            "menagerie-aves-retorno"
+          ],
+          "diversity": 4,
+          "goldens": 0,
+          "synergies": []
+        }
+      }
+    },
+    {
+      "maxBoard": 10,
+      "seed": 9000024,
+      "rounds": 14,
+      "combats": 43,
+      "audited": 43,
+      "alerts": 0,
+      "champion": {
+        "id": "human",
+        "name": "Bot 1",
+        "preferredFamily": "neutros",
+        "strategy": "neutros-turno",
+        "hp": 13,
+        "tier": 6,
+        "goldCap": 10,
+        "board": [
+          {
+            "cardId": "dente-sabre",
+            "name": "Dente-de-Sabre",
+            "family": "felinos",
+            "tier": 6,
+            "attack": 5,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "SC",
+            "buffHistory": []
+          },
+          {
+            "cardId": "dragon-tempestade",
+            "name": "Dragão da Tempestade",
+            "family": "dragoes",
+            "tier": 4,
+            "attack": 172,
+            "health": 176,
+            "golden": true,
+            "allFamilies": false,
+            "keywords": "G",
+            "buffHistory": [
+              {
+                "source": "dragon-tempestade",
+                "label": "Dragão da Tempestade",
+                "reason": "onPlay",
+                "scope": "permanent",
+                "attack": 166,
+                "health": 166,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "coiote",
+            "name": "Coiote dos Ecos",
+            "family": "canideos",
+            "tier": 4,
+            "attack": 9,
+            "health": 11,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "lobo-alfa",
+                "label": "Lobo Alfa",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 6,
+                "health": 6,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "lobo-ancestral",
+            "name": "Lobo Ancestral",
+            "family": "canideos",
+            "tier": 6,
+            "attack": 7,
+            "health": 9,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "lobo-alfa",
+                "label": "Lobo Alfa",
+                "reason": "end",
+                "scope": "permanent",
+                "attack": 2,
+                "health": 2,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "tubarao",
+            "name": "Tubarão de Recife",
+            "family": "aquaticos",
+            "tier": 3,
+            "attack": 5,
+            "health": 10,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "orca",
+                "label": "Orca dos Mares",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 0,
+                "health": 6,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "garca",
+            "name": "Garça dos Ciclos",
+            "family": "aves",
+            "tier": 6,
+            "attack": 4,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "cupim",
+            "name": "Cupim Construtor",
+            "family": "insetos",
+            "tier": 1,
+            "attack": 2,
+            "health": 3,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": [
+              {
+                "source": "cupim",
+                "label": "Cupim Construtor",
+                "reason": "play",
+                "scope": "permanent",
+                "attack": 1,
+                "health": 1,
+                "keywords": []
+              }
+            ]
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "bisao",
+            "name": "Bisão das Alianças",
+            "family": "neutros",
+            "tier": 6,
+            "attack": 3,
+            "health": 6,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          },
+          {
+            "cardId": "tatu",
+            "name": "Tatu Ancestral",
+            "family": "neutros",
+            "tier": 5,
+            "attack": 2,
+            "health": 5,
+            "golden": false,
+            "allFamilies": false,
+            "keywords": "",
+            "buffHistory": []
+          }
+        ],
+        "attack": 212,
+        "health": 238,
+        "total": 450,
+        "dominant": "neutros",
+        "leaders": [
+          "neutros"
+        ],
+        "votes": {
+          "felinos": 1,
+          "canideos": 2,
+          "insetos": 1,
+          "aquaticos": 1,
+          "aves": 1,
+          "dragoes": 1,
+          "neutros": 3
+        },
+        "universal": 0,
+        "composition": "menagerie-morte",
+        "compositionTags": [
+          "menagerie-morte",
+          "menagerie-aves-retorno",
+          "menagerie-dragoes-jogar"
+        ],
+        "diversity": 7,
+        "goldens": 1,
+        "synergies": [],
+        "lastCombat": {
+          "result": "win",
+          "side": "A",
+          "opponent": "bot-1",
+          "survivors": [
+            {
+              "cardId": "dente-sabre",
+              "attack": 23,
+              "health": 14,
+              "golden": false,
+              "keywords": "C"
+            },
+            {
+              "cardId": "dragon-tempestade",
+              "attack": 201,
+              "health": 129,
+              "golden": true,
+              "keywords": "GR"
+            },
+            {
+              "cardId": "token-espirito",
+              "attack": 9,
+              "health": 9,
+              "golden": false,
+              "keywords": "T"
+            },
+            {
+              "cardId": "token-espirito",
+              "attack": 9,
+              "health": 9,
+              "golden": false,
+              "keywords": "T"
+            }
+          ],
+          "attack": 242,
+          "health": 161,
+          "total": 403,
+          "dominant": "canideos",
+          "leaders": [
+            "canideos"
+          ],
+          "votes": {
+            "felinos": 1,
+            "canideos": 2,
+            "insetos": 0,
+            "aquaticos": 0,
+            "aves": 0,
+            "dragoes": 1,
+            "neutros": 0
+          },
+          "universal": 0,
+          "composition": "menagerie-dragoes-jogar",
+          "compositionTags": [
+            "menagerie-dragoes-jogar"
+          ],
+          "diversity": 3,
+          "goldens": 1,
+          "synergies": []
+        }
+      }
+    }
+  ],
+  "note": "Validação funcional por limite, quatro lobbies por opção; não demonstra equilíbrio comparável entre campos de tamanhos diferentes."
+}

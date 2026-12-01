@@ -1,0 +1,35 @@
+{
+  "htmlSha256": "d112e553a112624d2065b2c66701420b40af74700a9830fe97c87e782d66632c",
+  "dataSha256": "e5cc87aa616af38c7aa159d4c2f442c68cac98ba7c0842f9f96a5e959e75d521",
+  "checks": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "phases": true,
+      "menagerieSeparate": true,
+      "search": true,
+      "overlaps": true,
+      "matchups": true,
+      "championBoard": true,
+      "images": true,
+      "noOverflow": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "phases": true,
+      "menagerieSeparate": true,
+      "search": true,
+      "overlaps": true,
+      "matchups": true,
+      "championBoard": true,
+      "images": true,
+      "noOverflow": true
+    }
+  ],
+  "errors": []
+}

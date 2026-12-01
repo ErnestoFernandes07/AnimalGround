@@ -1,0 +1,19 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{pathToFileURL}=require('node:url'),{root,sha}=require('../scripts/project-files.cjs');
+const args=process.argv.slice(2),index=args.indexOf('--playwright'),{chromium}=require(index<0?'playwright':args[index+1]),data=require('./resultados/fases.json'),out=path.join(root,'outputs/interface/fases');fs.mkdirSync(out,{recursive:true});
+async function main(){
+  const executablePath=[chromium.executablePath(),...['ProgramFiles','ProgramFiles(x86)'].flatMap(k=>process.env[k]?[path.join(process.env[k],'Microsoft/Edge/Application/msedge.exe'),path.join(process.env[k],'Google/Chrome/Application/chrome.exe')]:[])].find(p=>fs.existsSync(p));
+  const browser=await chromium.launch({headless:true,executablePath}),checks=[],errors=[];
+  try{for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){const page=await browser.newPage({viewport});page.on('pageerror',e=>errors.push(e.message));await page.goto(pathToFileURL(path.join(__dirname,'resultados/fases.html')).href);
+    assert.equal(await page.locator('#card-rows tr').count(),84);assert.equal(await page.locator('#archetypes tr').count(),14);assert.equal(await page.locator('#echoes tr').count(),4);assert.equal(await page.locator('#pivots tr').count(),13);assert.equal(await page.locator('#overview article').count(),3);
+    const initialPhase=await page.locator('#phase').inputValue(),mostPresent=data.cards.filter(c=>c.phase===initialPhase).reduce((a,b)=>b.championPresence>a.championPresence?b:a);
+    assert.equal(await page.locator('#card-rows tr').first().locator('td b').textContent(),mostPresent.name);await page.screenshot({path:path.join(out,`resumo-${viewport.width}.png`)});
+    for(const phase of ['early','mid','late']){await page.selectOption('#phase',phase);assert.equal(await page.locator('#card-rows tr').count(),84);assert.equal(await page.locator('#effects tr').count(),data.counterfactuals.effects.filter(c=>c.phase===phase).length);assert.ok((await page.locator('#phase-note').textContent()).includes(data.phases.find(p=>p.id===phase).name));}
+    await page.check('#keys-only');assert.equal(await page.locator('#card-rows tr').count(),17);await page.selectOption('#family','neutros');assert.equal(await page.locator('#card-rows tr').count(),5);await page.fill('#search','Sagui');assert.equal(await page.locator('#card-rows tr').count(),1);assert.ok((await page.locator('#card-rows').textContent()).includes(data.cards.find(c=>c.id==='sagui'&&c.phase==='late').combatTurns.toLocaleString('pt-BR')));await page.fill('#search','');await page.uncheck('#keys-only');await page.selectOption('#family','all');await page.selectOption('#sort','adjusted');
+    const mostAdjusted=data.cards.filter(c=>c.phase==='late'&&c.adjustedScoreDelta!==null).reduce((a,b)=>b.adjustedScoreDelta>a.adjustedScoreDelta?b:a);assert.equal(await page.locator('#card-rows tr').first().locator('td b').textContent(),mostAdjusted.name);
+    await page.locator('#phase').scrollIntoViewIfNeeded();await page.screenshot({path:path.join(out,`cartas-${viewport.width}.png`)});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth<3));await page.locator('#examples details').first().locator('summary').click();assert.ok(await page.locator('#examples details').first().getAttribute('open')!==null);
+    checks.push({viewport,phases:true,all84Cards:true,keysAndFamilyFilter:true,search:true,adjustedSort:true,examples:true,noOverflow:true});await page.close();}
+    assert.deepEqual(errors,[]);fs.writeFileSync(path.join(__dirname,'resultados/verificacao-fases.json'),JSON.stringify({htmlSha256:sha('simulador/resultados/fases.html'),dataSha256:sha('simulador/resultados/fases.json'),checks,errors},null,2)+'\n');console.log(JSON.stringify({checks,errors}));
+  }finally{await browser.close();}
+}
+main().catch(e=>{console.error(e);process.exitCode=1;});

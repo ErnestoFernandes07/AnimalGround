@@ -1,0 +1,938 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-30",
+  "prompts": [
+    {
+      "id": "gatinho",
+      "name": "Gatinho do Bosque",
+      "family": "felinos",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/gatinho.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a small alert tawny woodland kitten on a mossy log, delicate real whiskers, warm gentle eyes. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "cao",
+      "name": "Cão de Guarda",
+      "family": "canideos",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/cao.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a sturdy vigilant brown guard dog standing protectively, muscular working-dog anatomy, leather collar without tags. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "formiga",
+      "name": "Formiga Operária",
+      "family": "insetos",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/formiga.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a worker ant in extreme macro, russet chitin, anatomically clear six legs and antennae, forest floor. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "peixe",
+      "name": "Peixe-Palhaço",
+      "family": "aquaticos",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/peixe.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a vivid orange and white clownfish hovering among anemones, realistic underwater optics. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "pardal",
+      "name": "Pardal Mensageiro",
+      "family": "aves",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/pardal.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a small brown sparrow with finely layered feathers, poised on a twig, lively but natural. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "dragonete",
+      "name": "Dragonete de Brasa",
+      "family": "dragoes",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/dragonete.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Small juvenile ember wyvern, charcoal scales with warm russet throat, modest backward horns. POSE: springing up from a sun-warmed rock at the instant of first takeoff, rear toes just leaving stone, wings sweeping forcefully downward, tail curved left, head looking upward right. Side view at animal height. Dusky volcanic grassland, drifting ember sparks, warm evening rim light.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "tartaruga",
+      "name": "Tartaruga Anciã",
+      "family": "neutros",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/tartaruga.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an ancient broad-shelled forest tortoise with weathered scutes, protective calm stance. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "lince",
+      "name": "Lince das Neves",
+      "family": "felinos",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/lince.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a snow lynx with tufted ears, thick pale fur and spotted coat, crouched with focused predatory eyes. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "lobo",
+      "name": "Lobo Cinzento",
+      "family": "canideos",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/lobo.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a powerful gray wolf, teeth slightly bared, alert and threatening, misty pine woodland. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "abelha",
+      "name": "Abelha Sentinela",
+      "family": "insetos",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/abelha.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a sentinel honeybee in realistic macro flight, fine amber hairs, translucent wings and striped abdomen. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "caranguejo",
+      "name": "Caranguejo de Coral",
+      "family": "aquaticos",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/caranguejo.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a coral crab with massive raised defensive pincers, copper shell, rockpool and subtle underwater rays. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "coruja",
+      "name": "Coruja Sábia",
+      "family": "aves",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/coruja.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a wise brown owl staring intensely from a branch, detailed feathers, calm moonlit face. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "dragon-cobre",
+      "name": "Dragão de Cobre",
+      "family": "dragoes",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/dragon-cobre.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Lean adult desert wyvern, natural copper-brown scales with ochre wing membranes, long narrow muzzle and swept horns. POSE: banking sharply left in midair above a rocky canyon, underside visible, near wing foreshortened while far wing fully extended, hind legs tucked, tail acts as rudder. Viewed from below off-center; bright angled afternoon sun.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "raposa",
+      "name": "Raposa Mercadora",
+      "family": "neutros",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/raposa.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a cunning russet fox with intelligent narrow eyes, graceful woodland stance, a small plain pouch nearby. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "pantera",
+      "name": "Pantera da Sombra",
+      "family": "felinos",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/pantera.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a black panther stalking low, wet black fur showing faint rosettes, bared fangs, green eyes. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "husky",
+      "name": "Husky das Montanhas",
+      "family": "canideos",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/husky.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a rugged gray and white husky braced against alpine wind, muscular shoulders, ice-blue eyes. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "besouro",
+      "name": "Besouro de Âmbar",
+      "family": "insetos",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/besouro.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an amber scarab beetle, thick polished armored elytra, tiny realistic mandibles, macro resin-lit scene. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "tubarao",
+      "name": "Tubarão de Recife",
+      "family": "aquaticos",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/tubarao.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a reef shark rushing toward camera at a slight angle, mouth open showing sharp teeth, realistic streamlined anatomy. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "pelicano",
+      "name": "Pelicano Pescador",
+      "family": "aves",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/pelicano.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a large pelican lifting from a lagoon, long beak and throat pouch, detailed pale feathers. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "dragon-ametista",
+      "name": "Dragão de Ametista",
+      "family": "dragoes",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/dragon-ametista.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Sleek nocturnal wyvern with NATURAL muted violet-gray scales and smoky plum wing membranes, not gemstone material. POSE: hanging head downward from a ruined stone arch by its hind claws like a bat, very long neck curling toward viewer, one vast wing partially opening downward, tail hooked behind the arch. Strong inverted silhouette. Cold moonlight and subtle mist, sinister focused eyes.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "capivara",
+      "name": "Capivara Amigável",
+      "family": "neutros",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/capivara.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a dignified capybara resting beside a quiet river, realistic coarse brown fur, gentle friendly expression. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "tigre",
+      "name": "Tigre da Aurora",
+      "family": "felinos",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/tigre.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an aggressive enormous orange tiger mid-prowl, broad head, snarling fangs, dramatic dawn rays and striped fur. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "lobo-alfa",
+      "name": "Lobo Alfa",
+      "family": "canideos",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/lobo-alfa.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a formidable dark-gray alpha wolf, raised hackles, scarred muzzle, threatening stare, moonlit mountain ridge. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "vaga-lume",
+      "name": "Vaga-lume Solar",
+      "family": "insetos",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/vaga-lume.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a luminous firefly in extreme macro with a solar-gold glowing abdomen, delicate wing covers, realistic insect anatomy. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "orca",
+      "name": "Orca dos Mares",
+      "family": "aquaticos",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/orca.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a powerful orca breaching through deep blue water, dramatic black-white markings and splashing spray. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "aguia",
+      "name": "Águia Real",
+      "family": "aves",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/aguia.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a golden eagle diving with open talons and razor-focused eyes, layered wings and realistic beak. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "dragon-coral",
+      "name": "Dragão de Coral",
+      "family": "dragoes",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/dragon-coral.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Coastal wyvern with natural muted terracotta and salmon-pink scales, pale belly, deep brown wing membranes, salt-weathered short horn ridges. No coral or crystals growing from body. POSE: crouched on a jagged sea stack facing left, one wing folded and the other broadly raised as a windbreak, long neck twisting sharply toward camera with a snarl, hind feet gripping stone. Storm surf below, wind-swept overcast light.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "elefante",
+      "name": "Elefante Guardião",
+      "family": "neutros",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/elefante.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a huge guardian elephant with deeply wrinkled skin and ivory tusks, protective broad stance, dust and warm sunlight. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "leao",
+      "name": "Leão da Savana",
+      "family": "felinos",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/leao.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a fierce male lion roaring, immense dark golden mane, sharp teeth and realistic facial anatomy, savanna dusk. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "cerbero",
+      "name": "Cérbero Selvagem",
+      "family": "canideos",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/cerbero.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an original terrifying three-headed canine beast, exactly three distinct snarling wolf heads joined to one massive body, charcoal fur, ember-lit mist, no gore. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "louva-deus",
+      "name": "Louva-a-deus Jade",
+      "family": "insetos",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/louva-deus.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a predatory jade praying mantis in macro, sharp spined forelegs poised to strike, intense compound eyes, real insect proportions. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "baleia",
+      "name": "Baleia Estelar",
+      "family": "aquaticos",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/baleia.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a majestic giant humpback whale in deep starlit blue water, realistic skin texture, subtle bioluminescent spots, immense scale. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "fenix",
+      "name": "Fênix do Alvorecer",
+      "family": "aves",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/fenix.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a magnificent realistic fire phoenix, eagle-like anatomy, burning gold and crimson feathers, fierce gaze, ember trails. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "dragon-esmeralda",
+      "name": "Dragão de Esmeralda",
+      "family": "dragoes",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/dragon-esmeralda.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Mature powerful but aerodynamic forest wyvern with natural deep emerald-green scales and weathered dark olive membranes. No gemstone material. POSE: stalking across a fallen giant log using hind feet and folded wing knuckles, shoulders low and hips raised, wings folded in recognizable leathery pleats, long head thrust forward in a predatory threat, tail stretched horizontally. Side profile looking left, shafts of forest sunlight.",
+      "revision": 2,
+      "edits": [
+        {
+          "prompt": "Edit the supplied game portrait, preserving the exact forest, fallen log, green reptile, head, colors, lighting and low stalking pose. Correct ONLY the folded-wing anatomy. This wyvern has exactly two hind legs and two wings as its forelimbs. Both wings must connect naturally to the shoulder through ONE upper-arm, elbow, forearm and wrist each. At each wrist resting on the log, show only ONE short curled clawed thumb used as support; remove the multiple short clawed toes that currently make each wing wrist look like an extra reptile foot. The other FOUR digits are elongated folded wing struts, lying together backward inside the folded membrane, with NO extra short claws at the wrist and NO additional fingers or limbs. Keep both actual hind feet with three forward toes and one rear toe, with physically coherent joints. Keep the wings visibly folded and capable of opening to a large flying surface. Natural continuous membranes, organic bone structure, realistic joints; no merged or detached parts. Preserve the original single image composition and square format. No text.",
+          "reference": "art/originals/dragon-esmeralda.png"
+        }
+      ]
+    },
+    {
+      "id": "panda",
+      "name": "Panda dos Ecos",
+      "family": "neutros",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/panda.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a tranquil powerful giant panda beside bamboo and forest plants, realistic coarse fur and gentle intent gaze. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "dente-sabre",
+      "name": "Dente-de-Sabre",
+      "family": "felinos",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/dente-sabre.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an apex saber-toothed cat snarling, massive forequarters, long curved ivory canines, pale sand fur, prehistoric rocky setting. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "fenrir",
+      "name": "Fenrir da Lua",
+      "family": "canideos",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/fenrir.png",
+      "prompt": "Use case: stylized-concept. Asset type: one individual creature portrait for the offline fantasy card game Reinos da Fauna. Subject: Fenrir da Lua, a terrifying tier-six wolf sovereign, a towering anatomically convincing werewolf crouched forward on a wet crag, powerful canine legs, broad shoulders, charcoal-black and silver fur with individual hairs, ears laid back, amber eyes, bared sharp fangs, a fierce snarling expression, long claws; enormous ancient wild animal, no armor or weapons. Style: premium realistic dark fantasy creature concept painting, physically believable fur and musculature, rich fine detail, dramatic cinematic moonlight, atmospheric forest and mist, beautiful polished art. A luminous crescent moon behind but secondary. Original design inspired by a ferocious moonlit werewolf, not a copy of any existing character. Composition: square 1024 by 1024 portrait, single creature, strong silhouette and clearly legible face in upper-middle, upper body and foreclaws dominant, enough breathing room for cropping to a card illustration. Head, ears and claws must be fully inside image. Not a cartoon, not flat vector, not cute. No text, no lettering, no card borders, no UI, no watermark, no gore.",
+      "edits": []
+    },
+    {
+      "id": "rainha",
+      "name": "Rainha do Enxame",
+      "family": "insetos",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/rainha.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an imposing gigantic insect queen, regal emerald-gold chitin, articulated six legs, large translucent wings and dangerous mandibles, realistic macro detail. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "leviata",
+      "name": "Leviatã Abissal",
+      "family": "aquaticos",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/leviata.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an ancient immense abyssal sea serpent, armored dark teal scales, huge jaws and curved teeth, bioluminescent eyes, deep ocean shadows. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "roc",
+      "name": "Roc Celestial",
+      "family": "aves",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/roc.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a colossal celestial raptor, steel-blue and silver feathers, immense talons, aggressive gaze and powerful wings, stormy high mountain clouds. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "dragon-ancestral",
+      "name": "Dragão Ancestral",
+      "family": "dragoes",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/dragon-ancestral.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Ancient apex wyvern, long scarred bronze-gray reptilian head, aged dark brown scales, subtle cream belly, long backward bony horns, powerful flight chest but lean tapered body, enormous weathered olive-brown wing membranes. POSE: lunging off a cliff toward the viewer with jaws roaring, hind legs forcefully extended behind the receding ledge, both wings unfolding in a deep uneven downstroke filling the upper corners, long tail sweeping across the ravine. Dramatic three-quarter frontal low angle, cloudy mountain dawn, imposing terrifying living predator.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "cervo",
+      "name": "Cervo da Alvorada",
+      "family": "neutros",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/cervo.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a majestic ancient stag with enormous branching antlers, realistic brown fur, subtle leaves from four seasons caught in antlers, luminous woodland. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "gato-deserto",
+      "name": "Gato do Deserto",
+      "family": "felinos",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/gato-deserto.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a small sand cat with large ears, pale sandy coat and alert eyes in desert twilight, realistic and unarmored. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "jaguatirica",
+      "name": "Jaguatirica dos Ecos",
+      "family": "felinos",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/jaguatirica.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a spotted ocelot prowling through mist, intensely focused eyes, detailed rosettes and whiskers, a faint spectral backlight. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "guepardo",
+      "name": "Guepardo Veloz",
+      "family": "felinos",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/guepardo.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a lean fast cheetah with distinctive tear marks, crouched ready to spring, tense muscles and amber eyes. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "sucuarana",
+      "name": "Suçuarana Mentora",
+      "family": "felinos",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/sucuarana.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a mature mountain lion watching protectively but fiercely from a rock ledge, tan fur, scarred muzzle, predatory gaze. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "onca",
+      "name": "Onça dos Espíritos",
+      "family": "felinos",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/onca.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a massive black-spotted jaguar with jaws bared and heavy shoulders, spectral jungle mist, realistic golden coat and wet whiskers. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "leoa",
+      "name": "Leoa Matriarca",
+      "family": "felinos",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/leoa.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a dominant lioness matriarch snarling, lean powerful musculature, severe amber eyes, subtle silver spirit mist around mane-free head. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "filhote",
+      "name": "Filhote da Matilha",
+      "family": "canideos",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/filhote.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a young gray wolf pup, realistic fluffy coat, small paws and curious alert expression beside a woodland den. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "chacal",
+      "name": "Chacal do Ocaso",
+      "family": "canideos",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/chacal.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a sharp-faced golden jackal snarling under an orange dusk sky, tall ears and wiry coat. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "dingo",
+      "name": "Dingo Protetor",
+      "family": "canideos",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/dingo.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a lean ochre dingo guarding a rocky den, sharp attentive ears, tense protective posture. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "coiote",
+      "name": "Coiote dos Ecos",
+      "family": "canideos",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/coiote.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a lean desert coyote baring its teeth, silver-tan coat and sharp ears, swirling dusk mist. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "raposa-artica",
+      "name": "Raposa Ártica",
+      "family": "canideos",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/raposa-artica.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an arctic fox with dense white fur, fierce icy eyes and bared small fangs, northern lights and snow. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "lobo-ancestral",
+      "name": "Lobo Ancestral",
+      "family": "canideos",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/lobo-ancestral.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an enormous original spectral werewolf, white-silver fur, lupine elongated skull, sinewy upright shoulders, icy blue eyes, snarling mouth, ghostlike forest haze, clearly different from black Fenrir. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "cupim",
+      "name": "Cupim Construtor",
+      "family": "insetos",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/cupim.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a pale ivory termite builder in realistic extreme macro, segmented body, detailed mandibles and six legs beside an earthen tunnel. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "libelula",
+      "name": "Libélula das Pontes",
+      "family": "insetos",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/libelula.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an iridescent blue-green dragonfly with four intricate transparent wings, poised over a lily pond, sharp natural macro detail. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "casulo",
+      "name": "Casulo Guardião",
+      "family": "insetos",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/casulo.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a large silken chrysalis nestled in layered leaves and bark, richly textured protective cocoon, faint warm life glowing inside. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "escaravelho",
+      "name": "Escaravelho Nutriz",
+      "family": "insetos",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/escaravelho.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a glossy obsidian scarab guardian with emerald highlights, armored carapace and broad beetle horn, fierce realistic macro silhouette. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "aranha",
+      "name": "Aranha Tecelã",
+      "family": "insetos",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/aranha.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a vigilant orb-weaver spider on silver web strands, exactly eight articulated legs and realistic eyes, threatening but not grotesque. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "mariposa",
+      "name": "Mariposa de Jade",
+      "family": "insetos",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/mariposa.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a gigantic regal jade lunar moth with broad intricately patterned emerald wings, furry thorax and delicate antennae, mystical but realistic textures. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "cavalo-marinho",
+      "name": "Cavalo-Marinho",
+      "family": "aquaticos",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/cavalo-marinho.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an elegant amber seahorse, textured bony rings and curled tail, suspended amid swaying seagrass. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "agua-viva",
+      "name": "Água-Viva Luminosa",
+      "family": "aquaticos",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/agua-viva.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a translucent luminous jellyfish with flowing separate tentacles, soft cyan and violet bioluminescence, deep aquatic atmosphere. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "arraia",
+      "name": "Arraia da Maré",
+      "family": "aquaticos",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/arraia.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a sleek stingray banking toward camera over a coral reef, realistic broad fins, subtle spots and long tail. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "polvo",
+      "name": "Polvo dos Abismos",
+      "family": "aquaticos",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/polvo.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a formidable deep-sea octopus with eight powerful curling arms and detailed suction cups, copper-red skin and intelligent fierce eyes. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "moreia",
+      "name": "Moreia das Profundezas",
+      "family": "aquaticos",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/moreia.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a dangerous moray eel emerging from a black reef crevice, mouth open with sharp teeth, mottled blue-green skin. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken das Marés",
+      "family": "aquaticos",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/kraken.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an immense terrifying kraken rising from dark sea spray, octopus-like head, vast muscular tentacles with suction cups, orange eyes, realistic wet skin. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "pica-pau",
+      "name": "Pica-Pau Ritmista",
+      "family": "aves",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/pica-pau.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a red-crested woodpecker on rough bark, finely detailed black-white feathers and pointed beak, alert stance. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "beija-flor",
+      "name": "Beija-Flor Viajante",
+      "family": "aves",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/beija-flor.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a jewel-green hummingbird hovering beside a forest flower, realistic feather iridescence and transparent motion in tiny wings. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo das Lagoas",
+      "family": "aves",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/flamingo.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an elegant tall pink flamingo spreading its wings over a lagoon, realistic feather layers and curved dark-tipped beak. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "pavao",
+      "name": "Pavão Inspirador",
+      "family": "aves",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/pavao.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a proud peacock with a rich sapphire neck and visible iridescent eye-patterned tail, intense natural gaze in a shadowed garden. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "abutre",
+      "name": "Abutre do Retorno",
+      "family": "aves",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/abutre.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a huge ominous vulture with a hooked beak, bare wrinkled head and layered black-brown feathers, hostile gaze on a crag. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "garca",
+      "name": "Garça dos Ciclos",
+      "family": "aves",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/garca.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a majestic silver-white heron with long neck, striking black crest and jade eyes, partially spread wings amid mysterious dawn mist. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "dragon-musgo",
+      "name": "Dragão de Musgo",
+      "family": "dragoes",
+      "tier": 1,
+      "token": false,
+      "file": "art/originals/dragon-musgo.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Small juvenile forest wyvern, olive-green mottled scales, pale cream underside, supple narrow neck and little horns. POSE: clinging vertically to a mossy tree trunk using both hind claws and folded wing thumbs, head craned backward toward the viewer, one wing half unfolding toward camera; body diagonal, tail trailing down. Humid deep forest, soft green daylight.",
+      "revision": 2,
+      "edits": [
+        {
+          "prompt": "Edit the supplied game portrait while preserving the original mossy tree, olive-green juvenile wyvern, upward climbing pose, head turned to viewer, lighting, tail and large partly open near wing. Correct ONLY the far wing that contacts the tree at upper right: make it clearly ONE wing forelimb with a shoulder, upper arm, elbow, forearm and wrist. At the tree-contact wrist show ONE short hooked clawed thumb gripping bark, not a multi-toed paw. Exactly FOUR other elongated fingers fan backward/upward to support ONE coherent leathery membrane continuous to its shoulder/flank. No additional fingers, separate forelegs or detached wings. The near open wing likewise has a single short thumb and four elongated membrane fingers. Preserve the TWO existing hind legs and their natural feet gripping the tree; those are the only ordinary legs. Keep full physical continuity and plausible joints, no overlap that creates a false extra limb. Preserve the square realistic image, no text.",
+          "reference": "art/originals/dragon-musgo.png"
+        }
+      ]
+    },
+    {
+      "id": "dragon-areia",
+      "name": "Dragão de Areia",
+      "family": "dragoes",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/dragon-areia.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Long-legged sand-colored desert wyvern, muted tan scales, darker striped tail and pale leathery wings. POSE: landing on a dune with wings flared vertically as airbrakes, one rear foot reaching for sand, other curled underneath, neck stretched forward, dust blown sideways. Three-quarter rear view with head in visible profile looking right. Low warm desert sunrise.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "dragon-nevoa",
+      "name": "Dragão de Névoa",
+      "family": "dragoes",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/dragon-nevoa.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Pale silver-gray marsh wyvern with fine dark speckling, narrow crocodilian head and translucent smoky membranes. POSE: gliding just above a still misty lake, wings stretched nearly horizontally, hind legs tucked, snout and neck angled down toward its reflection, long tail skimming water behind. Lateral three-quarter view, quiet dawn fog, realistic wet skin.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "dragon-tempestade",
+      "name": "Dragão da Tempestade",
+      "family": "dragoes",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/dragon-tempestade.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Athletic slate-blue storm wyvern with pale neck and dark navy wing membranes, long swept horns. POSE: climbing nearly vertically in a powerful upstroke through a rain squall, wings arched overhead at different angles, hind legs trailing tucked close, tail making an S below, mouth open roaring. Extreme low-angle view, rain streaks and distant lightning illuminate anatomical scales.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "dragon-rubi",
+      "name": "Dragão de Rubi",
+      "family": "dragoes",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/dragon-rubi.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Fierce mature ruby-red scaled wyvern with black horn ridges and amber-orange wing membranes. Red is pigmentation, no jewels. POSE: swooping in a steep corkscrew dive toward lower left, open jaws, two hind claws reaching forward ready to grasp, wings swept back asymmetrically, tail twisting above. Dorsal three-quarter view showing flexible wing joints, dramatic cloud chasm in sunset.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "dragon-prismatico",
+      "name": "Dragão Prismático",
+      "family": "dragoes",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/dragon-prismatico.png",
+      "prompt": "Use case: game concept art. Create ONE square realistic cinematic dark-fantasy creature portrait for an animal auto-battler card. Original reptilian WYVERN with EXACTLY TWO hind legs and TWO enormous membranous wings which are its forelimbs; no extra arms or forelegs. Slender aerodynamic torso, strong flight chest, long balancing tail, leathery bat-wing membranes supported by clearly jointed elongated fingers. Natural overlapping reptile scales, recognizable angular reptilian face and alert predatory eyes. Biological, flight-capable anatomy: wingspan far greater than body length, taut functional wing surfaces. Mature predators look dangerous. Rich restrained natural colors, dramatic photographic lighting, exquisite believable textures, elegant clear silhouette readable at thumbnail size. Face and main body within central 65 percent; show enough wings to explain flight. No frame, text, UI, logo, watermark. No gems, crystals, mineral outgrowths, metallic armor, floating parts, ornamental crown, stubby toy wings or bulky mammalian anatomy. This is a living wild animal, not a statue. Each image is a single coherent scene, no panels. Legendary long-necked wyvern with NATURAL dark teal and blue-black scales bearing subtle peacock-like iridescence only where light catches them, tawny membrane undersides, ivory lower jaw, swept bone horns. No crystals or rainbow mineral structures. POSE: high in the sky performing an elegant rolling turn, viewed obliquely from above, one immense wing thrust toward camera and the other extended behind, head turned back with jaws slightly open, slender torso arched and long tail spiraling into depth, hind legs tucked. Bright cloud-break light outlines believable reptile skin and broad flight surfaces.",
+      "revision": 2,
+      "edits": []
+    },
+    {
+      "id": "ornitorrinco",
+      "name": "Ornitorrinco Curioso",
+      "family": "neutros",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/ornitorrinco.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a realistic platypus with glossy brown fur, broad duck bill, webbed paws and visible flat beaver tail, a mysterious riverbank, dignified natural creature. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "javali",
+      "name": "Javali dos Encontros",
+      "family": "neutros",
+      "tier": 3,
+      "token": false,
+      "file": "art/originals/javali.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a stocky fierce wild boar with coarse dark bristles, curved tusks, aggressive forward stance, misty woodland. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "quimera",
+      "name": "Quimera dos Reinos",
+      "family": "neutros",
+      "tier": 4,
+      "token": false,
+      "file": "art/originals/quimera.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an original anatomically coherent fantasy chimera: muscular feline torso, wolf-like fanged muzzle, small reptilian horns, feathered and leathery wing details, subtle iridescent scales and furry limbs, imposing but elegant, not a collage. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
+      "edits": []
+    },
+    {
+      "id": "sagui",
+      "name": "Sagui dos Ecos",
+      "family": "neutros",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/sagui.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a small wise marmoset with expressive alert eyes, delicate detailed fingers and ear tufts, perched in a misty forest, subtle echo-like light behind it. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "tatu",
+      "name": "Tatu Ancestral",
+      "family": "neutros",
+      "tier": 5,
+      "token": false,
+      "file": "art/originals/tatu.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an ancient armadillo with weathered stone-like segmented shell and realistic claws, calm severe stare, ruins and soft ancestral mist. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "bisao",
+      "name": "Bisão das Alianças",
+      "family": "neutros",
+      "tier": 6,
+      "token": false,
+      "file": "art/originals/bisao.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: an immense wild bison with heavy dark shoulders, curved horns, shaggy textured fur and a furious glare, dusty dramatic plains. A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.",
+      "edits": []
+    },
+    {
+      "id": "token-larva",
+      "name": "Larva",
+      "family": "insetos",
+      "tier": 1,
+      "token": true,
+      "file": "art/originals/token-larva.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a small realistic pale green insect larva on a wet leaf, segmented soft body, natural macro details. A lesser summoned creature, natural proportions, not a boss.",
+      "edits": []
+    },
+    {
+      "id": "token-peixe",
+      "name": "Peixinho",
+      "family": "aquaticos",
+      "tier": 1,
+      "token": true,
+      "file": "art/originals/token-peixe.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a small silver-teal fish in clear deep water, finely visible scales and realistic fins, alert natural eye. A lesser summoned creature, natural proportions, not a boss.",
+      "edits": []
+    },
+    {
+      "id": "token-soldado",
+      "name": "Soldado do Enxame",
+      "family": "insetos",
+      "tier": 1,
+      "token": true,
+      "file": "art/originals/token-soldado.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a fierce soldier ant with a thick green-brown armored head, large mandibles and exactly six legs, macro forest floor. A lesser summoned creature, natural proportions, not a boss.",
+      "edits": []
+    },
+    {
+      "id": "token-lobinho",
+      "name": "Lobinho",
+      "family": "canideos",
+      "tier": 1,
+      "token": true,
+      "file": "art/originals/token-lobinho.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a small sturdy gray juvenile wolf with alert ears and bright eyes, realistic fur, forest den. A lesser summoned creature, natural proportions, not a boss.",
+      "edits": []
+    },
+    {
+      "id": "token-espirito",
+      "name": "Lobo Espiritual",
+      "family": "canideos",
+      "tier": 1,
+      "token": true,
+      "file": "art/originals/token-espirito.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a large threatening spectral white wolf with icy-blue eyes and exposed fangs, frosty textured fur, drifting ancestral moonlit mist. A lesser summoned creature, natural proportions, not a boss.",
+      "edits": []
+    },
+    {
+      "id": "token-pluma",
+      "name": "Pluma",
+      "family": "aves",
+      "tier": 1,
+      "token": true,
+      "file": "art/originals/token-pluma.png",
+      "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a small silver-white marsh bird in vigorous flight, clear eyes and detailed layered feathers, lagoon mist. A lesser summoned creature, natural proportions, not a boss.",
+      "edits": []
+    },
+    {
+      "id": "token-alevino",
+      "name": "Alevino",
+      "family": "aquaticos",
+      "tier": 1,
+      "token": true,
+      "file": "art/originals/token-alevino.png",
+      "prompt": "Use case: stylized-concept. Asset type: individual square creature portrait for the offline fantasy card game Reinos da Fauna, matching a collection of realistic animal portraits. Primary request: one Alevino, a very young small freshwater fish, alive and anatomically natural, silver scales with subtle warm gold along its flank and translucent delicate fins, swimming diagonally upward in a quiet clear shallow stream. Single fish only, realistic small proportions, one continuous body, one tail fin, correctly placed natural fins and eyes, no human features. Premium realistic fantasy wildlife illustration with believable underwater lighting, fine detailed scales, soft river plants and stones in the background, attractive polished image, distinct silhouette legible when cropped into a small card. Center the full fish within the central 70% with comfortable breathing room. Square composition, no lettering, no text, no numerals, no card frame, no UI, no watermark, no extra fish, no grotesque or exaggerated anatomy. This is a low-tier young animal, peaceful and alert, not a monster.",
+      "edits": []
+    }
+  ]
+}

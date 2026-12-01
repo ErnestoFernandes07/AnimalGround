@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "hidden": 32,
+  "games": 512,
+  "batchGames": 16,
+  "evaluationEvery": 64,
+  "evaluationGames": 56,
+  "holdoutGames": 112,
+  "seed": 4800001,
+  "validationSeed": 6800001,
+  "holdoutSeed": 8800001,
+  "modelSeed": 12001,
+  "maxActions": 48,
+  "epochs": 3,
+  "batchSize": 64,
+  "maxSamples": 512,
+  "learningRate": 0.0003,
+  "clip": 0.2,
+  "entropyCoef": 0.003,
+  "valueCoef": 0.5,
+  "maxNorm": 0.5
+}

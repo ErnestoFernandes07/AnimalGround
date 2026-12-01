@@ -1,0 +1,38 @@
+# Fontes artísticas locais, preservadas fora do pacote público.
+/art/originals/
+/art/legacy/
+# Experimentos, capturas e saídas que podem ser reproduzidas.
+/outputs/
+/archive/
+/dist/
+/simulador/execucoes/
+/aprendizado/execucoes/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.env
+.env.*
+
+# Ambiente local, configurações pessoais e credenciais.
+.codex/
+.agents/
+.aws/
+.ssh/
+.vscode/
+.idea/
+.venv/
+venv/
+.cache/
+.pytest_cache/
+coverage/
+playwright-report/
+test-results/
+*.pem
+*.key
+*.pfx
+*.pid
+*.bak

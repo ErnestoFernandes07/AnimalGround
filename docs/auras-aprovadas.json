@@ -1,0 +1,102 @@
+{
+  "date": "2026-11-30",
+  "source": "Escolhas explícitas do usuário na prévia aura-options.html",
+  "previewCard": {
+    "x": 43,
+    "y": 45,
+    "width": 160,
+    "height": 220
+  },
+  "selected": [
+    {
+      "effect": "taunt",
+      "label": "Provocar · proteção",
+      "option": 1,
+      "name": "Escudo clássico",
+      "color": "#bad9dc",
+      "path": "M32 53 Q123 3 214 53 V242 L123 291 L32 242 Z",
+      "emblem": null
+    },
+    {
+      "effect": "shield",
+      "label": "Escudo · bloqueia um golpe",
+      "option": 1,
+      "name": "Cúpula dourada",
+      "color": "#ffda70",
+      "path": "M29 63 Q29 13 123 15 Q217 13 217 63 V220 Q215 265 123 292 Q31 265 29 220 Z",
+      "emblem": null
+    },
+    {
+      "effect": "play",
+      "label": "Ao jogar",
+      "option": 3,
+      "name": "Ondas de entrada",
+      "color": "#6bd5ff",
+      "path": "M37 92 Q9 133 32 187 M24 79 Q-8 135 19 201 M209 92 Q237 133 214 187 M222 79 Q254 135 227 201 M66 280 Q123 298 180 280",
+      "emblem": null
+    },
+    {
+      "effect": "death",
+      "label": "Ao morrer",
+      "option": 2,
+      "name": "Selo funerário",
+      "color": "#d7a3ff",
+      "path": "M28 62 V114 M28 197 V249 M218 62 V114 M218 197 V249 M64 279 H97 M149 279 H182 M20 50 H36 M210 50 H226 M20 263 H36 M210 263 H226",
+      "emblem": "skull"
+    },
+    {
+      "effect": "start",
+      "label": "Início do combate",
+      "option": 3,
+      "name": "Labaredas de abertura",
+      "color": "#ffb96c",
+      "path": "M26 85 Q12 51 48 27 Q40 54 68 35 Q77 5 98 16 M148 16 Q169 5 178 35 Q206 54 198 27 Q234 51 220 85 M38 77 Q27 62 47 49 M208 77 Q219 62 199 49",
+      "emblem": null
+    },
+    {
+      "effect": "end",
+      "label": "Fim do turno",
+      "option": 2,
+      "name": "Selo do ciclo",
+      "color": "#8be0b1",
+      "path": "M30 228 V261 L75 282 H96 M150 282 H171 L216 261 V228 M25 214 L30 204 L35 214 L30 224 Z M211 214 L216 204 L221 214 L216 224 Z",
+      "emblem": "hourglass"
+    },
+    {
+      "effect": "reborn",
+      "label": "Renascer",
+      "option": 3,
+      "name": "Asas da renovação",
+      "color": "#eda7e3",
+      "path": "M33 257 Q2 229 18 196 L32 217 Q4 177 22 145 L34 171 M213 257 Q244 229 228 196 L214 217 Q242 177 224 145 L212 171 M64 282 Q123 304 182 282 M82 291 Q123 307 164 291",
+      "emblem": null
+    },
+    {
+      "effect": "poisonous",
+      "label": "Peçonha",
+      "option": 1,
+      "name": "Gotas venenosas",
+      "color": "#b0ed70",
+      "path": "M26 51 Q7 79 26 86 Q45 79 26 51 Z M220 51 Q201 79 220 86 Q239 79 220 51 Z M26 205 Q7 233 26 240 Q45 233 26 205 Z M220 205 Q201 233 220 240 Q239 233 220 205 Z",
+      "emblem": null
+    },
+    {
+      "effect": "windfury",
+      "label": "Ataque duplo",
+      "option": 3,
+      "name": "Correntes em espiral",
+      "color": "#9ddbf5",
+      "path": "M32 70 C0 106 8 201 32 232 M22 57 C-12 112 -2 216 38 250 M214 70 C246 106 238 201 214 232 M224 57 C258 112 248 216 208 250 M66 280 Q123 294 180 280",
+      "emblem": null
+    },
+    {
+      "effect": "cleave",
+      "label": "Varredura",
+      "option": 1,
+      "name": "Garras laterais",
+      "color": "#ff916d",
+      "path": "M8 129 L36 99 M8 156 L36 126 M8 183 L36 153 M238 129 L210 99 M238 156 L210 126 M238 183 L210 153",
+      "emblem": null
+    }
+  ]
+}

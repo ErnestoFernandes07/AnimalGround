@@ -1,0 +1,1432 @@
+{
+  "schema": 1,
+  "kind": "paired-card-revision",
+  "date": "2026-11-30",
+  "policy": "legacy; preview context and sale-trigger compatibility adapter only; no adaptive search",
+  "gamesPerVersion": 1400,
+  "seedStart": 2800001,
+  "seedEnd": 2801400,
+  "beforeEngineSha256": "38f6129ffff9edef08ae2dc7af734a5a12f1e6240bbafef8a1d15b7ad0845a31",
+  "afterEngineSha256": "62d6e0f321c7649c9ceb47955ee85a62a64377e5e553bdf15e52650d30b5c6da",
+  "detectorSha256": "3ab0e18af05004ae8ab6bfd568142210dacdb0c4310a736582abeb55054172fa",
+  "toolSha256": "9cf08fd50b0d906f3146ab58b7e3f11ed6cd9cc0001ebb851fdc59e82c8a7e39",
+  "sources": {
+    "before": {
+      "phase": "docs/reports/historico/2.5.0/fases.json",
+      "sha256": "1a3ed41596f41985a3806b2b9e5987f65f13ba6d943a6280a28a62cd42685aa1",
+      "raw": {
+        "file": "simulador/execucoes/sem-bonus-2800001-1400/rodadas.jsonl.gz",
+        "sha256": "9a2bf4d6552bd45703051858c131a1244e1c40e0f325e0809e314d7d03713928"
+      },
+      "engine": "balance/baselines/2.5.0.cjs"
+    },
+    "after": {
+      "phase": "docs/reports/historico/cartas-v1-controle/fases.json",
+      "sha256": "23c5dc3142f296b31795c3503fcd899a2443f29c6f1859e1a4f6a312a2fc3685",
+      "raw": {
+        "file": "simulador/execucoes/cartas-controle-2800001-1400/rodadas.jsonl.gz",
+        "sha256": "9478d3a3f653b48cd7668769cf2a1a6e782a46643b097a623773005ee16736f0"
+      },
+      "engine": "balance/baselines/cartas-v1-controle.cjs"
+    }
+  },
+  "bootstrapReplicates": 500,
+  "method": "Mesmas sementes, política tradicional mantida. IC95 por reamostragem pareada de lobbies. Índices condicionais às composições observadas, não efeitos causais individuais; partidas divergem após as alterações. Renovação gratuita não é planejada pela política antiga.",
+  "rows": [
+    {
+      "id": "felinos-jogar",
+      "name": "Ao jogar / Felinos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "felinos-jogar",
+        "turns": 2682,
+        "combatTurns": 2404,
+        "lobbies": 673,
+        "sparse": false,
+        "wins": 817,
+        "ties": 199,
+        "score": 0.3812396006655574,
+        "ci95": [
+          0.3600260416666667,
+          0.40116982654296085
+        ],
+        "championTurns": 268,
+        "meanBody": 121.1834451901566,
+        "topShare": 0.2589135693537604,
+        "lowerBodyTurns": 987,
+        "lowerBodyWins": 106
+      },
+      "after": {
+        "phase": "late",
+        "id": "felinos-jogar",
+        "turns": 3272,
+        "combatTurns": 2925,
+        "lobbies": 702,
+        "sparse": false,
+        "wins": 1151,
+        "ties": 267,
+        "score": 0.43914529914529915,
+        "ci95": [
+          0.4199861447869761,
+          0.4573605706874189
+        ],
+        "championTurns": 517,
+        "meanBody": 132.86949877750612,
+        "topShare": 0.26105099133412507,
+        "lowerBodyTurns": 1016,
+        "lowerBodyWins": 104
+      },
+      "delta": 0.05790569847974175,
+      "deltaCi95": [
+        0.02735693791282201,
+        0.08836081696715214
+      ],
+      "championsBefore": 32,
+      "championsAfter": 58
+    },
+    {
+      "id": "felinos-morte",
+      "name": "Ao morrer / Felinos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "felinos-morte",
+        "turns": 748,
+        "combatTurns": 642,
+        "lobbies": 272,
+        "sparse": false,
+        "wins": 221,
+        "ties": 70,
+        "score": 0.3987538940809969,
+        "ci95": [
+          0.3612012987012987,
+          0.4410339256865913
+        ],
+        "championTurns": 111,
+        "meanBody": 141.10695187165774,
+        "topShare": 0.2786291554269975,
+        "lowerBodyTurns": 321,
+        "lowerBodyWins": 51
+      },
+      "after": {
+        "phase": "late",
+        "id": "felinos-morte",
+        "turns": 831,
+        "combatTurns": 725,
+        "lobbies": 298,
+        "sparse": false,
+        "wins": 294,
+        "ties": 69,
+        "score": 0.4531034482758621,
+        "ci95": [
+          0.4220505617977528,
+          0.4931972789115646
+        ],
+        "championTurns": 157,
+        "meanBody": 148.87123947051745,
+        "topShare": 0.27953741772857743,
+        "lowerBodyTurns": 308,
+        "lowerBodyWins": 49
+      },
+      "delta": 0.0543495541948652,
+      "deltaCi95": [
+        0.004388340235743915,
+        0.10310777000416999
+      ],
+      "championsBefore": 25,
+      "championsAfter": 42
+    },
+    {
+      "id": "canideos-turno",
+      "name": "Fim do turno / Canídeos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "canideos-turno",
+        "turns": 3369,
+        "combatTurns": 3031,
+        "lobbies": 711,
+        "sparse": false,
+        "wins": 1683,
+        "ties": 270,
+        "score": 0.5998020455295282,
+        "ci95": [
+          0.5812815656565656,
+          0.6177651388424222
+        ],
+        "championTurns": 1413,
+        "meanBody": 152.94983674680915,
+        "topShare": 0.29485593718279424,
+        "lowerBodyTurns": 1243,
+        "lowerBodyWins": 403
+      },
+      "after": {
+        "phase": "late",
+        "id": "canideos-turno",
+        "turns": 3412,
+        "combatTurns": 3081,
+        "lobbies": 726,
+        "sparse": false,
+        "wins": 1793,
+        "ties": 256,
+        "score": 0.6234988640051932,
+        "ci95": [
+          0.6046630360789653,
+          0.642235824742268
+        ],
+        "championTurns": 1508,
+        "meanBody": 145.38364595545136,
+        "topShare": 0.29443598489073464,
+        "lowerBodyTurns": 1168,
+        "lowerBodyWins": 397
+      },
+      "delta": 0.02369681847566496,
+      "deltaCi95": [
+        -0.0019709385956833136,
+        0.05223632450683846
+      ],
+      "championsBefore": 256,
+      "championsAfter": 246
+    },
+    {
+      "id": "canideos-inicio",
+      "name": "Início do combate / Canídeos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "canideos-inicio",
+        "turns": 964,
+        "combatTurns": 855,
+        "lobbies": 389,
+        "sparse": false,
+        "wins": 528,
+        "ties": 50,
+        "score": 0.6467836257309941,
+        "ci95": [
+          0.6113636363636363,
+          0.6789529914529915
+        ],
+        "championTurns": 301,
+        "meanBody": 107.95954356846472,
+        "topShare": 0.26140989404838083,
+        "lowerBodyTurns": 446,
+        "lowerBodyWins": 204
+      },
+      "after": {
+        "phase": "late",
+        "id": "canideos-inicio",
+        "turns": 1123,
+        "combatTurns": 990,
+        "lobbies": 415,
+        "sparse": false,
+        "wins": 591,
+        "ties": 72,
+        "score": 0.6333333333333333,
+        "ci95": [
+          0.6055612770339855,
+          0.6621485943775101
+        ],
+        "championTurns": 308,
+        "meanBody": 108.69456812110418,
+        "topShare": 0.27076383940618504,
+        "lowerBodyTurns": 468,
+        "lowerBodyWins": 204
+      },
+      "delta": -0.013450292397660824,
+      "deltaCi95": [
+        -0.05782768630492785,
+        0.03176602192228806
+      ],
+      "championsBefore": 11,
+      "championsAfter": 21
+    },
+    {
+      "id": "canideos-morte",
+      "name": "Ao morrer / Canídeos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "canideos-morte",
+        "turns": 2073,
+        "combatTurns": 1834,
+        "lobbies": 570,
+        "sparse": false,
+        "wins": 992,
+        "ties": 136,
+        "score": 0.5779716466739367,
+        "ci95": [
+          0.5561674008810573,
+          0.6050583657587548
+        ],
+        "championTurns": 524,
+        "meanBody": 107.85672937771346,
+        "topShare": 0.2862217242494642,
+        "lowerBodyTurns": 1076,
+        "lowerBodyWins": 429
+      },
+      "after": {
+        "phase": "late",
+        "id": "canideos-morte",
+        "turns": 2155,
+        "combatTurns": 1907,
+        "lobbies": 586,
+        "sparse": false,
+        "wins": 1018,
+        "ties": 127,
+        "score": 0.5671211326691138,
+        "ci95": [
+          0.5467265047518479,
+          0.5918585966791644
+        ],
+        "championTurns": 514,
+        "meanBody": 102.07006960556845,
+        "topShare": 0.28586381287238605,
+        "lowerBodyTurns": 1186,
+        "lowerBodyWins": 454
+      },
+      "delta": -0.010850514004822953,
+      "deltaCi95": [
+        -0.04405831370204982,
+        0.022380212118247034
+      ],
+      "championsBefore": 43,
+      "championsAfter": 59
+    },
+    {
+      "id": "insetos-enxame",
+      "name": "Ao morrer / Insetos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "insetos-enxame",
+        "turns": 1270,
+        "combatTurns": 1141,
+        "lobbies": 401,
+        "sparse": false,
+        "wins": 630,
+        "ties": 94,
+        "score": 0.5933391761612621,
+        "ci95": [
+          0.5674846625766872,
+          0.6225139220365951
+        ],
+        "championTurns": 441,
+        "meanBody": 82.07244094488189,
+        "topShare": 0.28658045037130564,
+        "lowerBodyTurns": 965,
+        "lowerBodyWins": 500
+      },
+      "after": {
+        "phase": "late",
+        "id": "insetos-enxame",
+        "turns": 1305,
+        "combatTurns": 1181,
+        "lobbies": 423,
+        "sparse": false,
+        "wins": 605,
+        "ties": 89,
+        "score": 0.5499576629974597,
+        "ci95": [
+          0.5196882690730107,
+          0.578881469115192
+        ],
+        "championTurns": 328,
+        "meanBody": 81.06973180076628,
+        "topShare": 0.289273204993972,
+        "lowerBodyTurns": 971,
+        "lowerBodyWins": 474
+      },
+      "delta": -0.04338151316380234,
+      "deltaCi95": [
+        -0.08250402865670126,
+        -0.0004912339187004289
+      ],
+      "championsBefore": 70,
+      "championsAfter": 55
+    },
+    {
+      "id": "insetos-carapaca",
+      "name": "Início do combate / Insetos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "insetos-carapaca",
+        "turns": 2089,
+        "combatTurns": 1842,
+        "lobbies": 525,
+        "sparse": false,
+        "wins": 977,
+        "ties": 107,
+        "score": 0.5594462540716613,
+        "ci95": [
+          0.5371716042481833,
+          0.5812154696132596
+        ],
+        "championTurns": 593,
+        "meanBody": 82.49593106749641,
+        "topShare": 0.30948585583862215,
+        "lowerBodyTurns": 1537,
+        "lowerBodyWins": 777
+      },
+      "after": {
+        "phase": "late",
+        "id": "insetos-carapaca",
+        "turns": 2062,
+        "combatTurns": 1835,
+        "lobbies": 538,
+        "sparse": false,
+        "wins": 923,
+        "ties": 112,
+        "score": 0.5335149863760218,
+        "ci95": [
+          0.5078343592613318,
+          0.5605820105820106
+        ],
+        "championTurns": 479,
+        "meanBody": 80.6251212415131,
+        "topShare": 0.30312324966005966,
+        "lowerBodyTurns": 1491,
+        "lowerBodyWins": 701
+      },
+      "delta": -0.02593126769563947,
+      "deltaCi95": [
+        -0.05993358390637682,
+        0.008892972557209555
+      ],
+      "championsBefore": 117,
+      "championsAfter": 88
+    },
+    {
+      "id": "insetos-jogar",
+      "name": "Ao jogar / Insetos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "insetos-jogar",
+        "turns": 1,
+        "combatTurns": 1,
+        "lobbies": 1,
+        "sparse": true,
+        "wins": 0,
+        "ties": 0,
+        "score": 0,
+        "ci95": null,
+        "championTurns": 0,
+        "meanBody": 49,
+        "topShare": 0.20408163265306123,
+        "lowerBodyTurns": 1,
+        "lowerBodyWins": 0
+      },
+      "after": {
+        "phase": "late",
+        "id": "insetos-jogar",
+        "turns": 2,
+        "combatTurns": 2,
+        "lobbies": 2,
+        "sparse": true,
+        "wins": 0,
+        "ties": 0,
+        "score": 0,
+        "ci95": null,
+        "championTurns": 0,
+        "meanBody": 61.5,
+        "topShare": 0.2359862506610259,
+        "lowerBodyTurns": 2,
+        "lowerBodyWins": 0
+      },
+      "delta": 0,
+      "deltaCi95": null,
+      "championsBefore": 0,
+      "championsAfter": 0
+    },
+    {
+      "id": "aquaticos-jogar",
+      "name": "Ao jogar / Aquáticos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "aquaticos-jogar",
+        "turns": 3779,
+        "combatTurns": 3389,
+        "lobbies": 737,
+        "sparse": false,
+        "wins": 1535,
+        "ties": 331,
+        "score": 0.5017704337562703,
+        "ci95": [
+          0.48497348261638185,
+          0.5172464622641509
+        ],
+        "championTurns": 766,
+        "meanBody": 146.90103201905265,
+        "topShare": 0.33097272285563323,
+        "lowerBodyTurns": 1114,
+        "lowerBodyWins": 151
+      },
+      "after": {
+        "phase": "late",
+        "id": "aquaticos-jogar",
+        "turns": 3790,
+        "combatTurns": 3390,
+        "lobbies": 707,
+        "sparse": false,
+        "wins": 1731,
+        "ties": 243,
+        "score": 0.5464601769911505,
+        "ci95": [
+          0.5284764382769587,
+          0.5623712856722566
+        ],
+        "championTurns": 1224,
+        "meanBody": 158.08891820580476,
+        "topShare": 0.3530167407139161,
+        "lowerBodyTurns": 1056,
+        "lowerBodyWins": 168
+      },
+      "delta": 0.044689743234880175,
+      "deltaCi95": [
+        0.019371142685472353,
+        0.06784766664260589
+      ],
+      "championsBefore": 111,
+      "championsAfter": 174
+    },
+    {
+      "id": "aquaticos-morte",
+      "name": "Ao morrer / Aquáticos",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "aquaticos-morte",
+        "turns": 1376,
+        "combatTurns": 1200,
+        "lobbies": 416,
+        "sparse": false,
+        "wins": 567,
+        "ties": 98,
+        "score": 0.5133333333333333,
+        "ci95": [
+          0.4892334194659776,
+          0.5424217462932455
+        ],
+        "championTurns": 291,
+        "meanBody": 141.15043604651163,
+        "topShare": 0.334670945698559,
+        "lowerBodyTurns": 500,
+        "lowerBodyWins": 108
+      },
+      "after": {
+        "phase": "late",
+        "id": "aquaticos-morte",
+        "turns": 1390,
+        "combatTurns": 1229,
+        "lobbies": 432,
+        "sparse": false,
+        "wins": 564,
+        "ties": 94,
+        "score": 0.4971521562245728,
+        "ci95": [
+          0.4717906786590352,
+          0.5279307631785995
+        ],
+        "championTurns": 274,
+        "meanBody": 133.26618705035972,
+        "topShare": 0.32329526848914875,
+        "lowerBodyTurns": 582,
+        "lowerBodyWins": 131
+      },
+      "delta": -0.01618117710876049,
+      "deltaCi95": [
+        -0.05491579711232891,
+        0.023286426041693398
+      ],
+      "championsBefore": 57,
+      "championsAfter": 43
+    },
+    {
+      "id": "aves-ataque",
+      "name": "Início + Ataque duplo / Aves",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "aves-ataque",
+        "turns": 1660,
+        "combatTurns": 1471,
+        "lobbies": 630,
+        "sparse": false,
+        "wins": 488,
+        "ties": 116,
+        "score": 0.3711760707002039,
+        "ci95": [
+          0.3485177151120752,
+          0.39295392953929537
+        ],
+        "championTurns": 211,
+        "meanBody": 112.1566265060241,
+        "topShare": 0.3182899641080934,
+        "lowerBodyTurns": 834,
+        "lowerBodyWins": 141
+      },
+      "after": {
+        "phase": "late",
+        "id": "aves-ataque",
+        "turns": 1693,
+        "combatTurns": 1530,
+        "lobbies": 623,
+        "sparse": false,
+        "wins": 514,
+        "ties": 112,
+        "score": 0.37254901960784315,
+        "ci95": [
+          0.3457411133467472,
+          0.3940460947503201
+        ],
+        "championTurns": 179,
+        "meanBody": 101.01476668635559,
+        "topShare": 0.3050868787995427,
+        "lowerBodyTurns": 934,
+        "lowerBodyWins": 176
+      },
+      "delta": 0.0013729489076392265,
+      "deltaCi95": [
+        -0.03270112616050275,
+        0.035005297930690626
+      ],
+      "championsBefore": 31,
+      "championsAfter": 27
+    },
+    {
+      "id": "aves-retorno",
+      "name": "Invocação + Renascer / Aves",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "aves-retorno",
+        "turns": 827,
+        "combatTurns": 724,
+        "lobbies": 349,
+        "sparse": false,
+        "wins": 304,
+        "ties": 62,
+        "score": 0.462707182320442,
+        "ci95": [
+          0.4240056818181818,
+          0.5013793103448276
+        ],
+        "championTurns": 187,
+        "meanBody": 92.62998790810157,
+        "topShare": 0.2971207044853476,
+        "lowerBodyTurns": 556,
+        "lowerBodyWins": 204
+      },
+      "after": {
+        "phase": "late",
+        "id": "aves-retorno",
+        "turns": 858,
+        "combatTurns": 762,
+        "lobbies": 356,
+        "sparse": false,
+        "wins": 376,
+        "ties": 40,
+        "score": 0.5196850393700787,
+        "ci95": [
+          0.4834355828220859,
+          0.5535230352303523
+        ],
+        "championTurns": 188,
+        "meanBody": 91.93356643356644,
+        "topShare": 0.3079896531484218,
+        "lowerBodyTurns": 582,
+        "lowerBodyWins": 237
+      },
+      "delta": 0.056977857049636704,
+      "deltaCi95": [
+        0.0007391845627139348,
+        0.11139162942248176
+      ],
+      "championsBefore": 29,
+      "championsAfter": 36
+    },
+    {
+      "id": "dragoes-turno",
+      "name": "Fim do turno / Dragões",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "dragoes-turno",
+        "turns": 7435,
+        "combatTurns": 6682,
+        "lobbies": 1171,
+        "sparse": false,
+        "wins": 3784,
+        "ties": 605,
+        "score": 0.6115683926967974,
+        "ci95": [
+          0.5995013931661534,
+          0.6247500384556222
+        ],
+        "championTurns": 3099,
+        "meanBody": 171.23322125084061,
+        "topShare": 0.3411541648794709,
+        "lowerBodyTurns": 1947,
+        "lowerBodyWins": 420
+      },
+      "after": {
+        "phase": "late",
+        "id": "dragoes-turno",
+        "turns": 6902,
+        "combatTurns": 6174,
+        "lobbies": 1147,
+        "sparse": false,
+        "wins": 3341,
+        "ties": 552,
+        "score": 0.5858438613540654,
+        "ci95": [
+          0.5750284506584296,
+          0.5984996738421396
+        ],
+        "championTurns": 2532,
+        "meanBody": 155.40481019994203,
+        "topShare": 0.32836899812233167,
+        "lowerBodyTurns": 1934,
+        "lowerBodyWins": 433
+      },
+      "delta": -0.025724531342732004,
+      "deltaCi95": [
+        -0.04123753206796699,
+        -0.011122219351518248
+      ],
+      "championsBefore": 417,
+      "championsAfter": 320
+    },
+    {
+      "id": "menagerie-dragoes-jogar",
+      "name": "Ao jogar / Menagerie · Dragões",
+      "menagerie": true,
+      "before": {
+        "phase": "late",
+        "id": "menagerie-dragoes-jogar",
+        "turns": 2039,
+        "combatTurns": 1833,
+        "lobbies": 649,
+        "sparse": false,
+        "wins": 873,
+        "ties": 176,
+        "score": 0.5242771412984178,
+        "ci95": [
+          0.5005405405405405,
+          0.5448577680525164
+        ],
+        "championTurns": 596,
+        "meanBody": 141.77292790583618,
+        "topShare": 0.39541371416935245,
+        "lowerBodyTurns": 580,
+        "lowerBodyWins": 87
+      },
+      "after": {
+        "phase": "late",
+        "id": "menagerie-dragoes-jogar",
+        "turns": 2196,
+        "combatTurns": 1959,
+        "lobbies": 688,
+        "sparse": false,
+        "wins": 916,
+        "ties": 199,
+        "score": 0.5183767228177641,
+        "ci95": [
+          0.49514301133297356,
+          0.543520782396088
+        ],
+        "championTurns": 602,
+        "meanBody": 151.488160291439,
+        "topShare": 0.39794189313313966,
+        "lowerBodyTurns": 539,
+        "lowerBodyWins": 82
+      },
+      "delta": -0.005900418480653702,
+      "deltaCi95": [
+        -0.038725274341993465,
+        0.02976407707339157
+      ],
+      "championsBefore": 63,
+      "championsAfter": 73
+    },
+    {
+      "id": "menagerie-dragoes-inicio",
+      "name": "Início do combate / Menagerie · Dragões",
+      "menagerie": true,
+      "before": {
+        "phase": "late",
+        "id": "menagerie-dragoes-inicio",
+        "turns": 649,
+        "combatTurns": 577,
+        "lobbies": 294,
+        "sparse": false,
+        "wins": 368,
+        "ties": 49,
+        "score": 0.6802426343154246,
+        "ci95": [
+          0.6383161512027491,
+          0.7216494845360825
+        ],
+        "championTurns": 229,
+        "meanBody": 125.39907550077042,
+        "topShare": 0.34440243102326235,
+        "lowerBodyTurns": 312,
+        "lowerBodyWins": 146
+      },
+      "after": {
+        "phase": "late",
+        "id": "menagerie-dragoes-inicio",
+        "turns": 763,
+        "combatTurns": 680,
+        "lobbies": 310,
+        "sparse": false,
+        "wins": 454,
+        "ties": 49,
+        "score": 0.7036764705882353,
+        "ci95": [
+          0.6626323751891074,
+          0.7374260355029586
+        ],
+        "championTurns": 260,
+        "meanBody": 122.16775884665793,
+        "topShare": 0.3558776469605915,
+        "lowerBodyTurns": 356,
+        "lowerBodyWins": 179
+      },
+      "delta": 0.023433836272810704,
+      "deltaCi95": [
+        -0.027245177611468274,
+        0.07846211618742926
+      ],
+      "championsBefore": 29,
+      "championsAfter": 39
+    },
+    {
+      "id": "menagerie-aves-retorno",
+      "name": "Renascer / Menagerie · Aves",
+      "menagerie": true,
+      "before": {
+        "phase": "late",
+        "id": "menagerie-aves-retorno",
+        "turns": 366,
+        "combatTurns": 330,
+        "lobbies": 168,
+        "sparse": false,
+        "wins": 196,
+        "ties": 14,
+        "score": 0.6151515151515151,
+        "ci95": [
+          0.5666666666666667,
+          0.6672077922077922
+        ],
+        "championTurns": 97,
+        "meanBody": 126.37978142076503,
+        "topShare": 0.34238755204087445,
+        "lowerBodyTurns": 189,
+        "lowerBodyWins": 96
+      },
+      "after": {
+        "phase": "late",
+        "id": "menagerie-aves-retorno",
+        "turns": 391,
+        "combatTurns": 345,
+        "lobbies": 191,
+        "sparse": false,
+        "wins": 211,
+        "ties": 17,
+        "score": 0.636231884057971,
+        "ci95": [
+          0.5875370919881305,
+          0.6891117478510028
+        ],
+        "championTurns": 108,
+        "meanBody": 124.08695652173913,
+        "topShare": 0.35405764624932673,
+        "lowerBodyTurns": 198,
+        "lowerBodyWins": 101
+      },
+      "delta": 0.021080368906455926,
+      "deltaCi95": [
+        -0.05740587305869205,
+        0.09178036919881016
+      ],
+      "championsBefore": 23,
+      "championsAfter": 23
+    },
+    {
+      "id": "menagerie-morte",
+      "name": "Ao morrer / Menagerie",
+      "menagerie": true,
+      "before": {
+        "phase": "late",
+        "id": "menagerie-morte",
+        "turns": 1059,
+        "combatTurns": 919,
+        "lobbies": 348,
+        "sparse": false,
+        "wins": 464,
+        "ties": 64,
+        "score": 0.5397170837867247,
+        "ci95": [
+          0.5070346320346321,
+          0.5751351351351351
+        ],
+        "championTurns": 265,
+        "meanBody": 122.7780925401322,
+        "topShare": 0.3427564230612125,
+        "lowerBodyTurns": 649,
+        "lowerBodyWins": 262
+      },
+      "after": {
+        "phase": "late",
+        "id": "menagerie-morte",
+        "turns": 1255,
+        "combatTurns": 1107,
+        "lobbies": 404,
+        "sparse": false,
+        "wins": 567,
+        "ties": 73,
+        "score": 0.54516711833785,
+        "ci95": [
+          0.5147982062780269,
+          0.5739171374764596
+        ],
+        "championTurns": 346,
+        "meanBody": 110.99203187250995,
+        "topShare": 0.33125864857265175,
+        "lowerBodyTurns": 807,
+        "lowerBodyWins": 361
+      },
+      "delta": 0.00545003455112536,
+      "deltaCi95": [
+        -0.03689572045923628,
+        0.051317822802197766
+      ],
+      "championsBefore": 61,
+      "championsAfter": 79
+    },
+    {
+      "id": "menagerie-turno",
+      "name": "Fim do turno / Menagerie",
+      "menagerie": true,
+      "before": {
+        "phase": "late",
+        "id": "menagerie-turno",
+        "turns": 830,
+        "combatTurns": 754,
+        "lobbies": 523,
+        "sparse": false,
+        "wins": 215,
+        "ties": 59,
+        "score": 0.32427055702917773,
+        "ci95": [
+          0.28929539295392953,
+          0.35732814526588846
+        ],
+        "championTurns": 99,
+        "meanBody": 95.33373493975904,
+        "topShare": 0.3230173765586498,
+        "lowerBodyTurns": 433,
+        "lowerBodyWins": 55
+      },
+      "after": {
+        "phase": "late",
+        "id": "menagerie-turno",
+        "turns": 722,
+        "combatTurns": 641,
+        "lobbies": 460,
+        "sparse": false,
+        "wins": 166,
+        "ties": 45,
+        "score": 0.29407176287051484,
+        "ci95": [
+          0.2565284178187404,
+          0.326625386996904
+        ],
+        "championTurns": 67,
+        "meanBody": 92.01385041551247,
+        "topShare": 0.32337588045893306,
+        "lowerBodyTurns": 401,
+        "lowerBodyWins": 39
+      },
+      "delta": -0.03019879415866289,
+      "deltaCi95": [
+        -0.07947085168733986,
+        0.022694418489759505
+      ],
+      "championsBefore": 4,
+      "championsAfter": 2
+    },
+    {
+      "id": "menagerie-jogar",
+      "name": "Ao jogar / Menagerie",
+      "menagerie": true,
+      "before": {
+        "phase": "late",
+        "id": "menagerie-jogar",
+        "turns": 10,
+        "combatTurns": 10,
+        "lobbies": 6,
+        "sparse": true,
+        "wins": 2,
+        "ties": 0,
+        "score": 0.2,
+        "ci95": null,
+        "championTurns": 0,
+        "meanBody": 97.7,
+        "topShare": 0.24961609340416616,
+        "lowerBodyTurns": 7,
+        "lowerBodyWins": 0
+      },
+      "after": {
+        "phase": "late",
+        "id": "menagerie-jogar",
+        "turns": 12,
+        "combatTurns": 12,
+        "lobbies": 10,
+        "sparse": true,
+        "wins": 7,
+        "ties": 0,
+        "score": 0.5833333333333334,
+        "ci95": null,
+        "championTurns": 1,
+        "meanBody": 102.33333333333333,
+        "topShare": 0.3873250584922143,
+        "lowerBodyTurns": 3,
+        "lowerBodyWins": 0
+      },
+      "delta": 0.38333333333333336,
+      "deltaCi95": null,
+      "championsBefore": 0,
+      "championsAfter": 0
+    },
+    {
+      "id": "formacao",
+      "name": "Tempo / Em formação",
+      "menagerie": false,
+      "before": {
+        "phase": "late",
+        "id": "formacao",
+        "turns": 8400,
+        "combatTurns": 7683,
+        "lobbies": 1388,
+        "sparse": false,
+        "wins": 2499,
+        "ties": 536,
+        "score": 0.36014577638943124,
+        "ci95": [
+          0.34920426147573325,
+          0.3703800786369594
+        ],
+        "championTurns": 658,
+        "meanBody": 85.77047619047619,
+        "topShare": 0.27201963246164224,
+        "lowerBodyTurns": 4774,
+        "lowerBodyWins": 813
+      },
+      "after": {
+        "phase": "late",
+        "id": "formacao",
+        "turns": 8386,
+        "combatTurns": 7639,
+        "lobbies": 1388,
+        "sparse": false,
+        "wins": 2351,
+        "ties": 552,
+        "score": 0.3438931797355675,
+        "ci95": [
+          0.3357984293193717,
+          0.35358374856266767
+        ],
+        "championTurns": 617,
+        "meanBody": 82.85368471261627,
+        "topShare": 0.28486937885930186,
+        "lowerBodyTurns": 4844,
+        "lowerBodyWins": 812
+      },
+      "delta": -0.01625259665386375,
+      "deltaCi95": [
+        -0.030346875336181744,
+        -0.0030891832188836843
+      ],
+      "championsBefore": 21,
+      "championsAfter": 15
+    }
+  ],
+  "dispersion": [
+    {
+      "includeMenagerie": false,
+      "ids": [
+        "felinos-jogar",
+        "felinos-morte",
+        "canideos-turno",
+        "canideos-inicio",
+        "canideos-morte",
+        "insetos-enxame",
+        "insetos-carapaca",
+        "aquaticos-jogar",
+        "aquaticos-morte",
+        "aves-ataque",
+        "aves-retorno",
+        "dragoes-turno"
+      ],
+      "before": 0.09167183490286937,
+      "after": 0.07338107705869149,
+      "delta": -0.018290757844177885,
+      "ci95": [
+        -0.028676604288873878,
+        -0.006627340840666615
+      ]
+    },
+    {
+      "includeMenagerie": true,
+      "ids": [
+        "felinos-jogar",
+        "felinos-morte",
+        "canideos-turno",
+        "canideos-inicio",
+        "canideos-morte",
+        "insetos-enxame",
+        "insetos-carapaca",
+        "aquaticos-jogar",
+        "aquaticos-morte",
+        "aves-ataque",
+        "aves-retorno",
+        "dragoes-turno",
+        "menagerie-dragoes-jogar",
+        "menagerie-dragoes-inicio",
+        "menagerie-aves-retorno",
+        "menagerie-morte",
+        "menagerie-turno"
+      ],
+      "before": 0.10120194393422598,
+      "after": 0.09768290093229264,
+      "delta": -0.003519043001933342,
+      "ci95": [
+        -0.014050913671087004,
+        0.007087840146536559
+      ]
+    }
+  ],
+  "concentration": {
+    "before": {
+      "total": {
+        "n": 1400,
+        "mean": 244.95642857142857,
+        "median": 226,
+        "p10": 95,
+        "p90": 404.10000000000014,
+        "min": 45,
+        "max": 890
+      },
+      "withoutTop": {
+        "n": 1400,
+        "mean": 147.03428571428572,
+        "median": 134,
+        "p10": 62.900000000000006,
+        "p90": 250.10000000000014,
+        "min": 38,
+        "max": 528
+      },
+      "topShare": {
+        "n": 1400,
+        "mean": 0.3799522235260167,
+        "median": 0.36363636363636365,
+        "p10": 0.23640338739137653,
+        "p90": 0.5421428571428571,
+        "min": 0.15555555555555556,
+        "max": 0.8571428571428571
+      },
+      "dragonLargest": 911,
+      "dragonOverHalf": 226,
+      "dominance": [
+        {
+          "family": "felinos",
+          "wins": 72,
+          "share": 0.05142857142857143,
+          "body": {
+            "n": 72,
+            "mean": 225.44444444444446,
+            "median": 211,
+            "p10": 159.2,
+            "p90": 306.9,
+            "min": 99,
+            "max": 407
+          }
+        },
+        {
+          "family": "canideos",
+          "wins": 310,
+          "share": 0.22142857142857142,
+          "body": {
+            "n": 310,
+            "mean": 214.3,
+            "median": 205.5,
+            "p10": 129.8,
+            "p90": 303.20000000000005,
+            "min": 89,
+            "max": 551
+          }
+        },
+        {
+          "family": "insetos",
+          "wins": 193,
+          "share": 0.13785714285714284,
+          "body": {
+            "n": 193,
+            "mean": 101.93782383419689,
+            "median": 86,
+            "p10": 55.2,
+            "p90": 175.60000000000008,
+            "min": 45,
+            "max": 347
+          }
+        },
+        {
+          "family": "aquaticos",
+          "wins": 171,
+          "share": 0.12214285714285714,
+          "body": {
+            "n": 171,
+            "mean": 233.21052631578948,
+            "median": 231,
+            "p10": 167,
+            "p90": 303,
+            "min": 91,
+            "max": 533
+          }
+        },
+        {
+          "family": "aves",
+          "wins": 69,
+          "share": 0.04928571428571429,
+          "body": {
+            "n": 69,
+            "mean": 171.34782608695653,
+            "median": 162,
+            "p10": 93.8,
+            "p90": 264.4,
+            "min": 64,
+            "max": 375
+          }
+        },
+        {
+          "family": "dragoes",
+          "wins": 488,
+          "share": 0.3485714285714286,
+          "body": {
+            "n": 488,
+            "mean": 344.89344262295083,
+            "median": 326,
+            "p10": 197.7,
+            "p90": 518,
+            "min": 110,
+            "max": 890
+          }
+        },
+        {
+          "family": "neutros",
+          "wins": 11,
+          "share": 0.007857142857142858,
+          "body": {
+            "n": 11,
+            "mean": 175.63636363636363,
+            "median": 149,
+            "p10": 118,
+            "p90": 269,
+            "min": 98,
+            "max": 332
+          }
+        },
+        {
+          "family": "misto",
+          "wins": 86,
+          "share": 0.06142857142857143,
+          "body": {
+            "n": 86,
+            "mean": 216.95348837209303,
+            "median": 194,
+            "p10": 110,
+            "p90": 391,
+            "min": 80,
+            "max": 511
+          }
+        }
+      ]
+    },
+    "after": {
+      "total": {
+        "n": 1400,
+        "mean": 243.81428571428572,
+        "median": 219.5,
+        "p10": 93.9,
+        "p90": 417.10000000000014,
+        "min": 49,
+        "max": 1019
+      },
+      "withoutTop": {
+        "n": 1400,
+        "mean": 152.43928571428572,
+        "median": 137,
+        "p10": 62,
+        "p90": 252,
+        "min": 38,
+        "max": 655
+      },
+      "topShare": {
+        "n": 1400,
+        "mean": 0.35626405955466034,
+        "median": 0.3391027378693413,
+        "p10": 0.22467709755329202,
+        "p90": 0.5066059841384283,
+        "min": 0.16909620991253643,
+        "max": 0.8273716951788491
+      },
+      "dragonLargest": 691,
+      "dragonOverHalf": 116,
+      "dominance": [
+        {
+          "family": "felinos",
+          "wins": 111,
+          "share": 0.07928571428571428,
+          "body": {
+            "n": 111,
+            "mean": 254.96396396396398,
+            "median": 243,
+            "p10": 162,
+            "p90": 366,
+            "min": 126,
+            "max": 491
+          }
+        },
+        {
+          "family": "canideos",
+          "wins": 324,
+          "share": 0.23142857142857143,
+          "body": {
+            "n": 324,
+            "mean": 198.20679012345678,
+            "median": 188.5,
+            "p10": 124,
+            "p90": 290.79999999999995,
+            "min": 72,
+            "max": 731
+          }
+        },
+        {
+          "family": "insetos",
+          "wins": 153,
+          "share": 0.10928571428571429,
+          "body": {
+            "n": 153,
+            "mean": 102.97385620915033,
+            "median": 81,
+            "p10": 56.400000000000006,
+            "p90": 197.20000000000005,
+            "min": 49,
+            "max": 369
+          }
+        },
+        {
+          "family": "aquaticos",
+          "wins": 219,
+          "share": 0.15642857142857142,
+          "body": {
+            "n": 219,
+            "mean": 307.25570776255705,
+            "median": 269,
+            "p10": 188.4,
+            "p90": 475.60000000000014,
+            "min": 101,
+            "max": 1019
+          }
+        },
+        {
+          "family": "aves",
+          "wins": 78,
+          "share": 0.055714285714285716,
+          "body": {
+            "n": 78,
+            "mean": 148.39743589743588,
+            "median": 128.5,
+            "p10": 82.8,
+            "p90": 234.2,
+            "min": 67,
+            "max": 509
+          }
+        },
+        {
+          "family": "dragoes",
+          "wins": 406,
+          "share": 0.29,
+          "body": {
+            "n": 406,
+            "mean": 325.0418719211823,
+            "median": 317.5,
+            "p10": 186,
+            "p90": 483,
+            "min": 107,
+            "max": 757
+          }
+        },
+        {
+          "family": "neutros",
+          "wins": 21,
+          "share": 0.015,
+          "body": {
+            "n": 21,
+            "mean": 241.57142857142858,
+            "median": 261,
+            "p10": 96,
+            "p90": 398,
+            "min": 87,
+            "max": 425
+          }
+        },
+        {
+          "family": "misto",
+          "wins": 88,
+          "share": 0.06285714285714286,
+          "body": {
+            "n": 88,
+            "mean": 195.01136363636363,
+            "median": 140,
+            "p10": 83.7,
+            "p90": 363.09999999999997,
+            "min": 67,
+            "max": 582
+          }
+        }
+      ]
+    },
+    "topShareDeltaCi95": [
+      -0.032276915089295206,
+      -0.015054825835045174
+    ],
+    "dragonOverHalfDeltaCi95": [
+      -0.10285714285714286,
+      -0.05357142857142857
+    ]
+  },
+  "counts": {
+    "before": {
+      "games": 1400,
+      "players": 11200,
+      "playerTurns": 142050,
+      "combats": 73332,
+      "alerts": 0,
+      "tiebreaks": 0
+    },
+    "after": {
+      "games": 1400,
+      "players": 11200,
+      "playerTurns": 142967,
+      "combats": 73846,
+      "alerts": 0,
+      "tiebreaks": 0
+    }
+  }
+}

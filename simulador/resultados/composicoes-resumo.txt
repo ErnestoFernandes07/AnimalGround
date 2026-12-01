@@ -1,0 +1,62 @@
+COMPOSICOES schema=1 games=80 engine=54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89
+seed=8400001..8400080 detector=3ab0e18af05004ae8ab6bfd568142210dacdb0c4310a736582abeb55054172fa
+MENAGERIE SEPARADA; principal exclusiva; núcleos adicionais não somáveis. Bots, não equilíbrio humano.
+FINAIS campeoes/finais | colocacao | soma campeao
+Ao morrer / Menagerie: 24/121 | 3.17 | 242.0
+Ao jogar / Menagerie · Dragões: 18/85 | 4.39 | 363.9
+Renascer / Menagerie · Aves: 18/64 | 2.69 | 229.2
+Início do combate / Insetos: 7/36 | 3.69 | 72.4
+Início do combate / Menagerie · Dragões: 4/24 | 4.50 | 102.8
+Fim do turno / Canídeos: 3/21 | 4.95 | 561.7
+Ao morrer / Insetos: 2/79 | 4.18 | 145.5
+Invocação + Renascer / Aves: 2/9 | 3.11 | 93.0
+Ao morrer / Canídeos: 1/44 | 5.11 | 177.0
+Ao morrer / Aquáticos: 1/9 | 4.89 | 343.0
+Ao jogar / Felinos: 0/5 | 6.20 | n/a
+Início do combate / Canídeos: 0/10 | 5.60 | n/a
+Ao jogar / Aquáticos: 0/20 | 6.30 | n/a
+Início + Ataque duplo / Aves: 0/6 | 4.00 | n/a
+Fim do turno / Dragões: 0/25 | 6.68 | n/a
+Fim do turno / Menagerie: 0/1 | 7.00 | n/a
+Tempo / Em formação: 0/81 | 7.02 | n/a
+EARLY indice=V+0.5E; n=combates, IC95 por lobby
+Tempo / Em formação: 50.0% [50.0%,50.0%] n=2560 lobbies=80
+MID indice=V+0.5E; n=combates, IC95 por lobby
+Ao jogar / Felinos: 42.5% [amostra pequena] n=20 lobbies=13
+Ao morrer / Felinos: 100.0% [amostra pequena] n=1 lobbies=1
+Fim do turno / Canídeos: 53.9% [46.9%,59.7%] n=180 lobbies=56
+Início do combate / Canídeos: 75.0% [61.8%,86.8%] n=34 lobbies=23
+Ao morrer / Canídeos: 46.2% [37.1%,53.7%] n=133 lobbies=45
+Ao morrer / Insetos: 61.4% [51.3%,69.6%] n=118 lobbies=49
+Início do combate / Insetos: 70.3% [54.2%,84.3%] n=37 lobbies=24
+Ao jogar / Insetos: 0.0% [amostra pequena] n=2 lobbies=2
+Ao jogar / Aquáticos: 43.6% [36.0%,50.6%] n=156 lobbies=55
+Ao morrer / Aquáticos: 71.2% [amostra pequena] n=26 lobbies=16
+Início + Ataque duplo / Aves: 66.7% [amostra pequena] n=3 lobbies=3
+Invocação + Renascer / Aves: 68.2% [amostra pequena] n=11 lobbies=10
+Fim do turno / Dragões: 54.4% [46.7%,61.5%] n=183 lobbies=62
+Ao jogar / Menagerie · Dragões: 59.1% [54.7%,63.8%] n=340 lobbies=71
+Início do combate / Menagerie · Dragões: 72.1% [62.9%,81.9%] n=68 lobbies=37
+Renascer / Menagerie · Aves: 81.0% [amostra pequena] n=29 lobbies=21
+Ao morrer / Menagerie: 70.6% [60.0%,81.4%] n=63 lobbies=38
+Fim do turno / Menagerie: 32.1% [amostra pequena] n=14 lobbies=10
+Ao jogar / Menagerie: 0.0% [amostra pequena] n=1 lobbies=1
+Tempo / Em formação: 44.0% [42.7%,45.2%] n=1679 lobbies=80
+LATE indice=V+0.5E; n=combates, IC95 por lobby
+Ao jogar / Felinos: 0.0% [amostra pequena] n=5 lobbies=5
+Fim do turno / Canídeos: 47.8% [28.6%,63.4%] n=46 lobbies=22
+Início do combate / Canídeos: 30.8% [amostra pequena] n=13 lobbies=10
+Ao morrer / Canídeos: 40.6% [29.8%,52.7%] n=69 lobbies=32
+Ao morrer / Insetos: 38.1% [30.4%,44.0%] n=172 lobbies=57
+Início do combate / Insetos: 55.2% [48.4%,63.9%] n=115 lobbies=44
+Ao jogar / Aquáticos: 13.9% [amostra pequena] n=18 lobbies=15
+Ao morrer / Aquáticos: 35.3% [amostra pequena] n=17 lobbies=11
+Início + Ataque duplo / Aves: 46.7% [amostra pequena] n=15 lobbies=12
+Invocação + Renascer / Aves: 50.0% [amostra pequena] n=23 lobbies=19
+Fim do turno / Dragões: 42.3% [amostra pequena] n=26 lobbies=19
+Ao jogar / Menagerie · Dragões: 55.4% [49.3%,61.4%] n=212 lobbies=66
+Início do combate / Menagerie · Dragões: 64.1% [52.0%,75.6%] n=78 lobbies=37
+Renascer / Menagerie · Aves: 61.1% [55.3%,66.4%] n=211 lobbies=62
+Ao morrer / Menagerie: 51.6% [45.8%,56.6%] n=312 lobbies=75
+Fim do turno / Menagerie: 0.0% [amostra pequena] n=1 lobbies=1
+Tempo / Em formação: 15.7% [3.3%,28.8%] n=35 lobbies=29
