@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-02",
+  "scope": "Quatro lobbies funcionais com registros integrais; dois com seed pareada. Não mede equilíbrio humano nem compara níveis dos bots.",
+  "sources": {
+    "src/engine.js": "c918335a2eb698f76e3623b85cfd4f19d7f84d3d5bdc9b1a4365622a97725b38",
+    "balance/baselines/3.1.0.cjs": "f01da6bce0480e8104274c47dc01ba76d1f568ad64b907cd5ac7153f40749873",
+    "simulador/app/trace.cjs": "4e530acdb1c3e9960695616cd0c64da0e4e448df4794b34d86ed0125c183a03f",
+    "simulador/app/io.cjs": "8b8cd7824e681d36f4ca71f5105b72d9e9c297cd3716d1a6d2d45d66f9fc7b10",
+    "simulador/auditar.cjs": "c5865dcdc1e4282ef33026a616c948c32734e7b245332b5049359244f9c59665",
+    "balance/verify-setup.cjs": "07d613c3d70afa871414ea4f14afcb177e02cb8c4e17ac7151a282f61aee263e"
+  },
+  "defaultEquivalent": true,
+  "results": [
+    {
+      "config": {
+        "id": "default-control",
+        "engine": "balance/baselines/3.1.0.cjs",
+        "seed": 19320001,
+        "rules": {}
+      },
+      "rounds": 13,
+      "alerts": 0,
+      "rankings": [
+        {
+          "id": "human",
+          "rank": 3
+        },
+        {
+          "id": "bot-1",
+          "rank": 5
+        },
+        {
+          "id": "bot-2",
+          "rank": 6
+        },
+        {
+          "id": "bot-3",
+          "rank": 8
+        },
+        {
+          "id": "bot-4",
+          "rank": 2
+        },
+        {
+          "id": "bot-5",
+          "rank": 7
+        },
+        {
+          "id": "bot-6",
+          "rank": 1
+        },
+        {
+          "id": "bot-7",
+          "rank": 4
+        }
+      ],
+      "archive": "outputs/contas-320/lobbies/default-control.jsonl.gz",
+      "sha256": "94fac95b3596206fe95d6f266d43a758bd70de6b3e674ff0f019c78f89e7c1ce"
+    },
+    {
+      "config": {
+        "id": "default-current",
+        "engine": "src/engine.js",
+        "seed": 19320001,
+        "rules": {}
+      },
+      "rounds": 13,
+      "alerts": 0,
+      "rankings": [
+        {
+          "id": "human",
+          "rank": 3
+        },
+        {
+          "id": "bot-1",
+          "rank": 5
+        },
+        {
+          "id": "bot-2",
+          "rank": 6
+        },
+        {
+          "id": "bot-3",
+          "rank": 8
+        },
+        {
+          "id": "bot-4",
+          "rank": 2
+        },
+        {
+          "id": "bot-5",
+          "rank": 7
+        },
+        {
+          "id": "bot-6",
+          "rank": 1
+        },
+        {
+          "id": "bot-7",
+          "rank": 4
+        }
+      ],
+      "archive": "outputs/contas-320/lobbies/default-current.jsonl.gz",
+      "sha256": "0fae1473f6e403db9e66fbac2345af961a855b2aab38cf030ad624c110aa8985"
+    },
+    {
+      "config": {
+        "id": "short-mixed",
+        "engine": "src/engine.js",
+        "seed": 19320002,
+        "rules": {
+          "startingHealth": 10,
+          "maxGold": 5
+        },
+        "bots": [
+          "easy",
+          "hard",
+          "normal",
+          "easy",
+          "normal",
+          "hard",
+          "easy"
+        ]
+      },
+      "rounds": 9,
+      "alerts": 0,
+      "rankings": [
+        {
+          "id": "human",
+          "rank": 1
+        },
+        {
+          "id": "bot-1",
+          "rank": 6
+        },
+        {
+          "id": "bot-2",
+          "rank": 7
+        },
+        {
+          "id": "bot-3",
+          "rank": 4
+        },
+        {
+          "id": "bot-4",
+          "rank": 5
+        },
+        {
+          "id": "bot-5",
+          "rank": 8
+        },
+        {
+          "id": "bot-6",
+          "rank": 2
+        },
+        {
+          "id": "bot-7",
+          "rank": 3
+        }
+      ],
+      "archive": "outputs/contas-320/lobbies/short-mixed.jsonl.gz",
+      "sha256": "eede81b2771b33cfcc647d2114ccebb32dd8a44ff094525b2e08b0e304bfd0b0"
+    },
+    {
+      "config": {
+        "id": "long-mixed",
+        "engine": "src/engine.js",
+        "seed": 19320003,
+        "rules": {
+          "startingHealth": 60,
+          "maxGold": 15,
+          "maxBoard": 10
+        },
+        "bots": [
+          "hard",
+          "easy",
+          "normal",
+          "hard",
+          "normal",
+          "easy",
+          "hard"
+        ]
+      },
+      "rounds": 16,
+      "alerts": 0,
+      "rankings": [
+        {
+          "id": "human",
+          "rank": 8
+        },
+        {
+          "id": "bot-1",
+          "rank": 7
+        },
+        {
+          "id": "bot-2",
+          "rank": 3
+        },
+        {
+          "id": "bot-3",
+          "rank": 5
+        },
+        {
+          "id": "bot-4",
+          "rank": 2
+        },
+        {
+          "id": "bot-5",
+          "rank": 4
+        },
+        {
+          "id": "bot-6",
+          "rank": 1
+        },
+        {
+          "id": "bot-7",
+          "rank": 6
+        }
+      ],
+      "archive": "outputs/contas-320/lobbies/long-mixed.jsonl.gz",
+      "sha256": "fbaa7c1ed35c49b0de403cccfb3bd165dc6eb9a94861d6dbc0b1c6847d253fe0"
+    }
+  ]
+}

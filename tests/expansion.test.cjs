@@ -6,9 +6,9 @@ const fight=(a,b,seed=13,options)=>E.simulateCombat({level:6,board:a},{level:6,b
 function enemy(){const e=unit('cao','enemy');e.attack=1000;e.health=9999;return e;}
 function setup(board){const s=E.createGame({seed:123}),p=E.getHuman(s);p.board=board;return{s,p};}
 
-test('expansion has 84 recruits, 7 tokens, 12 recruits and two plans per family',()=>{
-  assert.equal(E.CARDS.filter(c=>!c.token).length,84);assert.equal(E.CARDS.filter(c=>c.token).length,7);
-  for(const f of E.FAMILIES){assert.equal(E.CARDS.filter(c=>!c.token&&c.family===f.id).length,12);assert.equal(E.STRATEGIES.filter(s=>s.family===f.id).length,2);}
+test('expanded catalog has 85 recruits, 7 tokens and two plans per family',()=>{
+  assert.equal(E.CARDS.filter(c=>!c.token).length,85);assert.equal(E.CARDS.filter(c=>c.token).length,7);
+  for(const f of E.FAMILIES){assert.equal(E.CARDS.filter(c=>!c.token&&c.family===f.id).length,f.id==='aquaticos'?13:12);assert.equal(E.STRATEGIES.filter(s=>s.family===f.id).length,2);}
   for(const s of E.STRATEGIES){assert.equal(s.core.length,6);for(const id of s.core.concat(s.cycle))assert.ok(E.getCard(id)&&!E.getCard(id).token);}
   for(const id of ['sagui','tatu']){const c=E.getCard(id);assert.equal(c.tier,5);assert.equal(c.family,'neutros');assert.ok(c.attack+c.health<=7);}
 });
@@ -56,16 +56,16 @@ test('an aura dying in the same damage batch cannot repeat a deathrattle',()=>{
   const r=fight([ant,echo],[attacker,unit('cao','a'),unit('cao','b')],1);
   assert.equal(r.events.filter(e=>e.type==='summon'&&e.origin==='card').length,1);
 });
-test('summons inherit permanent stats once, not composition or combat buffs',()=>{
+test('basic summons ignore parent buffs; explicit Whale inheritance applies once',()=>{
   const ant=unit('formiga');ant.attack+=7;ant.health+=9;ant.taunt=true;
   const beetle=unit('besouro');beetle.health=9999;
   const r=fight([ant,beetle],[enemy()]);
   const born=r.events.filter(e=>e.type==='summon').slice(0,2).map(e=>e.a.find(u=>u.uid===e.targetUid));
-  assert.equal(born.length,1);for(const u of born){assert.equal(u.attack,8);assert.equal(u.health,10);}
-  const whale=unit('baleia');whale.taunt=true;const fish=unit('peixe');fish.health=9999;
+  assert.equal(born.length,1);for(const u of born){assert.equal(u.attack,1);assert.equal(u.health,1);}
+  const whale=unit('baleia');whale.taunt=true;whale.attack+=7;whale.health+=9;const fish=unit('peixe');fish.health=9999;
   const w=fight([whale,fish],[enemy()]);
   const first=w.events.find(e=>e.type==='summon'&&e.origin==='card').a.find(u=>u.cardId==='token-peixe');
-  assert.equal(first.health,3); // no automatic aquatic health bonus
+  assert.equal(first.attack,10);assert.equal(first.health,12); // only the declared permanent inheritance
 });
 test('summon auras apply to newborns and vanish with their owner',()=>{
   const pup=unit('filhote');pup.taunt=true;const dingo=unit('dingo');dingo.health=9999;

@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-02",
+  "scope": "Dois lobbies funcionais com congelamento forçado após recrutamento; não é estudo de equilíbrio.",
+  "sources": {
+    "src/engine.js": "ff1b9090e6270446f3e53e3b4cb4578bab5f57ced6db6662ba8ca395e1f6cc3f",
+    "simulador/app/trace.cjs": "4e530acdb1c3e9960695616cd0c64da0e4e448df4794b34d86ed0125c183a03f",
+    "simulador/app/io.cjs": "8b8cd7824e681d36f4ca71f5105b72d9e9c297cd3716d1a6d2d45d66f9fc7b10",
+    "simulador/auditar.cjs": "c5865dcdc1e4282ef33026a616c948c32734e7b245332b5049359244f9c59665",
+    "balance/verify-recruit.cjs": "d636f11d751736d131e7ae98776dd621f1d894a52b0c6762272d3a8cc34216cd"
+  },
+  "results": [
+    {
+      "seed": 19331001,
+      "rounds": 15,
+      "refills": 45,
+      "alerts": 0,
+      "rankings": [
+        {
+          "id": "human",
+          "rank": 6
+        },
+        {
+          "id": "bot-1",
+          "rank": 1
+        },
+        {
+          "id": "bot-2",
+          "rank": 7
+        },
+        {
+          "id": "bot-3",
+          "rank": 5
+        },
+        {
+          "id": "bot-4",
+          "rank": 8
+        },
+        {
+          "id": "bot-5",
+          "rank": 3
+        },
+        {
+          "id": "bot-6",
+          "rank": 2
+        },
+        {
+          "id": "bot-7",
+          "rank": 4
+        }
+      ],
+      "archive": "outputs/recrutamento-331/lobbies/19331001.jsonl.gz",
+      "sha256": "8d69d8edcaf73a98001c28bf3873f059d9da31c376f01539d2d9b3a384a70e78"
+    },
+    {
+      "seed": 19331002,
+      "rounds": 15,
+      "refills": 53,
+      "alerts": 0,
+      "rankings": [
+        {
+          "id": "human",
+          "rank": 3
+        },
+        {
+          "id": "bot-1",
+          "rank": 1
+        },
+        {
+          "id": "bot-2",
+          "rank": 4
+        },
+        {
+          "id": "bot-3",
+          "rank": 8
+        },
+        {
+          "id": "bot-4",
+          "rank": 5
+        },
+        {
+          "id": "bot-5",
+          "rank": 2
+        },
+        {
+          "id": "bot-6",
+          "rank": 7
+        },
+        {
+          "id": "bot-7",
+          "rank": 6
+        }
+      ],
+      "archive": "outputs/recrutamento-331/lobbies/19331002.jsonl.gz",
+      "sha256": "4f98c42fb33ce60c3ca37cbd25a1f43943abacc5a20234fe4f86ddfdd656a843"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "type": "mapa de navegação autoral",
+  "date": "2026-12-02",
+  "entries": [
+    {
+      "path": "index.md",
+      "parent": null,
+      "description": "Entrada mínima por assunto, sem repetir os catálogos."
+    },
+    {
+      "path": "src/index.md",
+      "parent": "index.md",
+      "description": "Código executado pelo jogo offline e compartilhado com o servidor."
+    },
+    {
+      "path": "assets/index.md",
+      "parent": "index.md",
+      "description": "WebPs de animais e SVGs de família/habilidade; não contém as artes originais."
+    },
+    {
+      "path": "server/index.md",
+      "parent": "index.md",
+      "description": "Servidor autoritativo local. O cliente não decide ouro, compras ou resultados."
+    },
+    {
+      "path": "art/index.md",
+      "parent": "index.md",
+      "description": "Prompts e inventário; fontes originais e SVGs antigos permanecem locais."
+    },
+    {
+      "path": "scripts/index.md",
+      "parent": "index.md",
+      "description": "Verificadores e geradores; não são o motor do jogo."
+    },
+    {
+      "path": "scripts/art/index.md",
+      "parent": "scripts/index.md",
+      "description": "Preparo e conversão de retratos. Leia a direção artística antes de executar."
+    },
+    {
+      "path": "tests/index.md",
+      "parent": "index.md",
+      "description": "Escolha os testes pertinentes; a suíte geral é exigida para mudanças de regras antes da publicação."
+    },
+    {
+      "path": "balance/index.md",
+      "parent": "index.md",
+      "description": "Ferramentas de análise, políticas experimentais e versões congeladas; consulte o protocolo antes de rodar."
+    },
+    {
+      "path": "balance/mares/index.md",
+      "parent": "balance/index.md",
+      "description": "Ferramentas das duas coortes integrais 3.0/3.1; não confundem os resultados de regras diferentes."
+    },
+    {
+      "path": "balance/baselines/index.md",
+      "parent": "balance/index.md",
+      "description": "Cópias congeladas para reproduzir e verificar evidências. Não editar o código congelado."
+    },
+    {
+      "path": "balance/estrategista/index.md",
+      "parent": "balance/index.md",
+      "description": "Política convencional congelada. Resultado reservado desfavorável; não é bot padrão."
+    },
+    {
+      "path": "balance/estrategista-v2/index.md",
+      "parent": "balance/index.md",
+      "description": "Experimental; reserva usa fotografia Marés anterior às Aves, não as regras 3.1 atuais."
+    },
+    {
+      "path": "balance/arquiteto/index.md",
+      "parent": "balance/index.md",
+      "description": "Experimento convencional preservado; não altera a política padrão."
+    },
+    {
+      "path": "balance/explorador/index.md",
+      "parent": "balance/index.md",
+      "description": "200 lobbies assistidos e 300 autônomos reservados; política congelada, sem RL."
+    },
+    {
+      "path": "balance/cartas-percurso/index.md",
+      "parent": "balance/index.md",
+      "description": "Reanálise histórica de presença em mão/campo, incluindo cartas vendidas antes do campeão."
+    },
+    {
+      "path": "simulador/index.md",
+      "parent": "index.md",
+      "description": "Lobby até campeão, registros integrais e estatísticas. Inicie pelo resumo; abra somente execuções relevantes."
+    },
+    {
+      "path": "simulador/app/index.md",
+      "parent": "simulador/index.md",
+      "description": "GUI local com políticas versionadas e coleta de todas as operações."
+    },
+    {
+      "path": "simulador/resultados/index.md",
+      "parent": "simulador/index.md",
+      "description": "Ponte para a referência atual; os dashboards desta pasta são históricos 2.8."
+    },
+    {
+      "path": "aprendizado/index.md",
+      "parent": "index.md",
+      "description": "Ambiente atual e resultados PPO históricos 2.4.3. Nenhum treino em andamento."
+    },
+    {
+      "path": "aprendizado/resultados/index.md",
+      "parent": "aprendizado/index.md",
+      "description": "Resultados e pesos históricos, incompatíveis com o motor atual."
+    },
+    {
+      "path": "docs/propostas/index.md",
+      "parent": "docs/index.md",
+      "description": "Distingue ideias pendentes de revisões já implementadas. A numeração vale dentro de cada documento."
+    },
+    {
+      "path": "docs/reports/index.md",
+      "parent": "docs/index.md",
+      "description": "Leia o resumo do protocolo correto antes de carregar JSONs ou dashboards."
+    },
+    {
+      "path": "docs/reports/historico/index.md",
+      "parent": "docs/reports/index.md",
+      "description": "Arquivos congelados e referências antigas; índice pai cobre as pastas de versões."
+    },
+    {
+      "path": "docs/index.md",
+      "parent": "index.md",
+      "description": "Regras vigentes, continuidade, propostas e resultados mantêm funções separadas."
+    },
+    {
+      "path": "balance/laboratorio/index.md",
+      "parent": "balance/index.md",
+      "description": "Roteiros controlados em desenvolvimento paralelo, separados da política dos bots."
+    }
+  ],
+  "covered": [
+    {
+      "prefix": "assets/portraits",
+      "index": "assets/index.md",
+      "reason": "Acervo homogêneo de retratos."
+    },
+    {
+      "prefix": "simulador/app/web",
+      "index": "simulador/app/index.md",
+      "reason": "Uma interface dentro da aplicação."
+    },
+    {
+      "prefix": "balance/baselines",
+      "index": "balance/baselines/index.md",
+      "reason": "Subpastas congeladas; não inserir documentação em snapshots."
+    },
+    {
+      "prefix": "docs/reports/historico",
+      "index": "docs/reports/historico/index.md",
+      "reason": "Versões históricas cobertas pelo índice pai."
+    }
+  ],
+  "excludedLocal": [
+    "outputs",
+    "archive",
+    "dist",
+    "art/originals",
+    "art/legacy",
+    "simulador/execucoes",
+    "aprendizado/execucoes"
+  ]
+}

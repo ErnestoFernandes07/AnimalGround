@@ -12,6 +12,11 @@
     windfury:{name:'Ataque duplo',color:'#9ddbf5',path:'M29 18 L22 32 H31 L24 47 M76 18 L69 32 H78 L71 47',width:2.3},
     cleave:{name:'Varredura',color:'#ff916d',path:'M4 63 L15 52 M4 75 L18 61 M96 63 L85 52 M96 75 L82 61',width:2.6}
   };
+  function abilityText(value){
+    const escape=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const names={'provocar':'taunt','proteção':'taunt','escudo':'shield','ao jogar':'play','ao morrer':'death','último suspiro':'death','últimos suspiros':'death','início do combate':'start','fim do turno':'end','fim':'end','renascer':'reborn','peçonha':'poisonous','ataque duplo':'windfury','varredura':'cleave'};
+    return escape(value).replace(/início do combate|últimos suspiros|último suspiro|fim do turno|ataque duplo|ao jogar|ao morrer|provocar|proteção|escudo|renascer|peçonha|varredura|\bfim(?=:)/gi,word=>`<strong class="ability-keyword" style="color:${frames[names[word.toLocaleLowerCase('pt-BR')]].color}">${word}</strong>`);
+  }
   const keywords=new Set(['taunt','shield','reborn','poisonous','windfury','cleave']);
   function outlineKeys(u){const printed=E.getCardSkills(u);return Object.keys(frames).filter(k=>keywords.has(k)?!!u[k]:printed.includes(k));}
   // Approved artwork uses the preview coordinates; its card face is (43,45,160,220).
@@ -82,5 +87,5 @@
     const previous=new Map(before.map(u=>[u.uid,u]));
     return after.flatMap(u=>{let old=previous.get(u.uid);if(!old&&u.golden){const c=E.getCard(u);old={attack:c.attack*2,health:c.health*2};}if(!old)return[];const attack=Math.max(0,u.attack-old.attack),health=Math.max(0,u.health-old.health);return attack||health?[{uid:u.uid,attack,health}]:[];});
   }
-  return {frames,auraPaths,auraDesigns,outlineKeys,outlines,gains};
+  return {abilityText,frames,auraPaths,auraDesigns,outlineKeys,outlines,gains};
 });

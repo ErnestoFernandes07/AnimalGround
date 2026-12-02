@@ -34,3 +34,8 @@ Cobertura: quatro tamanhos de tela, campos com dez cartas e habilidades longas, 
 A interface 2.9.0 acrescenta [espionagem, prévias de posição e resumo](tatica.md), sem mudar as regras deste estimador. 1×/2×/4× e próximo ataque controlam a reprodução local. O resumo usa os eventos reais e fica cinco segundos; o Menu permite reabri-lo na sessão atual.
 
 Na interface 2.9.1, o botão Estatísticas dentro da mesa abre/recolhe o estimador em combate e o resumo da última luta durante a compra. A amostra e as definições das métricas permanecem iguais.
+
+
+Opções 3.2.0: `startingHealth` (10–100, padrão 40) e `maxGold` (5–20, padrão 10) são normalizadas pelo motor e validadas nos saves. Renda base cresce de três até o teto; Capivara acrescenta até cinco. `baseGoldCap` acompanha a regra de sala. Cada bot pode receber `botDifficulty` easy/normal/hard, sem mudar a dificuldade dos demais. [Dropdowns, exemplos, testes e limites](contas-e-partidas.md).
+
+Revisão 3.4.0: motor compartilhado passou a usar Marés por unidade e herança explícita. Contas, opções, privacidade e protocolo de salas preservados; testes e protocolos online atuais passaram. Reiniciar o servidor após atualizar os arquivos.

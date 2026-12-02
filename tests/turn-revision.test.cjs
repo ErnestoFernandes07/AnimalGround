@@ -78,7 +78,7 @@ test('gold reserve changes future income, persists after sale and caps at fiftee
   assert.equal(p.gold,2);assert.equal(p.goldCap,14);assert.equal(E.goldIncome(s,p),7);
   E.endEffects(s,p);assert.equal(p.goldCap,15);p.board=[];
   E.endTurn(s);E.nextRound(s);assert.equal(p.gold,9);assert.equal(p.goldCap,15);
-  assert.match(E.getCardText(unit('capivara','gold',true)),/em 2, até quinze/);
+  assert.match(E.getCardText(unit('capivara','gold',true)),/em 2, até cinco acima do limite inicial/);
 });
 
 test('generated cards and discoveries arrive next recruitment, scale with echoes and respect the hand limit',()=>{

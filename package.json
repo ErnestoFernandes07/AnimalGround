@@ -1,6 +1,6 @@
 {
   "name": "reinos-da-fauna",
-  "version": "3.1.0",
+  "version": "3.4.0",
   "private": true,
   "description": "Jogo de estratégia, recrutamento e batalhas automáticas com animais; offline e salas online em servidor local.",
   "scripts": {
@@ -13,7 +13,7 @@
     "learn": "node aprendizado/treinar.cjs --publish",
     "learn:check": "node aprendizado/validar.cjs",
     "learn:evaluate": "node aprendizado/avaliar.cjs",
-    "check": "node --check src/engine.js && node --check src/controls.js && node --check src/card-ui.js && node --check src/aura-layer.js && node --check src/audio.js && node --check src/combat-analysis.js && node --check src/tactics.js && node --check src/app.js && node --check src/online.js && node --check server/index.cjs && node --check server/rooms.cjs",
+    "check": "node --check src/engine.js && node --check src/controls.js && node --check src/card-ui.js && node --check src/aura-layer.js && node --check src/audio.js && node --check src/combat-analysis.js && node --check src/tactics.js && node --check src/app.js && node --check src/online.js && node --check server/index.cjs && node --check server/rooms.cjs && node --check src/setup.js && node --check src/accounts-ui.js && node --check server/accounts.cjs",
     "balance": "node balance/full-games.cjs --samples 64 --seed 8600001 --out docs/reports/partidas-completas.json",
     "balance:combat-scenarios": "node balance/simulate.cjs --samples 96 --seed 1700001 --out outputs/revisao-turnos/cenarios-combate.json",
     "balance:cards": "node balance/card-audit.cjs --seed 1800001 --out outputs/revisao-turnos/auditoria-cartas.json",

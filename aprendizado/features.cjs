@@ -10,9 +10,9 @@ const has=(u,f)=>u.allFamilies||E.getCard(u).family===f;
 function counts(units){const a=Array(catalog.length).fill(0);for(const u of units)a[cardIndex.get(u.cardId)]+=1/3;return a;}
 function stateFeatures(o){
   return Float64Array.from([
-    (o.tide?.attack||1)/5,(o.tide?.health||1)/5,o.round/35,o.hp/40,o.gold/15,squash(o.freeRefreshes||0),o.goldCap/15,o.level/6,o.upgradeCost/10,+o.frozen,o.actionsLeft/48,
+    squash(o.tide?.attack||1),squash(o.tide?.health||1),o.round/35,o.hp/40,o.gold/15,squash(o.freeRefreshes||0),o.goldCap/15,o.level/6,o.upgradeCost/10,+o.frozen,o.actionsLeft/48,
     o.board.length/7,o.hand.length/10,o.shop.length/6,o.discovery.length/3,
-    squash(sum(o.board,u=>u.attack)),squash(sum(o.board,u=>u.health)),
+    squash(sum(o.board,u=>u.attack)),squash(sum(o.board,u=>u.health)),squash(sum(o.board,u=>u.cardId==='leviata'?(u.tidesReceived||0):0)),
     squash(sum(o.opponentBoard,u=>u.attack)),squash(sum(o.opponentBoard,u=>u.health)),
     o.publicPlayers.filter(p=>!p.dead).length/8,
     ...E.FAMILIES.map(f=>o.board.filter(u=>has(u,f.id)).length/7),
@@ -21,18 +21,18 @@ function stateFeatures(o){
   ]);
 }
 function body(u){
-  if(!u)return Array(23).fill(0);
+  if(!u)return Array(24).fill(0);
   const c=E.getCard(u);
   return [squash(u.attack),squash(u.health),c.tier/6,...FLAGS.map(k=>+!!u[k]),
     ...E.FAMILIES.map(f=>+has(u,f.id)),+E.PLAY_EFFECTS.has(c.effect),+E.DEATH_EFFECTS.has(c.effect),
-    +E.END_EFFECTS.has(c.effect),+E.START_EFFECTS.has(c.effect),+!!u.tripleReward];
+    +E.END_EFFECTS.has(c.effect),+E.START_EFFECTS.has(c.effect),+!!u.tripleReward,squash(u.tidesReceived||0)];
 }
 function ordering(board){
   let score=0;
   board.forEach((u,i)=>{
     score+=(7-i)*((u.cleave?10:0)+(u.poisonous?3:0)+u.attack/10-(u.taunt?1:0));
     const effect=E.getCard(u).effect;
-    if(effect==='spider'&&board[i+1]&&has(board[i+1],'insetos'))score+=board[i+1].poisonous?1:12;
+    if(effect==='spider')for(const v of (u.golden?[board[i-1],board[i+1]]:[board[i+1]]))if(v&&has(v,'insetos'))score+=v.poisonous?1:12;
     if(['alpha','cerberus'].includes(effect))for(const n of [board[i-1],board[i+1]])if(n&&has(n,'canideos'))score+=8;
   });return score;
 }

@@ -36,3 +36,6 @@ test-results/
 *.pfx
 *.pid
 *.bak
+
+# Contas privadas e sessões locais do servidor.
+/.local/

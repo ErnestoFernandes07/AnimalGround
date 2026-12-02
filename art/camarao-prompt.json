@@ -1,0 +1,8 @@
+{
+  "id": "camarao",
+  "useCase": "photorealistic-natural",
+  "tool": "image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset type: single square creature portrait for Reinos da Fauna animal strategy card game. Primary request: Camarão das Correntes, one realistic elegant living shrimp, a small supporting aquatic animal. Scene: dark teal reef tide pool with a gently flowing current, soft underwater sunlight and a few drifting particles. Subject: a translucent amber-red shrimp with natural segmented chitin carapace and curved abdomen, tail fan, two stalked eyes, distinct slender antennae and correctly attached paired walking legs. Composition: close low three-quarter side view, full readable silhouette and body in the central 70 percent, perched diagonally on a submerged rock; natural legs tucked along the underside without confusing overlap. Detailed macro wildlife photograph, convincing aquatic lighting and textures, quiet alert pose, polished and beautiful. Constraints: anatomically coherent shrimp, no lobster claws, no extra heads, no floating disconnected limbs, no humanoid features, no crystals or armor, no frame, text, UI, logo, watermark. Square 1024x1024 or larger.",
+  "file": "art/originals/camarao.png",
+  "review": "Retrato individual revisado: silhueta, carapaça segmentada, olhos, antenas, pares de patas e cauda coerentes. 02/12/2026."
+}

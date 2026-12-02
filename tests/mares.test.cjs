@@ -20,41 +20,41 @@ test('fish generates spells with echoes, spells never triple and discard gives n
  const {s,p}=fixture(['sagui'],[u('peixe',true)]);assert.ok(E.play(s,0).ok);assert.equal(p.hand.length,4);assert.ok(p.hand.every(v=>E.isSpell(v)&&!v.golden));
  const gold=p.gold;assert.ok(E.sellHand(s,0).ok);assert.equal(p.gold,gold);assert.equal(p.hand.length,3);
  p.hand=Array.from({length:9},()=>u('spell-mare'));p.hand.push(u('kraken',true));assert.ok(E.play(s,9).ok);assert.equal(p.hand.length,10);
- assert.equal(E.CARDS.length,91);assert.equal(E.SPELLS.length,1);assert.ok(!E.CARDS.some(c=>c.type==='spell'));assert.ok(E.validateState(s).ok);
+ assert.equal(E.CARDS.length,92);assert.equal(E.SPELLS.length,1);assert.ok(!E.CARDS.some(c=>c.type==='spell'));assert.ok(E.validateState(s).ok);
 });
 
-test('Orca and Polvo upgrade held and future spells, cap at five and persist after sales/reload',()=>{
+test('Orca and Polvo upgrade held and future spells, grow beyond five and persist after sales/reload',()=>{
  const {s,p}=fixture(['panda'],['spell-mare',u('orca',true),'polvo']);
- assert.ok(E.play(s,1).ok);assert.deepEqual(E.tidePower(p),{attack:1,health:3});assert.ok(E.play(s,1).ok);
- E.endEffects(s,p);assert.deepEqual(E.tidePower(p),{attack:3,health:3});
- for(let i=0;i<5;i++)E.endEffects(s,p);assert.equal(p.tide.attack,5);
+ assert.ok(E.play(s,1).ok);assert.deepEqual(E.tidePower(p),{attack:3,health:3});assert.ok(E.play(s,1).ok);
+ E.endEffects(s,p);assert.deepEqual(E.tidePower(p),{attack:5,health:3});
+ for(let i=0;i<5;i++)E.endEffects(s,p);assert.equal(p.tide.attack,15);
  p.hand.push(u('orca',true));assert.ok(E.play(s,1).ok);assert.equal(p.tide.health,5);
  while(p.board.length>1)assert.ok(E.sell(s,1).ok);
- const restored=E.normalizeState(clone(s)),q=E.getHuman(restored);assert.ok(E.validateState(restored).ok);assert.deepEqual(E.tidePower(q),{attack:5,health:5});
- const before=stats(q.board[0]);assert.ok(E.play(restored,0,0,q.board[0].uid).ok);assert.deepEqual(stats(q.board[0]),before.map(x=>x+5));
+ const restored=E.normalizeState(clone(s)),q=E.getHuman(restored);assert.ok(E.validateState(restored).ok);assert.deepEqual(E.tidePower(q),{attack:17,health:5});
+ const before=stats(q.board[0]);assert.ok(E.play(restored,0,0,q.board[0].uid).ok);assert.deepEqual(stats(q.board[0]),[before[0]+17,before[1]+5]);
 });
 
-test('Crab, Ray and Shark have independent per-turn limits; golden strength does not double limits',()=>{
+test('Crab and Shark keep independent caps while Ray reacts without a per-turn cap',()=>{
  const {s,p}=fixture([u('caranguejo',true),u('arraia',true),u('tubarao',true),'cao']);const [crab,ray,shark,dog]=p.board;
  for(let i=0;i<4;i++)cast(s,shark);
- assert.deepEqual(stats(shark),[24,10]);assert.deepEqual(stats(ray),[10,14]);assert.equal(ray.tideUses,3);
- cast(s,crab);cast(s,crab);assert.deepEqual(stats(crab),[6,14]);assert.equal(crab.tideUses,1);
- cast(s,dog);assert.deepEqual(stats(ray),[10,14]);
+ assert.deepEqual(stats(shark),[24,10]);assert.deepEqual(stats(ray),[12,16]);assert.equal(ray.tideUses,undefined);
+ cast(s,crab);cast(s,crab);assert.deepEqual(stats(crab),[8,16]);assert.equal(crab.tideUses,1);
+ cast(s,dog);assert.deepEqual(stats(ray),[16,20]);
  const copy=E.normalizeState(clone(s));assert.equal(E.getHuman(copy).board[2].tideUses,3);
 });
 
 test('Kraken uses strongest copy with one shared three-cast limit, including replacement',()=>{
  const {s,p}=fixture([u('kraken'),u('kraken',true),'peixe','cao']);const fish=p.board[2],dog=p.board[3];
  for(let i=0;i<4;i++)cast(s,fish);
- assert.deepEqual(stats(p.board[0]),[9,11]);assert.deepEqual(stats(p.board[1]),[12,16]);assert.deepEqual(stats(fish),[5,6]);assert.deepEqual(stats(dog),[3,3]);assert.equal(p.tide.krakenUses,3);
+ assert.deepEqual(stats(p.board[0]),[15,17]);assert.deepEqual(stats(p.board[1]),[18,22]);assert.deepEqual(stats(fish),[5,6]);assert.deepEqual(stats(dog),[3,3]);assert.equal(p.tide.krakenUses,3);
  assert.ok(E.sell(s,1).ok);const before=stats(p.board[0]);cast(s,fish);assert.deepEqual(stats(p.board[0]),before);
 });
 
-test('Moreia reserves next-tavern spells and Polvo echoes cannot exceed global cap',()=>{
+test('Moreia reserves next-tavern spells and Polvo echoes improve each activation',()=>{
  const {s,p}=fixture([u('moreia',true),u('panda',true),u('polvo',true)]);E.endEffects(s,p);
- assert.equal(p.turnRewards.length,6);assert.ok(p.turnRewards.every(r=>r.kind==='spell'));assert.equal(p.hand.length,0);assert.equal(p.tide.attack,5);
- E.deliverTurnRewards(s,p);assert.equal(p.hand.length,6);assert.ok(p.hand.every(E.isSpell));
- E.endEffects(s,p);assert.equal(p.turnRewards.length,4);E.deliverTurnRewards(s,p);assert.equal(p.hand.length,10);assert.ok(E.validateState(s).ok);
+ assert.equal(p.turnRewards.length,10);assert.ok(p.turnRewards.every(r=>r.kind==='spell'));assert.equal(p.hand.length,0);assert.equal(p.tide.attack,7);
+ E.deliverTurnRewards(s,p);assert.equal(p.hand.length,10);assert.ok(p.hand.every(E.isSpell));
+ E.endEffects(s,p);assert.equal(p.turnRewards.length,0);E.deliverTurnRewards(s,p);assert.equal(p.hand.length,10);assert.ok(E.validateState(s).ok);
 });
 
 test('Jellyfish death prepares spells without mutating recruitment; death echoes repeat rewards',()=>{
@@ -72,7 +72,7 @@ test('economic generation follows owner tavern and excludes its source; discover
 
 test('save validation accepts old saves and spells in hand, rejects forged spells/upgrades',()=>{
  const {s,p}=fixture(['cao'],['spell-mare']);for(const q of s.players)delete q.tide;assert.ok(E.validateState(s).ok);E.normalizeState(s);assert.deepEqual(p.tide,{attack:1,health:1,krakenUses:0});
- for(const change of [q=>q.board.push(q.hand.pop()),q=>q.shop.push(q.hand.pop()),q=>q.hand[0].golden=true,q=>q.hand[0].health=2,q=>q.tide.attack=6,q=>q.tide.krakenUses=4]){const c=clone(s);change(E.getHuman(c));assert.equal(E.validateState(c).ok,false);}
+ for(const change of [q=>q.board.push(q.hand.pop()),q=>q.shop.push(q.hand.pop()),q=>q.hand[0].golden=true,q=>q.hand[0].health=2,q=>q.tide.attack=10000,q=>q.tide.krakenUses=4]){const c=clone(s);change(E.getHuman(c));assert.equal(E.validateState(c).ok,false);}
 });
 
 test('current and composed GUI policies spend spells on full boards with isolated previews',()=>{

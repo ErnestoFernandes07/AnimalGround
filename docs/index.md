@@ -1,48 +1,31 @@
-# Regras e consulta
+# Documentação do jogo
 
-**Versão 3.1.0 — 02/12/2026:** [Aquáticos/economia](propostas/mares-3.0.0.md), [Aves](propostas/aves-3.1.0.md) e [estatísticas atuais](reports/familias-3.1.0.md). As análises 2.8.0 são históricas.
+[Laboratório de composições sem decisões de bots: custo, escala e vida](laboratorio-composicoes.md).
 
-- [Estrategista v2](estrategista-v2.md): pesquisa em fontes primárias, revisão das decisões e [avaliação reservada](reports/estrategista-v2.md) com [dashboard](reports/estrategista-v2.html).
+Índice autoral · 02/12/2026. Regras vigentes, continuidade, propostas e resultados mantêm funções separadas.
 
-- [Estrategista v1](estrategista.md): regras flexíveis e [teste reservado](reports/estrategista.md).
+Leia este índice antes de mexer na pasta. Se alterar seu conteúdo, revise este índice e as dependências abaixo; atualize o índice pai se mudar a navegação.
 
-- [Simulador com interface](../simulador/GUI.md): escolher bots e quantidade, salvar partidas inteiras, consultar estatísticas de cartas e exportar TXT/CSV sem IA durante a execução. [Abrir](../simulador/ABRIR_SIMULADOR.cmd).
+- [Todas as habilidades normais/douradas; consulta por ID disponível](habilidades.md)
+- [Dependências: o que revisar quando algo muda](MANUTENCAO.md)
+- [Últimas alterações; leia só as entradas pertinentes](PROGRESS_LOG.md)
+- [Propostas pendentes e revisões aplicadas](propostas/index.md)
+- [Estatísticas por versão e protocolo](reports/index.md)
+- [Regras gerais](regras.md)
+- [Estratégias e composições](estrategias.md)
+- [Interface, buffs e controles](interface.md)
+- [Posição e leitura de combate](tatica.md)
+- [Salas e hospedagem](online.md)
+- [Pacote e GitHub](github.md)
 
-- [Cartas no caminho da vitória](reports/cartas-percurso.html): histogramas, passagem antes do campo final e [fontes/gerador/registro futuro](cartas-percurso.md).
+**Ao alterar:** documentação → fontes, hashes e índices afetados. Somente documentação não exige simulações. `rg -n` no tema/ID evita reler todos os relatórios.
 
-- [Explorador v1](explorador.md): desenvolvimento assistido em 200 lobbies, 300 autônomos com código congelado; [dashboard, índices e composições](reports/explorador.html).
+**Consulta curta:** escolha o assunto, use `rg -n` nos arquivos indicados e leia só o trecho necessário. Evidências históricas e propostas não são regras atuais. [Manutenção](MANUTENCAO.md) · [Índice pai](../index.md).
 
-- [Arquiteto v1](arquiteto.md): bot com foco em composição e economia; [dashboard comparativo 3/3/2](reports/arquiteto.html), taxas por núcleo e limitações.
+- [Contas, estatísticas e configuração 3.2.0](contas-e-partidas.md)
 
-O [laboratório de aprendizado](../aprendizado/README.md) treina quatro redes contra quatro bots históricos. A referência publicada ainda usa o motor 2.4.3, anterior à remoção dos bônus automáticos. Consulte as [estatísticas de evolução](../aprendizado/resultados/index.html) separadamente das medições de equilíbrio dos bots tradicionais.
+- [Douradas e Marés aplicadas em 3.3](propostas/douradas-mares-v2.md)
 
-Para continuar o desenvolvimento em outro chat, use [COMECE_AQUI.md](../COMECE_AQUI.md). Para simular partidas e inspecionar campeões, use o [laboratório](../simulador/README.md).
+- [Correções de recrutamento e contas 3.3.1](recrutamento-3.3.1.md)
 
-- [Progress log](PROGRESS_LOG.md): evolução e decisões do desenvolvimento.
-- [Manutenção](MANUTENCAO.md): revisar dependências antes e depois de qualquer alteração.
-- [Auras aprovadas](auras-aprovadas.json): as dez escolhas visuais, opções e contornos de referência.
-- [Recursos táticos](tatica.md): espiar, prévias de posição, resumo, velocidades e avanço por ataque.
-- [Interface](interface.md): queda das cartas, auras animadas, sons, buffs, pausa e acessibilidade.
-- [GitHub](github.md): pastas, exclusões e lotes para envio.
-- [Como jogar](regras.md): uma partida do primeiro recrutamento até o resultado final.
-- [Estratégias](estrategias.md): duas linhas de fim de jogo por família, incluindo menageries.
-- [Bots adaptativos](bots.md): economia, avaliação de composições, busca, pivôs e continuidade; [validação 4 × 4](reports/bots.md).
-- [Bots de referência](bots-referencias.md): Iniciante e Intermediário v1/v2 preservados, IDs e parâmetros para comparações futuras.
-- [Balanceamento](balanceamento.md): histograma, atributos e simulações reproduzíveis.
-- [Composições e menageries](../simulador/resultados/composicoes.html): categoria principal, híbridos e confrontos.
-- [Comparação das cartas](reports/cartas-comparacao.md): antes/depois com política tradicional preservada.
-- [Análise por fases](../simulador/resultados/analise-fases.md) e [dashboard](../simulador/resultados/fases.html): contribuições ao longo da partida, chaves, pivôs e confrontos.
-- [Revisão carta a carta v1](propostas/cartas-v1.md): proposta histórica numerada 1–91, aprovada na 2.7.0; [mudanças implementadas](propostas/implementacao-v1.md).
-- [Catálogo visual](reports/catalogo.html): todas as 91 cartas, com filtros e arte ampliada.
-- [Abrir o jogo e executar os testes](../README.md).
-- [Mapa do projeto](../index.md).
-
-O catálogo exibido dentro do jogo e as descrições das cartas são a referência para os efeitos de cada animal. As regras gerais deste documento acompanham a implementação em [engine.js](../src/engine.js).
-
-## Salas e regras 2.8.0
-
-[Jogar online com amigos](online.md): servidor no seu computador, pesquisa de sala, nome, até oito pessoas e preenchimento por bots. [Opções e leitura do combate](opcoes-e-combate.md): 5–10 vagas, tempo opcional, probabilidades e força mobilizada. [Quatro descobertas econômicas](propostas/economia-2.8.0.md). Retratos padronizados e descrição completa ao abrir a carta.
-
-Consulta 2.9.3: [estatísticas compactas persistentes e aba Composições](interface.md), com núcleos obrigatórios e opções suplementares.
-
-Envio ao GitHub: [guia passo a passo](github.md); use a pasta original com `.gitignore` para Git e `dist/upload` para upload manual. Auditoria: `node scripts/github-check.cjs`.
+3.4: [mudanças implementadas](propostas/aquaticos-3.4.0.md), [lobbies](reports/aquaticos-3.4.0.md), [presença por carta/fase](reports/aquaticos-3.4.0-presenca.html) e [controle separado](reports/aquaticos-3.4.0-controlado.md).

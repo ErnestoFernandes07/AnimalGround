@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "checks": [
+    {
+      "width": 1440,
+      "rows": 4,
+      "scenarios": 3,
+      "matrix": true,
+      "formation": true,
+      "images": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "rows": 4,
+      "scenarios": 3,
+      "matrix": true,
+      "formation": true,
+      "images": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "rows": 4,
+      "scenarios": 3,
+      "matrix": true,
+      "formation": true,
+      "images": true,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "sources": {
+    "docs/reports/laboratorio-composicoes.html": "d77854f68125ce476adc3a9a4f9df1933159c24ce2a5109eccbdfad78adcf53c",
+    "docs/reports/laboratorio-composicoes.json": "e444b88bf4f62b52224f4f53da84aff6f30f068f3522f66db367a268a55b5e46",
+    "balance/laboratorio/verify.cjs": "0e2c738d56172dff7ab955fa75cb8d002473eef5bd12af8e32f385bbc947efed"
+  }
+}

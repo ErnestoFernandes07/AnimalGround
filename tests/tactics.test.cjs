@@ -63,7 +63,7 @@ test('historical replay: late death buffs flushed on attackStart are included in
  assert.ok(r.sides[0].sources.some(s=>s.source==='tubarao'&&s.attack>=2));
 });
 test('a lethal last breath keeps its dead source in the damage ranking',()=>{
- const r=T.recap(combat([u('leviata','lev',0,20)],[u('cao','target',30,12)]));
+ const r=T.recap(combat([Object.assign(u('leviata','lev',0,20),{tidesReceived:1})],[u('cao','target',30,12)]));
  assert.equal(r.sides[0].damage,5);assert.equal(r.sides[0].leaders[0].uid,'lev');assert.equal(r.sides[0].unknownDamage,0);
 });
 test('four ordinary sales can take ten gold to fourteen, with the next budget replacing the surplus',()=>{

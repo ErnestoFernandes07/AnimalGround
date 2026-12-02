@@ -136,6 +136,18 @@
       "sha256": "53db9e5b9779612070cd1d1d1685f70e27edae671d966301f66beb76579171e6"
     },
     {
+      "id": "camarao",
+      "source": "art/originals/camarao.png",
+      "sourceSha256": "30a27a053dc488b3785e4275ec8fcd2a1f4cca7fb5d06f58874be68e42061129",
+      "gameFile": "assets/portraits/camarao.webp",
+      "masterSize": [
+        1254,
+        1254
+      ],
+      "bytes": 143636,
+      "sha256": "de9d8746022ee26a58cde450636f2c5a2c7ec0dd0b2c7184c88d4bc6eaf14f30"
+    },
+    {
       "id": "coruja",
       "source": "art/originals/coruja.png",
       "sourceSha256": "940a61abab996de1c429fff9755d1fe11dc02de43d3de32be88416f4dc99fa29",

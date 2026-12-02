@@ -42,7 +42,7 @@ try{
     await imageCheck(page);
     await page.screenshot({path:path.join(out,`dicionario-${viewport.width}.png`)});
     await page.click('[data-filter="tokens"]');assert.equal(await page.locator('.dictionary-card').count(),E.CARDS.filter(c=>c.token).length);await imageCheck(page);
-    await page.click('[data-filter="all"]');assert.equal(await page.locator('.dictionary-card').count(),84);await imageCheck(page);
+    await page.click('[data-filter="all"]');assert.equal(await page.locator('.dictionary-card').count(),E.CARDS.filter(c=>!c.token).length);await imageCheck(page);
     await page.click('#close-dictionary');
     if(viewport.width===1440){
       const source=await page.locator('#shop [data-index="0"]').boundingBox(),dest=await page.locator('#hand').boundingBox();
@@ -53,7 +53,7 @@ try{
       await page.waitForFunction(()=>document.getElementById('round-title').textContent.includes('14'),undefined,{timeout:15000});
       const saved=await page.evaluate(()=>JSON.parse(localStorage.getItem('reinos-da-fauna-save-v1')));assert.ok(E.validateState(saved).ok);
     }
-    checks.push({viewport,overflow,minimumArtHeight:Math.min(...art),recruits:84,dragonFilter:14,tokens:E.CARDS.filter(c=>c.token).length});await context.close();
+    checks.push({viewport,overflow,minimumArtHeight:Math.min(...art),recruits:E.CARDS.filter(c=>!c.token).length,dragonFilter:14,tokens:E.CARDS.filter(c=>c.token).length});await context.close();
   }
   for(const viewport of [{width:1440,height:980},{width:390,height:844},{width:360,height:640},{width:844,height:390}]){
     const s=E.createGame({seed:451}),p=E.getHuman(s);s.round=12;p.level=6;p.gold=10;
@@ -109,7 +109,7 @@ try{
   await page.click('#close');await page.selectOption('#family','all');await page.selectOption('#skill','end');assert.equal(await page.locator('.card').count(),E.CARDS.filter(c=>E.getCardSkills(c).includes('end')).length);
   await page.selectOption('#skill','cleave');assert.equal(await page.locator('.card').count(),1);await page.selectOption('#skill','target');const targets=E.CARDS.filter(c=>E.getCardSkills(c).includes('target')).length;assert.equal(await page.locator('.card').count(),targets);
   assert.deepEqual(errors,[]);checks.push({catalog:(E.CARDS.length+(E.SPELLS?.length||0)),dragonFilter:14,endTurnFilter:E.CARDS.filter(c=>E.getCardSkills(c).includes('end')).length,cleaveFilter:1,targetFilter:targets,consoleErrors:0});
-  const report={date:'2026-11-30',sourceHashes:runtimeHashes(),checks,errors};
+  const report={date:'2026-12-02',sourceHashes:runtimeHashes(),checks,errors};
   fs.writeFileSync(path.join(out,'verificacao.json'),JSON.stringify(report,null,2)+'\n');fs.writeFileSync(path.join(root,'docs/reports/verificacao-ui.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({checks,errors}));await context.close();
 }finally{await browser.close();}
 }

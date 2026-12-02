@@ -117,7 +117,7 @@ async function run(){
     }
     assert.deepEqual(errors,[]);
     assert.deepEqual(runtimeHashes(),sourceHashes,'As fontes mudaram durante a verificação de áudio.');
-    fs.writeFileSync(path.join(root,'docs/reports/verificacao-audio.json'),JSON.stringify({date:'2026-11-30',sourceHashes,checks,errors,limitations:['Verificação de sinal e comportamento em Chromium; sem avaliação auditiva humana ou aparelho móvel físico.']},null,2)+'\n');
+    fs.writeFileSync(path.join(root,'docs/reports/verificacao-audio.json'),JSON.stringify({date:'2026-12-02',sourceHashes,checks,errors,limitations:['Verificação de sinal e comportamento em Chromium; sem avaliação auditiva humana ou aparelho móvel físico.']},null,2)+'\n');
     console.log(JSON.stringify({checks,errors}));
   }catch(error){
     for(const [i,context]of browser.contexts().entries())for(const [j,page]of context.pages().entries()){

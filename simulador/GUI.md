@@ -1,5 +1,9 @@
 # Simulador com interface — guia e dicionário dos dados
 
+**Referência 3.4.0:** regras atuais incluem os Aquáticos revisados e invocações básicas por padrão. Cada execução congela seu motor; contagem `tidesReceived` acompanha operações, estados e combates. [Presença e usos por fase](../docs/reports/aquaticos-3.4.0-presenca.html). Coortes anteriores continuam reproduzíveis por suas fontes.
+
+**Referência 3.3.0:** [Douradas + Marés, 64 lobbies](../docs/reports/douradas-mares-3.3.0.md), execução `20261202141549703-1c87f8`, seeds 15300001–15300064. Adaptativo Famílias usa as cartas atuais; composições Aquáticas podem incluir Camarão. Reportar poder da Maré, geração/recebimento/perdas, fases, exposição por rodada e campo campeão. Coortes 3.0/3.1 e políticas congeladas permanecem históricas.
+
 Referência: **01/12/2026**, aplicativo local, formato GUI 1. Entrada para usar e manter `simulador/app`. O motor do jogo e os experimentos antigos são preservados. Este formato é separado de `simulador/schema.json`, que descreve a CLI histórica.
 
 ## Abrir e executar
@@ -195,3 +199,8 @@ O runner específico da v2 substitui a origem `current` por um snapshot declarad
 A predefinição atual usa oito Adaptativos Famílias (`adaptativo-mares`). As demais políticas preservam seus snapshots e recebem somente adaptação de legalidade para Marés quando as regras atuais forem escolhidas. O bot atual exige regras atuais; escolha os IDs históricos ao selecionar frozen280. Maré aparece separada no catálogo de execução (`spells`), e nas próximas exportações também na tabela de cartas: ela é recebida/usada, nunca comprada. Portanto, taxa de compradores não se aplica a ela.
 
 Cada arquivo inclui estado global de melhorias e contadores. `castTideFor` identifica cada uso real; `generateTides` permite medir capacidade e cartas geradas. O novo relatório portátil por fases é produzido por `node balance/mares/report.cjs PASTA_DA_EXECUCAO`; o comando apenas lê registros existentes. Não somar as amostras 3.0 e 3.1 como um experimento único.
+
+
+Integração 3.2.0: o jogo principal permite vida/renda e nível por bot; a GUI de pesquisa continua criando partidas com 40 de vida e teto base 10. Seu catálogo de políticas experimentais é separado dos três níveis da tela do jogo. Os testes da GUI passaram no motor novo; isso não revalida as coortes históricas para configurações diferentes.
+
+Correção 3.3.1: motor atual repõe vagas da loja congelada. A referência de 64 lobbies permanece 3.3.0, sob snapshot, e o laboratório de composições conserva suas fontes próprias. Os dois lobbies novos de recrutamento são regressão funcional integral, não nova estimativa de equilíbrio.

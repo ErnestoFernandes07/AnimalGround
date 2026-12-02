@@ -1,6 +1,14 @@
 # Reinos da Fauna
 
-**Versão 3.1.0 — 02/12/2026:** [Aquáticos/economia](docs/propostas/mares-3.0.0.md), [Aves](docs/propostas/aves-3.1.0.md) e [estatísticas atuais](docs/reports/familias-3.1.0.md). As análises 2.8.0 são históricas.
+**Atualização 3.4.0:** [Aquáticos e invocações](docs/propostas/aquaticos-3.4.0.md), [dashboard de presença](docs/reports/aquaticos-3.4.0-presenca.html) e 300 testes aprovados. Para jogar, abra JOGAR.cmd; para carregar as novas regras online, reinicie o servidor depois de encerrar as salas.
+
+**3.3.0 — douradas e Marés:** [dez itens aplicados](docs/propostas/douradas-mares-v2.md), [habilidades atuais](docs/habilidades.md) e [64 lobbies arquivados](docs/reports/douradas-mares-3.3.0.md). Novo Camarão T2, Marés sem teto +5/+5, efeitos dourados explícitos e descoberta da tripla protegida. Abra por `JOGAR.cmd` ou `index.html`; reinicie o servidor para usar as regras novas online.
+
+**3.2.0 — contas e partidas personalizadas:** [como entrar, consultar estatísticas e configurar vida/ouro/bots](docs/contas-e-partidas.md). Senhas simples são aceitas. Jogar offline continua disponível; contas usam o servidor. As habilidades agora têm as cores das auras.
+
+Para desenvolver com outro agente, comece em [index.md](index.md). O mapa indica leitura seletiva, habilidades por ID e dependências de manutenção.
+
+**Versão 3.1.0 — 02/12/2026:** [Aquáticos/economia](docs/propostas/mares-3.0.0.md), [Aves](docs/propostas/aves-3.1.0.md) e [estatísticas históricas 3.1](docs/reports/familias-3.1.0.md). As análises 2.8.0 são históricas.
 
 **Interface 2.9.3:** queda suave ao jogar, auras acima das divisórias, ampulheta giratória e caveira com balanço; [detalhes e acessibilidade](docs/interface.md). [Espiar, prévia de bônus, resumo da luta e velocidades](docs/tatica.md). Regras e evidências de equilíbrio permanecem na referência 2.8.0.
 
@@ -12,7 +20,7 @@
 
 Um jogo de estratégia com recrutamento por turnos e batalhas automáticas. Você disputa a taverna com sete adversários: bots offline ou amigos e bots numa sala online hospedada no seu computador. Monte um grupo de animais, combine as habilidades das cartas e evolua a taverna até o nível 6.
 
-A revisão aprovada inclui **84 recrutáveis**, 12 por família, e **sete fichas**, todos com ilustrações individuais. Cada família possui duas linhas de fim de jogo, incluindo grupos mistos. Sagui, Tatu, Panda e Cervo, neutros de nível 5, repetem Ao jogar, Últimos suspiros, fim do turno e início do combate; Ornitorrinco e Quimera pertencem a todas as famílias.
+A revisão aprovada inclui **85 recrutáveis**, 13 Aquáticos e 12 de cada outra família, e **sete fichas**, todos com ilustrações individuais. Cada família possui duas linhas de fim de jogo, incluindo grupos mistos. Sagui, Tatu, Panda e Cervo, neutros de nível 5, repetem Ao jogar, Últimos suspiros, fim do turno e início do combate; Ornitorrinco e Quimera pertencem a todas as famílias.
 
 Os bots da versão **2.8.0** usam busca adaptativa, sem redes neurais: comparam compras e trocas na composição inteira, simulam combates, usam o ouro, avaliam evolução/congelamento e podem mudar de plano. A [validação 4 × 4](docs/reports/bots.md) registrou 24 vitórias dos bots atuais em 24 lobbies contra a política tradicional sob as mesmas regras, em 12 pares de seeds. Consulte [implementação e limites](docs/bots.md); isso não garante desempenho contra jogadores humanos.
 
@@ -62,7 +70,7 @@ A implementação usa HTML, CSS e JavaScript, sem bibliotecas externas. Para exe
 node --test tests/*.test.cjs
 ```
 
-Os testes de áudio conferem as 91 assinaturas, douradas, duração, sinal, cancelamento, mute e limite de vozes. `node balance/verify-audio.cjs --playwright CAMINHO_DO_PLAYWRIGHT` verifica o sinal no navegador, ações válidas/canceladas, alvo, preferências, teclado/toque, impacto, pausa, pular, replays antigos e ausência de Web Audio. Essa checagem não substitui avaliação auditiva humana.
+Os testes de áudio conferem as 92 assinaturas de animais, douradas, duração, sinal, cancelamento, mute e limite de vozes. `node balance/verify-audio.cjs --playwright CAMINHO_DO_PLAYWRIGHT` verifica o sinal no navegador, ações válidas/canceladas, alvo, preferências, teclado/toque, impacto, pausa, pular, replays antigos e ausência de Web Audio. Essa checagem não substitui avaliação auditiva humana.
 
 Os testes verificam economia, destinos válidos de arraste, vendas da mão, inserção no campo, limites, triplas, buffs permanentes e temporários, quadros anteriores ao impacto, serialização e partidas completas com diferentes sementes. Também verificam todos os efeitos numéricos das douradas, a origem das invocações, os danos dos participantes, o retorno automático, cancelamento ao reiniciar, congelamento, indicação de trincas, retomada, recolhimento e reabertura da descoberta; esses testes de interface usam um ambiente mínimo e não substituem a revisão visual no navegador.
 
@@ -77,3 +85,7 @@ As cartas mantêm seu formato original. As habilidades têm auras externas combi
 ## Salas e regras 2.8.0
 
 [Jogar online com amigos](docs/online.md): servidor no seu computador, pesquisa de sala, nome, até oito pessoas e preenchimento por bots. [Opções e leitura do combate](docs/opcoes-e-combate.md): 5–10 vagas, tempo opcional, probabilidades e força mobilizada. [Quatro descobertas econômicas](docs/propostas/economia-2.8.0.md). Retratos padronizados e descrição completa ao abrir a carta.
+
+Correções 3.3.1: [recrutamento, fluidez e contas](docs/recrutamento-3.3.1.md). Coorte estatística 3.3.0 preservada, sem nova conclusão de equilíbrio.
+
+Versão 3.4.0: Aquáticos fortalecidos e invocações básicas salvo três exceções escritas. [Mudanças](docs/propostas/aquaticos-3.4.0.md) · [estatísticas](docs/reports/aquaticos-3.4.0-presenca.html). JOGAR.cmd/index.html continuam offline; reinicie SERVIDOR.cmd ao atualizar o servidor.

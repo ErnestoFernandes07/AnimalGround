@@ -57,7 +57,7 @@ function pendingDiscovery(){
 
 test('lobby options persist; sixty-second deadline resolves choices and begins combat once',async()=>{
   const ui=app();ui.elements['max-board'].value='10';ui.elements['recruit-seconds'].value='60';ui.elements['new-game-btn'].click();
-  assert.deepEqual(ui.stored().rules,{maxBoard:10,recruitSeconds:60});
+  assert.deepEqual(ui.stored().rules,{maxBoard:10,recruitSeconds:60,startingHealth:40,maxGold:10});
   const deadline=ui.stored().recruitClock.deadline;
   await ui.advance(59000);assert.equal(ui.stored().phase,'recruit');assert.equal(ui.elements['recruit-timer'].textContent,'0:01');
   await ui.advance(1000);assert.equal(ui.stored().phase,'combat');assert.equal(ui.stored().round,1);
@@ -146,7 +146,7 @@ test('shop highlights a pair across hand and board and freezes every offer',()=>
   const s=E.createGame({seed:8}),p=E.getHuman(s);p.board=[E.createUnit('abelha','bee-board')];p.hand=[E.createUnit('abelha','bee-hand')];p.shop=[E.createUnit('abelha','bee-shop'),E.createUnit('cao','dog-shop')];
   const ui=app(s);ui.elements['continue-btn'].click();
   assert.equal((ui.elements.shop.innerHTML.match(/triple-ready/g)||[]).length,1);
-  assert.match(ui.elements.shop.innerHTML,/card-ability.*Ao morrer: duas Larvas 1\/1/);
+  assert.match(ui.elements.shop.innerHTML,/card-ability.*Último suspiro<\/strong>: invoca duas Larvas 1\/1/);
   ui.elements['freeze-btn'].click();assert.equal((ui.elements.shop.innerHTML.match(/frozen-card/g)||[]).length,2);
   assert.equal((ui.elements.shop.innerHTML.match(/triple-ready/g)||[]).length,1);
   ui.elements['freeze-btn'].click();assert.equal((ui.elements.shop.innerHTML.match(/frozen-card/g)||[]).length,0);
@@ -155,7 +155,7 @@ test('shop highlights a pair across hand and board and freezes every offer',()=>
 test('a golden copy does not count as two copies for a future triple, and shows its actual effect',()=>{
   const s=E.createGame({seed:8}),p=E.getHuman(s);p.board=[E.createUnit('abelha','bee-gold',true)];p.hand=[E.createUnit('abelha','bee-hand')];p.shop=[E.createUnit('abelha','bee-shop')];
   const ui=app(s);ui.elements['continue-btn'].click();assert.doesNotMatch(ui.elements.shop.innerHTML,/triple-ready/);
-  assert.match(ui.elements.board.innerHTML,/Ao morrer: duas Larvas 2\/2/);
+  assert.match(ui.elements.board.innerHTML,/Último suspiro: invoca duas Larvas 2\/2/);
 });
 
 test('phone swipes switch between table and dictionary without changing the expedition',()=>{

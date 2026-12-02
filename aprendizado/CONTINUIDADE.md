@@ -1,5 +1,9 @@
 # Continuidade do treinamento — leitura para outro chat
 
+**3.4.0:** contador `tidesReceived` integra features por unidade e soma dos Leviatãs no campo; corpo de features passa a 24 posições. Dados/pesos PPO anteriores permanecem históricos e incompatíveis, sem novo treino. Contadores ausentes de saves antigos significam zero conhecido, não estimativa retrospectiva.
+
+**3.3.0:** Maré não tem teto cinco; as duas features de poder usam transformação logarítmica. O catálogo ganhou Camarão, alterando também a dimensão. Pesos históricos não são carregáveis nas regras atuais; manifesto de compatibilidade atualizado, sem treino novo. Posições de Aranha dourada consideram os dois lados.
+
 **Atualização 3.1.0 · 02/12/2026:** A 3.1.0 amplia o catálogo de features com Maré e poder global de Marés, e oferece ações legais de habilidade mesmo com campo cheio. Não houve treino; pesos/resultados PPO publicados permanecem da 2.4.3 e são rejeitados como compatíveis com regras novas.
 
 **Integração 2.7.0:** o usuário pediu fortalecer os bots convencionais, sem RL. A [busca adaptativa](../docs/bots.md) e a [comparação 4 × 4](../docs/reports/bots.md) são experimentos separados deste laboratório. Nenhum treino novo ocorreu e os pesos abaixo foram preservados. `compatibilidade.json` registra o motor novo apenas para comprovar que a referência continua histórica, sem remapear o hash de treinamento.
@@ -143,3 +147,8 @@ Prompt curto para retomar em outro chat:
 ## Compatibilidade 2.8.0
 
 Os pesos/resultados 2.4.3 continuam históricos, sem novo treinamento. O motor atual tem quatro descobertas econômicas e opções de campo; o ambiente PPO mantém o padrão de sete vagas e não expõe regras variáveis. Não usar suas features normalizadas por sete para partidas de dez vagas sem revisar a representação e treinar/validar de novo. O contexto privado `externalRecruit` agora também é usado pelo servidor online, com testes próprios.
+
+
+3.2.0: vida/renda configuráveis e níveis por adversário acrescentados ao jogo. O registro de compatibilidade identifica o novo motor; pesos e dados históricos continuam preservados, sem retreino ou alegação de validade para essas opções.
+
+3.3.1 completa vagas em lojas congeladas; hash corrente registrado na compatibilidade. Nenhuma alteração nos pesos/coortes históricas e nenhum novo treino.

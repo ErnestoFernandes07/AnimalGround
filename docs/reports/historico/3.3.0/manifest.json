@@ -1,0 +1,30 @@
+{
+  "version": "3.3.0",
+  "sourceSnapshots": {
+    "index.html@6fee8527ab4daf022b3f7957b7293e2d1a84e4084d43a8d95fb969354725fb4f": "docs/reports/historico/3.3.0/index.html.txt",
+    "src/accounts-ui.js@8e8fef7d6597be1baab12d643c63e6d692b1b45d5e8a62ffbb528e13a3d61459": "docs/reports/historico/3.3.0/src/accounts-ui.js",
+    "src/app.js@5ac17c0b20103e2fb9665ff7191d2f5198c8b95b55a6bc2e324c010eb5c4a94f": "docs/reports/historico/3.3.0/src/app.js",
+    "src/audio.js@e4ce205a0ecdbded16f170865eb09c3c6392ffbbf2c2631cd9a0a71ded20499d": "docs/reports/historico/3.3.0/src/audio.js",
+    "src/aura-layer.js@ade14a3388e963b1bcfde42eec56115ddbacc14219a800a70f65c6a19ea52caf": "docs/reports/historico/3.3.0/src/aura-layer.js",
+    "src/card-ui.js@59ef0958b4257c2ef21071354887d42b2eaaf1e442423d0d7429c2031c47d137": "docs/reports/historico/3.3.0/src/card-ui.js",
+    "src/combat-analysis.js@11c1dc9fb9f81ac2273c2ae2ffa618ff6ccc70ccf463e53aa725c7290efd9e8f": "docs/reports/historico/3.3.0/src/combat-analysis.js",
+    "src/controls.js@5caa9babc10e34429455c70323c06b5d7564d2c782961e8a4d708de511d0f69a": "docs/reports/historico/3.3.0/src/controls.js",
+    "src/engine.js@c9c400884a4bb1f4cd65f6583f2174609ef3cab302559fc347fcd01107440dd9": "docs/reports/historico/3.3.0/src/engine.js",
+    "src/online.js@85667cfed0f298b90a21b649aea6332c6817e7e8b6ab96815aba29a2ff14337c": "docs/reports/historico/3.3.0/src/online.js",
+    "src/setup.js@80a13e11765e36c88cbbe870851fd49fb2ab1f4062f71998d938e7ce13955b59": "docs/reports/historico/3.3.0/src/setup.js",
+    "src/style.css@b54fef30fbe2bb72adbc70dc4b7b0039a0838a463d7ba1e7c6edeb24ab45cf4b": "docs/reports/historico/3.3.0/src/style.css",
+    "src/tactics.js@0e3b22aa29886934daf66dd969c831a54c68ee4a7b2cd1d3ee6766ce11e06727": "docs/reports/historico/3.3.0/src/tactics.js",
+    "server/accounts.cjs@b03e98673ada5b50e453e3fed1c9166742fc035db666e740612295ef65160bdf": "docs/reports/historico/3.3.0/server/accounts.cjs",
+    "server/index.cjs@53a051456953f358673e8dbe5bb1ade46b5bb427282836c83a6f015a54ef5cef": "docs/reports/historico/3.3.0/server/index.cjs",
+    "server/rooms.cjs@be36cccbcba883fa01b74298cb5eefef47e211ac2c69731a8310c9a9aa8bd239": "docs/reports/historico/3.3.0/server/rooms.cjs",
+    "docs/reports/testes.txt@99b87d09be78fd64ab45abffaa832a2cc0e722a9e91f9f98015489a18bcdd8e5": "docs/reports/historico/3.3.0/docs/reports/testes.txt",
+    "scripts/release-qa.cjs@f7bfcc11ffc2a97db31cfe939f9367f31a01a65f6d7a6bc40bd30a5cc75ef095": "docs/reports/historico/3.3.0/scripts/release-qa.cjs",
+    "docs/reports/verificacao-audio.json@494aafbbb154b8109f675166d890e5d45b291f0462dd3a2d28b2a6d66b697f22": "docs/reports/historico/3.3.0/docs/reports/verificacao-audio.json",
+    "docs/reports/verificacao-douradas.json@c4ba9b5562ce4919af1a9644a6605365c51f2e7fe60aa50d6e6665c79e96e4bc": "docs/reports/historico/3.3.0/docs/reports/verificacao-douradas.json",
+    "docs/reports/verificacao-feedback.json@ac6d1bd49e35de4416baed1c4f391153e01e84c667757f153c2b5c34be5b1cb9": "docs/reports/historico/3.3.0/docs/reports/verificacao-feedback.json",
+    "docs/reports/verificacao-mares.json@ed668ba68530c82a002108c489a4d88ff168e353818102c125175993ec4db29d": "docs/reports/historico/3.3.0/docs/reports/verificacao-mares.json",
+    "docs/reports/verificacao-opcoes-online.json@03614d411990900802622082baa398f23b6f555ceecafd5774142af4b8f2d3b5": "docs/reports/historico/3.3.0/docs/reports/verificacao-opcoes-online.json",
+    "docs/reports/verificacao-tatica.json@8c7a20a131c8dfea85a766ce5faf8577cc69ed3625c960736f8a4e6c5412bb16": "docs/reports/historico/3.3.0/docs/reports/verificacao-tatica.json",
+    "docs/reports/verificacao-ui.json@b0d16244ea995cde069e3702d99fda65e1875959780e0e7a55d0892b6aaf9c57": "docs/reports/historico/3.3.0/docs/reports/verificacao-ui.json"
+  }
+}

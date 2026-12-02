@@ -1,6 +1,6 @@
 {
   "tool": "built-in image_gen",
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "prompts": [
     {
       "id": "gatinho",
@@ -111,6 +111,16 @@
       "token": false,
       "file": "art/originals/caranguejo.png",
       "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a coral crab with massive raised defensive pincers, copper shell, rockpool and subtle underwater rays. A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.",
+      "edits": []
+    },
+    {
+      "id": "camarao",
+      "name": "Camarão das Correntes",
+      "family": "aquaticos",
+      "tier": 2,
+      "token": false,
+      "file": "art/originals/camarao.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: single square creature portrait for Reinos da Fauna animal strategy card game. Primary request: Camarão das Correntes, one realistic elegant living shrimp, a small supporting aquatic animal. Scene: dark teal reef tide pool with a gently flowing current, soft underwater sunlight and a few drifting particles. Subject: a translucent amber-red shrimp with natural segmented chitin carapace and curved abdomen, tail fan, two stalked eyes, distinct slender antennae and correctly attached paired walking legs. Composition: close low three-quarter side view, full readable silhouette and body in the central 70 percent, perched diagonally on a submerged rock; natural legs tucked along the underside without confusing overlap. Detailed macro wildlife photograph, convincing aquatic lighting and textures, quiet alert pose, polished and beautiful. Constraints: anatomically coherent shrimp, no lobster claws, no extra heads, no floating disconnected limbs, no humanoid features, no crystals or armor, no frame, text, UI, logo, watermark. Square 1024x1024 or larger.",
       "edits": []
     },
     {
@@ -651,7 +661,13 @@
       "token": false,
       "file": "art/originals/polvo.png",
       "prompt": "Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. Subject: a formidable deep-sea octopus with eight powerful curling arms and detailed suction cups, copper-red skin and intelligent fierce eyes. A mature, dangerous or capable creature; clearly more impressive than a young common animal.",
-      "edits": []
+      "edits": [],
+      "currentTier": 3,
+      "reclassification": {
+        "date": "2026-12-02",
+        "version": "3.4.0",
+        "note": "Retrato e prompt original preservados; Polvo passou a T3 1/4 no motor."
+      }
     },
     {
       "id": "moreia",

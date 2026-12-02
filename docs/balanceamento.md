@@ -1,4 +1,12 @@
-# Balanceamento — referência 3.1.0
+# Balanceamento — referência 3.3.0 e histórico
+
+**Referência 3.4.0 — 02/12/2026.** [128 lobbies](reports/aquaticos-3.4.0.md), 1.024 participantes, 1780 rodadas e zero alertas. Aquáticos: 12/123 campeões por formação final (8 Marés, 4 Marés + Ao morrer); menageries 85/128. Soma campeã permanente média 233.63; maior criatura representa em média 35.73%. [Presença por carta/fase](reports/aquaticos-3.4.0-presenca.md) normaliza pelo tamanho da amostra. [Controles](reports/aquaticos-3.4.0-controlado.md) permanecem separados.
+
+Leviatã extremo: seed 15410056, rodada 15, dourado com 32 Marés, 134 de dano nominal por inimigo. A tripla somou 23 + 3 + 0 = 26, depois recebeu mais seis Marés. É consequência da fórmula, não evidência de contador dobrado. Caso para acompanhar no próximo balanceamento; não ajustar por um único máximo.
+
+**Referência atual 3.3.0:** [64 lobbies completos](reports/douradas-mares-3.3.0.md) e [histograma das 93 definições](reports/catalogo.html). Camarão gerou 417 Marés; 1.052 foram usadas. Aquáticos: zero campeões em 22 formações finais; menageries: 42/64. Soma permanente campeã média 229,25; concentração média na maior criatura 36,17%. No late, o lado com menos atributos venceu 243/632 confrontos desiguais. Não é experimento causal nem prova de equilíbrio humano; não aplicar mais buffs sem analisar os registros e aprovar outra revisão.
+
+**Histórico 3.1.0 a seguir:**
 
 Resumo autoral · 02/12/2026. [Mudanças Aquáticos/economia](propostas/mares-3.0.0.md), [Aves](propostas/aves-3.1.0.md), [histograma das 92 cartas](reports/catalogo.html) e [64 lobbies com registros integrais](reports/familias-3.1.0.md). Os resultados ainda não demonstram equilíbrio entre classes: Aves/retorno ganhou 6 de suas 32 participações finais; Aquáticos teve somente oito participações finais, sem campeão. Não interpretar menagerie como uma classe.
 
@@ -76,3 +84,13 @@ A interface 2.9.0 adiciona [recursos táticos](tatica.md), sem alterar o motor o
 ## Estrategista v2 — coorte Marés congelada
 
 [Resultados reservados](reports/estrategista-v2.md) e [dashboard](reports/estrategista-v2.html) separam desenvolvimento, comparação mista e confronto com a v1 sob regras comuns. Não misturar estas taxas com as amostras antigas da 2.8; nenhuma carta foi balanceada por este experimento. A metodologia e as fontes externas estão em [Estrategista v2](estrategista-v2.md).
+
+
+3.2.0: catálogo e atributos das cartas permanecem iguais à 3.1.0; foram adicionadas regras opcionais de vida/renda e nível por bot. Quatro lobbies funcionais têm registros integrais e não estimam equilíbrio. A coorte 3.1.0 foi vinculada ao snapshot `balance/baselines/3.1.0.cjs`, preservando resultados e hashes. [Configuração e verificação](contas-e-partidas.md).
+
+
+## Laboratório controlado separado
+
+[Dashboard de custo, escala e vida](reports/laboratorio-composicoes.html) · [método](laboratorio-composicoes.md). Quatro roteiros sem decisões dos bots, 72 lobbies e 4.608 confrontos isolados com fonte congelada própria. Ofertas garantidas e crescimento sem combate são condições explícitas; não extrapolar para lojas naturais ou versões posteriores. Nenhuma carta foi alterada por esse estudo.
+
+Correção 3.3.1: motor atual repõe vagas da loja congelada. A referência de 64 lobbies permanece 3.3.0, sob snapshot, e o laboratório de composições conserva suas fontes próprias. Os dois lobbies novos de recrutamento são regressão funcional integral, não nova estimativa de equilíbrio.

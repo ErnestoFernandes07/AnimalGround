@@ -1,4 +1,32 @@
-REFERÊNCIA ATUAL — 02/12/2026 — 3.1.0 (Aves + Marés)
+REFERÊNCIA ATUAL — 02/12/2026 — 3.4.0
+128 lobbies de bots; seeds=15410001..15410128; 1780 rodadas; alertas=0
+Replays: simulador/execucoes/gui/20261202170153327-cee072
+Motor normalizado: 9d8540826604177835b24014648e56b26865f7724d45c646fe8fc316f48026f6
+Aquáticos: 12/123 formações finais campeãs; menageries=85/128; Marés usadas=3995
+Relatório: docs/reports/aquaticos-3.4.0.md
+Presença por carta/fase: docs/reports/aquaticos-3.4.0-presenca.html
+Leviatã máximo: seed=15410056 R15 u1222, dourado, 32 Marés, dano nominal=134.
+Controle separado: 36 lobbies, 4.608 confrontos de bancada; docs/reports/aquaticos-3.4.0-controlado.md
+Coortes intermediárias 20261202165013737-6c0a5b e laboratorio-aquaticos-340-16400001 foram preservadas mas excluídas: precedem o esclarecimento da herança.
+
+HISTÓRICOS ABAIXO — não misturar protocolos ou versões
+
+LABORATÓRIO CONTROLADO — protocolo separado, sem decisões dos bots
+Dashboard: docs/reports/laboratorio-composicoes.html; método: docs/laboratorio-composicoes.md
+72 lobbies integrais; 576 participações; 3.706 combates de lobby; 4.608 confrontos isolados.
+Ofertas controladas; motor congelado próprio, anterior às alterações paralelas posteriores.
+Brutos: simulador/execucoes/laboratorio-v1-16100001. Não substitui os estudos de bots abaixo.
+
+REFERÊNCIA ATUAL — 02/12/2026 — 3.3.0 (Douradas + Marés)
+Relatório: docs/reports/douradas-mares-3.3.0.md; JSON homônimo
+64 lobbies integrais; seeds=15300001..15300064; 512 participações; alertas=0
+Replays: simulador/execucoes/gui/20261202141549703-1c87f8
+Motor normalizado: e4dafb2485e80ac730fe5e6ac1452a15432192c8b4ffdf67987eb94360d0190b
+Camarão: 417 Marés entregues. Aquáticos: 0/22 formações finais campeãs. Menageries: 42/64 campeões.
+Média campeã permanente=229,25; maior criatura=36,17%. Não prova paridade ou causalidade.
+Consultar somente seeds/rodadas pertinentes, preservando o contrato integral.
+
+REFERÊNCIA ANTERIOR — 02/12/2026 — 3.1.0 (Aves + Marés)
 Resumo: docs/reports/familias-3.1.0.md; dados: docs/reports/familias-3.1.0.json
 64 lobbies integrais; seeds=15100001..15100064; 512 participações; alertas=0
 Replays: simulador/execucoes/gui/20261202052956877-6edbb1

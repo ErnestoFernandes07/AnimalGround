@@ -43,6 +43,6 @@ test('paired diagnostics leave all rules, permanent units and the engine file in
   const report=A.counterfactuals(samples,normal,{seeds:2});assert.equal(report.fights,16);assert.equal(report.effects.length,1);assert.ok(report.effects[0].delta>0);assert.equal(report.normalized.length,1);assert.equal(JSON.stringify({cards:E.CARDS,board,enemy}),before);assert.equal(sha('src/engine.js'),engine);
 });
 test('published phase contract balances denominators and rejects corrupted turn counts',()=>{
-  const {validate}=require('../simulador/validar-fases.cjs'),d=require('../simulador/resultados/fases.json');assert.equal(validate(d).cardRows,E.CARDS.filter(c=>!c.token).length*3);
+  const {validate}=require('../simulador/validar-fases.cjs'),d=require('../simulador/resultados/fases.json'),reference=require('../balance/baselines/2.8.0.cjs');assert.equal(validate(d).cardRows,reference.CARDS.filter(c=>!c.token).length*3);
   const bad=clone(d);bad.cards[0].championTurns++;assert.throws(()=>validate(bad));
 });

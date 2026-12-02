@@ -1,0 +1,435 @@
+{
+  "schema": 1,
+  "version": "3.4.0",
+  "date": "2026-12-02",
+  "status": "implemented",
+  "approval": "pode aplicar todas as mudanças; Leviatã conta Marés usadas nele",
+  "accepted": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "referenceEngine": {
+    "file": "balance/baselines/3.3.1.cjs",
+    "sha256": "ff1b9090e6270446f3e53e3b4cb4578bab5f57ced6db6662ba8ca395e1f6cc3f"
+  },
+  "entries": [
+    {
+      "id": "polvo",
+      "before": {
+        "id": "polvo",
+        "name": "Polvo dos Abismos",
+        "family": "aquaticos",
+        "tier": 4,
+        "attack": 2,
+        "health": 5,
+        "text": "Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida.",
+        "keywords": [],
+        "effect": "tideOctopus"
+      },
+      "after": {
+        "id": "polvo",
+        "name": "Polvo dos Abismos",
+        "family": "aquaticos",
+        "tier": 3,
+        "attack": 1,
+        "health": 4,
+        "text": "Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida.",
+        "keywords": [],
+        "effect": "tideOctopus"
+      },
+      "normal": "Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida.",
+      "golden": "Fim do turno: suas Marés concedem +2 de ataque adicional pelo resto da partida."
+    },
+    {
+      "id": "orca",
+      "before": {
+        "id": "orca",
+        "name": "Orca dos Mares",
+        "family": "aquaticos",
+        "tier": 4,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: suas Marés concedem +1 de vida adicional pelo resto da partida.",
+        "keywords": [],
+        "effect": "tideOrca"
+      },
+      "after": {
+        "id": "orca",
+        "name": "Orca dos Mares",
+        "family": "aquaticos",
+        "tier": 4,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: suas Marés concedem +1/+1 adicional pelo resto da partida.",
+        "keywords": [],
+        "effect": "tideOrca"
+      },
+      "normal": "Ao jogar: suas Marés concedem +1/+1 adicional pelo resto da partida.",
+      "golden": "Ao jogar: suas Marés concedem +2/+2 adicional pelo resto da partida."
+    },
+    {
+      "id": "moreia",
+      "before": {
+        "id": "moreia",
+        "name": "Moreia das Profundezas",
+        "family": "aquaticos",
+        "tier": 5,
+        "attack": 3,
+        "health": 5,
+        "text": "Ao jogar: receba uma Maré. Fim do turno: prepare uma Maré para a próxima taverna.",
+        "keywords": [],
+        "effect": "tideMoray"
+      },
+      "after": {
+        "id": "moreia",
+        "name": "Moreia das Profundezas",
+        "family": "aquaticos",
+        "tier": 5,
+        "attack": 3,
+        "health": 5,
+        "text": "Ao jogar: receba duas Marés. Fim do turno: prepare duas Marés para a próxima taverna.",
+        "keywords": [],
+        "effect": "tideMoray"
+      },
+      "normal": "Ao jogar: receba duas Marés. Fim do turno: prepare duas Marés para a próxima taverna.",
+      "golden": "Ao jogar: receba quatro Marés. Fim do turno: prepare quatro Marés para a próxima taverna."
+    },
+    {
+      "id": "arraia",
+      "before": {
+        "id": "arraia",
+        "name": "Arraia da Maré",
+        "family": "aquaticos",
+        "tier": 3,
+        "attack": 2,
+        "health": 4,
+        "text": "Nas primeiras três Marés usadas em outros Aquáticos por turno, recebe +1/+1 permanente.",
+        "keywords": [],
+        "effect": "tideRay"
+      },
+      "after": {
+        "id": "arraia",
+        "name": "Arraia da Maré",
+        "family": "aquaticos",
+        "tier": 3,
+        "attack": 2,
+        "health": 4,
+        "text": "Sempre que você usar uma Maré em outro Aquático, recebe +1/+1 permanente.",
+        "keywords": [],
+        "effect": "tideRay"
+      },
+      "normal": "Sempre que você usar uma Maré em outro Aquático, recebe +1/+1 permanente.",
+      "golden": "Sempre que você usar uma Maré em outro Aquático, recebe +2/+2 permanente."
+    },
+    {
+      "id": "kraken",
+      "before": {
+        "id": "kraken",
+        "name": "Kraken das Marés",
+        "family": "aquaticos",
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +1/+1, incluindo este Kraken. Apenas o Kraken mais forte reage.",
+        "keywords": [],
+        "effect": "tideKraken"
+      },
+      "after": {
+        "id": "kraken",
+        "name": "Kraken das Marés",
+        "family": "aquaticos",
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +2/+2, incluindo este Kraken. Apenas o Kraken mais forte reage.",
+        "keywords": [],
+        "effect": "tideKraken"
+      },
+      "normal": "Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +2/+2, incluindo este Kraken. Apenas o Kraken mais forte reage.",
+      "golden": "Ao jogar: receba quatro Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +4/+4, incluindo este Kraken. Apenas o Kraken mais forte reage."
+    },
+    {
+      "id": "leviata",
+      "before": {
+        "id": "leviata",
+        "name": "Leviatã Abissal",
+        "family": "aquaticos",
+        "tier": 6,
+        "attack": 3,
+        "health": 9,
+        "text": "Provocar. Último suspiro: causa a todos os inimigos dano igual a um quarto da sua vida de recrutamento, arredondado para cima.",
+        "keywords": [
+          "taunt"
+        ],
+        "effect": "leviathan"
+      },
+      "after": {
+        "id": "leviata",
+        "name": "Leviatã Abissal",
+        "family": "aquaticos",
+        "tier": 6,
+        "attack": 3,
+        "health": 9,
+        "text": "Provocar. Último suspiro: causa 3 de dano a todos os inimigos, mais 2 por Maré usada neste animal.",
+        "keywords": [
+          "taunt"
+        ],
+        "effect": "leviathan"
+      },
+      "normal": "Provocar. Último suspiro: causa 3 de dano a todos os inimigos, mais 2 por Maré usada neste animal.",
+      "golden": "Provocar. Último suspiro: causa 6 de dano a todos os inimigos, mais 4 por Maré usada neste animal. A tripla soma as Marés das três cópias."
+    },
+    {
+      "id": "formiga",
+      "before": {
+        "id": "formiga",
+        "name": "Formiga Operária",
+        "family": "insetos",
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Último suspiro: invoca uma Larva 1/1.",
+        "keywords": [],
+        "effect": "larva"
+      },
+      "after": {
+        "id": "formiga",
+        "name": "Formiga Operária",
+        "family": "insetos",
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Último suspiro: invoca uma Larva 1/1. As invocações são básicas, sem herdar buffs.",
+        "keywords": [],
+        "effect": "larva"
+      },
+      "normal": "Último suspiro: invoca uma Larva 1/1. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca uma Larva 2/2. As invocações são básicas, sem herdar buffs."
+    },
+    {
+      "id": "abelha",
+      "before": {
+        "id": "abelha",
+        "name": "Abelha Sentinela",
+        "family": "insetos",
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: invoca duas Larvas 1/1.",
+        "keywords": [],
+        "effect": "larvae"
+      },
+      "after": {
+        "id": "abelha",
+        "name": "Abelha Sentinela",
+        "family": "insetos",
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Último suspiro: invoca duas Larvas 1/1. As invocações são básicas, sem herdar buffs.",
+        "keywords": [],
+        "effect": "larvae"
+      },
+      "normal": "Último suspiro: invoca duas Larvas 1/1. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca duas Larvas 2/2. As invocações são básicas, sem herdar buffs."
+    },
+    {
+      "id": "baleia",
+      "before": {
+        "id": "baleia",
+        "name": "Baleia Estelar",
+        "family": "aquaticos",
+        "tier": 5,
+        "attack": 4,
+        "health": 8,
+        "text": "Último suspiro: invoca dois Peixinhos 3/3.",
+        "keywords": [],
+        "effect": "whale"
+      },
+      "after": {
+        "id": "baleia",
+        "name": "Baleia Estelar",
+        "family": "aquaticos",
+        "tier": 5,
+        "attack": 4,
+        "health": 8,
+        "text": "Último suspiro: invoca dois Peixinhos 3/3. Cada invocação herda uma vez os buffs permanentes do invocador.",
+        "keywords": [],
+        "effect": "whale",
+        "inheritSummonBuffs": true
+      },
+      "normal": "Último suspiro: invoca dois Peixinhos 3/3. Cada invocação herda uma vez os buffs permanentes do invocador.",
+      "golden": "Último suspiro: invoca dois Peixinhos 6/6. Cada invocação herda uma vez os buffs permanentes do invocador."
+    },
+    {
+      "id": "rainha",
+      "before": {
+        "id": "rainha",
+        "name": "Rainha do Enxame",
+        "family": "insetos",
+        "tier": 6,
+        "attack": 5,
+        "health": 7,
+        "text": "Último suspiro: invoca três Soldados 4/4.",
+        "keywords": [],
+        "effect": "queen"
+      },
+      "after": {
+        "id": "rainha",
+        "name": "Rainha do Enxame",
+        "family": "insetos",
+        "tier": 6,
+        "attack": 5,
+        "health": 7,
+        "text": "Último suspiro: invoca três Soldados 4/4. Cada invocação herda uma vez os buffs permanentes do invocador.",
+        "keywords": [],
+        "effect": "queen",
+        "inheritSummonBuffs": true
+      },
+      "normal": "Último suspiro: invoca três Soldados 4/4. Cada invocação herda uma vez os buffs permanentes do invocador.",
+      "golden": "Último suspiro: invoca três Soldados 8/8. Cada invocação herda uma vez os buffs permanentes do invocador."
+    },
+    {
+      "id": "filhote",
+      "before": {
+        "id": "filhote",
+        "name": "Filhote da Matilha",
+        "family": "canideos",
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Último suspiro: invoca um Lobinho 2/2.",
+        "keywords": [],
+        "effect": "pup"
+      },
+      "after": {
+        "id": "filhote",
+        "name": "Filhote da Matilha",
+        "family": "canideos",
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Último suspiro: invoca um Lobinho 2/2. As invocações são básicas, sem herdar buffs.",
+        "keywords": [],
+        "effect": "pup"
+      },
+      "normal": "Último suspiro: invoca um Lobinho 2/2. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca um Lobinho 4/4. As invocações são básicas, sem herdar buffs."
+    },
+    {
+      "id": "coiote",
+      "before": {
+        "id": "coiote",
+        "name": "Coiote dos Ecos",
+        "family": "canideos",
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Último suspiro: invoca dois Lobinhos 3/3.",
+        "keywords": [],
+        "effect": "coyote"
+      },
+      "after": {
+        "id": "coiote",
+        "name": "Coiote dos Ecos",
+        "family": "canideos",
+        "tier": 4,
+        "attack": 3,
+        "health": 5,
+        "text": "Último suspiro: invoca dois Lobinhos 3/3. As invocações são básicas, sem herdar buffs.",
+        "keywords": [],
+        "effect": "coyote"
+      },
+      "normal": "Último suspiro: invoca dois Lobinhos 3/3. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca dois Lobinhos 6/6. As invocações são básicas, sem herdar buffs."
+    },
+    {
+      "id": "lobo-ancestral",
+      "before": {
+        "id": "lobo-ancestral",
+        "name": "Lobo Ancestral",
+        "family": "canideos",
+        "tier": 6,
+        "attack": 5,
+        "health": 7,
+        "text": "Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar.",
+        "keywords": [],
+        "effect": "spiritWolf"
+      },
+      "after": {
+        "id": "lobo-ancestral",
+        "name": "Lobo Ancestral",
+        "family": "canideos",
+        "tier": 6,
+        "attack": 5,
+        "health": 7,
+        "text": "Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar. Cada invocação herda uma vez os buffs permanentes do invocador.",
+        "keywords": [],
+        "effect": "spiritWolf",
+        "inheritSummonBuffs": true
+      },
+      "normal": "Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar. Cada invocação herda uma vez os buffs permanentes do invocador.",
+      "golden": "Último suspiro: invoca dois Lobos Espirituais 14/14 com Provocar. Cada invocação herda uma vez os buffs permanentes do invocador."
+    },
+    {
+      "id": "flamingo",
+      "before": {
+        "id": "flamingo",
+        "name": "Flamingo das Lagoas",
+        "family": "aves",
+        "tier": 3,
+        "attack": 2,
+        "health": 4,
+        "text": "Último suspiro: invoca duas Plumas 3/2.",
+        "keywords": [],
+        "effect": "flamingo"
+      },
+      "after": {
+        "id": "flamingo",
+        "name": "Flamingo das Lagoas",
+        "family": "aves",
+        "tier": 3,
+        "attack": 2,
+        "health": 4,
+        "text": "Último suspiro: invoca duas Plumas 3/2. As invocações são básicas, sem herdar buffs.",
+        "keywords": [],
+        "effect": "flamingo"
+      },
+      "normal": "Último suspiro: invoca duas Plumas 3/2. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca duas Plumas 6/4. As invocações são básicas, sem herdar buffs."
+    }
+  ],
+  "leviathan": {
+    "normalBase": 3,
+    "normalPerTide": 2,
+    "goldenMultiplier": 2,
+    "counter": "tidesReceived",
+    "triples": "sum",
+    "reborn": 0,
+    "oldSaves": "unknown past casts start at zero"
+  },
+  "inheritance": {
+    "default": false,
+    "optIn": [
+      "baleia",
+      "rainha",
+      "lobo-ancestral"
+    ],
+    "transfers": "permanent attack/health once; no keywords, counters or combat buffs",
+    "basic": [
+      "formiga",
+      "abelha",
+      "filhote",
+      "coiote",
+      "flamingo"
+    ],
+    "clarification": "Revisão genérica de todas as cartas: retirado sufixo automático; cinco geradoras comuns invocam corpos básicos. Somente Baleia, Rainha e Lobo Ancestral mantêm herança como habilidade escrita."
+  },
+  "engine": {
+    "file": "balance/baselines/3.4.0.cjs",
+    "sha256": "93878456cd410b9f95114abddd9f3b43344fa7032866971125d96e1bac37406d"
+  }
+}

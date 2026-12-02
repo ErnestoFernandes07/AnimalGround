@@ -2,7 +2,11 @@
 
 Novas coletas devem salvar a partida inteira: operações de recrutamento, mão/loja/campo, estados por rodada, combates completos, resultado, sementes e fontes com hashes. Não guardar apenas agregados ou campo final. Consulte [o contrato integral](docs/cartas-percurso.md). Preserve coletores históricos e adapte a gravação antes de novas coletas. Não execute partidas quando o usuário pedir somente análise dos dados existentes.
 
-Antes de modificar o projeto, leia [COMECE_AQUI.md](COMECE_AQUI.md), [o roteiro de manutenção](docs/MANUTENCAO.md) e as últimas entradas do [progress log](docs/PROGRESS_LOG.md). Consulte as dependências da área afetada antes de decidir a implementação.
+Antes de modificar o projeto, leia [index.md](index.md) e o índice da pasta afetada. Consulte a seção **Situação atual e pendências** de [COMECE_AQUI.md](COMECE_AQUI.md), a parte pertinente do [roteiro de manutenção](docs/MANUTENCAO.md) e somente as últimas entradas relevantes do [progress log](docs/PROGRESS_LOG.md). Consulte as dependências da área afetada antes de decidir a implementação.
+
+Economize contexto: use os índices para escolher arquivos, `rg -n` para localizar o assunto e leia trechos próximos. Para uma carta, use `node scripts/cards-reference.cjs --card ID`; não carregue o catálogo completo ou grandes JSONs/replays sem necessidade. Propostas pendentes não autorizam implementação.
+
+Ao alterar conteúdo, revise o `index.md` da área e atualize o que mudou (função, arquivos, dependências, estado ou navegação); revise o pai quando a navegação mudar. Cada pasta temática relevante deve ter índice, registrado em `docs/indices.json`, ou cobertura explícita pelo índice pai para acervos homogêneos/snapshots congelados. Não reescreva índices inalterados só para mudar a data. Execute `node scripts/indexes-check.cjs` e regenere `docs/habilidades.md`/JSON quando o motor mudar. O roteiro contém a lista completa de dependências.
 
 Toda alteração concluída deve atualizar o progress log e os documentos/derivados afetados. Novas cartas devem seguir a lista específica do roteiro, incluindo efeitos, atributos, estratégia, arte, catálogo, estatísticas e compatibilidade de saves. Alterações apenas de documentação não exigem repetir simulações.
 

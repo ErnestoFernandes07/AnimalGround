@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laboratório de composições · Reinos da Fauna</title>
+<style>
+:root{color-scheme:light;--bg:#f4f3ed;--paper:#fffefa;--ink:#18332f;--muted:#61716b;--line:#d9dfd5;--green:#245e4b;--pale:#e7eee4;--gold:#bb8737;--red:#a34740}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select{font:inherit}button,a,select{touch-action:manipulation}button{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #317dba;outline-offset:3px}a{color:var(--green)}.wrap{max-width:1260px;margin:auto;padding:28px 36px 48px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding-bottom:20px}.brand{font-size:12px;letter-spacing:2px;font-weight:750}.brand span{font-weight:400;color:var(--muted)}.downloads{display:flex;gap:16px;font-size:13px}.hero{padding:32px 0 24px;display:flex;justify-content:space-between;align-items:end;gap:20px}.eyebrow{font-size:11px;letter-spacing:1.7px;text-transform:uppercase;color:var(--green);font-weight:700}h1{font-size:clamp(30px,4vw,46px);line-height:1.12;font-weight:650;letter-spacing:-1.4px;margin:10px 0 14px}h2{font-size:19px;line-height:1.25;letter-spacing:-.4px;margin:0 0 7px}h3{font-size:16px;margin:0 0 10px}p{margin:0}.muted{color:var(--muted)}.small{font-size:12px}.hero p{max-width:760px;color:var(--muted)}.rules{font-size:12px;white-space:nowrap;align-self:start;margin-top:8px;background:var(--pale);border-radius:20px;padding:7px 12px}.scenario{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.segment{display:flex;flex-wrap:wrap;gap:5px}.segment button{border:1px solid var(--line);background:transparent;border-radius:7px;padding:8px 14px;color:var(--ink)}.segment button[aria-pressed=true]{color:var(--paper);background:var(--green);border-color:var(--green)}#scenario-note{max-width:570px;color:var(--muted);font-size:12px}.section-heading{display:flex;justify-content:space-between;gap:16px;align-items:center;margin:26px 0 15px}.section-heading p{font-size:12px;color:var(--muted)}.compare{overflow-x:auto}.compare table{border-collapse:collapse;min-width:830px;width:100%;font-variant-numeric:tabular-nums}.compare th{text-align:right;font-size:11px;letter-spacing:.3px;color:var(--muted);font-weight:600;padding:12px 10px;border-bottom:1px solid var(--line)}.compare th:first-child{text-align:left}.compare td{text-align:right;padding:15px 10px;border-bottom:1px solid var(--line);font-size:17px}.compare td:first-child{text-align:left}.compare td small{display:block;font-size:11px;color:var(--muted)}.compare tbody tr.selected{background:var(--pale)}.comp-button{display:flex;align-items:center;gap:9px;text-align:left;background:transparent;border:0;color:var(--ink);padding:0;font-weight:650}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex-shrink:0}.labelsub{display:block;font-size:11px;font-weight:400;color:var(--muted)}.table-note{font-size:12px;color:var(--muted);margin-top:10px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px;min-width:0}.panel p{font-size:12px;color:var(--muted)}.chart{height:265px;margin-top:12px}.chart svg{width:100%;height:100%;display:block}.chart text{font:11px system-ui;fill:var(--muted)}.chart .value{fill:var(--ink);font-weight:650}.legend{display:flex;flex-wrap:wrap;gap:7px 16px;font-size:11px;color:var(--muted);margin-top:10px}.legend span{display:flex;align-items:center;gap:6px}.legend i{width:10px;height:7px;display:inline-block;border-radius:1px}.panelhead{display:flex;align-items:start;justify-content:space-between;gap:12px}.panel select{border:1px solid var(--line);border-radius:7px;padding:6px 9px;background:var(--paper);color:var(--ink);font-size:12px}.matrix{margin-top:16px;overflow-x:auto}.matrix table{width:100%;border-collapse:separate;border-spacing:4px;font-variant-numeric:tabular-nums}.matrix th{font-size:10px;text-align:center;font-weight:500;color:var(--muted)}.matrix th:first-child{text-align:left;min-width:85px}.matrix td{text-align:center}.matrix button{width:100%;min-height:42px;border:0;border-radius:5px;font-size:13px;color:var(--ink);font-weight:650;padding:6px 3px}.matrix .diagonal{color:#a6afa6;font-size:14px}.matrix-detail{min-height:38px;margin-top:9px;font-size:12px;color:var(--muted)}.detail{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}.detail-head{display:flex;gap:16px;align-items:start;justify-content:space-between}.detail-head p{max-width:800px;font-size:13px;color:var(--muted)}.selected-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:18px}.selected-kpis div{border-left:2px solid var(--line);padding-left:13px}.selected-kpis strong{display:block;font-size:23px;letter-spacing:-.6px;font-variant-numeric:tabular-nums;font-weight:600}.selected-kpis span{font-size:11px;color:var(--muted)}.formation{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-top:20px}.unit{margin:0;min-width:0}.unit img{width:100%;aspect-ratio:1.12;object-fit:cover;border-radius:8px;background:var(--pale)}.unit figcaption{font-size:11px;line-height:1.3;margin-top:5px}.unit strong{font-size:12px;display:block;font-variant-numeric:tabular-nums;margin-bottom:3px}.unit em{font-style:normal;font-size:10px;color:var(--muted)}.detail-tools{display:flex;gap:24px;flex-wrap:wrap;align-items:center;margin:22px 0 12px}.detail-tools label{font-size:12px;color:var(--muted)}.detail-tools input{accent-color:var(--green);vertical-align:middle;max-width:180px}.detail-tools output{display:inline-block;min-width:28px;color:var(--ink);font-weight:600}.details-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}details{border-top:1px solid var(--line);padding:15px 0}summary{cursor:pointer;font-size:13px;font-weight:650}.inside{margin-top:12px;font-size:12px;color:var(--muted)}.inside ul,.inside ol{padding-left:20px}.inside li{margin:7px 0}.ledger-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:12px}.ledger-table th,.ledger-table td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right}.ledger-table th:first-child,.ledger-table td:first-child{text-align:left}.scroller{overflow-x:auto}.sources{font-size:11px;overflow-wrap:anywhere}.footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px;padding-top:20px;margin-top:24px;border-top:1px solid var(--line)}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}#status{min-height:18px;font-size:12px;color:var(--muted);margin-top:10px}
+@media(max-width:900px){.wrap{padding:20px}.hero{display:block}.rules{display:inline-block;margin-top:17px}.grid{gap:15px}.panel{padding:16px}.formation{grid-template-columns:repeat(4,minmax(0,1fr))}.selected-kpis{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.wrap{padding:16px}.top{align-items:start}.brand span{display:block;margin-top:5px}.downloads{font-size:12px;gap:10px}.hero{padding:24px 0}.grid,.details-grid{grid-template-columns:1fr}.section-heading{display:block}.section-heading p{margin-top:7px}.segment button{padding:8px 10px;font-size:13px}.panel{padding:17px}.formation{grid-template-columns:repeat(3,minmax(0,1fr))}.detail-head{display:block}.chart{height:250px}.compare td{font-size:16px}.selected-kpis strong{font-size:21px}h1{letter-spacing:-1px}.matrix th:first-child{min-width:73px}.matrix th{font-size:10px}}
+@media print{.wrap{padding:0}.segment,.downloads{display:none}details>div{display:block}.panel{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main class="wrap">
+ <header class="top"><div class="brand">REINOS DA FAUNA <span>/ LABORATÓRIO</span></div><nav class="downloads" aria-label="Exportações"><a href="../../docs/reports/laboratorio-composicoes.csv" download>Baixar CSV</a><a href="../../docs/reports/laboratorio-composicoes.json" download>Dados completos</a></nav></header>
+ <section class="hero"><div><div class="eyebrow">Composições · Roteiros fixos · Sem decisões de bots</div><h1>O caminho até a composição.</h1><p>Quanto ouro investir, quanta vida arriscar e quanto crescer. Compare quatro planos sob as mesmas regras, com o custo de procura declarado.</p></div><div class="rules">40 de vida · 7 vagas · renda até 10</div></section>
+ <div class="scenario"><div id="scenarios" class="segment" role="group" aria-label="Condição de acesso às peças"></div><p id="scenario-note"></p></div>
+ <p class="table-note">Referência congelada desta coleta. Alterações posteriores do motor não estão incorporadas aos resultados.</p>
+ <div class="section-heading"><h2>Da montagem ao crescimento</h2><p>Selecione uma composição para acompanhar seu percurso.</p></div>
+ <div class="compare"><table aria-label="Comparação de custo, chegada, vida e escala"><thead><tr><th>Composição</th><th>Ouro até núcleo<br>projeção</th><th>Núcleo pronto<br>projeção</th><th>Chegaram vivos<br>lobbies</th><th>Vida perdida<br>entre quem chegou</th><th>Escala em +3 rodadas<br>sem combate</th></tr></thead><tbody id="comparison"></tbody></table></div>
+ <p class="table-note">Ouro líquido = compras + evolução + procura − vendas. Vida: mediana e faixa p10–p90. Escala: ganho de ataque + vida em criaturas mantidas; invocações e bônus de combate ficam fora dessa soma.</p>
+ <div class="grid">
+  <section class="panel"><h2>O investimento até o núcleo</h2><p>Gastos brutos por categoria; vendas descontadas no total líquido.</p><div id="cost-chart" class="chart" role="img" aria-label="Custos de compras, evolução e procura por composição"></div><div class="legend"><span><i style="background:#376a55"></i>Compras</span><span><i style="background:#bf984f"></i>Evolução</span><span><i style="background:#8b9ba7"></i>Procura</span></div></section>
+  <section class="panel"><h2>A vida que ficou pelo caminho</h2><p>Somente quem chegou vivo. Ao lado de cada nome: mortes antes do núcleo.</p><div id="life-chart" class="chart" role="img" aria-label="Vida perdida mediana e faixa de 10 a 90 por cento por composição"></div><div class="legend"><span>● Mediana</span><span>━ Faixa p10–p90</span><span>Limite inicial: 40 de vida</span></div></section>
+  <section class="panel"><h2>Como o campo cresce</h2><p>Ataque + vida permanentes na bancada sem combate. Não é uma medida única de força.</p><div id="growth-chart" class="chart" role="img" aria-label="Atributos permanentes nas dezesseis rodadas de preparo"></div><div id="growth-legend" class="legend"></div></section>
+  <section class="panel"><div class="panelhead"><div><h2>Quem vence quem</h2><p>Campos da mesma rodada de preparo; vitória + ½ empate.</p></div><label><span class="sr-only">Rodada dos confrontos</span><select id="match-round"><option value="5">Rodada 5</option><option value="9" selected>Rodada 9</option><option value="13">Rodada 13</option><option value="16">Rodada 16</option></select></label></div><div id="matrix" class="matrix"></div><div id="matrix-detail" class="matrix-detail" aria-live="polite"></div><p>64 combates por par: 32 sementes × duas ordens de lado. Clique em um confronto para ver vitórias e empates.</p></section>
+ </div>
+ <section class="detail">
+  <div class="detail-head"><div><div class="eyebrow">Percurso da composição selecionada</div><h2 id="detail-title" style="margin-top:7px"></h2><p id="detail-description"></p></div></div>
+  <div id="selected-kpis" class="selected-kpis"></div>
+  <div class="detail-tools"><label>Formação na rodada <output id="board-round-value">9</output> <input id="board-round" type="range" min="1" max="16" value="9"></label><span id="board-summary" class="small muted"></span></div>
+  <div id="formation" class="formation"></div>
+  <p id="status" aria-live="polite"></p>
+  <div class="details-grid"><div><details><summary>Compras, trocas e alvos do roteiro</summary><div id="recipe" class="inside"></div></details><details><summary>Livro de custos por rodada</summary><div class="inside scroller"><table class="ledger-table"><thead><tr><th>Rodada</th><th>Compras</th><th>Evolução</th><th>Procura</th><th>Vendas</th><th>Líquido</th></tr></thead><tbody id="ledger"></tbody></table></div></details></div><div><details><summary>Resultados individuais dos lobbies</summary><div class="inside scroller"><table class="ledger-table"><thead><tr><th>Semente</th><th>Assento</th><th>Núcleo</th><th>Vida perdida</th><th>Colocação</th></tr></thead><tbody id="samples"></tbody></table></div></details><details><summary>Como interpretar estes números</summary><div class="inside"><ul id="limitations"></ul></div></details></div></div>
+ </section>
+ <details><summary>Fontes, amostra e reprodução</summary><div id="sources" class="inside sources"></div></details>
+ <footer class="footer"><span id="evidence"></span><span>Referência controlada v1 · 02/12/2026 · Não altera as regras do jogo</span></footer>
+</main>
+<script>
+'use strict';
+const D=/*LAB_DATA*/null;
+const $=id=>document.getElementById(id),fmt=(n,d=1)=>n===null||n===undefined?'—':Number(n).toLocaleString('pt-BR',{maximumFractionDigits:d}),pct=n=>fmt(n*100,0)+'%';
+const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+const card=id=>D.catalog.find(c=>c.id===id)||{name:id,tier:0};
+const defs=D.config.compositions;
+let scenarioId='direto',selected='mares',matchRound=9,boardRound=9,chosenPair=null;
+function scenario(){return D.scenarios.find(s=>s.id===scenarioId);}
+function def(id){return defs.find(c=>c.id===id);}
+function svg(id,draw){
+ const el=$(id),width=Math.max(260,el.clientWidth),height=el.clientHeight;
+ el.innerHTML='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+width+' '+height+'" role="img" aria-label="'+escape(el.getAttribute('aria-label'))+'">'+draw(width,height)+'</svg>';
+}
+function text(x,y,label,cls='',anchor='start'){return '<text x="'+x+'" y="'+y+'" class="'+cls+'" text-anchor="'+anchor+'">'+escape(label)+'</text>';}
+function line(x1,y1,x2,y2,color,width=1){return '<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+color+'" stroke-width="'+width+'"/>';}
+function charts(){
+ const s=scenario();
+ svg('cost-chart',(w,h)=>{
+  const left=7,right=85,plot=w-left-right,max=Math.max(...s.summaries.map(r=>{const l=r.projected.coreLedger;return l.purchases+l.upgrades+l.refreshes;}))*1.03;
+  let out='';
+  s.summaries.forEach((r,i)=>{
+   const l=r.projected.coreLedger,y=22+i*53;
+   out+=text(left,y,def(r.id).name,'value');let x=left;
+   for(const [key,color]of [['purchases','#376a55'],['upgrades','#bf984f'],['refreshes','#8b9ba7']]){
+    const width=plot*l[key]/max;out+='<rect x="'+x+'" y="'+(y+9)+'" width="'+width+'" height="15" fill="'+color+'"><title>'+escape(key)+': '+l[key]+' ouro</title></rect>';x+=width;
+   }
+   out+=text(w-5,y+22,fmt(r.projected.coreNet)+' ouro','value','end');
+   if(l.sales)out+=text(w-5,y+36,'−'+fmt(l.sales)+' em vendas','','end');
+  });
+  for(let k=0;k<=3;k++){const val=max*k/3,x=left+plot*k/3;out+=text(x,h-5,fmt(val,0),'',k===0?'start':'middle');}
+  return out;
+ });
+ svg('life-chart',(w,h)=>{
+  const left=10,right=20,plot=w-left-right;
+  let out='';
+  for(let k=0;k<=4;k++){const x=left+plot*k/4;out+=line(x,38,x,h-24,k===4?'#b77e70':'#e1e6de');out+=text(x,h-5,k*10,'','middle');}
+  s.summaries.forEach((r,i)=>{
+   const c=def(r.id),y=17+i*53,med=r.lifeLost.median;
+   out+=text(left,y,c.name,'value');out+=text(w-right,y,r.deadBeforeCore+'/'+r.n+' morreram antes','','end');
+   if(med!==null){
+    const x=left+plot*med/40;
+    out+=line(left+plot*r.lifeLost.p10/40,y+23,left+plot*r.lifeLost.p90/40,y+23,c.color,4);
+    out+='<circle cx="'+x+'" cy="'+(y+23)+'" r="5" fill="'+c.color+'"><title>'+fmt(med)+' de vida; '+r.reached+' chegaram</title></circle>';
+    out+=text(Math.min(w-right-30,Math.max(left+30,x)),y+40,fmt(med)+' de vida','value','middle');
+   }else out+=text(left,y+26,'Ninguém chegou ao núcleo.');
+  });
+  return out;
+ });
+ svg('growth-chart',(w,h)=>{
+  const left=40,right=20,top=15,bottom=30,pw=w-left-right,ph=h-top-bottom;
+  const max=Math.ceil(Math.max(...s.projection.rows.map(r=>r.attributes))/50)*50;
+  let out='';
+  for(let k=0;k<=4;k++){const y=top+ph*(1-k/4);out+=line(left,y,w-right,y,'#e1e6de');out+=text(left-7,y+4,fmt(max*k/4,0),'','end');}
+  for(const r of [1,4,8,12,16])out+=text(left+pw*(r-1)/15,h-9,'R'+r,'','middle');
+  for(const c of defs){
+   const rows=s.projection.rows.filter(r=>r.composition===c.id);
+   const points=rows.map(r=>(left+pw*(r.round-1)/15)+','+(top+ph*(1-r.attributes/max))).join(' ');
+   out+='<polyline points="'+points+'" fill="none" stroke="'+c.color+'" stroke-width="'+(c.id===selected?3:1.8)+'" opacity="'+(c.id===selected?1:.68)+'"/>';
+   for(const r of rows)out+='<circle cx="'+(left+pw*(r.round-1)/15)+'" cy="'+(top+ph*(1-r.attributes/max))+'" r="'+(r.round===boardRound?4:2)+'" fill="'+c.color+'"><title>'+escape(c.name)+' · R'+r.round+': '+r.attributes+' ataque + vida</title></circle>';
+  }return out;
+ });
+ $('growth-legend').innerHTML=defs.map(c=>'<span><i style="background:'+c.color+'"></i>'+c.name+' · '+fmt(s.summaries.find(r=>r.id===c.id).projected.attributes16,0)+' na R16</span>').join('');
+}
+function matrix(){
+ const s=scenario(),short=['Marés','Matilha','Enxame','Mortes'];
+ let html='<table aria-label="Índice de combate por composição, linha contra coluna"><thead><tr><th>Linha × coluna</th>'+short.map(n=>'<th>'+n+'</th>').join('')+'</tr></thead><tbody>';
+ defs.forEach((a,i)=>{
+  html+='<tr><th>'+short[i]+'</th>';
+  defs.forEach(b=>{
+   if(a.id===b.id){html+='<td class="diagonal">—</td>';return;}
+   const m=s.projection.matchups.find(m=>m.round===matchRound&&((m.a===a.id&&m.b===b.id)||(m.b===a.id&&m.a===b.id)));
+   const reverse=m.a!==a.id,score=m.scores.reduce((n,x)=>n+x,0)/m.scores.length,v=reverse?1-score:score;
+   const bg=v>.5?'rgba(64,125,87,'+(.08+(v-.5)*.65)+')':'rgba(181,113,76,'+(.08+(.5-v)*.55)+')';
+   html+='<td><button data-a="'+a.id+'" data-b="'+b.id+'" style="background:'+bg+'" aria-label="'+escape(a.name+' contra '+b.name+': '+pct(v))+'">'+pct(v)+'</button></td>';
+  });html+='</tr>';
+ });html+='</tbody></table>';$('matrix').innerHTML=html;
+ if(chosenPair){
+  const [a,b]=chosenPair,m=s.projection.matchups.find(m=>m.round===matchRound&&((m.a===a&&m.b===b)||(m.b===a&&m.a===b)));
+  const reverse=m.a!==a;
+  $('matrix-detail').textContent=def(a).name+' × '+def(b).name+': '+(reverse?m.losses:m.wins)+' vitórias, '+m.ties+' empates, '+(reverse?m.wins:m.losses)+' derrotas.';
+ }else $('matrix-detail').textContent='As linhas enfrentam as colunas. Cada célula descreve apenas as formações desta bancada.';
+}
+function details(){
+ const s=scenario(),c=def(selected),r=s.summaries.find(r=>r.id===selected),rows=s.projection.rows.filter(r=>r.composition===selected),row=rows.find(r=>r.round===boardRound);
+ $('detail-title').textContent=c.name+' · '+c.family;$('detail-description').textContent=c.identity;
+ $('selected-kpis').innerHTML=[
+  [r.projected.strongNet===null?'—':fmt(r.projected.strongNet)+' ouro','Até a versão forte · projeção R'+(r.projected.strongRound??'—')],
+  [r.strong+'/'+r.n,'Chegaram vivos à versão forte · lobbies'],
+  [r.deadBeforeCore+'/'+r.n,'Morreram antes do núcleo · lobbies'],
+  [fmt(r.placement.mean)+'º','Colocação média · lobbies controlados']
+ ].map(([value,label])=>'<div><strong>'+value+'</strong><span>'+label+'</span></div>').join('');
+ $('board-round-value').textContent=boardRound;
+ $('board-summary').textContent='Taverna '+row.level+' · '+row.attributes+' ataque + vida · '+fmt(row.net)+' ouro líquido acumulado';
+ $('formation').innerHTML=row.board.map((u,i)=>'<figure class="unit"><img src="../../assets/portraits/'+u.cardId+'.webp" alt="'+escape(card(u.cardId).name)+'"><figcaption><strong>'+u.attack+' / '+u.health+(u.golden?' · Dourada':'')+'</strong>'+escape(card(u.cardId).name)+'<br><em>Posição '+(i+1)+' · T'+card(u.cardId).tier+(u.taunt?' · Provocar':'')+(u.reborn?' · Renascer':'')+'</em></figcaption></figure>').join('');
+ $('status').textContent=(row.strong?'Versão forte montada.':row.core?'Núcleo funcionando.':'Composição em formação.')+' Projeção sem dano; atributos temporários de combate não são incorporados ao campo.';
+ $('recipe').innerHTML='<p><strong>Núcleo:</strong> '+c.core.map(id=>card(id).name).join(', ')+'.</p><p><strong>Versão forte:</strong> '+c.strong.map(id=>card(id).name).join(', ')+'.</p><ol>'+c.steps.map(([round,id,sell])=>'<li>A partir da R'+round+': comprar '+card(id).name+(sell?' e vender '+card(sell).name:'')+'.</li>').join('')+'</ol><p>Depois de concluir as compras e a partir da R'+c.cycleFrom+': até dois ciclos de '+card(c.cycle).name+' por rodada, com ouro e espaço reais. Alvos em ordem: '+c.targets.map(id=>card(id).name).join(' → ')+'. Evoluções tentadas nas rodadas 2, 4, 6, 8 e 10. Compras sem orçamento ficam pendentes.</p>';
+ $('ledger').innerHTML=rows.map(x=>'<tr><td>R'+x.round+'</td><td>'+x.ledger.purchases+'</td><td>'+x.ledger.upgrades+'</td><td>'+x.ledger.refreshes+'</td><td>−'+x.ledger.sales+'</td><td>'+x.net+'</td></tr>').join('');
+ $('samples').innerHTML=D.participants.filter(p=>p.scenario===s.id&&p.composition===selected).map(p=>'<tr><td>'+p.seed+'</td><td>'+(p.id==='human'?1:Number(p.id.split('-')[1])+1)+'</td><td>'+(p.coreRound?'R'+p.coreRound:'Não chegou')+'</td><td>'+fmt(p.lifeLost)+'</td><td>'+p.rank+'º</td></tr>').join('');
+}
+function render(){
+ const s=scenario();$('scenarios').innerHTML=D.scenarios.map(x=>'<button type="button" data-scenario="'+x.id+'" aria-pressed="'+(x.id===s.id)+'">'+x.name+'</button>').join('');
+ $('scenario-note').textContent=s.description+' Condição hipotética de oferta, aplicada aos oito participantes.';
+ $('comparison').innerHTML=s.summaries.map(r=>{
+  const c=def(r.id);return '<tr class="'+(r.id===selected?'selected':'')+'"><td><button class="comp-button" type="button" data-comp="'+r.id+'" aria-pressed="'+(r.id===selected)+'"><span class="dot" style="background:'+c.color+'"></span><span>'+c.name+'<span class="labelsub">'+c.family+'</span></span></button></td><td>'+fmt(r.projected.coreNet)+'<small>ouro líquido</small></td><td>R'+r.projected.coreRound+'<small>'+c.core.length+' peças do núcleo</small></td><td>'+r.reached+'/'+r.n+'<small>'+pct(r.reachRate)+' desta amostra</small></td><td>'+fmt(r.lifeLost.median)+'<small>'+(r.lifeLost.n?'faixa '+fmt(r.lifeLost.p10)+'–'+fmt(r.lifeLost.p90):'sem amostra')+'</small></td><td>+'+fmt(r.projected.growth3)+'<small>ataque + vida · R'+r.projected.growthWindow.join(', R')+'</small></td></tr>';
+ }).join('');
+ charts();matrix();details();
+}
+$('scenarios').addEventListener('click',e=>{const b=e.target.closest('[data-scenario]');if(b){scenarioId=b.dataset.scenario;render();}});
+$('comparison').addEventListener('click',e=>{const b=e.target.closest('[data-comp]');if(b){selected=b.dataset.comp;render();}});
+$('match-round').addEventListener('change',e=>{matchRound=Number(e.target.value);matrix();});
+$('matrix').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b){chosenPair=[b.dataset.a,b.dataset.b];matrix();}});
+$('board-round').addEventListener('input',e=>{boardRound=Number(e.target.value);details();charts();});
+$('limitations').innerHTML=D.limitations.map(t=>'<li>'+escape(t)+'</li>').join('');
+const seedRanges=D.config.scenarios.map(s=>{const seeds=D.archives.filter(a=>a.scenario===s.id&&Number.isInteger(a.rounds)).map(a=>a.seed);return Math.min(...seeds)+'–'+Math.max(...seeds);}).join(', ');
+$('sources').innerHTML='<p>'+D.counts.lobbies+' lobbies completos · '+D.counts.participants+' participações · '+D.counts.combats+' combates de lobby · '+D.counts.benchCombats+' confrontos isolados · '+D.counts.issues+' alertas auditados · '+D.counts.botCalls+' chamadas às funções proibidas de decisão.</p><p>Motor SHA-256: '+D.sources['src/engine.js']+'</p><p>Execução: '+D.runId+'. Registros integrais locais: '+escape(D.raw)+'.</p><p>Sementes dos lobbies: '+seedRanges+'. Sementes das bancadas e hashes individuais estão no JSON. Lobbies continuam até campeão; a bancada de preparo termina na R16 e não é contada como lobby.</p><p><a href="../laboratorio-composicoes.md">Método, denominadores e reprodução</a> · <a href="laboratorio-composicoes.md">Resumo textual</a></p>';
+$('evidence').textContent=D.counts.lobbies+' lobbies · '+fmt(D.counts.benchCombats,0)+' confrontos de bancada · dados e fontes preservados';
+render();
+let resizeTimer;new ResizeObserver(()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(charts,60);}).observe($('cost-chart'));
+window.LAB={data:D,getState:()=>({scenarioId,selected,matchRound,boardRound})};
+</script>
+</body>
+</html>

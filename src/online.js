@@ -27,7 +27,7 @@
       if(!current)return;
       $('room-title').textContent=current.name+' · '+current.id;
       $('room-roster').innerHTML=current.seats.map(s=>`<li class="human-seat">✦ ${esc(s.name)}${s.host?' · anfitrião':''}<small>${s.connected?'Conectado':'Reconectando'}</small></li>`).join('')+Array.from({length:current.bots},()=>'<li class="bot-seat">Bot <small>Vaga disponível até iniciar</small></li>').join('');
-      $('room-rules').textContent=current.rules.maxBoard+' animais no campo · '+(current.rules.recruitSeconds?current.rules.recruitSeconds+' s por recrutamento':'sem cronômetro');
+      $('room-rules').textContent=(current.rules.startingHealth||40)+' de vida · '+(current.rules.maxGold||10)+' ouros/rodada · '+current.rules.maxBoard+' animais no campo · '+(current.rules.recruitSeconds?current.rules.recruitSeconds+' s por recrutamento':'sem cronômetro');
       $('start-online-btn').hidden=!current.host||current.started;$('waiting-host').hidden=current.host||current.started;
       $('room-share').value=location.origin;
     }
@@ -39,12 +39,13 @@
     async function leave(){if(!current)return;const result=await request('rooms/leave',{});if(result.ok){current=null;revision=-1;renderRoom();await refresh();}}
     $('online-btn').addEventListener('click',open);$('close-online').addEventListener('click',()=>$('online-dialog').close());
     $('refresh-rooms-btn').addEventListener('click',refresh);$('room-search').addEventListener('input',renderList);
-    $('create-room-btn').addEventListener('click',async()=>{if(pending)return;pending=true;try{await request('rooms/create',{name:$('online-name').value,roomName:$('new-room-name').value,rules:{maxBoard:Number($('online-max-board').value),recruitSeconds:Number($('online-recruit-seconds').value)}});}finally{pending=false;}});
+    $('create-room-btn').addEventListener('click',async()=>{if(pending)return;pending=true;try{await request('rooms/create',{name:$('online-name').value,roomName:$('new-room-name').value,...(root.FaunaSetup?.read('online-')||{rules:{maxBoard:Number($('online-max-board').value),recruitSeconds:Number($('online-recruit-seconds').value)}})});}finally{pending=false;}});
     $('room-list').addEventListener('click',async event=>{const el=event.target.closest('[data-join-room]');if(el&&!pending){pending=true;try{await request('rooms/join',{id:el.dataset.joinRoom,name:$('online-name').value});}finally{pending=false;}}});
     $('start-online-btn').addEventListener('click',()=>request('rooms/start',{}));$('leave-room-btn').addEventListener('click',leave);
     $('copy-room-link').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.origin);onNotice('Endereço copiado. Seus amigos podem pesquisar a sala '+current.id+'.');}catch(_){$('room-share').select();onNotice('Selecione e copie o endereço da sala.');}});
     if(supported)request('session').then(data=>{if(data.room){snapshot(data);connect();}});
-    return {open,leave,action:input=>request('action',input),get active(){return !!current?.started;},get room(){return current;}};
+    async function solo(settings){if(pending)return;pending=true;try{const result=await request('rooms/create',{...settings,roomName:'Expedição de '+settings.name,private:true});if(result.ok){connect();return await request('rooms/start',{});}return result;}finally{pending=false;}}
+    return {open,leave,solo,action:input=>request('action',input),get active(){return !!current?.started;},get room(){return current;}};
   }
   root.FaunaOnline={create};
 })(window);

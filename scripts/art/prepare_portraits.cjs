@@ -95,6 +95,8 @@ const subjects={
   'token-pluma':'a small silver-white marsh bird in vigorous flight, clear eyes and detailed layered feathers, lagoon mist'
 };
 const style='Use case: stylized-concept. Asset type: ONE individual creature portrait for Reinos da Fauna, a premium offline fantasy card game. Style: realistic dark fantasy concept art, beautiful polished cinematographic rendering, anatomically convincing animals, physically detailed fur/scales/feathers/chitin, rich natural texture, dramatic but readable rim light, deep atmospheric natural backdrop. Composition: square image, one complete creature or dominant upper body, strong centered silhouette, face and eyes clearly legible in upper-middle, all essential horns/ears/talons inside frame, enough margin for a card-art crop. Keep a consistent premium painted realism across the collection. No text, lettering, card frame, UI, watermarks, flat vectors, cartoons or toy proportions. No gore. ';
+subjects.camarao='a realistic small amber-red translucent shrimp, coherent segmented body, tail fan, stalked eyes, paired slender walking legs and antennae in a reef tide pool';
+const shrimp=JSON.parse(fs.readFileSync(path.join(__dirname,'../../art/camarao-prompt.json'),'utf8'));
 const prompts=E.CARDS.map(c=>{
   if(!subjects[c.id])throw new Error('Missing visual subject: '+c.id);
   const stature=c.token?'A lesser summoned creature, natural proportions, not a boss.':c.tier<=2?'A modest early-tier animal; small-scale natural presence, no oversized armor or extravagant magical ornament.':c.tier<=4?'A mature, dangerous or capable creature; clearly more impressive than a young common animal.':'A rare powerful late-game creature with magnificent presence; predators look aggressive and dangerous, supportive herbivores remain dignified rather than snarling.';
@@ -102,6 +104,7 @@ const prompts=E.CARDS.map(c=>{
 });
 const overrides=JSON.parse(fs.readFileSync(path.join(__dirname,'../../art/portrait-overrides.json'),'utf8'));
 for(const p of prompts){
+  if(p.id===shrimp.id)p.prompt=shrimp.prompt;
   if(overrides.additional?.[p.id])p.prompt=overrides.additional[p.id];
   if(p.id==='fenrir')p.prompt=overrides.fenrir;
   const dragon=overrides.dragons.find(d=>d.id===p.id);if(dragon){p.prompt=dragon.prompt;p.revision=2;}

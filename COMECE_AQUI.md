@@ -1,10 +1,39 @@
 # Comece aqui — continuidade do projeto
 
+**02/12/2026 · versão 3.4.0.** [Aquáticos fortalecidos e invocações revisadas](docs/propostas/aquaticos-3.4.0.md). Polvo T3, Orca +1/+1, Moreia duas Marés por efeito, Arraia sem limite e Kraken +2/+2. Leviatã causa 3 + 2 por Maré usada nele (dourado 6 + 4). Formiga/Abelha/Filhote/Coiote/Flamingo invocam corpos básicos; somente Baleia/Rainha/Lobo Ancestral declaram herança.
+
+[128 lobbies de bots](docs/reports/aquaticos-3.4.0.md): 12 campeões Aquáticos em 123 formações finais; menageries 85/128. 3995 Marés usadas; zero alertas auditados. [Presença por carta/fase](docs/reports/aquaticos-3.4.0-presenca.html) inclui compras, jogadas e participação no percurso dos campeões. [36 controles](docs/reports/aquaticos-3.4.0-controlado.md) separados, com 4608 confrontos de bancada. 300 testes e seis protocolos de interface passaram. Nenhuma afirmação de equilíbrio humano ou de efeito causal de uma carta.
+
+Entrada atual para outro chat: índice da área → proposta 3.4 → relatório pertinente. Históricos 3.3.1/3.3/anteriores permanecem com suas fontes. Saves sem contagem de Marés são aceitos e não recebem contagem retroativa inventada.
+
+**02/12/2026 · versão 3.3.0.** Dez [propostas de douradas/Marés](docs/propostas/douradas-mares-v2.md) aplicadas. Camarão T2 gera uma Maré por outro Aquático jogado (duas dourado); Orca/Polvo não param em +5/+5. Caranguejo, Aranha, Jaguatirica, Leoa, Raposa Ártica e Leviatã têm douradas próprias. A descoberta da tripla reserva a vaga antes das gerações. [Todas as habilidades](docs/habilidades.md) · [evidência funcional](docs/reports/verificacao-douradas.json).
+
+[Referência estatística 3.3](docs/reports/douradas-mares-3.3.0.md): 64 lobbies, seeds 15300001–15300064, execução `20261202141549703-1c87f8`, 512 participações, zero alertas. Camarão entregou 417 Marés. Aquáticos: zero campeões em 22 formações finais; menageries 42/64. Não há paridade demonstrada. Soma campeã permanente média 229,25; maior criatura 36,17%. Não atribuir causalidade comparando diretamente as seeds diferentes da 3.1.
+
+284 testes passaram. Nova arte, catálogo/histogramas e prévias atualizados. IDs antigos e save v1 preservados; pesos PPO e estudos anteriores continuam históricos. Nenhum treino novo. As seções seguintes incluem histórico identificado por versão.
+
+**02/12/2026 · versão 3.2.0.** [Contas, estatísticas e criação de partidas](docs/contas-e-partidas.md): abas Jogar/Minha conta, usuário/senha (aceita `123`), vida padrão 40, renda padrão 10 e níveis individuais dos sete bots. Habilidades usam as cores das auras. Login exige o servidor; `index.html` continua offline. Reinicie o servidor para carregar as rotas novas.
+
+Validação: 268 testes e quatro lobbies funcionais integralmente arquivados; uma seed pareada reproduziu cada estado da versão anterior nos padrões 40/10. [QA dirigido histórico 3.2](docs/reports/verificacao-contas.json). Na entrega 3.2, os seis protocolos visuais 3.1 foram herdados como históricos. A 3.3 os reexecutou; suas cópias anteriores permanecem em docs/reports/historico/3.2.0.
+
+## Situação atual e pendências
+
+**Laboratório controlado, 02/12:** [dashboard de custo, escala e vida](docs/reports/laboratorio-composicoes.html), [resumo](docs/reports/laboratorio-composicoes.md) e [método](docs/laboratorio-composicoes.md). Quatro roteiros sem decisões dos bots, 72 lobbies integrais e 4.608 confrontos de bancada. Ofertas garantidas com custo de procura declarado; vida dos lobbies e escala sem combate são separadas. Motor congelado SHA 7a865ae6f86d73f81a5c4a3e0e402775a655176127e62a305064761713d3f3bd, anterior às alterações paralelas posteriores. Não substitui as coortes de bots nem valida equilíbrio humano.
+
+Entrada curta para outro chat: [índice raiz](index.md) → índice da área → seção pertinente de [manutenção](docs/MANUTENCAO.md). A versão local e a coorte de bots atuais são 3.4.0. Estudos 3.0/3.1 e QA de contas 3.2 mantêm suas fontes originais; não misturar coortes.
+
+- [Habilidades vigentes](docs/habilidades.md): 93 definições normais/douradas, geradas do motor e consultáveis por ID. `node scripts/cards-reference.cjs --card caranguejo` evita ler o catálogo inteiro.
+- [Revisão de triplas/Marés](docs/propostas/douradas-mares-v2.md): dez itens **aprovados e implementados**. C01–C92 preservam a fotografia anterior. A próxima revisão deve partir das habilidades atuais, não da coluna histórica.
+- Organização documental: 26 índices, [mapa de cobertura](docs/indices.json), atualização seletiva e verificação automática. Consulte apenas o assunto necessário.
+- Preserve contas/opções 3.2. Há também um laboratório de composições separado, em `balance/laboratorio`; não misturar seus protocolos controlados com a coleta de bots 3.3.
+
+Os tópicos seguintes são consulta detalhada e histórica; não precisam ser carregados a cada tarefa.
+
 **02/12/2026 · versão 3.1.0.** Leia [AGENTS.md](AGENTS.md), [manutenção](docs/MANUTENCAO.md) e o último [progress log](docs/PROGRESS_LOG.md). Aquáticos usam Marés; Aves têm abertura útil, crescimento por jogadas e pivôs. IDs, save offline, entrada index.html e retratos foram preservados.
 
 **Histórico — 01/12/2026 · versão 2.9.3.** Leia [AGENTS.md](AGENTS.md), [manutenção](docs/MANUTENCAO.md) e o último [progress log](docs/PROGRESS_LOG.md). Esta versão compacta as estatísticas, preserva sua preferência de exibição e separa composições em uma aba com obrigatórias/suplementares, preservando a espionagem da formação conhecida, prévias de posição, resumo de combate e reprodução 1×/2×/4× com avanço por ataque. Regras, cartas e política dos bots permanecem idênticas à 2.8.0; as estatísticas dessa referência foram preservadas.
 
-## Referência atual — 3.1.0
+## Referência anterior — 3.1.0
 
 [Alterações dos Aquáticos/economia](docs/propostas/mares-3.0.0.md) · [alterações das Aves](docs/propostas/aves-3.1.0.md) · [64 lobbies integrados](docs/reports/familias-3.1.0.md) · [histograma e catálogo](docs/reports/catalogo.html). Foram 262 testes aprovados; seis protocolos de navegador verificam jogo, áudio, tática, salas e Marés em desktop/celular emulado.
 

@@ -8,9 +8,9 @@ const play=(s,i=0,slot,target)=>{const p=E.getHuman(s),t=target||E.bestPlayTarge
 const stats=v=>[v.attack,v.health];
 const fight=(board,foes=[Object.assign(u('cao'),{attack:1,health:200})],seed=42)=>E.simulateCombat({board,level:6},{board:foes,level:6},seed);
 
-test('approved catalog matches all 91 reviewed entries, with only Alevino added',()=>{
- const proposal=require(path.join(root,'docs/propostas/cartas-v1.json'));assert.equal(E.CARDS.length,91);assert.equal(E.CARDS.filter(c=>!c.token).length,84);
- for(const e of proposal.entries){const c=E.getCard(e.id),expected=(!process.env.FAUNA_TEST_ENGINE&&[...require('../docs/propostas/aves-3.1.0.json').entries,...require('../docs/propostas/mares-3.0.0.json').entries].find(r=>r.id===e.id)?.after)||(e.decision==='manter'?e.current:e.proposed);assert.deepEqual([c.attack,c.health],[expected.attack,expected.health],e.id);}
+test('approved catalog preserves reviewed bodies and adds the approved shrimp',()=>{
+ const proposal=require(path.join(root,'docs/propostas/cartas-v1.json'));assert.equal(E.CARDS.length,process.env.FAUNA_TEST_ENGINE?91:92);assert.equal(E.CARDS.filter(c=>!c.token).length,process.env.FAUNA_TEST_ENGINE?84:85);
+ for(const e of proposal.entries){const c=E.getCard(e.id),expected=(!process.env.FAUNA_TEST_ENGINE&&[...require('../docs/propostas/aquaticos-3.4.0.json').entries,...require('../docs/propostas/aves-3.1.0.json').entries,...require('../docs/propostas/mares-3.0.0.json').entries].find(r=>r.id===e.id)?.after)||(e.decision==='manter'?e.current:e.proposed);assert.deepEqual([c.attack,c.health],[expected.attack,expected.health],e.id);}
  assert.equal(E.getCard('token-alevino').token,true);assert.deepEqual(E.getCard('roc').keywords,['windfury']);assert.ok(E.getCard('quimera').keywords.includes('taunt'));
 });
 test('three opening buffs work alone; choosing self/ally is transactional and repeatable',()=>{

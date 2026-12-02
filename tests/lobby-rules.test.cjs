@@ -12,7 +12,7 @@ test('5–10 slots apply to every player, playing, serialization and legacy save
   p.board.push(u('cao'));assert.equal(E.validateState(s).ok,false);
  }
  const{s}=game();delete s.rules;s.players.forEach(p=>delete p.boardLimit);assert.ok(E.validateState(s).ok);
- E.normalizeState(s);assert.deepEqual(s.rules,{maxBoard:7,recruitSeconds:0});
+ E.normalizeState(s);assert.deepEqual(s.rules,{maxBoard:7,recruitSeconds:0,startingHealth:40,maxGold:10});
  s.rules.maxBoard=11;assert.equal(E.validateState(s).ok,false);
 });
 test('summons and rebirth respect selected capacity, with auditable queues',()=>{
@@ -61,10 +61,10 @@ test('prediction reproduces, leaves inputs untouched and counts mobilized attrib
  const zero=A.estimate({board:[]},{board:[]},{samples:1});assert.equal(zero.odds.tie,1);
  const strong=A.estimate(right,left,{samples:16});assert.equal(strong.odds.win,1);
 });
-test('mobilized accounting includes opening buffs, rebirth and inherited buffs exactly once',()=>{
+test('mobilized accounting includes opening buffs, rebirth and basic summons exactly once',()=>{
  const bug=u('formiga');bug.attack+=3;bug.health+=4;
  const foe={board:[Object.assign(u('cao'),{attack:999,health:9999})]};
- const r=E.simulateCombat({board:[bug]},foe,2,{measure:true,record:false});assert.deepEqual(r.mobilized[0],{attack:8,health:11});
+ const r=E.simulateCombat({board:[bug]},foe,2,{measure:true,record:false});assert.deepEqual(r.mobilized[0],{attack:5,health:7});
  const bird=u('fenix');const reborn=E.simulateCombat({board:[bird]},foe,2,{measure:true,record:false});assert.deepEqual(reborn.mobilized[0],{attack:6,health:5});
  const a=E.simulateCombat({board:[u('cupim'),u('mariposa')]},foe,2,{measure:true,record:false});assert.deepEqual(a.mobilized[0],{attack:9,health:12});
 });

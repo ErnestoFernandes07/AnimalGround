@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "runId": "laboratorio-v1-16100001",
+  "generatorSources": {
+    "balance/laboratorio/report.cjs": "18976bc45d54343a36b7b5f9466bcfbb0550e002668329be046bb9fdfc656807",
+    "balance/laboratorio/validate.cjs": "b5d8fb9673453b57dad06736ca292b2b47cf00cff3bb981a544f19f590f80bb8",
+    "balance/laboratorio/dashboard.html": "a19b7675c3f8709976d5fd071b691f4679c67cfca85fa89f714d66b0d8c0cf68"
+  },
+  "artifacts": {
+    "docs/reports/laboratorio-composicoes.json": "e444b88bf4f62b52224f4f53da84aff6f30f068f3522f66db367a268a55b5e46",
+    "docs/reports/laboratorio-composicoes.html": "d77854f68125ce476adc3a9a4f9df1933159c24ce2a5109eccbdfad78adcf53c",
+    "docs/reports/laboratorio-composicoes.csv": "a76e00e10b4a3c3f06bd21ad83d6f5d6ae1ebca92f52586cba2109eebb187e2d",
+    "docs/reports/laboratorio-composicoes.md": "53a5fe1ac6d7953b26775ed8bf0959a6effa6c50baafa20aef574aed4ef85059"
+  }
+}

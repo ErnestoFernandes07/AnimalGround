@@ -1,10 +1,33 @@
 # Roteiro obrigatório de manutenção
 
-Tipo: orientação autoral. Revisão: **02/12/2026 · 3.1.0**. Consulte este arquivo antes e depois de cada alteração. As [instruções do projeto](../AGENTS.md) exigem essa consulta; o [manifesto](manifest.json) registra as fontes e versões revisadas. Não há monitoramento em segundo plano: a próxima execução do verificador identifica divergências.
+**Revisão 3.4.0:** invocações básicas por padrão; herança exige `inheritSummonBuffs: true` e descrição própria normal/dourada (Baleia, Rainha e Lobo Ancestral). Nunca acrescentar herança genericamente pelo gatilho. Testar todas as geradoras, douradas, auras vivas e Renascer. `tidesReceived` conta usos reais, soma na tripla, não transfere a invocações e zera no Renascer; saves sem contador não têm passado inventado. Polvo é T3; Arraia não usa mais o limite de três. [Contrato aplicado](propostas/aquaticos-3.4.0.md).
+
+**Revisão 3.3.0:** dez propostas aplicadas; [registro](propostas/douradas-mares-v2.md). Normal/dourada: manter `GOLDEN_TEXT` por efeito, nunca substituir todos os números por regex. Triplas reservam uma vaga temporária antes de efeitos próprios; testar humanos, projeções e recrutamento externo. Marés podem chegar ao limite técnico 9999; preservar limites de reação. Novas douradas posicionais exigem atualizar `tactics`, estimadores/ordenação do bot e testes de mortes simultâneas.
+
+Tipo: orientação autoral. Revisão: **02/12/2026 · 3.2.0**. Consulte este arquivo antes e depois de cada alteração. As [instruções do projeto](../AGENTS.md) exigem essa consulta; o [manifesto](manifest.json) registra as fontes e versões revisadas. Não há monitoramento em segundo plano: a próxima execução do verificador identifica divergências.
+
+## Consulta econômica e índices para outros agentes
+
+Comece no [índice raiz](../index.md) e depois no índice da área. Leia apenas a seção pertinente deste roteiro e as últimas entradas relevantes do log; o histórico completo não é etapa obrigatória. Use IDs estáveis de cartas/funções e `rg -n` nos arquivos selecionados. Para uma carta, `node scripts/cards-reference.cjs --card ID`; para descobrir o ID, `--list`. [Todas as habilidades](habilidades.md) é um derivado de consulta, não uma segunda implementação.
+
+Após alterar algo, revise o índice local: finalidade, arquivos de entrada, dependências, status de proposta/versão e limitações. Se mudar a navegação, atualize também o pai. Não copie tabelas completas para os índices nem reescreva um índice sem mudança necessária. Registre novas áreas em [indices.json](indices.json); pastas homogêneas e snapshots podem ser cobertos pelo pai. `node scripts/indexes-check.cjs` verifica cobertura e links entre pais/filhos. O `docs-check` resume falhas por padrão; use `--details` somente para investigar a diferença completa.
+
+Os índices são autorais e curtos; o catálogo de habilidades é extraído automaticamente. Ao mudar o motor, execute `node scripts/cards-reference.cjs`, revise os textos normais/dourados e o JSON, depois `node scripts/cards-reference.cjs --check`. Ao mudar só a documentação, não rodar partidas, treinos ou protocolos de navegador. Atualize o progress log e o manifesto após revisar os derivados pertinentes. Não use `--write` para esconder mudanças simultâneas de outro chat; registre a pendência se o verificador global não passar.
+
+| Mudança | Revisar também |
+| --- | --- |
+| Carta, habilidade, tripla ou Maré | Motor; textos normal/dourado e habilidades.md; alvo e cancelamento; auras; prévia de posição; save/exportação; servidor; bot/adaptadores; testes; estratégias; catálogo e estatísticas por fase. |
+| Quantidade de cartas/novo animal | Além da linha anterior: ID/compatibilidade, arte e manifesto, geradores, universo de loja/descoberta, features de aprendizado e contagens derivadas. |
+| Ouro base, vida inicial, tamanho do campo ou tempo | Normalização e saves; HUD/opções offline/online; limite da Capivara quando ouro base muda; política dos bots; estimador; protocolo de simulação e interpretação das estatísticas. |
+| Bot ou classificador de composição | Regras comuns, orçamento/privacidade/RNG, treinamento separado, snapshots, novas seeds, menagerie separada e registros integrais. |
+| Arte/interface | Direção visual, enquadramento, contornos/estados, acessibilidade e QA dos cenários afetados; o índice Markdown em src/assets não altera a assinatura executável do jogo. |
+| Apenas índices/documentação | Links, cobertura, origem/hash, status de aprovação, índices pai/filho e progress log. Não repetir simulações. |
+
+A lista detalhada abaixo continua sendo a referência de implementação. Leituras em `docs/propostas` exigem conferir o status: **pendente** é sugestão, **aprovado** autoriza somente os itens aceitos e **implementado** deve apontar para os efeitos/testes reais.
 
 ## Antes de editar
 
-Para novas coletas com interface, revisar [GUI.md](../simulador/GUI.md), `simulador/app` e seus testes. A GUI tem contrato próprio e cinco políticas sob regras comuns, snapshots por execução, compras reais e retomada sem sobrescrita. Os testes incluem lobbies funcionais, controle sem instrumentação e regeneração sem jogar; isso não é nova evidência de equilíbrio. Ao mudar o motor, conferir os adaptadores e preservar os runtimes anteriores. Ao mudar só relatórios/documentação, reextrair registros existentes, sem repetir partidas.
+Para novas coletas com interface, revisar [GUI.md](../simulador/GUI.md), `simulador/app` e seus testes. A GUI tem contrato próprio e políticas versionadas sob regras comuns, snapshots por execução, compras reais e retomada sem sobrescrita. Os testes incluem lobbies funcionais, controle sem instrumentação e regeneração sem jogar; isso não é nova evidência de equilíbrio. Ao mudar o motor, conferir os adaptadores e preservar os runtimes anteriores. Ao mudar só relatórios/documentação, reextrair registros existentes, sem repetir partidas.
 
 Para estatísticas individuais históricas, consultar [percurso das cartas](cartas-percurso.md), base portátil e gerador. Não chamar presença antiga de compra. Regenerar pela base não requer partidas. Toda nova coleta deve preservar recrutamento, transições, combates, RNG, fontes e hashes. O protótipo `registro-integral.cjs` foi validado somente com fixtures; a GUI posterior usa outro coletor, validado com partidas funcionais.
 
@@ -123,14 +146,33 @@ Revisar [regras e protocolo](estrategista.md), construtor, snippet de decisões,
 
 [Pesquisa, regras e continuidade](estrategista-v2.md). Preservar `balance/estrategista-v2/lock.json`, snapshot e replays. Parâmetros foram escolhidos em desenvolvimento; não reajustar pela reserva. O construtor usa o motor recebido, mas requer o contrato de Marés. As opções experimentais `refine` e `opportunity` existem no código e estão desativadas na configuração selecionada; não documentá-las como comportamento ativo. A expectativa de loja assume sorteio uniforme com reposição e precisa mudar junto de `fillShop`. O relatório lê fontes arquivadas, sem novas partidas.
 
-## Dependências de Marés e Aves — 3.1.0
+## Dependências de Marés e Aves — atualizadas em 3.3.0
 
-- `CARDS` mantém 91 animais; `SPELLS` contém Maré. Contagens completas usam ambas; arte de animais continua com 91 retratos. Maré usa `assets/mare.svg`, sem entrar no manifesto de retratos.
+- `CARDS` mantém 92 animais; `SPELLS` contém Maré. Contagens completas usam ambas; arte de animais contém 92 retratos. Maré usa `assets/mare.svg`, sem entrar no manifesto de retratos.
 - Toda geração precisa respeitar vagas reservadas de mão. Maré não é animal, não tem valor de venda, não pode entrar em loja/campo/tripla e não ativa Ao jogar/reação a animal.
 - Melhorias do jogador ficam em `player.tide`; limites por carta em `tideUses`/`birdUses`, e limite do Kraken é compartilhado. Testar recarga, tripla, venda/substituição e nova rodada. Renascer concedido pela Fênix deve sobreviver à tripla e continuar com uma carga.
 - Bot normal, políticas compostas da GUI e ações legais do ambiente precisam reconhecer habilidades. Não editar snapshots congelados; adaptar somente o runtime. Os pesos PPO antigos são incompatíveis e continuam históricos.
 - Nova coleta: `node balance/mares/run.cjs --games 64 --seed NOVA_SEED`; reanálise, sem jogar: `node balance/mares/report.cjs CAMINHO_DA_EXECUCAO`. A GUI arquiva fontes, catálogo, regras e todas as ações/estados/combates. Coletores antigos descritos acima são históricos e não atendem sozinhos ao contrato integral.
-- Catálogo atual: `node balance/mares/catalog.cjs`, depois `python balance/plots.py --revision turns`. Os gráficos incluem 84 recrutáveis, sete invocações e uma habilidade.
+- Catálogo atual: `node balance/mares/catalog.cjs`, depois `python balance/plots.py --revision turns`. Os gráficos incluem 85 recrutáveis, sete invocações e uma habilidade.
 - Validar `tests/mares.test.cjs`, `tests/aves.test.cjs`, suíte geral, seis protocolos de navegador e `scripts/docs-check.cjs`. Só depois registrar o manifesto e empacotar. Os hashes históricos precisam de snapshot explícito; nunca remapear resultados antigos para o motor novo.
 
 QA atual do simulador: `node simulador/app/verify.cjs CAMINHO_PLAYWRIGHT` escreve `docs/reports/simulador-gui-qa-atual.json`. Preservar `simulador-gui-qa.json`, que está vinculado ao manifesto histórico 2.9.3. A predefinição Explorador usa uma lista explícita, independente dos bots padrão. Testes devem obter o número de cartas/recursos do catálogo vigente.
+
+
+## Laboratório controlado de composições
+
+Revisar [método e denominadores](laboratorio-composicoes.md), [fontes](../balance/laboratorio/index.md) e [dashboard](reports/laboratorio-composicoes.html). Roteiro/motor novo exige nova coorte, pasta e seeds, preservando a partida inteira. Apenas relatórios/interface devem ser regenerados dos registros existentes. O motor reference-engine.cjs é congelado: não atualizá-lo para disfarçar coleta antiga. Custo de ofertas controladas não estima procura natural; escala permanente não mede invocações; vida perdida exclui quem não chegou e exige mostrar essas eliminações. Rodar os testes próprios, QA offline/responsivo, validador e documentação. O contrato schema 1 é separado dos formatos históricos.
+
+## Contas e configuração — 3.2.0
+
+Antes de alterar contas, revisar [contrato e limitações](contas-e-partidas.md), cookies, identidade no servidor, sessões persistentes, limite de tentativas, banco privado e resultados idempotentes. Senhas não vazias simples são uma preferência explícita do usuário. Não adicionar exigência de complexidade. Nunca publicar `.local` nem aceitar vitória enviada pelo navegador.
+
+Vida/renda: testar todos os jogadores, início, próximas rodadas, Capivara, validação/exportação, saves sem campos e descrição contextual. Bots: preservar dificuldade global ao aplicar override por jogador. Configurações não padrão precisam de partida funcional integral, sem reapresentar dados de equilíbrio antigos como atuais. `balance/verify-setup.cjs` preserva arquivos e recusa sobrescrita; escolher outra pasta/seed para repetir.
+
+A conferência 3.2.0 é dirigida. `scripts/release-qa.cjs` verifica seus hashes, testes, lobbies e fontes; `scripts/historical-sources.cjs` continua exigindo snapshots exatos para evidências antigas. Os seis protocolos integrais 3.1.0 não foram reexecutados; seus arquivos não foram regravados. Não transformar esse mecanismo em dispensa de validar alterações novas. Naquela entrega as propostas de douradas ainda eram pendentes; foram aprovadas e aplicadas depois, na 3.3.0.
+
+## Correção 3.3.1
+
+`fillShop(state,p,keep)` preserva ofertas congeladas e gera apenas vagas; validar ordem/UID/buffs, todos os tiers, loja vazia e evolução. Não atribuir a coorte 3.3.0 ao motor corrigido. `balance/verify-recruit.cjs` arquiva dois lobbies funcionais integrais com congelamento após cada recrutamento. Não repetir em pasta existente.
+
+Auras: `refresh()` invalida markup e agenda um quadro; duração positiva só para animações finitas. Eventos de hover ignoram filhos da mesma carta. Cópias originais na pista pausam animações; a camada externa e os fantasmas mantêm movimento. Preservar clipping horizontal, passagem vertical, mudanças de habilidades em combate e movimento reduzido. Maré: hit test por carta, cancelamento em lacuna, alvo inválido/transacional, campo cheio e alternativa por teclado.

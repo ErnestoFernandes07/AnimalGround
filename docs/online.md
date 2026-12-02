@@ -53,3 +53,10 @@ Para uma execução iniciada em segundo plano durante o desenvolvimento, o PID e
 Interface 2.9.1 (01/12/2026): a seleção direcionada ocorre diretamente na mesa, com colocação provisória e seta. O cliente envia a jogada completa com alvo ao confirmar; cancelar antes disso não envia o efeito ao servidor. O prazo de recrutamento continua valendo. Estatísticas podem ser abertas/recolhidas dentro da mesa.
 
 Revisão visual 2.9.2: queda de carta após jogada confirmada e auras em camada externa. Prévia, protocolo e regras não mudaram; a carta móvel de ataque/arraste mantém sua aura. [Escopo da conferência dirigida](reports/verificacao-movimento.json); os resultados integrais anteriores foram preservados, sem alegar nova execução do protocolo completo.
+
+
+Contas 3.2.0: usuário/senha e resultados ficam no servidor, em `.local/accounts.json`, que deve ser preservado nas atualizações e excluído de publicação. Partidas individuais autenticadas também usam sala privada no servidor. [Cadastro, estatísticas, cookies/HTTPS e limitações](contas-e-partidas.md). Reinicie SERVIDOR.cmd para carregar as rotas novas; parar o servidor encerra salas em andamento.
+
+3.3.1: reinicie o servidor após encerrar as salas para carregar a reposição de lojas congeladas e as rotas de contas. O cliente atualizado detecta ausência da API de contas e explica o reinício. Arraste de Maré envia `targetUid` pelo comando de drop já validado pelo servidor; não altera o protocolo nem aceita alvos de outro jogador.
+
+Revisão 3.4.0: motor compartilhado passou a usar Marés por unidade e herança explícita. Contas, opções, privacidade e protocolo de salas preservados; testes e protocolos online atuais passaram. Reiniciar o servidor após atualizar os arquivos.

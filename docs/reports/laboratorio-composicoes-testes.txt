@@ -1,0 +1,11 @@
+✔ roteiros terminam o lobby sem bots, com recrutamento e combate integrais (823.2121ms)
+✔ cenário com procura cobra renovações reais e conserva eliminações (356.4497ms)
+✔ projeção separa atributos permanentes e conserva os combates com lados invertidos (534.5197ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1836.5319

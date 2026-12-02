@@ -1,5 +1,9 @@
 # Espiar, posicionar e entender o combate
 
+**3.4.0:** estimativas usam o novo dano do Leviatã e invocações básicas das cinco geradoras comuns. Herança só nas três exceções; não somar contador de Marés como atributo. O resumo continua atribuindo dano ao animal morto e separando herança de auras. [Regras](propostas/aquaticos-3.4.0.md).
+
+**3.3.0:** Aranha dourada prevê Escudo/Peçonha em ambos os vizinhos Insetos; Jaguatirica dourada prevê +2/+2 condicional de cada lado, sem dobrar esse valor outra vez. Posições reais na morte usam a formação anterior ao lote de mortes simultâneas; invocações novas não se tornam alvos retrospectivos.
+
 Guia autoral · 01/12/2026 · interface 2.9.1. Fontes: [módulo tático](../src/tactics.js), [interface](../src/app.js), [servidor](../server/rooms.cjs), [testes](../tests/tactics.test.cjs) e [QA de navegador](reports/verificacao-tatica.json). O motor de regras continua idêntico ao snapshot 2.8.0; não houve alteração de cartas, decisões dos bots ou resultados das partidas.
 
 ## Espiar o próximo adversário
@@ -67,3 +71,8 @@ O painel Estatísticas mantém a preferência de aberto/fechado nas rodadas segu
 O Dicionário separa **Cartas** e **Composições**. As 14 sugestões têm duas ou três cartas obrigatórias e opções suplementares, com retratos pequenos clicáveis e nível. Obrigatórias significa núcleo da sugestão específica, não requisito para toda variante viável. Suplementares não devem ocupar todas as vagas simultaneamente: incluem peças de combate e cartas para jogar/vender. Busca por nome, carta, família ou plano funciona na aba; o filtro por nível continua exclusivo da consulta de cartas.
 
 Os núcleos editoriais estão em `compositionKeys` no app. Não alteram `STRATEGIES`, classificação estatística, política dos bots ou motor. As sugestões menagerie continuam identificadas como misturas de famílias. Ao mudar habilidades, revisar a relevância de obrigatórias e suplementares, não apenas os nomes. Sem novas simulações de equilíbrio nesta revisão.
+
+
+Integração 3.2.0: descrições recebem as cores das auras, sem alterar prévias/resumo/replay. As opções de vida e renda não criam novos efeitos posicionais. [QA dirigido e limites](contas-e-partidas.md); os protocolos integrais anteriores mantêm fontes históricas.
+
+3.3.1: durante arraste, a prévia posicional só é reconstruída quando o destino muda. Maré usa alvo direto realçado em azul e não insere uma criatura nem exige espaço no campo. A regra de posição e os bônus das cartas permanecem os da 3.3.0.

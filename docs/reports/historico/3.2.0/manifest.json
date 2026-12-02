@@ -1,0 +1,30 @@
+{
+  "version": "3.2.0",
+  "sourceSnapshots": {
+    "src/engine.js@c918335a2eb698f76e3623b85cfd4f19d7f84d3d5bdc9b1a4365622a97725b38": "docs/reports/historico/3.2.0/src/engine.js",
+    "src/tactics.js@a388e362dac7c98969fa59933e5103b8689e2b60ac934a443446e610b2b9c634": "docs/reports/historico/3.2.0/src/tactics.js",
+    "aprendizado/features.cjs@5d07d8082f84cbc4d320a29ab05b8beca7c5d53bc3527086119d8c4c6ab04d36": "docs/reports/historico/3.2.0/aprendizado/features.cjs",
+    "balance/mares/report.cjs@3d248c563204d2a378e3ccfd936ae47a1034ec5fbad5e4ff203d48a5fff3197b": "docs/reports/historico/3.2.0/balance/mares/report.cjs",
+    "balance/mares/verify.cjs@5b08e0ca9e48f2a5b57f7b633ab6adf4a242bd6fdc4cc92329656fc675749770": "docs/reports/historico/3.2.0/balance/mares/verify.cjs",
+    "simulador/app/tide-adapter.cjs@488251e07a0a51c287c6b52722c653ec00f70aac7adc90246a739df6b097050b": "docs/reports/historico/3.2.0/simulador/app/tide-adapter.cjs",
+    "scripts/release-qa.cjs@ceb3a3e09a15b9d0671d1522be9170d9e100c238ae7dc9b0ca221cb93ecaa9a0": "docs/reports/historico/3.2.0/scripts/release-qa.cjs",
+    "docs/reports/testes.txt@2dfa648c6e0c6d050220383e31e94654e9577961848ffdf5a7753bea86f0563e": "docs/reports/historico/3.2.0/docs/reports/testes.txt",
+    "docs/reports/verificacao-contas.json@04e1f76aafb4f6fdcb18ee4a946b757afc5cbee9c15fdc660b6662d0c676e380": "docs/reports/historico/3.2.0/docs/reports/verificacao-contas.json",
+    "docs/reports/verificacao-configuracao.json@0afd76ea1b44c3613788db36aa5006a9c455bc7614a13227501388a39dc50e9d": "docs/reports/historico/3.2.0/docs/reports/verificacao-configuracao.json",
+    "docs/reports/verificacao-mares.json@abc7bed46f73bd3364aab69db4cf1a22d1e1057f4db42c854ae3bcb880ce8247": "docs/reports/historico/3.2.0/docs/reports/verificacao-mares.json",
+    "simulador/composicoes.cjs@aaee90cd59f94d1ab3f838758c93231f436a170b9d097af7f21f9b34052c98da": "docs/reports/historico/3.2.0/simulador/composicoes.cjs",
+    "docs/reports/verificacao-ui.json@9dd095be4b8aa9bc695878b3db4715a1c330fade278c6037b2cefd81e557cf8b": "docs/reports/historico/3.2.0/docs/reports/verificacao-ui.json",
+    "docs/reports/verificacao-feedback.json@d0920fa0c0577d9b578ab1ad745423d0fb0469bdde30b39b2cc0f275494affef": "docs/reports/historico/3.2.0/docs/reports/verificacao-feedback.json",
+    "docs/reports/verificacao-audio.json@1278e28e973f3e890c1df64efab3db3263b95287b33a113d5e813d6ba4f61f7c": "docs/reports/historico/3.2.0/docs/reports/verificacao-audio.json",
+    "docs/reports/verificacao-opcoes-online.json@2ea12c03fbfa0488932ba5f3ff21690a9b7e033d07d4f7850e9ca12e610e5185": "docs/reports/historico/3.2.0/docs/reports/verificacao-opcoes-online.json",
+    "docs/reports/verificacao-tatica.json@0d524ae83d56191cf7238e5415ba0c43b8cb07a4f186cd273fff7b7d5965be8b": "docs/reports/historico/3.2.0/docs/reports/verificacao-tatica.json",
+    "docs/reports/familias-3.1.0.json@d32010969a491f1719da871578f8210509a94c19efcea2a33cd7b5a1a22e6daa": "docs/reports/historico/3.2.0/docs/reports/familias-3.1.0.json",
+    "docs/reports/dados-finais.json@7693c0d2325e9e0f38ed7fb4a98f83ea91348903c90169d6553b6318ff31fc5c": "docs/reports/historico/3.2.0/docs/reports/dados-finais.json",
+    "src/app.js@2190277310237d7753cd64003d5c271aafd5d3faa19c3bcdee715e0b6d229cf9": "docs/reports/historico/3.2.0/src/app.js",
+    "balance/verify-tactics.cjs@bd56e0b2efb7edb7e70183b02a8eeb3dde39e3b3a06cc3435470e0260ce217b6": "docs/reports/historico/3.2.0/balance/verify-tactics.cjs",
+    "balance/verify-ui.cjs@4b44a5108bf8ccd0671b3c8c5fe1103502f9726b5ab05c467ca067362e64c389": "docs/reports/historico/3.2.0/balance/verify-ui.cjs",
+    "balance/verify-feedback.cjs@dcc69f3b579f326bb043d4437b93183508a42e8765c932a7a4c499c9c6cc11b0": "docs/reports/historico/3.2.0/balance/verify-feedback.cjs",
+    "balance/verify-audio.cjs@495351020917ef74fe202d6ae4e420dbbe6f6f7d50ee8620c7d643340f4b1df2": "docs/reports/historico/3.2.0/balance/verify-audio.cjs",
+    "balance/verify-options.cjs@63f4f81b8fa162c582a56692c280a94d28ee65e627809b504efe6f18b96eea8c": "docs/reports/historico/3.2.0/balance/verify-options.cjs"
+  }
+}

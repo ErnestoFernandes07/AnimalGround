@@ -1,0 +1,33 @@
+{
+  "version": "3.3.1",
+  "date": "2026-12-02",
+  "sourceSnapshots": {
+    "src/accounts-ui.js@35a872a17e03391e21b5913e4216eb14aa317bd2c2bb1341c2c2e32d474c39d5": "docs/reports/historico/3.3.1/sources/src/accounts-ui.js",
+    "src/app.js@26e8a70555f7516324108b43a58ba01e55eb5d8c3548bd11765cfd7737b78021": "docs/reports/historico/3.3.1/sources/src/app.js",
+    "src/audio.js@e4ce205a0ecdbded16f170865eb09c3c6392ffbbf2c2631cd9a0a71ded20499d": "docs/reports/historico/3.3.1/sources/src/audio.js",
+    "src/aura-layer.js@a8824bdf1f4a4c352fd5cb8c1316fe7ce7dbd9977acb88c9d8ed30cab688cbbc": "docs/reports/historico/3.3.1/sources/src/aura-layer.js",
+    "src/card-ui.js@59ef0958b4257c2ef21071354887d42b2eaaf1e442423d0d7429c2031c47d137": "docs/reports/historico/3.3.1/sources/src/card-ui.js",
+    "src/combat-analysis.js@11c1dc9fb9f81ac2273c2ae2ffa618ff6ccc70ccf463e53aa725c7290efd9e8f": "docs/reports/historico/3.3.1/sources/src/combat-analysis.js",
+    "src/controls.js@5caa9babc10e34429455c70323c06b5d7564d2c782961e8a4d708de511d0f69a": "docs/reports/historico/3.3.1/sources/src/controls.js",
+    "src/engine.js@ff1b9090e6270446f3e53e3b4cb4578bab5f57ced6db6662ba8ca395e1f6cc3f": "docs/reports/historico/3.3.1/sources/src/engine.js",
+    "src/online.js@85667cfed0f298b90a21b649aea6332c6817e7e8b6ab96815aba29a2ff14337c": "docs/reports/historico/3.3.1/sources/src/online.js",
+    "src/setup.js@80a13e11765e36c88cbbe870851fd49fb2ab1f4062f71998d938e7ce13955b59": "docs/reports/historico/3.3.1/sources/src/setup.js",
+    "src/style.css@db97e4761a2ceacb032b3572275aa632465f54282d06fe9f1374772e4213083f": "docs/reports/historico/3.3.1/sources/src/style.css",
+    "src/tactics.js@0e3b22aa29886934daf66dd969c831a54c68ee4a7b2cd1d3ee6766ce11e06727": "docs/reports/historico/3.3.1/sources/src/tactics.js",
+    "package.json@e47559c8904dfac6b19eb5aa78fc5b6e66a43ec76268b865d24d779f9f4b48d3": "docs/reports/historico/3.3.1/sources/package.json",
+    "index.html@838a8af218e73a1636e04a22913f00bf04b846be708d62e6409d38b0eb506be1": "docs/reports/historico/3.3.1/sources/index.html.txt",
+    "scripts/release-qa.cjs@6694197f940c0b2e7baca3b61f2b2252487ba1fd8bf7d793db62c2c579515b15": "docs/reports/historico/3.3.1/sources/scripts/release-qa.cjs",
+    "scripts/docs-check.cjs@5bd475109cf7d00392c746861e228178666ac12483742491066394c94cc24c28": "docs/reports/historico/3.3.1/sources/scripts/docs-check.cjs",
+    "balance/mares/report.cjs@8951ddd1e4f68e3d729e02321986ea40d8fcf77d974e93f0d072e6e6fe319035": "docs/reports/historico/3.3.1/sources/balance/mares/report.cjs",
+    "balance/mares/run.cjs@804790c8445e612354bfaa1e60a7e1ba5d0125edf52021c254f8d751091756bf": "docs/reports/historico/3.3.1/sources/balance/mares/run.cjs",
+    "balance/mares/verify.cjs@0e0d0c590a9f52003189e970e5069ca43e838adc694f162de201f3dc7e05721e": "docs/reports/historico/3.3.1/sources/balance/mares/verify.cjs",
+    "simulador/app/tide-adapter.cjs@58bc704a9870fe8084cd050e94afbb930b5445e6f3f8d4b373c55ec77f48687b": "docs/reports/historico/3.3.1/sources/simulador/app/tide-adapter.cjs",
+    "simulador/auditar.cjs@c5865dcdc1e4282ef33026a616c948c32734e7b245332b5049359244f9c59665": "docs/reports/historico/3.3.1/sources/simulador/auditar.cjs",
+    "aprendizado/features.cjs@1089748668663eb77a908fa980ac723770c8ef01475b064ef1571df6d786e6f7": "docs/reports/historico/3.3.1/sources/aprendizado/features.cjs",
+    "docs/reports/testes.txt@ec7bef15aea9df257fb8f24d0015b0cc41eda55368ae4ccf3de411952dd460a8": "docs/reports/historico/3.3.1/sources/docs/reports/testes.txt",
+    "docs/reports/verificacao-recrutamento.json@8ae796b86f406a081ea999adcd18a35ebb27d8d11690504f91fed81663b2a864": "docs/reports/historico/3.3.1/sources/docs/reports/verificacao-recrutamento.json",
+    "docs/reports/verificacao-recrutamento-lobbies.json@71353da2292e990ec85c96363a42985aacf94d393ebf6d705b51d4f8b1659980": "docs/reports/historico/3.3.1/sources/docs/reports/verificacao-recrutamento-lobbies.json",
+    "docs/reports/verificacao-mares.json@ed668ba68530c82a002108c489a4d88ff168e353818102c125175993ec4db29d": "docs/reports/historico/3.3.1/sources/docs/reports/verificacao-mares.json",
+    "docs/reports/simulador-gui-qa-atual.json@8fdd4b92732d63494cfb76d8103b249faf0bd5f93a20ab234add9ceb5196d279": "docs/reports/historico/3.3.1/sources/docs/reports/simulador-gui-qa-atual.json"
+  }
+}

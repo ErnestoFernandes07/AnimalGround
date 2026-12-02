@@ -1,7 +1,7 @@
 {
   "revision": "turns",
-  "version": "3.1.0",
-  "engineSha256": "f01da6bce0480e8104274c47dc01ba76d1f568ad64b907cd5ac7153f40749873",
+  "version": "3.4.0",
+  "engineSha256": "93878456cd410b9f95114abddd9f3b43344fa7032866971125d96e1bac37406d",
   "date": "2026-12-02",
   "labels": {
     "play": "Ao jogar",
@@ -39,6 +39,7 @@
       "text": "Ao jogar: escolha um Felino para receber +1 de ataque. Pode escolher este animal.",
       "keywords": [],
       "effect": "catSmall",
+      "goldenText": "Ao jogar: escolha um Felino para receber +2 de ataque. Pode escolher este animal.",
       "skills": [
         "play",
         "target"
@@ -59,6 +60,7 @@
       "text": "Sem habilidade própria.",
       "keywords": [],
       "effect": null,
+      "goldenText": "Sem habilidade própria.",
       "skills": [
         "none"
       ],
@@ -75,9 +77,10 @@
       "tier": 1,
       "attack": 1,
       "health": 2,
-      "text": "Último suspiro: invoca uma Larva 1/1.",
+      "text": "Último suspiro: invoca uma Larva 1/1. As invocações são básicas, sem herdar buffs.",
       "keywords": [],
       "effect": "larva",
+      "goldenText": "Último suspiro: invoca uma Larva 2/2. As invocações são básicas, sem herdar buffs.",
       "skills": [
         "death"
       ],
@@ -97,6 +100,7 @@
       "text": "Ao jogar: receba uma Maré.",
       "keywords": [],
       "effect": "tideFish",
+      "goldenText": "Ao jogar: receba duas Marés.",
       "skills": [
         "play"
       ],
@@ -116,6 +120,7 @@
       "text": "Ao jogar: escolha um aliado, inclusive este, para receber +1 de vida.",
       "keywords": [],
       "effect": "birdSmall",
+      "goldenText": "Ao jogar: escolha um aliado, inclusive este, para receber +2 de vida.",
       "skills": [
         "play",
         "target"
@@ -136,6 +141,7 @@
       "text": "Fim do turno: recebe +1 de ataque.",
       "keywords": [],
       "effect": "emberGrow",
+      "goldenText": "Fim do turno: recebe +2 de ataque.",
       "skills": [
         "end"
       ],
@@ -157,6 +163,7 @@
         "taunt"
       ],
       "effect": "upgradeDiscount",
+      "goldenText": "Provocar. Ao jogar: reduza em 2 o custo da evolução atual da sua taverna, até o mínimo de zero. Não acumula para o próximo nível.",
       "skills": [
         "taunt",
         "play"
@@ -177,6 +184,7 @@
       "text": "Ao jogar: escolha outro Felino para receber +2/+2.",
       "keywords": [],
       "effect": "catMedium",
+      "goldenText": "Ao jogar: escolha outro Felino para receber +4/+4.",
       "skills": [
         "play",
         "target"
@@ -197,6 +205,7 @@
       "text": "Fim do turno: receba um Canídeo aleatório de até um nível abaixo da taverna, mínimo um, exceto Lobo Cinzento. Entrega na próxima taverna.",
       "keywords": [],
       "effect": "wolfSupply",
+      "goldenText": "Fim do turno: receba dois Canídeos aleatórios de até um nível abaixo da taverna, mínimo um, exceto Lobo Cinzento. Entrega na próxima taverna.",
       "skills": [
         "end"
       ],
@@ -213,9 +222,10 @@
       "tier": 2,
       "attack": 2,
       "health": 3,
-      "text": "Último suspiro: invoca duas Larvas 1/1.",
+      "text": "Último suspiro: invoca duas Larvas 1/1. As invocações são básicas, sem herdar buffs.",
       "keywords": [],
       "effect": "larvae",
+      "goldenText": "Último suspiro: invoca duas Larvas 2/2. As invocações são básicas, sem herdar buffs.",
       "skills": [
         "death"
       ],
@@ -237,6 +247,7 @@
         "taunt"
       ],
       "effect": "tideCrab",
+      "goldenText": "Provocar. Cada Maré aplicada a este animal concede o dobro dos atributos. A primeira por turno também concede +4 de vida permanente.",
       "skills": [
         "taunt",
         "tide"
@@ -244,6 +255,26 @@
       "token": false,
       "body": 6,
       "new": false,
+      "support": true,
+      "audit": null
+    },
+    {
+      "id": "camarao",
+      "name": "Camarão das Correntes",
+      "family": "aquaticos",
+      "tier": 2,
+      "attack": 1,
+      "health": 3,
+      "text": "Depois que você jogar outro animal Aquático, receba uma Maré. Respeita as vagas da mão.",
+      "keywords": [],
+      "effect": "tideShrimp",
+      "goldenText": "Depois que você jogar outro animal Aquático, receba duas Marés. Respeita as vagas da mão.",
+      "skills": [
+        "onPlay"
+      ],
+      "token": false,
+      "body": 4,
+      "new": true,
       "support": true,
       "audit": null
     },
@@ -257,6 +288,7 @@
       "text": "Ao jogar: descubra uma Ave até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia.",
       "keywords": [],
       "effect": "owl",
+      "goldenText": "Ao jogar: descubra duas Aves até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia.",
       "skills": [
         "play"
       ],
@@ -276,6 +308,7 @@
       "text": "Ao jogar: escolha outro Dragão para receber +2/+2.",
       "keywords": [],
       "effect": "copper",
+      "goldenText": "Ao jogar: escolha outro Dragão para receber +4/+4.",
       "skills": [
         "play",
         "target"
@@ -296,6 +329,7 @@
       "text": "Ao vender: recebe 2 moedas extras.",
       "keywords": [],
       "effect": "merchant",
+      "goldenText": "Ao vender: recebe 4 moedas extras.",
       "skills": [
         "sell"
       ],
@@ -315,6 +349,7 @@
       "text": "Ao jogar: escolha outro aliado para receber +3/+2.",
       "keywords": [],
       "effect": "pantherGift",
+      "goldenText": "Ao jogar: escolha outro aliado para receber +6/+4.",
       "skills": [
         "play",
         "target"
@@ -335,6 +370,7 @@
       "text": "Ao jogar: seus até dois vizinhos Canídeos recebem +1/+1.",
       "keywords": [],
       "effect": "husky",
+      "goldenText": "Ao jogar: seus até dois vizinhos Canídeos recebem +2/+2.",
       "skills": [
         "play"
       ],
@@ -356,6 +392,7 @@
         "shield"
       ],
       "effect": null,
+      "goldenText": "Escudo: ignora o primeiro dano recebido.",
       "skills": [
         "shield"
       ],
@@ -375,6 +412,7 @@
       "text": "Ao receber uma Maré, ganha também +2 de ataque permanente, até três vezes por turno.",
       "keywords": [],
       "effect": "tideShark",
+      "goldenText": "Ao receber uma Maré, ganha também +4 de ataque permanente, até três vezes por turno.",
       "skills": [
         "tide"
       ],
@@ -394,6 +432,7 @@
       "text": "Ao jogar: escolha outro aliado para receber +2 de vida. Se ele for Ave ou Aquático, também recebe +2 de ataque.",
       "keywords": [],
       "effect": "pelican",
+      "goldenText": "Ao jogar: escolha outro aliado para receber +4 de vida. Se ele for Ave ou Aquático, também recebe +4 de ataque.",
       "skills": [
         "play",
         "target"
@@ -416,6 +455,7 @@
         "shield"
       ],
       "effect": null,
+      "goldenText": "Escudo.",
       "skills": [
         "shield"
       ],
@@ -435,6 +475,7 @@
       "text": "Fim do turno: aumente seu limite de ouro em 1, até quinze. O ouro adicional é reposto nas próximas rodadas.",
       "keywords": [],
       "effect": "goldReserve",
+      "goldenText": "Fim do turno: aumente seu limite de ouro em 2, até cinco acima do limite inicial da sala. O ouro adicional é reposto nas próximas rodadas.",
       "skills": [
         "end"
       ],
@@ -454,6 +495,7 @@
       "text": "Ao jogar: seus outros Felinos recebem +2/+1.",
       "keywords": [],
       "effect": "tiger",
+      "goldenText": "Ao jogar: seus outros Felinos recebem +4/+2.",
       "skills": [
         "play"
       ],
@@ -473,6 +515,7 @@
       "text": "Fim do turno: seus vizinhos canídeos recebem +2/+2.",
       "keywords": [],
       "effect": "alpha",
+      "goldenText": "Fim do turno: seus vizinhos Canídeos recebem +4/+4.",
       "skills": [
         "end"
       ],
@@ -492,6 +535,7 @@
       "text": "Fim do turno: receba um Inseto aleatório de até o nível da taverna, exceto Vaga-lume Solar. Entrega na próxima taverna.",
       "keywords": [],
       "effect": "insectSupply",
+      "goldenText": "Fim do turno: receba dois Insetos aleatórios de até o nível da taverna, exceto Vaga-lume Solar. Entrega na próxima taverna.",
       "skills": [
         "end"
       ],
@@ -508,9 +552,10 @@
       "tier": 4,
       "attack": 3,
       "health": 4,
-      "text": "Ao jogar: suas Marés concedem +1 de vida adicional pelo resto da partida, até cinco de vida por Maré.",
+      "text": "Ao jogar: suas Marés concedem +1/+1 adicional pelo resto da partida.",
       "keywords": [],
       "effect": "tideOrca",
+      "goldenText": "Ao jogar: suas Marés concedem +2/+2 adicional pelo resto da partida.",
       "skills": [
         "play"
       ],
@@ -532,6 +577,7 @@
         "windfury"
       ],
       "effect": "eagleFlock",
+      "goldenText": "Ataque duplo. Depois que você jogar outra Ave, recebe +4/+2 permanente, até três vezes por turno.",
       "skills": [
         "windfury",
         "onPlay"
@@ -554,6 +600,7 @@
         "shield"
       ],
       "effect": "coral",
+      "goldenText": "Escudo. Fim do turno: recebe +2/+2 por outro Dragão aliado, até dois.",
       "skills": [
         "shield",
         "end"
@@ -576,6 +623,7 @@
         "taunt"
       ],
       "effect": "elephant",
+      "goldenText": "Provocar. Ao jogar: escolha outro aliado para receber Provocar e +4 de vida.",
       "skills": [
         "taunt",
         "play",
@@ -597,6 +645,7 @@
       "text": "Último suspiro: seus Felinos recebem +3/+3 neste combate.",
       "keywords": [],
       "effect": "lion",
+      "goldenText": "Último suspiro: seus Felinos recebem +6/+6 neste combate.",
       "skills": [
         "death"
       ],
@@ -616,6 +665,7 @@
       "text": "Início do combate: seus vizinhos canídeos recebem +4/+4.",
       "keywords": [],
       "effect": "cerberus",
+      "goldenText": "Início do combate: seus vizinhos Canídeos recebem +8/+8.",
       "skills": [
         "start"
       ],
@@ -637,6 +687,7 @@
         "poisonous"
       ],
       "effect": null,
+      "goldenText": "Peçonha: qualquer dano letaliza o alvo.",
       "skills": [
         "poisonous"
       ],
@@ -653,9 +704,11 @@
       "tier": 5,
       "attack": 4,
       "health": 8,
-      "text": "Último suspiro: invoca dois Peixinhos 3/3.",
+      "text": "Último suspiro: invoca dois Peixinhos 3/3. Cada invocação herda uma vez os buffs permanentes do invocador.",
       "keywords": [],
       "effect": "whale",
+      "inheritSummonBuffs": true,
+      "goldenText": "Último suspiro: invoca dois Peixinhos 6/6. Cada invocação herda uma vez os buffs permanentes do invocador.",
       "skills": [
         "death"
       ],
@@ -672,11 +725,12 @@
       "tier": 5,
       "attack": 3,
       "health": 4,
-      "text": "Renascer. Ao jogar: escolha outra Ave para receber +2/+2 e Renascer permanentes. Renascer não acumula cargas.",
+      "text": "Renascer. Ao jogar: escolha outra Ave para receber +2/+2 e Renascer permanentes. Renascer não acumula cargas. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
       "keywords": [
         "reborn"
       ],
       "effect": "phoenixGift",
+      "goldenText": "Renascer. Ao jogar: escolha outra Ave para receber +4/+4 e Renascer permanentes. Renascer não acumula cargas. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
       "skills": [
         "reborn",
         "play",
@@ -698,6 +752,7 @@
       "text": "Fim do turno: receba 1 dragão aleatório de até o nível da sua taverna na próxima rodada.",
       "keywords": [],
       "effect": "dragonSupply",
+      "goldenText": "Fim do turno: receba dois Dragões aleatórios de até o nível da sua taverna na próxima rodada.",
       "skills": [
         "end"
       ],
@@ -717,6 +772,7 @@
       "text": "Seus efeitos de fim do turno ativam duas vezes. Apenas o maior multiplicador se aplica.",
       "keywords": [],
       "effect": "echoEnd",
+      "goldenText": "Seus efeitos de fim do turno ativam três vezes. Apenas o maior multiplicador se aplica.",
       "skills": [
         "echoEnd"
       ],
@@ -739,6 +795,7 @@
         "cleave"
       ],
       "effect": "catDiscovery",
+      "goldenText": "Escudo. Varredura. Ao jogar: descubra dois Felinos de nível três a cinco.",
       "skills": [
         "shield",
         "cleave",
@@ -760,6 +817,7 @@
       "text": "Ao jogar: descubra um Canídeo de nível três até o nível da taverna (ou inferior se obtido cedo), exceto Fenrir. Fim do turno: prepare a mesma descoberta para a próxima taverna.",
       "keywords": [],
       "effect": "wolfDiscovery",
+      "goldenText": "Ao jogar: descubra dois Canídeos de nível três até o nível da taverna (ou inferior se obtido cedo), exceto Fenrir. Fim do turno: prepare duas dessas descobertas para a próxima taverna.",
       "skills": [
         "play",
         "end"
@@ -777,9 +835,11 @@
       "tier": 6,
       "attack": 5,
       "health": 7,
-      "text": "Último suspiro: invoca três Soldados 4/4.",
+      "text": "Último suspiro: invoca três Soldados 4/4. Cada invocação herda uma vez os buffs permanentes do invocador.",
       "keywords": [],
       "effect": "queen",
+      "inheritSummonBuffs": true,
+      "goldenText": "Último suspiro: invoca três Soldados 8/8. Cada invocação herda uma vez os buffs permanentes do invocador.",
       "skills": [
         "death"
       ],
@@ -796,11 +856,12 @@
       "tier": 6,
       "attack": 3,
       "health": 9,
-      "text": "Provocar. Último suspiro: causa a todos os inimigos dano igual a um quarto da sua vida de recrutamento, arredondado para cima.",
+      "text": "Provocar. Último suspiro: causa 3 de dano a todos os inimigos, mais 2 por Maré usada neste animal.",
       "keywords": [
         "taunt"
       ],
       "effect": "leviathan",
+      "goldenText": "Provocar. Último suspiro: causa 6 de dano a todos os inimigos, mais 4 por Maré usada neste animal. A tripla soma as Marés das três cópias.",
       "skills": [
         "taunt",
         "death"
@@ -823,6 +884,7 @@
         "windfury"
       ],
       "effect": "roc",
+      "goldenText": "Ataque duplo. Ao jogar: descubra duas Aves de nível três até sua taverna, sem ultrapassá-la, exceto Roc. Início do combate: as duas primeiras outras Aves recebem Escudo, +6/+6 e Ataque duplo neste combate.",
       "skills": [
         "windfury",
         "play",
@@ -844,6 +906,7 @@
       "text": "Ao jogar: seus outros Dragões recebem +2/+2. Fim do turno: seus outros Dragões recebem +1/+1.",
       "keywords": [],
       "effect": "ancient",
+      "goldenText": "Ao jogar: seus outros Dragões recebem +4/+4. Fim do turno: seus outros Dragões recebem +2/+2.",
       "skills": [
         "play",
         "end"
@@ -864,6 +927,7 @@
       "text": "Seus efeitos de início do combate ativam duas vezes. Apenas o maior multiplicador se aplica.",
       "keywords": [],
       "effect": "echoStart",
+      "goldenText": "Seus efeitos de início do combate ativam três vezes. Apenas o maior multiplicador se aplica.",
       "skills": [
         "echoStart"
       ],
@@ -883,6 +947,7 @@
       "text": "Ao jogar: escolha um aliado de outra família para receber +1/+1.",
       "keywords": [],
       "effect": "desertCat",
+      "goldenText": "Ao jogar: escolha um aliado de outra família para receber +2/+2.",
       "skills": [
         "play",
         "target"
@@ -903,6 +968,7 @@
       "text": "Último suspiro: o primeiro aliado sobrevivente à sua direita recebe +2/+2 neste combate.",
       "keywords": [],
       "effect": "ocelot",
+      "goldenText": "Último suspiro: o primeiro aliado sobrevivente de cada lado recebe +2/+2 neste combate. Considera os lados antes das mortes simultâneas; não redistribui o bônus se faltar um lado.",
       "skills": [
         "death"
       ],
@@ -924,6 +990,7 @@
         "windfury"
       ],
       "effect": null,
+      "goldenText": "Ataque duplo.",
       "skills": [
         "windfury"
       ],
@@ -943,6 +1010,7 @@
       "text": "Depois que você jogar um Felino, dê +1/+1 aos dois outros Felinos com menor vida que já estavam no campo.",
       "keywords": [],
       "effect": "catMentor",
+      "goldenText": "Depois que você jogar um Felino, dê +2/+2 aos dois outros Felinos com menor vida que já estavam no campo.",
       "skills": [
         "onPlay"
       ],
@@ -962,6 +1030,7 @@
       "text": "Último suspiro: dois aliados de famílias diferentes recebem +4/+4 neste combate.",
       "keywords": [],
       "effect": "jaguar",
+      "goldenText": "Último suspiro: dois aliados de famílias diferentes recebem +8/+8 neste combate.",
       "skills": [
         "death"
       ],
@@ -981,6 +1050,7 @@
       "text": "Quando outro aliado morre, três outros felinos recebem um sexto do ataque e da vida de recrutamento desta Leoa, arredondado para cima.",
       "keywords": [],
       "effect": "lioness",
+      "goldenText": "Quando outro aliado morre, até três outros Felinos recebem o dobro de um sexto do ataque e da vida de recrutamento desta Leoa, arredondando cada fração para cima antes de dobrar. Bônus apenas neste combate.",
       "skills": [
         "allyDeath"
       ],
@@ -997,9 +1067,10 @@
       "tier": 1,
       "attack": 1,
       "health": 2,
-      "text": "Último suspiro: invoca um Lobinho 2/2.",
+      "text": "Último suspiro: invoca um Lobinho 2/2. As invocações são básicas, sem herdar buffs.",
       "keywords": [],
       "effect": "pup",
+      "goldenText": "Último suspiro: invoca um Lobinho 4/4. As invocações são básicas, sem herdar buffs.",
       "skills": [
         "death"
       ],
@@ -1019,6 +1090,7 @@
       "text": "Último suspiro: seus canídeos recebem +2 de ataque neste combate.",
       "keywords": [],
       "effect": "jackal",
+      "goldenText": "Último suspiro: seus Canídeos recebem +4 de ataque neste combate.",
       "skills": [
         "death"
       ],
@@ -1038,6 +1110,7 @@
       "text": "Seus canídeos invocados recebem +4/+4 neste combate.",
       "keywords": [],
       "effect": "dingo",
+      "goldenText": "Seus Canídeos invocados recebem +8/+8 neste combate.",
       "skills": [
         "summon"
       ],
@@ -1054,9 +1127,10 @@
       "tier": 4,
       "attack": 3,
       "health": 5,
-      "text": "Último suspiro: invoca dois Lobinhos 3/3.",
+      "text": "Último suspiro: invoca dois Lobinhos 3/3. As invocações são básicas, sem herdar buffs.",
       "keywords": [],
       "effect": "coyote",
+      "goldenText": "Último suspiro: invoca dois Lobinhos 6/6. As invocações são básicas, sem herdar buffs.",
       "skills": [
         "death"
       ],
@@ -1076,6 +1150,7 @@
       "text": "Quando outro canídeo morre, outros canídeos recebem um quarto do ataque e da vida de recrutamento desta Raposa, arredondado para cima.",
       "keywords": [],
       "effect": "arcticFox",
+      "goldenText": "Quando outro Canídeo morre, outros Canídeos recebem o dobro de um quarto do ataque e da vida de recrutamento desta Raposa, arredondando cada fração para cima antes de dobrar. Bônus apenas neste combate.",
       "skills": [
         "allyDeath"
       ],
@@ -1092,9 +1167,11 @@
       "tier": 6,
       "attack": 5,
       "health": 7,
-      "text": "Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar.",
+      "text": "Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar. Cada invocação herda uma vez os buffs permanentes do invocador.",
       "keywords": [],
       "effect": "spiritWolf",
+      "inheritSummonBuffs": true,
+      "goldenText": "Último suspiro: invoca dois Lobos Espirituais 14/14 com Provocar. Cada invocação herda uma vez os buffs permanentes do invocador.",
       "skills": [
         "death"
       ],
@@ -1114,6 +1191,7 @@
       "text": "Ao jogar: escolha um Inseto para receber +1/+1. Pode escolher este animal.",
       "keywords": [],
       "effect": "termite",
+      "goldenText": "Ao jogar: escolha um Inseto para receber +2/+2. Pode escolher este animal.",
       "skills": [
         "play",
         "target"
@@ -1134,6 +1212,7 @@
       "text": "Ao jogar: descubra um Inseto até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Libélula das Pontes.",
       "keywords": [],
       "effect": "dragonfly",
+      "goldenText": "Ao jogar: descubra dois Insetos até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Libélula das Pontes.",
       "skills": [
         "play"
       ],
@@ -1150,12 +1229,13 @@
       "tier": 3,
       "attack": 1,
       "health": 5,
-      "text": "Provocar. Renascer.",
+      "text": "Provocar. Renascer. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
       "keywords": [
         "taunt",
         "reborn"
       ],
       "effect": null,
+      "goldenText": "Provocar. Renascer. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
       "skills": [
         "taunt",
         "reborn"
@@ -1176,6 +1256,7 @@
       "text": "Seus insetos invocados recebem +7/+7 e Escudo neste combate.",
       "keywords": [],
       "effect": "scarab",
+      "goldenText": "Seus Insetos invocados recebem +14/+14 e Escudo neste combate.",
       "skills": [
         "summon"
       ],
@@ -1192,9 +1273,10 @@
       "tier": 5,
       "attack": 4,
       "health": 6,
-      "text": "Início do combate: o inseto à sua direita recebe Escudo e Peçonha.",
+      "text": "Início do combate: o vizinho imediato à sua direita, se for Inseto, recebe Escudo e Peçonha.",
       "keywords": [],
       "effect": "spider",
+      "goldenText": "Início do combate: cada vizinho imediato, à esquerda e à direita, que for Inseto recebe Escudo e Peçonha.",
       "skills": [
         "start"
       ],
@@ -1211,9 +1293,10 @@
       "tier": 6,
       "attack": 2,
       "health": 4,
-      "text": "Início do combate: seus outros Insetos recebem +6/+6. Os que tiverem Escudo ou Peçonha também recebem Renascer.",
+      "text": "Início do combate: seus outros Insetos recebem +6/+6. Os que tiverem Escudo ou Peçonha também recebem Renascer. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
       "keywords": [],
       "effect": "moth",
+      "goldenText": "Início do combate: seus outros Insetos recebem +12/+12. Os que tiverem Escudo ou Peçonha também recebem Renascer. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
       "skills": [
         "start"
       ],
@@ -1233,6 +1316,7 @@
       "text": "Ao vender: adicione um Alevino 2/2 sem habilidade à sua mão.",
       "keywords": [],
       "effect": "sellFry",
+      "goldenText": "Ao vender: adicione dois Alevinos 2/2 sem habilidade à sua mão.",
       "skills": [
         "sell"
       ],
@@ -1252,6 +1336,7 @@
       "text": "Último suspiro: prepare uma Maré para a próxima taverna.",
       "keywords": [],
       "effect": "tideJelly",
+      "goldenText": "Último suspiro: prepare duas Marés para a próxima taverna.",
       "skills": [
         "death"
       ],
@@ -1268,9 +1353,10 @@
       "tier": 3,
       "attack": 2,
       "health": 4,
-      "text": "Nas primeiras três Marés usadas em outros Aquáticos por turno, recebe +1/+1 permanente.",
+      "text": "Sempre que você usar uma Maré em outro Aquático, recebe +1/+1 permanente.",
       "keywords": [],
       "effect": "tideRay",
+      "goldenText": "Sempre que você usar uma Maré em outro Aquático, recebe +2/+2 permanente.",
       "skills": [
         "tide"
       ],
@@ -1284,17 +1370,18 @@
       "id": "polvo",
       "name": "Polvo dos Abismos",
       "family": "aquaticos",
-      "tier": 4,
-      "attack": 2,
-      "health": 5,
-      "text": "Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida, até cinco de ataque por Maré.",
+      "tier": 3,
+      "attack": 1,
+      "health": 4,
+      "text": "Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida.",
       "keywords": [],
       "effect": "tideOctopus",
+      "goldenText": "Fim do turno: suas Marés concedem +2 de ataque adicional pelo resto da partida.",
       "skills": [
         "end"
       ],
       "token": false,
-      "body": 7,
+      "body": 5,
       "new": false,
       "support": true,
       "audit": null
@@ -1306,9 +1393,10 @@
       "tier": 5,
       "attack": 3,
       "health": 5,
-      "text": "Ao jogar: receba uma Maré. Fim do turno: prepare uma Maré para a próxima taverna.",
+      "text": "Ao jogar: receba duas Marés. Fim do turno: prepare duas Marés para a próxima taverna.",
       "keywords": [],
       "effect": "tideMoray",
+      "goldenText": "Ao jogar: receba quatro Marés. Fim do turno: prepare quatro Marés para a próxima taverna.",
       "skills": [
         "play",
         "end"
@@ -1326,9 +1414,10 @@
       "tier": 6,
       "attack": 3,
       "health": 5,
-      "text": "Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, seus outros Aquáticos recebem +1/+1. Apenas o Kraken mais forte reage.",
+      "text": "Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +2/+2, incluindo este Kraken. Apenas o Kraken mais forte reage.",
       "keywords": [],
       "effect": "tideKraken",
+      "goldenText": "Ao jogar: receba quatro Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +4/+4, incluindo este Kraken. Apenas o Kraken mais forte reage.",
       "skills": [
         "play",
         "tide"
@@ -1349,6 +1438,7 @@
       "text": "Ao jogar: o custo da sua evolução atual diminui em 1. Não acumula para o próximo nível.",
       "keywords": [],
       "effect": "upgradeDiscount",
+      "goldenText": "Ao jogar: reduza em 2 o custo da evolução atual da sua taverna, até o mínimo de zero. Não acumula para o próximo nível.",
       "skills": [
         "play"
       ],
@@ -1368,6 +1458,7 @@
       "text": "Ao jogar: receba uma renovação gratuita. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +1 de ataque.",
       "keywords": [],
       "effect": "hummingbird",
+      "goldenText": "Ao jogar: receba duas renovações gratuitas. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +2 de ataque.",
       "skills": [
         "play"
       ],
@@ -1384,9 +1475,10 @@
       "tier": 3,
       "attack": 2,
       "health": 4,
-      "text": "Último suspiro: invoca duas Plumas 3/2.",
+      "text": "Último suspiro: invoca duas Plumas 3/2. As invocações são básicas, sem herdar buffs.",
       "keywords": [],
       "effect": "flamingo",
+      "goldenText": "Último suspiro: invoca duas Plumas 6/4. As invocações são básicas, sem herdar buffs.",
       "skills": [
         "death"
       ],
@@ -1406,6 +1498,7 @@
       "text": "Nas primeiras três outras Aves jogadas por turno, sua outra Ave de menor vida que já estava no campo recebe +2/+2. Se ela tiver Escudo ou Ataque duplo, também recebe +1 de ataque. Empates seguem a ordem do campo.",
       "keywords": [],
       "effect": "peacock",
+      "goldenText": "Nas primeiras três outras Aves jogadas por turno, sua outra Ave de menor vida que já estava no campo recebe +4/+4. Se ela tiver Escudo ou Ataque duplo, também recebe +2 de ataque. Empates seguem a ordem do campo.",
       "skills": [
         "onPlay"
       ],
@@ -1425,6 +1518,7 @@
       "text": "Quando outro aliado é invocado ou renasce, ele e este recebem +6/+4 neste combate.",
       "keywords": [],
       "effect": "vulture",
+      "goldenText": "Quando outro aliado é invocado ou renasce, ele e este recebem +12/+8 neste combate.",
       "skills": [
         "summon"
       ],
@@ -1441,9 +1535,10 @@
       "tier": 6,
       "attack": 4,
       "health": 6,
-      "text": "Início do combate: dois aliados de outras famílias diferentes recebem Renascer e +5/+5.",
+      "text": "Início do combate: os dois primeiros aliados sem Renascer, de outras famílias diferentes, recebem Renascer e +5/+5. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
       "keywords": [],
       "effect": "heron",
+      "goldenText": "Início do combate: os dois primeiros aliados sem Renascer, de outras famílias diferentes, recebem Renascer e +10/+10. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
       "skills": [
         "start"
       ],
@@ -1463,6 +1558,7 @@
       "text": "Ao jogar: receba uma renovação gratuita.",
       "keywords": [],
       "effect": "moss",
+      "goldenText": "Ao jogar: receba duas renovações gratuitas.",
       "skills": [
         "play"
       ],
@@ -1482,6 +1578,7 @@
       "text": "Último suspiro: na próxima taverna, descubra um Dragão até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Dragão de Areia.",
       "keywords": [],
       "effect": "sand",
+      "goldenText": "Último suspiro: na próxima taverna, descubra dois Dragões até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Dragão de Areia.",
       "skills": [
         "death"
       ],
@@ -1501,6 +1598,7 @@
       "text": "Ao jogar: escolha um aliado de outra família para receber +2/+2.",
       "keywords": [],
       "effect": "mist",
+      "goldenText": "Ao jogar: escolha um aliado de outra família para receber +4/+4.",
       "skills": [
         "play",
         "target"
@@ -1521,6 +1619,7 @@
       "text": "Sempre que jogar um animal de outra família, recebe +2/+2.",
       "keywords": [],
       "effect": "storm",
+      "goldenText": "Sempre que jogar um animal de outra família, recebe +4/+4.",
       "skills": [
         "onPlay"
       ],
@@ -1540,6 +1639,7 @@
       "text": "Início do combate: causa 1 de dano a todos os inimigos por família diferente no grupo, até cinco famílias.",
       "keywords": [],
       "effect": "ruby",
+      "goldenText": "Início do combate: causa 2 de dano a todos os inimigos por família diferente no grupo, até cinco famílias.",
       "skills": [
         "start"
       ],
@@ -1559,6 +1659,7 @@
       "text": "Depois que você jogar um animal de outra família, dê +1/+1 a um aliado que já estava no campo de cada família diferente, até cinco aliados.",
       "keywords": [],
       "effect": "prismatic",
+      "goldenText": "Depois que você jogar um animal de outra família, dê +2/+2 a um aliado que já estava no campo de cada família diferente, até cinco aliados.",
       "skills": [
         "onPlay"
       ],
@@ -1580,6 +1681,7 @@
         "allFamilies"
       ],
       "effect": null,
+      "goldenText": "Todas as famílias. Conta como uma criatura para diversidade.",
       "skills": [
         "allFamilies"
       ],
@@ -1599,6 +1701,7 @@
       "text": "Quando outro aliado morre, um aliado de outra família recebe +2/+1 neste combate.",
       "keywords": [],
       "effect": "boar",
+      "goldenText": "Quando outro aliado morre, um aliado de outra família recebe +4/+2 neste combate.",
       "skills": [
         "allyDeath"
       ],
@@ -1621,6 +1724,7 @@
         "taunt"
       ],
       "effect": null,
+      "goldenText": "Todas as famílias. Provocar. Conta como uma criatura para diversidade.",
       "skills": [
         "allFamilies",
         "taunt"
@@ -1641,6 +1745,7 @@
       "text": "Seus efeitos Ao jogar ativam duas vezes. Apenas o maior multiplicador se aplica.",
       "keywords": [],
       "effect": "echoPlay",
+      "goldenText": "Seus efeitos Ao jogar ativam três vezes. Apenas o maior multiplicador se aplica.",
       "skills": [
         "echoPlay"
       ],
@@ -1660,6 +1765,7 @@
       "text": "Seus Últimos suspiros ativam duas vezes enquanto este aliado vive. Apenas o maior multiplicador se aplica.",
       "keywords": [],
       "effect": "echoDeath",
+      "goldenText": "Seus Últimos suspiros ativam três vezes enquanto este aliado vive. Apenas o maior multiplicador se aplica.",
       "skills": [
         "echoDeath"
       ],
@@ -1679,6 +1785,7 @@
       "text": "Quando outro aliado morre, um aliado de cada outra família recebe +3/+4 neste combate.",
       "keywords": [],
       "effect": "bison",
+      "goldenText": "Quando outro aliado morre, um aliado de cada outra família recebe +6/+8 neste combate.",
       "skills": [
         "allyDeath"
       ],
@@ -1699,6 +1806,7 @@
       "keywords": [],
       "effect": null,
       "token": true,
+      "goldenText": "Invocação.",
       "skills": [
         "none"
       ],
@@ -1718,6 +1826,7 @@
       "keywords": [],
       "effect": null,
       "token": true,
+      "goldenText": "Invocação.",
       "skills": [
         "none"
       ],
@@ -1737,6 +1846,7 @@
       "keywords": [],
       "effect": null,
       "token": true,
+      "goldenText": "Invocação.",
       "skills": [
         "none"
       ],
@@ -1756,6 +1866,7 @@
       "keywords": [],
       "effect": null,
       "token": true,
+      "goldenText": "Invocação.",
       "skills": [
         "none"
       ],
@@ -1777,6 +1888,7 @@
       ],
       "effect": null,
       "token": true,
+      "goldenText": "Invocação. Provocar.",
       "skills": [
         "taunt"
       ],
@@ -1796,6 +1908,7 @@
       "keywords": [],
       "effect": null,
       "token": true,
+      "goldenText": "Invocação.",
       "skills": [
         "none"
       ],
@@ -1815,6 +1928,7 @@
       "keywords": [],
       "effect": null,
       "token": true,
+      "goldenText": "Criatura gerada na mão. Sem habilidade. Não aparece na loja.",
       "skills": [
         "none"
       ],
@@ -1834,7 +1948,8 @@
       "effect": "tideSpell",
       "type": "spell",
       "token": true,
-      "text": "Habilidade de custo zero. Escolha um aliado de qualquer família para receber atributos permanentes. Começa em +1/+1; Orca e Polvo aprimoram suas Marés até +5/+5. Não é animal, não forma tripla e descartar não concede ouro.",
+      "text": "Habilidade de custo zero. Escolha um aliado de qualquer família para receber atributos permanentes. Começa em +1/+1; Orca e Polvo aprimoram suas Marés sem teto de balanceamento. Não é animal, não forma tripla e descartar não concede ouro.",
+      "goldenText": "Habilidade de custo zero. Escolha um aliado de qualquer família para receber atributos permanentes. Começa em +1/+1; Orca e Polvo aprimoram suas Marés sem teto de balanceamento. Não é animal, não forma tripla e descartar não concede ouro.",
       "skills": [
         "spell"
       ],
@@ -1899,27 +2014,27 @@
     },
     {
       "tier": 2,
-      "count": 14,
+      "count": 15,
       "min": 2,
       "max": 6,
-      "mean": 4.428571428571429,
+      "mean": 4.4,
       "median": 5
     },
     {
       "tier": 3,
-      "count": 14,
+      "count": 15,
       "min": 5,
       "max": 9,
-      "mean": 6.642857142857143,
+      "mean": 6.533333333333333,
       "median": 7
     },
     {
       "tier": 4,
-      "count": 14,
+      "count": 13,
       "min": 5,
       "max": 10,
-      "mean": 7.285714285714286,
-      "median": 7.5
+      "mean": 7.3076923076923075,
+      "median": 8
     },
     {
       "tier": 5,
@@ -1981,7 +2096,7 @@
       "play": 27,
       "death": 15,
       "end": 11,
-      "onPlay": 5,
+      "onPlay": 6,
       "allyDeath": 4,
       "start": 6,
       "summon": 3,
@@ -2006,7 +2121,7 @@
       "play": 27,
       "death": 15,
       "end": 11,
-      "onPlay": 5,
+      "onPlay": 6,
       "allyDeath": 4,
       "start": 6,
       "summon": 3,

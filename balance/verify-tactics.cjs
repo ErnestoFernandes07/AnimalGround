@@ -80,7 +80,7 @@ async function run(){
    checks.push({viewport,dictionaryTiers:true,tableStatsToggle:true,statsStayOpenAcrossPhases:true,compactStats:true,compositionTab:true,knownBoardOnly:true,threats:true,reorderWhileScouting:true,preview:viewport.width<600?'toque CDP':'mouse',cancelPreservesState:true,stepPerAttack:true,speeds:[1,2,4],stepMilliseconds:times,recap:true,reopenRecap:true,goldAboveBudget:true});
    await combat.context.close();
   }
-  assert.deepEqual(errors,[]);fs.writeFileSync(path.join(root,'docs/reports/verificacao-tatica.json'),JSON.stringify({date:'2026-11-30',sourceHashes:runtimeHashes(),serverHashes:Object.fromEntries(['server/index.cjs','server/rooms.cjs'].map(f=>[f,sha(f)])),toolSha256:sha('balance/verify-tactics.cjs'),checks,errors},null,2)+'\n');console.log(JSON.stringify({checks,errors}));
+  assert.deepEqual(errors,[]);fs.writeFileSync(path.join(root,'docs/reports/verificacao-tatica.json'),JSON.stringify({date:'2026-12-02',sourceHashes:runtimeHashes(),serverHashes:Object.fromEntries(['server/index.cjs','server/rooms.cjs'].map(f=>[f,sha(f)])),toolSha256:sha('balance/verify-tactics.cjs'),checks,errors},null,2)+'\n');console.log(JSON.stringify({checks,errors}));
  }catch(error){if(current&&!current.isClosed())await current.screenshot({path:path.join(out,'falha.png')});console.error(errors);throw error;}finally{await browser.close();}
 }
 run().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,0 +1,24 @@
+{
+  "version": "3.1.0",
+  "purpose": "Fontes preservadas para evidências anteriores às contas/opções 3.2.0; sem alterar resultados históricos.",
+  "sourceSnapshots": {
+    "index.html@772b9f37e3a2cac0cc73ce2815b5f48461e2e119c36f415a72bba85085242aa9": "docs/reports/historico/3.1.0/sources/index.html.source",
+    "src/app.js@c1f65e273c7e6840538d01582dbf7754381d1f7ba1be82e1b4293a66a1036cee": "docs/reports/historico/3.1.0/sources/src__app.js.source",
+    "src/card-ui.js@cb79d7b6599d8b404bcbed0d22206cae2034792645ff90037ab5b391c6106bae": "docs/reports/historico/3.1.0/sources/src__card-ui.js.source",
+    "src/engine.js@f01da6bce0480e8104274c47dc01ba76d1f568ad64b907cd5ac7153f40749873": "docs/reports/historico/3.1.0/sources/src__engine.js.source",
+    "src/online.js@26dda030fd94b803ac1ca7024b4fb25a9fe47e9c6088a946ab88a83b6e7d26ac": "docs/reports/historico/3.1.0/sources/src__online.js.source",
+    "src/style.css@83b26c083fd8c4838919640f5827b9d46adf9cd4388a26753547d29d82fbb92c": "docs/reports/historico/3.1.0/sources/src__style.css.source",
+    "server/index.cjs@15b3566a7786bc9b10cbe82d0880f888b1c8de205c2abe787743335a7c0c649c": "docs/reports/historico/3.1.0/sources/server__index.cjs.source",
+    "server/rooms.cjs@717b21d0d312c68e6861f0aa308c3687ea265aefd802ba0709e17248827efbbf": "docs/reports/historico/3.1.0/sources/server__rooms.cjs.source"
+  },
+  "reports": {
+    "docs/reports/verificacao-ui.json": "9dd095be4b8aa9bc695878b3db4715a1c330fade278c6037b2cefd81e557cf8b",
+    "docs/reports/verificacao-feedback.json": "d0920fa0c0577d9b578ab1ad745423d0fb0469bdde30b39b2cc0f275494affef",
+    "docs/reports/verificacao-audio.json": "1278e28e973f3e890c1df64efab3db3263b95287b33a113d5e813d6ba4f61f7c",
+    "docs/reports/verificacao-opcoes-online.json": "2ea12c03fbfa0488932ba5f3ff21690a9b7e033d07d4f7850e9ca12e610e5185",
+    "docs/reports/verificacao-tatica.json": "0d524ae83d56191cf7238e5415ba0c43b8cb07a4f186cd273fff7b7d5965be8b",
+    "docs/reports/verificacao-mares.json": "abc7bed46f73bd3364aab69db4cf1a22d1e1057f4db42c854ae3bcb880ce8247",
+    "docs/reports/familias-3.1.0.json": "d32010969a491f1719da871578f8210509a94c19efcea2a33cd7b5a1a22e6daa",
+    "docs/reports/dados-finais.json": "7693c0d2325e9e0f38ed7fb4a98f83ea91348903c90169d6553b6318ff31fc5c"
+  }
+}

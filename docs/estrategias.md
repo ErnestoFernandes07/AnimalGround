@@ -1,5 +1,9 @@
 # Estratégias de fim de jogo
 
+**Atual 3.4.0:** Marés em volume: Camarão + Arraia + Kraken; melhoria antecipada com Polvo T3/Orca e geração constante com Moreia. Concentração: Baleia conserva herança; Leviatã exige Marés usadas nele, não vida recebida de outras fontes. Invocações fracas são básicas e dependem de suportes explícitos. [Mudanças](propostas/aquaticos-3.4.0.md) · [estatísticas](reports/aquaticos-3.4.0.md).
+
+**Histórico da revisão 3.3.0:** Camarão antecipa a geração contínua de Marés. Polvo/Orca podem crescer além de cinco; Caranguejo dourado é um possível receptor. Aranha dourada deve ficar entre dois Insetos; Jaguatirica dourada entre sobreviventes úteis. Leoa/Raposa/Leviatã dourados valorizam atributos permanentes. São possibilidades, não paridade medida: [coorte 3.3](reports/douradas-mares-3.3.0.md), Aquáticos 0/22 campeões por formação final.
+
 **Cartas 3.1.0 e busca adaptada:** as listas abaixo descrevem combinações possíveis, mas já não forçam as compras do computador. Os bots avaliam a mesa inteira, investigam substituições e duas compras consecutivas, simulam combates, decidem evolução/congelamento e podem mudar de composição. Consulte [como a busca funciona](bots.md) e [a comparação com os bots antigos](reports/bots.md).
 
 Estas listas também orientam o prior inicial do [laboratório de aprendizado](../aprendizado/README.md). Os quatro aprendizes ajustam decisões por PPO; os quatro adversários mantêm a política tradicional. A referência publicada ainda usa o motor 2.4.3, com bônus automáticos; resultados dessa disputa histórica ficam no [relatório próprio](../aprendizado/resultados/index.html) e não alteram as recomendações ou demonstram equilíbrio humano.
@@ -19,7 +23,7 @@ No padrão de sete vagas, uma composição pode guardar seis peças e usar a sé
 | Insetos | Enxame nutrido | Rainha cria Soldados que herdam seus buffs permanentes; Escaravelho concede atributos e Escudo. Tatu repete a Rainha. Cupim dá atributos e Libélula descobre outro Inseto até o teto econômico da taverna; Vaga-lume fornece insetos para jogar, combinar ou vender. |
 | Insetos | Carapaça venenosa | Aranha concede Escudo e Peçonha ao inseto imediatamente à direita; Mariposa melhora os demais e dá Renascer aos que têm Escudo ou Peçonha. Besouro, Casulo e Louva-a-deus completam a defesa. Cervo repete a preparação; palavras-chave não acumulam cargas. |
 | Aquáticos | Marés de crescimento | Peixe/Moreia geram Marés, Orca e Polvo melhoram seu poder. Kraken amplia as primeiras três usadas em Aquáticos; Arraia, Tubarão e Caranguejo são receptores. As melhorias podem apoiar outras famílias. |
-| Aquáticos | Profundezas explosivas | Use Marés em Baleia, cujas invocações herdam bônus permanentes uma vez, e Leviatã, que converte vida de recrutamento em dano em área. Água-Viva prepara Marés futuras; Tatu repete os suspiros. |
+| Aquáticos | Profundezas explosivas | Use Marés em Baleia, cujas invocações herdam bônus permanentes uma vez, e Leviatã, que causa 3 + 2 de dano em área por Maré usada nele (dourado: 6 + 4). Água-Viva prepara Marés futuras; Tatu repete os suspiros. |
 | Aves | Bando de assalto | Águia cresce com até três outras Aves jogadas por turno; Pavão melhora outra Ave de menor vida. Roc fornece um pivô por descoberta e prepara duas Aves com Escudo e Ataque duplo. Fênix concede Renascer; Coruja, Pardal e Pelicano alimentam os ciclos. |
 | Aves | Ciclo das plumas | Fênix dá Renascer a outra Ave; Flamingo invoca duas Plumas. Abutre melhora cada retorno/invocação e Tatu repete suspiros. Garça continua sendo um motor separado de menagerie, com beneficiários de outras famílias. |
 | Dragões | Ninhada ancestral | Esmeralda gera dragões; Ancestral melhora os outros Dragões ao jogar e no fim do turno; Coral cresce por outros Dragões, até dois. Panda repete o fim do turno. Rubi pressiona no início, repetido por Cervo. Use os dragões recebidos para entradas, triplas e vendas. |
@@ -42,7 +46,7 @@ Campos híbridos recebem uma categoria principal para evitar contagem dupla e ta
 - Garça prefere alvos que ainda não têm Renascer e que representam outras famílias. Ela não concede múltiplas cargas de Renascer ao mesmo animal.
 - Invocações só entram se houver espaço. Uma Rainha com Tatu pode perder parte do potencial se a mesa continuar lotada.
 - Ornitorrinco e Quimera facilitam os encaixes, mas cada um conta como um único representante para diversidade. Eles têm atributos baixos por essa flexibilidade e não invocam Larvas por essa identidade.
-- Crescimento de recrutamento permanece; buffs de combate desaparecem. Investir na Rainha aumenta seus futuros Soldados; investir no Leviatã aumenta seu dano de morte. Renascer não preserva os buffs da criatura.
+- Crescimento de recrutamento permanece; buffs de combate desaparecem. Investir na Rainha aumenta seus futuros Soldados; usar Marés no Leviatã aumenta seu dano de morte; outros buffs de vida não aumentam esse dano. Renascer não preserva os buffs da criatura.
 
 As [medições atuais](balanceamento.md) usam partidas com ofertas reais, incluindo ouro, geração de cartas, escolhas, ecos e a fila de ataques corrigida. As medições antigas estão identificadas como históricas. Não há garantia de que uma dessas listas vença qualquer adversário; adapte-se à loja e às ameaças.
 

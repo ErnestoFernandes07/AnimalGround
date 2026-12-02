@@ -9,26 +9,27 @@
   "checks": [
     "loopback, origem, validação e trava de servidor",
     "oito políticas, oito seletores, predefinições, lobby completo com campo 10",
-    "92 cartas/recursos, filtro por bot/busca, histograma, 8 participantes e 1 campeão",
+    "93 cartas/recursos, filtro por bot/busca, histograma, 8 participantes e 1 campeão",
     "inspetor de mãos/campo/loja/ações; CSV e registro gzip íntegros",
     "histórico após recarga, desktop 1440×1000 e celular 390×844 sem overflow externo"
   ],
   "raw": {
-    "folder": "outputs/simulator-gui-tests/ui-1796189845746",
-    "job": "20261202053726762-8ff048",
+    "folder": "outputs/simulator-gui-tests/ui-1796221689233",
+    "job": "20261202142810226-699081",
     "archive": {
-      "sha256": "67b10a98dcfb34d1c5d8396e18cd94afa03318f4870b06349236cc417159ceb6",
-      "records": 4175
+      "sha256": "f1dc3c701a17079be04536ea97337fb03fa7831f7f8e0364b3b08def8da30202",
+      "records": 3968
     }
   },
   "sourceHashes": {
     "simulador/app/catalog.cjs": "cb6cd36a7e32a5bc5e79b44f933ce8aa8f007090aa928821d10ada76a9dd17e2",
     "simulador/app/export.cjs": "18f944d45e025b7e054de933591d31486bb1576fcf365d65656beee1f8da6e01",
+    "simulador/app/index.md": "e1b7cda7385b33c3e90dc5158f5a83b6004a06f292040bd9ffbb7a44c3d7a763",
     "simulador/app/io.cjs": "8b8cd7824e681d36f4ca71f5105b72d9e9c297cd3716d1a6d2d45d66f9fc7b10",
     "simulador/app/jobs.cjs": "51779fedb9534e13747c870ea8aeb2731016f69c47f9e9f62a09211764134353",
     "simulador/app/match.cjs": "6eea0751f20546db7c4ed93aa95e3a8e1f616ae808faef7a26ef6e77aa816926",
     "simulador/app/server.cjs": "dc2c84b69876ad8c97877acc6db00512cd5cf7ec88140663d8cee9cf09c796d3",
-    "simulador/app/tide-adapter.cjs": "488251e07a0a51c287c6b52722c653ec00f70aac7adc90246a739df6b097050b",
+    "simulador/app/tide-adapter.cjs": "58bc704a9870fe8084cd050e94afbb930b5445e6f3f8d4b373c55ec77f48687b",
     "simulador/app/trace.cjs": "4e530acdb1c3e9960695616cd0c64da0e4e448df4794b34d86ed0125c183a03f",
     "simulador/app/verify.cjs": "79850e9a8334cafabcf89decc58556ecac00a1f6d44ecdf2a133b3b7063005a1",
     "simulador/app/web/app.js": "cadd8579e8c81910374a84d28997f12d2e06c2fb3bc85f39c784395eb462693d",
@@ -36,10 +37,10 @@
     "simulador/app/web/style.css": "382e2d2c088cb36473b805babe64b50fda1901c1192f698d677ec54192cd5f94",
     "simulador/app/worker.cjs": "a410035601a1e100fe280d0c93be4050838f6ad03cc1628a0941ddd44aa22e85",
     "simulador/ABRIR_SIMULADOR.cmd": "d85b587a14e8516eca241c09818838b9f27c71855e7123dbc62c3dc0efadd062",
-    "simulador/GUI.md": "707ce167e1c3d3de05ab27e6d179be41220c19f298ab0504e5b0740f74e213ad",
+    "simulador/GUI.md": "0bc9fd2aacdd591b3ea5b1b64634535beb086999abdbce757ff2c5c43f54904e",
     "tests/simulator-gui.test.cjs": "38ebb1019fc6c57d3a1d0b6de40c77a46bd8c51a3b51e21668d146f20ed1b1a3",
-    "src/engine.js": "f01da6bce0480e8104274c47dc01ba76d1f568ad64b907cd5ac7153f40749873",
-    "src/tactics.js": "a388e362dac7c98969fa59933e5103b8689e2b60ac934a443446e610b2b9c634",
+    "src/engine.js": "c9c400884a4bb1f4cd65f6583f2174609ef3cab302559fc347fcd01107440dd9",
+    "src/tactics.js": "0e3b22aa29886934daf66dd969c831a54c68ee4a7b2cd1d3ee6766ce11e06727",
     "simulador/auditar.cjs": "c5865dcdc1e4282ef33026a616c948c32734e7b245332b5049359244f9c59665",
     "balance/estrategista-v2/decisions.js": "fc98800ba7081de3e8edf8ff2c8dddcacf13b8a0d5b1941962d8e58934be0470",
     "balance/estrategista/decisions.js": "9f262c0b08b9d0c88a3e94057e96d01e98805c6ca2de9c4d3ea15e27d2fd811f",

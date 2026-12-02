@@ -5,7 +5,7 @@ function git(args,input){const r=spawnSync('git',args,{cwd:root,input,encoding:'
 const selected=[...new Set(git(['ls-files','--cached','--others','--exclude-standard','-z']).split('\0').filter(Boolean))].sort();
 const packaged=publishFiles();
 assert.deepEqual(selected,packaged,'Git e pacote divergem. Revise os caminhos extras/ausentes antes de enviar.');
-const excluded=['art/originals/a.png','art/legacy/a.svg','outputs/a.txt','archive/a.txt','dist/github/index.html','simulador/execucoes/a.json','aprendizado/execucoes/a.json','server/.env.local','server/node_modules/a.js','docs/private.key','.codex/settings.json','.aws/credentials','scripts/__pycache__/a.pyc','server/a.log'];
+const excluded=['.local/accounts.json','art/originals/a.png','art/legacy/a.svg','outputs/a.txt','archive/a.txt','dist/github/index.html','simulador/execucoes/a.json','aprendizado/execucoes/a.json','server/.env.local','server/node_modules/a.js','docs/private.key','.codex/settings.json','.aws/credentials','scripts/__pycache__/a.pyc','server/a.log'];
 const ignored=git(['check-ignore','--no-index','--stdin'],excluded.join('\n')+'\n').trim().split(/\r?\n/);
 assert.deepEqual(ignored,excluded,'Exclusões esperadas não reconhecidas pelo Git');
 assert.ok(excluded.every(f=>!isPublishable(f)),'O pacote inclui um arquivo reservado ao ambiente local');

@@ -1,0 +1,1890 @@
+{
+  "type": "extração estruturada dos textos e atributos atuais do motor",
+  "version": "3.4.0",
+  "date": "2026-12-02",
+  "sources": {
+    "engine": "93878456cd410b9f95114abddd9f3b43344fa7032866971125d96e1bac37406d",
+    "generator": "505f80ba0ffa1df50d87bf92353fdc759eb731cd9b0eda8f1fc968206c52e819"
+  },
+  "counts": {
+    "all": 93,
+    "recruits": 85,
+    "generated": 7,
+    "spells": 1
+  },
+  "cards": [
+    {
+      "id": "gatinho",
+      "name": "Gatinho do Bosque",
+      "family": "felinos",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": "catSmall",
+      "normal": "Ao jogar: escolha um Felino para receber +1 de ataque. Pode escolher este animal.",
+      "golden": "Ao jogar: escolha um Felino para receber +2 de ataque. Pode escolher este animal."
+    },
+    {
+      "id": "gato-deserto",
+      "name": "Gato do Deserto",
+      "family": "felinos",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "desertCat",
+      "normal": "Ao jogar: escolha um aliado de outra família para receber +1/+1.",
+      "golden": "Ao jogar: escolha um aliado de outra família para receber +2/+2."
+    },
+    {
+      "id": "lince",
+      "name": "Lince das Neves",
+      "family": "felinos",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "catMedium",
+      "normal": "Ao jogar: escolha outro Felino para receber +2/+2.",
+      "golden": "Ao jogar: escolha outro Felino para receber +4/+4."
+    },
+    {
+      "id": "jaguatirica",
+      "name": "Jaguatirica dos Ecos",
+      "family": "felinos",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "ocelot",
+      "normal": "Último suspiro: o primeiro aliado sobrevivente à sua direita recebe +2/+2 neste combate.",
+      "golden": "Último suspiro: o primeiro aliado sobrevivente de cada lado recebe +2/+2 neste combate. Considera os lados antes das mortes simultâneas; não redistribui o bônus se faltar um lado."
+    },
+    {
+      "id": "pantera",
+      "name": "Pantera da Sombra",
+      "family": "felinos",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "pantherGift",
+      "normal": "Ao jogar: escolha outro aliado para receber +3/+2.",
+      "golden": "Ao jogar: escolha outro aliado para receber +6/+4."
+    },
+    {
+      "id": "guepardo",
+      "name": "Guepardo Veloz",
+      "family": "felinos",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 4,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 8,
+        "health": 8
+      },
+      "keywords": [
+        "windfury"
+      ],
+      "effect": null,
+      "normal": "Ataque duplo.",
+      "golden": "Ataque duplo."
+    },
+    {
+      "id": "tigre",
+      "name": "Tigre da Aurora",
+      "family": "felinos",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 4,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 8,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "tiger",
+      "normal": "Ao jogar: seus outros Felinos recebem +2/+1.",
+      "golden": "Ao jogar: seus outros Felinos recebem +4/+2."
+    },
+    {
+      "id": "sucuarana",
+      "name": "Suçuarana Mentora",
+      "family": "felinos",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "catMentor",
+      "normal": "Depois que você jogar um Felino, dê +1/+1 aos dois outros Felinos com menor vida que já estavam no campo.",
+      "golden": "Depois que você jogar um Felino, dê +2/+2 aos dois outros Felinos com menor vida que já estavam no campo."
+    },
+    {
+      "id": "leao",
+      "name": "Leão da Savana",
+      "family": "felinos",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 6
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 12
+      },
+      "keywords": [],
+      "effect": "lion",
+      "normal": "Último suspiro: seus Felinos recebem +3/+3 neste combate.",
+      "golden": "Último suspiro: seus Felinos recebem +6/+6 neste combate."
+    },
+    {
+      "id": "onca",
+      "name": "Onça dos Espíritos",
+      "family": "felinos",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "jaguar",
+      "normal": "Último suspiro: dois aliados de famílias diferentes recebem +4/+4 neste combate.",
+      "golden": "Último suspiro: dois aliados de famílias diferentes recebem +8/+8 neste combate."
+    },
+    {
+      "id": "dente-sabre",
+      "name": "Dente-de-Sabre",
+      "family": "felinos",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 5,
+        "health": 6
+      },
+      "goldenBase": {
+        "attack": 10,
+        "health": 12
+      },
+      "keywords": [
+        "shield",
+        "cleave"
+      ],
+      "effect": "catDiscovery",
+      "normal": "Escudo. Varredura. Ao jogar: descubra um Felino de nível três a cinco.",
+      "golden": "Escudo. Varredura. Ao jogar: descubra dois Felinos de nível três a cinco."
+    },
+    {
+      "id": "leoa",
+      "name": "Leoa Matriarca",
+      "family": "felinos",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "lioness",
+      "normal": "Quando outro aliado morre, três outros felinos recebem um sexto do ataque e da vida de recrutamento desta Leoa, arredondado para cima.",
+      "golden": "Quando outro aliado morre, até três outros Felinos recebem o dobro de um sexto do ataque e da vida de recrutamento desta Leoa, arredondando cada fração para cima antes de dobrar. Bônus apenas neste combate."
+    },
+    {
+      "id": "cao",
+      "name": "Cão de Guarda",
+      "family": "canideos",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": null,
+      "normal": "Sem habilidade própria.",
+      "golden": "Sem habilidade própria."
+    },
+    {
+      "id": "filhote",
+      "name": "Filhote da Matilha",
+      "family": "canideos",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": "pup",
+      "normal": "Último suspiro: invoca um Lobinho 2/2. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca um Lobinho 4/4. As invocações são básicas, sem herdar buffs."
+    },
+    {
+      "id": "lobo",
+      "name": "Lobo Cinzento",
+      "family": "canideos",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "wolfSupply",
+      "normal": "Fim do turno: receba um Canídeo aleatório de até um nível abaixo da taverna, mínimo um, exceto Lobo Cinzento. Entrega na próxima taverna.",
+      "golden": "Fim do turno: receba dois Canídeos aleatórios de até um nível abaixo da taverna, mínimo um, exceto Lobo Cinzento. Entrega na próxima taverna."
+    },
+    {
+      "id": "chacal",
+      "name": "Chacal do Ocaso",
+      "family": "canideos",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "jackal",
+      "normal": "Último suspiro: seus canídeos recebem +2 de ataque neste combate.",
+      "golden": "Último suspiro: seus Canídeos recebem +4 de ataque neste combate."
+    },
+    {
+      "id": "husky",
+      "name": "Husky das Montanhas",
+      "family": "canideos",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "husky",
+      "normal": "Ao jogar: seus até dois vizinhos Canídeos recebem +1/+1.",
+      "golden": "Ao jogar: seus até dois vizinhos Canídeos recebem +2/+2."
+    },
+    {
+      "id": "dingo",
+      "name": "Dingo Protetor",
+      "family": "canideos",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "dingo",
+      "normal": "Seus canídeos invocados recebem +4/+4 neste combate.",
+      "golden": "Seus Canídeos invocados recebem +8/+8 neste combate."
+    },
+    {
+      "id": "lobo-alfa",
+      "name": "Lobo Alfa",
+      "family": "canideos",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "alpha",
+      "normal": "Fim do turno: seus vizinhos canídeos recebem +2/+2.",
+      "golden": "Fim do turno: seus vizinhos Canídeos recebem +4/+4."
+    },
+    {
+      "id": "coiote",
+      "name": "Coiote dos Ecos",
+      "family": "canideos",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "coyote",
+      "normal": "Último suspiro: invoca dois Lobinhos 3/3. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca dois Lobinhos 6/6. As invocações são básicas, sem herdar buffs."
+    },
+    {
+      "id": "cerbero",
+      "name": "Cérbero Selvagem",
+      "family": "canideos",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 5,
+        "health": 6
+      },
+      "goldenBase": {
+        "attack": 10,
+        "health": 12
+      },
+      "keywords": [],
+      "effect": "cerberus",
+      "normal": "Início do combate: seus vizinhos canídeos recebem +4/+4.",
+      "golden": "Início do combate: seus vizinhos Canídeos recebem +8/+8."
+    },
+    {
+      "id": "raposa-artica",
+      "name": "Raposa Ártica",
+      "family": "canideos",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 4,
+        "health": 6
+      },
+      "goldenBase": {
+        "attack": 8,
+        "health": 12
+      },
+      "keywords": [],
+      "effect": "arcticFox",
+      "normal": "Quando outro canídeo morre, outros canídeos recebem um quarto do ataque e da vida de recrutamento desta Raposa, arredondado para cima.",
+      "golden": "Quando outro Canídeo morre, outros Canídeos recebem o dobro de um quarto do ataque e da vida de recrutamento desta Raposa, arredondando cada fração para cima antes de dobrar. Bônus apenas neste combate."
+    },
+    {
+      "id": "fenrir",
+      "name": "Fenrir da Lua",
+      "family": "canideos",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "wolfDiscovery",
+      "normal": "Ao jogar: descubra um Canídeo de nível três até o nível da taverna (ou inferior se obtido cedo), exceto Fenrir. Fim do turno: prepare a mesma descoberta para a próxima taverna.",
+      "golden": "Ao jogar: descubra dois Canídeos de nível três até o nível da taverna (ou inferior se obtido cedo), exceto Fenrir. Fim do turno: prepare duas dessas descobertas para a próxima taverna."
+    },
+    {
+      "id": "lobo-ancestral",
+      "name": "Lobo Ancestral",
+      "family": "canideos",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 5,
+        "health": 7
+      },
+      "goldenBase": {
+        "attack": 10,
+        "health": 14
+      },
+      "keywords": [],
+      "effect": "spiritWolf",
+      "normal": "Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar. Cada invocação herda uma vez os buffs permanentes do invocador.",
+      "golden": "Último suspiro: invoca dois Lobos Espirituais 14/14 com Provocar. Cada invocação herda uma vez os buffs permanentes do invocador."
+    },
+    {
+      "id": "formiga",
+      "name": "Formiga Operária",
+      "family": "insetos",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": "larva",
+      "normal": "Último suspiro: invoca uma Larva 1/1. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca uma Larva 2/2. As invocações são básicas, sem herdar buffs."
+    },
+    {
+      "id": "cupim",
+      "name": "Cupim Construtor",
+      "family": "insetos",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": "termite",
+      "normal": "Ao jogar: escolha um Inseto para receber +1/+1. Pode escolher este animal.",
+      "golden": "Ao jogar: escolha um Inseto para receber +2/+2. Pode escolher este animal."
+    },
+    {
+      "id": "abelha",
+      "name": "Abelha Sentinela",
+      "family": "insetos",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "larvae",
+      "normal": "Último suspiro: invoca duas Larvas 1/1. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca duas Larvas 2/2. As invocações são básicas, sem herdar buffs."
+    },
+    {
+      "id": "libelula",
+      "name": "Libélula das Pontes",
+      "family": "insetos",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 1
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 2
+      },
+      "keywords": [],
+      "effect": "dragonfly",
+      "normal": "Ao jogar: descubra um Inseto até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Libélula das Pontes.",
+      "golden": "Ao jogar: descubra dois Insetos até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Libélula das Pontes."
+    },
+    {
+      "id": "besouro",
+      "name": "Besouro de Âmbar",
+      "family": "insetos",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 10
+      },
+      "keywords": [
+        "shield"
+      ],
+      "effect": null,
+      "normal": "Escudo: ignora o primeiro dano recebido.",
+      "golden": "Escudo: ignora o primeiro dano recebido."
+    },
+    {
+      "id": "casulo",
+      "name": "Casulo Guardião",
+      "family": "insetos",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 10
+      },
+      "keywords": [
+        "taunt",
+        "reborn"
+      ],
+      "effect": null,
+      "normal": "Provocar. Renascer. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
+      "golden": "Provocar. Renascer. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga."
+    },
+    {
+      "id": "vaga-lume",
+      "name": "Vaga-lume Solar",
+      "family": "insetos",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "insectSupply",
+      "normal": "Fim do turno: receba um Inseto aleatório de até o nível da taverna, exceto Vaga-lume Solar. Entrega na próxima taverna.",
+      "golden": "Fim do turno: receba dois Insetos aleatórios de até o nível da taverna, exceto Vaga-lume Solar. Entrega na próxima taverna."
+    },
+    {
+      "id": "escaravelho",
+      "name": "Escaravelho Nutriz",
+      "family": "insetos",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "scarab",
+      "normal": "Seus insetos invocados recebem +7/+7 e Escudo neste combate.",
+      "golden": "Seus Insetos invocados recebem +14/+14 e Escudo neste combate."
+    },
+    {
+      "id": "louva-deus",
+      "name": "Louva-a-deus Jade",
+      "family": "insetos",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 8
+      },
+      "keywords": [
+        "poisonous"
+      ],
+      "effect": null,
+      "normal": "Peçonha: qualquer dano letaliza o alvo.",
+      "golden": "Peçonha: qualquer dano letaliza o alvo."
+    },
+    {
+      "id": "aranha",
+      "name": "Aranha Tecelã",
+      "family": "insetos",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 4,
+        "health": 6
+      },
+      "goldenBase": {
+        "attack": 8,
+        "health": 12
+      },
+      "keywords": [],
+      "effect": "spider",
+      "normal": "Início do combate: o vizinho imediato à sua direita, se for Inseto, recebe Escudo e Peçonha.",
+      "golden": "Início do combate: cada vizinho imediato, à esquerda e à direita, que for Inseto recebe Escudo e Peçonha."
+    },
+    {
+      "id": "rainha",
+      "name": "Rainha do Enxame",
+      "family": "insetos",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 5,
+        "health": 7
+      },
+      "goldenBase": {
+        "attack": 10,
+        "health": 14
+      },
+      "keywords": [],
+      "effect": "queen",
+      "normal": "Último suspiro: invoca três Soldados 4/4. Cada invocação herda uma vez os buffs permanentes do invocador.",
+      "golden": "Último suspiro: invoca três Soldados 8/8. Cada invocação herda uma vez os buffs permanentes do invocador."
+    },
+    {
+      "id": "mariposa",
+      "name": "Mariposa de Jade",
+      "family": "insetos",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "moth",
+      "normal": "Início do combate: seus outros Insetos recebem +6/+6. Os que tiverem Escudo ou Peçonha também recebem Renascer. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
+      "golden": "Início do combate: seus outros Insetos recebem +12/+12. Os que tiverem Escudo ou Peçonha também recebem Renascer. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga."
+    },
+    {
+      "id": "peixe",
+      "name": "Peixe-Palhaço",
+      "family": "aquaticos",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": "tideFish",
+      "normal": "Ao jogar: receba uma Maré.",
+      "golden": "Ao jogar: receba duas Marés."
+    },
+    {
+      "id": "cavalo-marinho",
+      "name": "Cavalo-Marinho",
+      "family": "aquaticos",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 1
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 2
+      },
+      "keywords": [],
+      "effect": "sellFry",
+      "normal": "Ao vender: adicione um Alevino 2/2 sem habilidade à sua mão.",
+      "golden": "Ao vender: adicione dois Alevinos 2/2 sem habilidade à sua mão."
+    },
+    {
+      "id": "caranguejo",
+      "name": "Caranguejo de Coral",
+      "family": "aquaticos",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 8
+      },
+      "keywords": [
+        "taunt"
+      ],
+      "effect": "tideCrab",
+      "normal": "Provocar. A primeira Maré recebida por turno também concede +2 de vida permanente.",
+      "golden": "Provocar. Cada Maré aplicada a este animal concede o dobro dos atributos. A primeira por turno também concede +4 de vida permanente."
+    },
+    {
+      "id": "camarao",
+      "name": "Camarão das Correntes",
+      "family": "aquaticos",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "tideShrimp",
+      "normal": "Depois que você jogar outro animal Aquático, receba uma Maré. Respeita as vagas da mão.",
+      "golden": "Depois que você jogar outro animal Aquático, receba duas Marés. Respeita as vagas da mão."
+    },
+    {
+      "id": "agua-viva",
+      "name": "Água-Viva Luminosa",
+      "family": "aquaticos",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "tideJelly",
+      "normal": "Último suspiro: prepare uma Maré para a próxima taverna.",
+      "golden": "Último suspiro: prepare duas Marés para a próxima taverna."
+    },
+    {
+      "id": "tubarao",
+      "name": "Tubarão de Recife",
+      "family": "aquaticos",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 4,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 8,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "tideShark",
+      "normal": "Ao receber uma Maré, ganha também +2 de ataque permanente, até três vezes por turno.",
+      "golden": "Ao receber uma Maré, ganha também +4 de ataque permanente, até três vezes por turno."
+    },
+    {
+      "id": "arraia",
+      "name": "Arraia da Maré",
+      "family": "aquaticos",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "tideRay",
+      "normal": "Sempre que você usar uma Maré em outro Aquático, recebe +1/+1 permanente.",
+      "golden": "Sempre que você usar uma Maré em outro Aquático, recebe +2/+2 permanente."
+    },
+    {
+      "id": "polvo",
+      "name": "Polvo dos Abismos",
+      "family": "aquaticos",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "tideOctopus",
+      "normal": "Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida.",
+      "golden": "Fim do turno: suas Marés concedem +2 de ataque adicional pelo resto da partida."
+    },
+    {
+      "id": "orca",
+      "name": "Orca dos Mares",
+      "family": "aquaticos",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "tideOrca",
+      "normal": "Ao jogar: suas Marés concedem +1/+1 adicional pelo resto da partida.",
+      "golden": "Ao jogar: suas Marés concedem +2/+2 adicional pelo resto da partida."
+    },
+    {
+      "id": "baleia",
+      "name": "Baleia Estelar",
+      "family": "aquaticos",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 4,
+        "health": 8
+      },
+      "goldenBase": {
+        "attack": 8,
+        "health": 16
+      },
+      "keywords": [],
+      "effect": "whale",
+      "normal": "Último suspiro: invoca dois Peixinhos 3/3. Cada invocação herda uma vez os buffs permanentes do invocador.",
+      "golden": "Último suspiro: invoca dois Peixinhos 6/6. Cada invocação herda uma vez os buffs permanentes do invocador."
+    },
+    {
+      "id": "moreia",
+      "name": "Moreia das Profundezas",
+      "family": "aquaticos",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "tideMoray",
+      "normal": "Ao jogar: receba duas Marés. Fim do turno: prepare duas Marés para a próxima taverna.",
+      "golden": "Ao jogar: receba quatro Marés. Fim do turno: prepare quatro Marés para a próxima taverna."
+    },
+    {
+      "id": "leviata",
+      "name": "Leviatã Abissal",
+      "family": "aquaticos",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 9
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 18
+      },
+      "keywords": [
+        "taunt"
+      ],
+      "effect": "leviathan",
+      "normal": "Provocar. Último suspiro: causa 3 de dano a todos os inimigos, mais 2 por Maré usada neste animal.",
+      "golden": "Provocar. Último suspiro: causa 6 de dano a todos os inimigos, mais 4 por Maré usada neste animal. A tripla soma as Marés das três cópias. Marés recebidas: 0. Dano atual: 6."
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken das Marés",
+      "family": "aquaticos",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "tideKraken",
+      "normal": "Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +2/+2, incluindo este Kraken. Apenas o Kraken mais forte reage.",
+      "golden": "Ao jogar: receba quatro Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +4/+4, incluindo este Kraken. Apenas o Kraken mais forte reage."
+    },
+    {
+      "id": "pardal",
+      "name": "Pardal Mensageiro",
+      "family": "aves",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": "birdSmall",
+      "normal": "Ao jogar: escolha um aliado, inclusive este, para receber +1 de vida.",
+      "golden": "Ao jogar: escolha um aliado, inclusive este, para receber +2 de vida."
+    },
+    {
+      "id": "pica-pau",
+      "name": "Pica-Pau Ritmista",
+      "family": "aves",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": "upgradeDiscount",
+      "normal": "Ao jogar: o custo da sua evolução atual diminui em 1. Não acumula para o próximo nível.",
+      "golden": "Ao jogar: reduza em 2 o custo da evolução atual da sua taverna, até o mínimo de zero. Não acumula para o próximo nível."
+    },
+    {
+      "id": "coruja",
+      "name": "Coruja Sábia",
+      "family": "aves",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": "owl",
+      "normal": "Ao jogar: descubra uma Ave até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia.",
+      "golden": "Ao jogar: descubra duas Aves até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia."
+    },
+    {
+      "id": "beija-flor",
+      "name": "Beija-Flor Viajante",
+      "family": "aves",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "hummingbird",
+      "normal": "Ao jogar: receba uma renovação gratuita. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +1 de ataque.",
+      "golden": "Ao jogar: receba duas renovações gratuitas. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +2 de ataque."
+    },
+    {
+      "id": "pelicano",
+      "name": "Pelicano Pescador",
+      "family": "aves",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "pelican",
+      "normal": "Ao jogar: escolha outro aliado para receber +2 de vida. Se ele for Ave ou Aquático, também recebe +2 de ataque.",
+      "golden": "Ao jogar: escolha outro aliado para receber +4 de vida. Se ele for Ave ou Aquático, também recebe +4 de ataque."
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo das Lagoas",
+      "family": "aves",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "flamingo",
+      "normal": "Último suspiro: invoca duas Plumas 3/2. As invocações são básicas, sem herdar buffs.",
+      "golden": "Último suspiro: invoca duas Plumas 6/4. As invocações são básicas, sem herdar buffs."
+    },
+    {
+      "id": "aguia",
+      "name": "Águia Real",
+      "family": "aves",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 4,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 8,
+        "health": 8
+      },
+      "keywords": [
+        "windfury"
+      ],
+      "effect": "eagleFlock",
+      "normal": "Ataque duplo. Depois que você jogar outra Ave, recebe +2/+1 permanente, até três vezes por turno.",
+      "golden": "Ataque duplo. Depois que você jogar outra Ave, recebe +4/+2 permanente, até três vezes por turno."
+    },
+    {
+      "id": "pavao",
+      "name": "Pavão Inspirador",
+      "family": "aves",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "peacock",
+      "normal": "Nas primeiras três outras Aves jogadas por turno, sua outra Ave de menor vida que já estava no campo recebe +2/+2. Se ela tiver Escudo ou Ataque duplo, também recebe +1 de ataque. Empates seguem a ordem do campo.",
+      "golden": "Nas primeiras três outras Aves jogadas por turno, sua outra Ave de menor vida que já estava no campo recebe +4/+4. Se ela tiver Escudo ou Ataque duplo, também recebe +2 de ataque. Empates seguem a ordem do campo."
+    },
+    {
+      "id": "fenix",
+      "name": "Fênix do Alvorecer",
+      "family": "aves",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 8
+      },
+      "keywords": [
+        "reborn"
+      ],
+      "effect": "phoenixGift",
+      "normal": "Renascer. Ao jogar: escolha outra Ave para receber +2/+2 e Renascer permanentes. Renascer não acumula cargas. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
+      "golden": "Renascer. Ao jogar: escolha outra Ave para receber +4/+4 e Renascer permanentes. Renascer não acumula cargas. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga."
+    },
+    {
+      "id": "abutre",
+      "name": "Abutre do Retorno",
+      "family": "aves",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "vulture",
+      "normal": "Quando outro aliado é invocado ou renasce, ele e este recebem +6/+4 neste combate.",
+      "golden": "Quando outro aliado é invocado ou renasce, ele e este recebem +12/+8 neste combate."
+    },
+    {
+      "id": "roc",
+      "name": "Roc Celestial",
+      "family": "aves",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [
+        "windfury"
+      ],
+      "effect": "roc",
+      "normal": "Ataque duplo. Ao jogar: descubra uma Ave de nível três até sua taverna, sem ultrapassá-la, exceto Roc. Início do combate: as duas primeiras outras Aves recebem Escudo, +3/+3 e Ataque duplo neste combate.",
+      "golden": "Ataque duplo. Ao jogar: descubra duas Aves de nível três até sua taverna, sem ultrapassá-la, exceto Roc. Início do combate: as duas primeiras outras Aves recebem Escudo, +6/+6 e Ataque duplo neste combate."
+    },
+    {
+      "id": "garca",
+      "name": "Garça dos Ciclos",
+      "family": "aves",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 4,
+        "health": 6
+      },
+      "goldenBase": {
+        "attack": 8,
+        "health": 12
+      },
+      "keywords": [],
+      "effect": "heron",
+      "normal": "Início do combate: os dois primeiros aliados sem Renascer, de outras famílias diferentes, recebem Renascer e +5/+5. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.",
+      "golden": "Início do combate: os dois primeiros aliados sem Renascer, de outras famílias diferentes, recebem Renascer e +10/+10. Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga."
+    },
+    {
+      "id": "dragonete",
+      "name": "Dragonete de Brasa",
+      "family": "dragoes",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "emberGrow",
+      "normal": "Fim do turno: recebe +1 de ataque.",
+      "golden": "Fim do turno: recebe +2 de ataque."
+    },
+    {
+      "id": "dragon-musgo",
+      "name": "Dragão de Musgo",
+      "family": "dragoes",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "moss",
+      "normal": "Ao jogar: receba uma renovação gratuita.",
+      "golden": "Ao jogar: receba duas renovações gratuitas."
+    },
+    {
+      "id": "dragon-cobre",
+      "name": "Dragão de Cobre",
+      "family": "dragoes",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "copper",
+      "normal": "Ao jogar: escolha outro Dragão para receber +2/+2.",
+      "golden": "Ao jogar: escolha outro Dragão para receber +4/+4."
+    },
+    {
+      "id": "dragon-areia",
+      "name": "Dragão de Areia",
+      "family": "dragoes",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": "sand",
+      "normal": "Último suspiro: na próxima taverna, descubra um Dragão até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Dragão de Areia.",
+      "golden": "Último suspiro: na próxima taverna, descubra dois Dragões até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Dragão de Areia."
+    },
+    {
+      "id": "dragon-ametista",
+      "name": "Dragão de Ametista",
+      "family": "dragoes",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 4,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 8,
+        "health": 10
+      },
+      "keywords": [
+        "shield"
+      ],
+      "effect": null,
+      "normal": "Escudo.",
+      "golden": "Escudo."
+    },
+    {
+      "id": "dragon-nevoa",
+      "name": "Dragão de Névoa",
+      "family": "dragoes",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "mist",
+      "normal": "Ao jogar: escolha um aliado de outra família para receber +2/+2.",
+      "golden": "Ao jogar: escolha um aliado de outra família para receber +4/+4."
+    },
+    {
+      "id": "dragon-coral",
+      "name": "Dragão de Coral",
+      "family": "dragoes",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [
+        "shield"
+      ],
+      "effect": "coral",
+      "normal": "Escudo. Fim do turno: recebe +1/+1 por outro Dragão aliado, até dois.",
+      "golden": "Escudo. Fim do turno: recebe +2/+2 por outro Dragão aliado, até dois."
+    },
+    {
+      "id": "dragon-tempestade",
+      "name": "Dragão da Tempestade",
+      "family": "dragoes",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "storm",
+      "normal": "Sempre que jogar um animal de outra família, recebe +2/+2.",
+      "golden": "Sempre que jogar um animal de outra família, recebe +4/+4."
+    },
+    {
+      "id": "dragon-esmeralda",
+      "name": "Dragão de Esmeralda",
+      "family": "dragoes",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "dragonSupply",
+      "normal": "Fim do turno: receba 1 dragão aleatório de até o nível da sua taverna na próxima rodada.",
+      "golden": "Fim do turno: receba dois Dragões aleatórios de até o nível da sua taverna na próxima rodada."
+    },
+    {
+      "id": "dragon-rubi",
+      "name": "Dragão de Rubi",
+      "family": "dragoes",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "ruby",
+      "normal": "Início do combate: causa 1 de dano a todos os inimigos por família diferente no grupo, até cinco famílias.",
+      "golden": "Início do combate: causa 2 de dano a todos os inimigos por família diferente no grupo, até cinco famílias."
+    },
+    {
+      "id": "dragon-ancestral",
+      "name": "Dragão Ancestral",
+      "family": "dragoes",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 6
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 12
+      },
+      "keywords": [],
+      "effect": "ancient",
+      "normal": "Ao jogar: seus outros Dragões recebem +2/+2. Fim do turno: seus outros Dragões recebem +1/+1.",
+      "golden": "Ao jogar: seus outros Dragões recebem +4/+4. Fim do turno: seus outros Dragões recebem +2/+2."
+    },
+    {
+      "id": "dragon-prismatico",
+      "name": "Dragão Prismático",
+      "family": "dragoes",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "prismatic",
+      "normal": "Depois que você jogar um animal de outra família, dê +1/+1 a um aliado que já estava no campo de cada família diferente, até cinco aliados.",
+      "golden": "Depois que você jogar um animal de outra família, dê +2/+2 a um aliado que já estava no campo de cada família diferente, até cinco aliados."
+    },
+    {
+      "id": "tartaruga",
+      "name": "Tartaruga Anciã",
+      "family": "neutros",
+      "tier": 1,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 6
+      },
+      "keywords": [
+        "taunt"
+      ],
+      "effect": "upgradeDiscount",
+      "normal": "Provocar. Ao jogar: reduza em 1 o custo da evolução atual da sua taverna, até o mínimo de zero.",
+      "golden": "Provocar. Ao jogar: reduza em 2 o custo da evolução atual da sua taverna, até o mínimo de zero. Não acumula para o próximo nível."
+    },
+    {
+      "id": "raposa",
+      "name": "Raposa Mercadora",
+      "family": "neutros",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "merchant",
+      "normal": "Ao vender: recebe 2 moedas extras.",
+      "golden": "Ao vender: recebe 4 moedas extras."
+    },
+    {
+      "id": "ornitorrinco",
+      "name": "Ornitorrinco Curioso",
+      "family": "neutros",
+      "tier": 2,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 1,
+        "health": 1
+      },
+      "goldenBase": {
+        "attack": 2,
+        "health": 2
+      },
+      "keywords": [
+        "allFamilies"
+      ],
+      "effect": null,
+      "normal": "Todas as famílias. Conta como uma criatura para diversidade.",
+      "golden": "Todas as famílias. Conta como uma criatura para diversidade."
+    },
+    {
+      "id": "capivara",
+      "name": "Capivara Amigável",
+      "family": "neutros",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 3
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 6
+      },
+      "keywords": [],
+      "effect": "goldReserve",
+      "normal": "Fim do turno: aumente seu limite de ouro em 1, até quinze. O ouro adicional é reposto nas próximas rodadas.",
+      "golden": "Fim do turno: aumente seu limite de ouro em 2, até cinco acima do limite inicial da sala. O ouro adicional é reposto nas próximas rodadas."
+    },
+    {
+      "id": "javali",
+      "name": "Javali dos Encontros",
+      "family": "neutros",
+      "tier": 3,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "boar",
+      "normal": "Quando outro aliado morre, um aliado de outra família recebe +2/+1 neste combate.",
+      "golden": "Quando outro aliado morre, um aliado de outra família recebe +4/+2 neste combate."
+    },
+    {
+      "id": "elefante",
+      "name": "Elefante Guardião",
+      "family": "neutros",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 7
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 14
+      },
+      "keywords": [
+        "taunt"
+      ],
+      "effect": "elephant",
+      "normal": "Provocar. Ao jogar: escolha outro aliado para receber Provocar e +2 de vida.",
+      "golden": "Provocar. Ao jogar: escolha outro aliado para receber Provocar e +4 de vida."
+    },
+    {
+      "id": "quimera",
+      "name": "Quimera dos Reinos",
+      "family": "neutros",
+      "tier": 4,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 8
+      },
+      "keywords": [
+        "allFamilies",
+        "taunt"
+      ],
+      "effect": null,
+      "normal": "Todas as famílias. Provocar. Conta como uma criatura para diversidade.",
+      "golden": "Todas as famílias. Provocar. Conta como uma criatura para diversidade."
+    },
+    {
+      "id": "panda",
+      "name": "Panda dos Ecos",
+      "family": "neutros",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "echoEnd",
+      "normal": "Seus efeitos de fim do turno ativam duas vezes. Apenas o maior multiplicador se aplica.",
+      "golden": "Seus efeitos de fim do turno ativam três vezes. Apenas o maior multiplicador se aplica."
+    },
+    {
+      "id": "cervo",
+      "name": "Cervo da Alvorada",
+      "family": "neutros",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "echoStart",
+      "normal": "Seus efeitos de início do combate ativam duas vezes. Apenas o maior multiplicador se aplica.",
+      "golden": "Seus efeitos de início do combate ativam três vezes. Apenas o maior multiplicador se aplica."
+    },
+    {
+      "id": "sagui",
+      "name": "Sagui dos Ecos",
+      "family": "neutros",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 4
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 8
+      },
+      "keywords": [],
+      "effect": "echoPlay",
+      "normal": "Seus efeitos Ao jogar ativam duas vezes. Apenas o maior multiplicador se aplica.",
+      "golden": "Seus efeitos Ao jogar ativam três vezes. Apenas o maior multiplicador se aplica."
+    },
+    {
+      "id": "tatu",
+      "name": "Tatu Ancestral",
+      "family": "neutros",
+      "tier": 5,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 5
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 10
+      },
+      "keywords": [],
+      "effect": "echoDeath",
+      "normal": "Seus Últimos suspiros ativam duas vezes enquanto este aliado vive. Apenas o maior multiplicador se aplica.",
+      "golden": "Seus Últimos suspiros ativam três vezes enquanto este aliado vive. Apenas o maior multiplicador se aplica."
+    },
+    {
+      "id": "bisao",
+      "name": "Bisão das Alianças",
+      "family": "neutros",
+      "tier": 6,
+      "kind": "recrutável",
+      "canTriple": true,
+      "base": {
+        "attack": 3,
+        "health": 6
+      },
+      "goldenBase": {
+        "attack": 6,
+        "health": 12
+      },
+      "keywords": [],
+      "effect": "bison",
+      "normal": "Quando outro aliado morre, um aliado de cada outra família recebe +3/+4 neste combate.",
+      "golden": "Quando outro aliado morre, um aliado de cada outra família recebe +6/+8 neste combate."
+    },
+    {
+      "id": "token-larva",
+      "name": "Larva",
+      "family": "insetos",
+      "tier": 1,
+      "kind": "gerado",
+      "canTriple": false,
+      "base": {
+        "attack": 1,
+        "health": 1
+      },
+      "goldenBase": null,
+      "keywords": [],
+      "effect": null,
+      "normal": "Invocação.",
+      "golden": null
+    },
+    {
+      "id": "token-peixe",
+      "name": "Peixinho",
+      "family": "aquaticos",
+      "tier": 1,
+      "kind": "gerado",
+      "canTriple": false,
+      "base": {
+        "attack": 3,
+        "health": 3
+      },
+      "goldenBase": null,
+      "keywords": [],
+      "effect": null,
+      "normal": "Invocação.",
+      "golden": null
+    },
+    {
+      "id": "token-soldado",
+      "name": "Soldado do Enxame",
+      "family": "insetos",
+      "tier": 1,
+      "kind": "gerado",
+      "canTriple": false,
+      "base": {
+        "attack": 4,
+        "health": 4
+      },
+      "goldenBase": null,
+      "keywords": [],
+      "effect": null,
+      "normal": "Invocação.",
+      "golden": null
+    },
+    {
+      "id": "token-lobinho",
+      "name": "Lobinho",
+      "family": "canideos",
+      "tier": 1,
+      "kind": "gerado",
+      "canTriple": false,
+      "base": {
+        "attack": 2,
+        "health": 2
+      },
+      "goldenBase": null,
+      "keywords": [],
+      "effect": null,
+      "normal": "Invocação.",
+      "golden": null
+    },
+    {
+      "id": "token-espirito",
+      "name": "Lobo Espiritual",
+      "family": "canideos",
+      "tier": 1,
+      "kind": "gerado",
+      "canTriple": false,
+      "base": {
+        "attack": 7,
+        "health": 7
+      },
+      "goldenBase": null,
+      "keywords": [
+        "taunt"
+      ],
+      "effect": null,
+      "normal": "Invocação. Provocar.",
+      "golden": null
+    },
+    {
+      "id": "token-pluma",
+      "name": "Pluma",
+      "family": "aves",
+      "tier": 1,
+      "kind": "gerado",
+      "canTriple": false,
+      "base": {
+        "attack": 3,
+        "health": 2
+      },
+      "goldenBase": null,
+      "keywords": [],
+      "effect": null,
+      "normal": "Invocação.",
+      "golden": null
+    },
+    {
+      "id": "token-alevino",
+      "name": "Alevino",
+      "family": "aquaticos",
+      "tier": 1,
+      "kind": "gerado",
+      "canTriple": true,
+      "base": {
+        "attack": 2,
+        "health": 2
+      },
+      "goldenBase": {
+        "attack": 4,
+        "health": 4
+      },
+      "keywords": [],
+      "effect": null,
+      "normal": "Criatura gerada na mão. Sem habilidade. Não aparece na loja.",
+      "golden": "Criatura gerada na mão. Sem habilidade. Não aparece na loja."
+    },
+    {
+      "id": "spell-mare",
+      "name": "Maré",
+      "family": "aquaticos",
+      "tier": 0,
+      "kind": "habilidade",
+      "canTriple": false,
+      "base": null,
+      "goldenBase": null,
+      "keywords": [],
+      "effect": "tideSpell",
+      "normal": "Habilidade de custo zero. Escolha um aliado de qualquer família para receber atributos permanentes. Começa em +1/+1; Orca e Polvo aprimoram suas Marés sem teto de balanceamento. Não é animal, não forma tripla e descartar não concede ouro.",
+      "golden": null
+    }
+  ]
+}

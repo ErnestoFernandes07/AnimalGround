@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Laboratório de composições controladas",
+  "type": "object",
+  "required": ["schema", "kind", "runId", "sources", "rules", "counts", "scenarios", "participants", "archives", "limitations"],
+  "properties": {
+    "schema": {"const": 1},
+    "kind": {"const": "controlled-composition-laboratory-report"},
+    "runId": {"type": "string"},
+    "sources": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+    "rules": {"type": "object"},
+    "counts": {"type": "object", "required": ["lobbies", "participants", "combats", "benchCombats", "botCalls", "issues"]},
+    "scenarios": {"type": "array", "minItems": 3, "maxItems": 3},
+    "participants": {"type": "array"},
+    "archives": {"type": "array"},
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  }
+}

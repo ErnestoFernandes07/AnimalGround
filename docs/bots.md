@@ -1,5 +1,9 @@
 # Bots convencionais adaptativos — continuidade
 
+**3.4.0:** avaliação atual acompanha Moreia/Kraken fortalecidos, Arraia sem teto e dano do Leviatã por Marés recebidas. Projeções copiam contadores; herança é valorizada somente nas cartas marcadas. Adaptadores corrigem estimativas históricas em memória sem editar políticas congeladas. Não houve treinamento. [Presença e operações exatas](reports/aquaticos-3.4.0-presenca.md) separam escolha do bot de força das cartas.
+
+**3.3.0:** avaliações incluem geração do Camarão, Polvo sem penalidade após cinco de ataque, multiplicação do Caranguejo e escalas douradas de recrutamento. Ordenação/prévias consideram Aranha e Jaguatirica dos dois lados; projeções reservam a descoberta da tripla. Detector inclui Camarão entre âncoras de Marés e mantém menagerie separada. Políticas históricas permanecem congeladas; adaptador altera só o runtime composto. [64 lobbies](reports/douradas-mares-3.3.0.md), sem treino e sem paridade Aquática comprovada.
+
 **Atualização 3.1.0 · 02/12/2026:** A busca normal reconhece Marés sem vender animais para abrir espaço, mantém upgrades do jogador isolados nas projeções e valoriza os motores Águia/Pavão. Isso é adaptação convencional, sem treino. A avaliação 3.1.0 está em reports/familias-3.1.0.md; a comparação 4×4 abaixo continua histórica 2.8.0.
 
 Novo laboratório separado: [Explorador v1](explorador.md), 200 lobbies de desenvolvimento com 194 ações explícitas do assistente e 300 autônomos. Amplia busca, ajusta evolução/descobertas e protege ciclos conforme vida e orçamento. Não substitui a política normal nem é aprendizado por reforço. [Resultados e denominadores](reports/explorador.html).
@@ -48,3 +52,8 @@ Antes de ajustar coeficientes, leia [COMECE_AQUI](../COMECE_AQUI.md), [manutenç
 ## Adaptação econômica e de capacidade 2.8.0
 
 Prévia e execução respeitam `boardLimit` de 5–10; busca de posição simula o mesmo limite. As descobertas ao jogar entram no valor da fila privada de recompensas. Água-Viva/Areia contribuem para economia futura limitada por espaço, ecos e Renascer, sem dano fictício na avaliação do combate. O servidor usa a mesma política para vagas bot e desconectados. A validação atual 4 × 4 usa 12 pares/24 lobbies com baseline `2.8.0-tradicional.cjs`, catálogo e combate idênticos; o rótulo inicial não força família. Os resultados 200/200 da 2.7.0 são históricos e não devem ser apresentados como nova amostra.
+
+
+A versão 3.2.0 permite escolher Explorador/Guardião/Predador por vaga na tela inicial. São níveis de busca da política adaptativa vigente (2/8/12 cenários básicos e largura de posicionamento), sem bônus de atributos ou ouro. Não são os agentes experimentais homônimos da GUI. [Configuração e limitações](contas-e-partidas.md). A coorte histórica não foi refeita para medir força relativa desses níveis.
+
+Correção 3.3.1: lojas congeladas de humanos e bots completam vagas no próximo recrutamento. A política de escolha permanece inalterada, mas ofertas/RNG e trajetórias posteriores podem mudar. A coorte 3.3.0 foi preservada sob seu snapshot; os dois lobbies funcionais novos não estimam força ou equilíbrio.

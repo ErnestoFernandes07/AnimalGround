@@ -20,7 +20,7 @@ test('summons distinguish inherited stats from living summoning auras; rebirth c
   const {s,p}=setup([unit('filhote','pup'),unit('dingo','dingo')]);p.hand=[unit('pantera','giver')];E.play(s,0,undefined,'pup');p.board[0].taunt=true;
   const enemy=Object.assign(unit('cao','enemy'),{attack:1000,health:9999});const r=E.simulateCombat(p,{board:[enemy]},2);
   const born=r.events.find(e=>e.type==='summon'&&e.origin==='card'),newborn=born.a.find(u=>u.uid===born.targetUid),h=E.getBuffSummary(newborn);
-  assert.equal(h.history.find(b=>b.reason==='inherit').attack,3);assert.equal(h.history.find(b=>b.source==='dingo').attack,4);assert.equal(h.base.attack,2);
+  assert.equal(h.history.some(b=>b.reason==='inherit'),false);assert.equal(h.history.find(b=>b.source==='dingo').attack,4);assert.equal(h.base.attack,2);assert.equal(newborn.attack,6);
   const phoenix=unit('fenix');phoenix.attack+=5;const rr=E.simulateCombat({board:[phoenix]},{board:[enemy]},2),event=rr.events.find(e=>e.type==='reborn');assert.ok(event);const reborn=event.a.find(u=>u.uid===event.targetUid);assert.deepEqual(reborn.buffHistory,[]);assert.equal(E.getBuffSummary(reborn).base.health,1);
 });
 test('a gained shield overlays printed triggers and disappears when consumed',()=>{

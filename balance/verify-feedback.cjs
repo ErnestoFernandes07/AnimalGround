@@ -66,6 +66,6 @@ async function run(){const browser=await chromium.launch({headless:true,executab
     for(const id of ['pause-btn','skip-btn']){assert.ok(await page.locator('#'+id).evaluate(el=>{const r=el.getBoundingClientRect();return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)?.closest('button')===el;}));}
     await page.screenshot({path:path.join(out,'combate-pausado-'+viewport.width+'.png')});await page.click('#skip-btn');await page.locator('#combat-report').waitFor({state:'visible'});checks.push({combatViewport:viewport,pauseAndSkipAccessible:true});await context.close();
   }
-  assert.deepEqual(errors,[]);fs.writeFileSync(path.join(root,'docs/reports/verificacao-feedback.json'),JSON.stringify({date:'2026-11-30',sourceHashes:runtimeHashes(),checks,errors},null,2)+'\n');console.log(JSON.stringify({checks,errors}));
+  assert.deepEqual(errors,[]);fs.writeFileSync(path.join(root,'docs/reports/verificacao-feedback.json'),JSON.stringify({date:'2026-12-02',sourceHashes:runtimeHashes(),checks,errors},null,2)+'\n');console.log(JSON.stringify({checks,errors}));
 }finally{await browser.close();}}
 run().catch(e=>{console.error(e);process.exitCode=1;});

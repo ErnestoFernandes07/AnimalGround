@@ -1,5 +1,9 @@
 # Método, contrato de dados e integração
 
+**3.4.0:** [128 lobbies de bots](../docs/reports/aquaticos-3.4.0.md) e [36 controles prescritos](../docs/reports/aquaticos-3.4.0-controlado.md) usam arquivos separados. [Presença](../docs/reports/aquaticos-3.4.0-presenca.md): compras/jogadas/usos exatos nas operações, exposição mão/campo entre combates e frequência por 1.000 jogador/rodadas. Não somar protocolos nem atribuir diferenças isoladamente às cartas.
+
+**Laboratório controlado, 02/12:** [método próprio](../docs/laboratorio-composicoes.md), [schema 1 separado](../balance/laboratorio/schema.json), [validador](../balance/laboratorio/validate.cjs) e [dashboard](../docs/reports/laboratorio-composicoes.html). Roteiros fixos sem decisões dos bots; distingue lobbies até campeão, preparo sem combate e confrontos isolados. Os três protocolos preservam eventos/fontes integrais, sem alterar os contratos históricos.
+
 **GUI local, 01/12/2026:** [GUI.md](GUI.md) é o contrato separado para novas execuções com oito bots selecionáveis e partida inteira. Inclui compras exatas, TXT/CSV/JSONL, fontes arquivadas, parada/retomada e regeneração sem simular. Equivalência observada versus controle sem instrumentação e QA funcional/visual passaram. Isso valida `app/trace.cjs`/`app/match.cjs`; não amplia retroativamente a cobertura do protótipo abaixo nem dos coletores históricos descritos no restante deste documento.
 
 **Extensão 01/12/2026:** [cartas no percurso e registro integral](../docs/cartas-percurso.md). A nova página deriva taxas por participante de arquivos existentes, sem partidas. Próximas coletas devem preservar recrutamento e partida inteira. `registro-integral.cjs` atende futuras coletas Adaptativas; JSONL `complete-match-archive`, schema 1, manifesto/estados/combates/completion. Preserva contratos históricos. Fixtures validadas; equivalência de partida completa pendente da próxima coleta autorizada.

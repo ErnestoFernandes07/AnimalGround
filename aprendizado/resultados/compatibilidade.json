@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "status": "historical",
-  "reason": "Referência PPO 2.4.3 preservada. Regras 3.1.0 adicionam Marés, reformulam Aves e alteram geração econômica. Pesos antigos não são compatíveis com novas regras e features; nenhum novo treinamento.",
-  "currentEngineSha256": "f01da6bce0480e8104274c47dc01ba76d1f568ad64b907cd5ac7153f40749873",
+  "reason": "Referência PPO 2.4.3 preservada. Regras 3.1.0 adicionam Marés, reformulam Aves e alteram geração econômica. Pesos antigos não são compatíveis com novas regras e features; nenhum novo treinamento. A versão 3.2.0 adiciona vida/renda configuráveis e níveis individuais; a referência antiga continua histórica, sem novo treino. A versão 3.3.0 acrescenta Camarão e altera douradas/Marés. Features de Maré usam escala logarítmica, sem teto cinco; dimensão e hashes novos não carregam pesos antigos. Nenhum treino novo. A correção 3.3.1 completa lojas congeladas na rodada seguinte. Pesos e dados anteriores permanecem históricos; nenhum treino novo. A versão 3.4.0 altera Aquáticos e contabiliza Marés recebidas por animal; features incluem esse contador. Pesos e resultados antigos continuam históricos, sem treino novo.",
+  "currentEngineSha256": "93878456cd410b9f95114abddd9f3b43344fa7032866971125d96e1bac37406d",
   "engineSha256": "2da21ba37c4e460bd218a96bceedda187c843da24f549e03b52e0172ebc8207b",
   "sourceSnapshots": {
     "src/engine.js": "balance/baselines/2.4.3.cjs",

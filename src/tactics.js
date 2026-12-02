@@ -28,9 +28,9 @@
     const board=p.board.filter(u=>u.uid!==moved.uid),slot=target.beforeUid?board.findIndex(u=>u.uid===target.beforeUid):board.length;
     if(slot<0)return null;board.splice(slot,0,moved);
     const effects=[];
-    function add(from,to,phase,a,h,keywords=[],conditional=false){
+    function add(from,to,phase,a,h,keywords=[],conditional=false,strength=from.golden?2:1){
       if(!to)return;
-      const multiplier=echo(board,phase==='play'?'echoPlay':phase==='end'?'echoEnd':phase==='start'?'echoStart':'echoDeath'),m=from.golden?2:1;
+      const multiplier=echo(board,phase==='play'?'echoPlay':phase==='end'?'echoEnd':phase==='start'?'echoStart':'echoDeath'),m=strength;
       const attack=a*m*multiplier,health=h*m*multiplier;
       keywords=keywords.filter(k=>!to[k]);
       if(attack||health||keywords.length)effects.push({sourceUid:from.uid,source:E.getCard(from).name,uid:to.uid,phase,attack,health,keywords,conditional});
@@ -40,8 +40,8 @@
       if(effect==='husky'&&source.zone==='hand'&&u===moved)neighbors.forEach(v=>add(u,v,'play',1,1));
       if(effect==='alpha')neighbors.forEach(v=>add(u,v,'end',2,2));
       if(effect==='cerberus')neighbors.forEach(v=>add(u,v,'start',4,4));
-      if(effect==='spider'&&board[i+1]&&E.hasFamily(board[i+1],'insetos'))add(u,board[i+1],'start',0,0,['shield','poisonous']);
-      if(effect==='ocelot')add(u,board[i+1],'death',2,2,[],true);
+      if(effect==='spider')for(const v of (u.golden?[board[i-1],board[i+1]]:[board[i+1]]))if(v&&E.hasFamily(v,'insetos'))add(u,v,'start',0,0,['shield','poisonous']);
+      if(effect==='ocelot')for(const v of (u.golden?[board[i-1],board[i+1]]:[board[i+1]]))add(u,v,'death',2,2,[],true,1);
       if(effect==='roc')board.filter(v=>v!==u&&E.hasFamily(v,'aves')).slice(0,2).forEach(v=>add(u,v,'start',3,3,['shield','windfury']));
     }
     const projected=new Map(board.map(u=>[u.uid,{...u}])),order={play:0,end:1,start:2,death:3};

@@ -319,6 +319,8 @@ main{position:relative;grid-template-rows:48px minmax(0,1fr) 126px 18px}
 .table-aura-layer{position:fixed;inset:0;z-index:7;pointer-events:none;overflow:hidden}
 .floating-card-aura{position:absolute;isolation:isolate;pointer-events:none;border-radius:inherit}
 .has-floating-aura>.skill-auras{visibility:hidden}
+.card-row .skill-auras *,.hand-cards .skill-auras *{animation-play-state:paused!important}
+.spell-drop-target{outline:3px solid #9fe9ff!important;outline-offset:4px;box-shadow:0 0 20px #6bd5ff99!important}
 .card-landing{z-index:12;transform-origin:50% 75%;will-change:transform,filter}
 
 /* Slow ambient motion. Death/end outlines stay still: only their emblems move. */
@@ -352,3 +354,11 @@ main{position:relative;grid-template-rows:48px minmax(0,1fr) 126px 18px}
 .combat-mode .table-stats-content{max-width:none}
 
 .spell-card{background:linear-gradient(150deg,#153d51,#12322c);border-color:#88cddd}.spell-card .card-art img{object-fit:contain}.spell-power{justify-content:center;color:#b5f1f4;font-size:20px;font-weight:bold}.spell-card .card-name{color:#b5f1f4}.spell-card.target-source{outline:2px solid #ffe3a1}
+
+/* Entry, account and per-opponent setup. */
+.welcome-dialog{width:920px}.welcome-dialog[open]{grid-template-columns:.82fr 1.18fr}.welcome-content{justify-content:flex-start;padding:26px;min-width:0}.welcome-art{position:sticky;top:0;max-height:90dvh}
+.home-tabs{display:flex;gap:6px;border-bottom:1px solid #cfb77a55;padding-bottom:8px}.home-tabs button{flex:1;border:1px solid transparent;border-radius:7px;padding:12px;background:transparent;color:var(--cream)}.home-tabs [aria-selected="true"]{background:#d5b76b24;border-color:#d5b76b;color:#ffe6a8}
+#home-play-panel,#home-account-panel{display:flex;flex-direction:column;gap:13px;min-width:0}#home-play-panel[hidden],#home-account-panel[hidden],.bot-choices[hidden]{display:none}
+.game-options,.bot-options{border:1px solid #baa06655;border-radius:9px;padding:12px}.game-options summary,.bot-options summary{cursor:pointer;font-weight:600;min-height:28px}.setup-grid,.online-rule-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.setup-grid label,.bot-choices label,#account-form label{display:flex;flex-direction:column;gap:7px;min-width:0}.setup-grid select{width:100%}.welcome-content select,.online-dialog select{min-height:42px;max-width:100%}.welcome-content small{display:block;line-height:1.5;color:#bacaad}.bot-options{margin-top:12px}.bot-choices{display:grid;gap:13px;margin-top:12px}.check-label{display:flex!important;align-items:center;gap:9px;margin-top:10px}.check-label input{width:18px;height:18px}.bot-level-summary{font-size:12px;margin-top:10px;line-height:1.5}
+#account-form{display:flex;flex-direction:column;gap:14px}#account-form[hidden],#account-profile[hidden],#account-offline[hidden]{display:none}.welcome-content input{max-width:100%;border:1px solid #bfa66866;border-radius:7px;background:#0a211c;color:#fff0d4;padding:11px;font:inherit}.account-actions{display:flex;gap:10px;flex-wrap:wrap}.account-actions button{flex:1}.profile-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:15px 0}.profile-stats>div{padding:14px 4px;text-align:center;border:1px solid #bfa66866;border-radius:9px;background:#cfa8550c}.profile-stats strong,.profile-stats span{display:block}.profile-stats strong{font:30px var(--serif);color:#f4d58e}.profile-stats span{font-size:12px;margin-top:4px}.profile-composition{padding:12px;background:#8be0b111;border-radius:8px}.profile-composition strong{display:block;margin-top:5px}#profile-recent{font-size:12px;margin:18px 0}#profile-recent p{padding:7px 0;border-bottom:1px solid #bfa66822}#account-status{font-size:13px;line-height:1.5}#home-save-note{margin-top:4px}.ability-keyword{font-weight:700;text-shadow:0 1px 2px #0008}
+@media(max-width:650px){.welcome-dialog[open]{grid-template-columns:1fr}.welcome-art{display:none}.welcome-content{padding:20px}.welcome-dialog{max-height:94dvh}.home-tabs button{min-height:44px}.setup-grid{gap:10px}.profile-stats strong{font-size:27px}#profile-btn{display:inline-flex}.topbar nav{gap:3px}}

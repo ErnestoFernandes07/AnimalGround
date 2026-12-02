@@ -16,20 +16,21 @@
     {id:'neutros',name:'Neutros',color:'#c5c0ab',description:'Economia, ecos e apoio a grupos mistos. Diversidade só concede efeitos quando uma carta os descreve.'}
   ];
   const CARDS = [];
-  function card(id,name,family,tier,attack,health,text,keywords,effect) {
-    CARDS.push({id,name,family,tier,attack,health,text,keywords:keywords||[],effect:effect||null});
+  function card(id,name,family,tier,attack,health,text,keywords,effect,options={}) {
+    CARDS.push({id,name,family,tier,attack,health,text,keywords:keywords||[],effect:effect||null,...options});
   }
   card("gatinho","Gatinho do Bosque","felinos",1,2,2,"Ao jogar: escolha um Felino para receber +1 de ataque. Pode escolher este animal.",[],"catSmall");
   card("cao","Cão de Guarda","canideos",1,3,3,"Sem habilidade própria.",[],null);
-  card('formiga','Formiga Operária','insetos',1,1,2,'Último suspiro: invoca uma Larva 1/1.',[],'larva');
+  card('formiga','Formiga Operária','insetos',1,1,2,'Último suspiro: invoca uma Larva 1/1. As invocações são básicas, sem herdar buffs.',[],'larva');
   card("peixe","Peixe-Palhaço","aquaticos",1,1,2,'Ao jogar: receba uma Maré.',[],'tideFish');
   card('pardal','Pardal Mensageiro','aves',1,2,2,'Ao jogar: escolha um aliado, inclusive este, para receber +1 de vida.',[],'birdSmall');
   card('dragonete','Dragonete de Brasa','dragoes',1,1,3,'Fim do turno: recebe +1 de ataque.',[],'emberGrow');
   card("tartaruga","Tartaruga Anciã","neutros",1,1,3,"Provocar. Ao jogar: reduza em 1 o custo da evolução atual da sua taverna, até o mínimo de zero.",["taunt"],"upgradeDiscount");
   card("lince","Lince das Neves","felinos",2,2,3,"Ao jogar: escolha outro Felino para receber +2/+2.",[],"catMedium");
   card("lobo","Lobo Cinzento","canideos",2,1,3,'Fim do turno: receba um Canídeo aleatório de até um nível abaixo da taverna, mínimo um, exceto Lobo Cinzento. Entrega na próxima taverna.',[],'wolfSupply');
-  card('abelha','Abelha Sentinela','insetos',2,2,3,'Último suspiro: invoca duas Larvas 1/1.',[],'larvae');
+  card('abelha','Abelha Sentinela','insetos',2,2,3,'Último suspiro: invoca duas Larvas 1/1. As invocações são básicas, sem herdar buffs.',[],'larvae');
   card('caranguejo','Caranguejo de Coral','aquaticos',2,2,4,'Provocar. A primeira Maré recebida por turno também concede +2 de vida permanente.',['taunt'],'tideCrab');
+  card('camarao','Camarão das Correntes','aquaticos',2,1,3,'Depois que você jogar outro animal Aquático, receba uma Maré. Respeita as vagas da mão.',[],'tideShrimp');
   card('coruja','Coruja Sábia','aves',2,1,2,'Ao jogar: descubra uma Ave até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia.',[],'owl');
   card("dragon-cobre","Dragão de Cobre","dragoes",2,3,3,"Ao jogar: escolha outro Dragão para receber +2/+2.",[],"copper");
   card('raposa','Raposa Mercadora','neutros',2,3,3,'Ao vender: recebe 2 moedas extras.',[],'merchant');
@@ -43,55 +44,55 @@
   card("tigre","Tigre da Aurora","felinos",4,4,4,"Ao jogar: seus outros Felinos recebem +2/+1.",[],"tiger");
   card('lobo-alfa','Lobo Alfa','canideos',4,2,4,'Fim do turno: seus vizinhos canídeos recebem +2/+2.',[],'alpha');
   card('vaga-lume','Vaga-lume Solar','insetos',4,2,3,'Fim do turno: receba um Inseto aleatório de até o nível da taverna, exceto Vaga-lume Solar. Entrega na próxima taverna.',[],'insectSupply');
-  card("orca","Orca dos Mares","aquaticos",4,3,4,'Ao jogar: suas Marés concedem +1 de vida adicional pelo resto da partida, até cinco de vida por Maré.',[],'tideOrca');
+  card("orca","Orca dos Mares","aquaticos",4,3,4,'Ao jogar: suas Marés concedem +1/+1 adicional pelo resto da partida.',[],'tideOrca');
   card('aguia','Águia Real','aves',4,4,4,'Ataque duplo. Depois que você jogar outra Ave, recebe +2/+1 permanente, até três vezes por turno.',['windfury'],'eagleFlock');
   card("dragon-coral","Dragão de Coral","dragoes",4,3,5,"Escudo. Fim do turno: recebe +1/+1 por outro Dragão aliado, até dois.",["shield"],"coral");
   card('elefante','Elefante Guardião','neutros',4,3,7,'Provocar. Ao jogar: escolha outro aliado para receber Provocar e +2 de vida.', ['taunt'],'elephant');
   card("leao","Leão da Savana","felinos",5,3,6,"Último suspiro: seus Felinos recebem +3/+3 neste combate.",[],"lion");
   card('cerbero','Cérbero Selvagem','canideos',5,5,6,'Início do combate: seus vizinhos canídeos recebem +4/+4.',[],'cerberus');
   card('louva-deus','Louva-a-deus Jade','insetos',5,3,4,'Peçonha: qualquer dano letaliza o alvo.', ['poisonous']);
-  card('baleia','Baleia Estelar','aquaticos',5,4,8,'Último suspiro: invoca dois Peixinhos 3/3.',[],'whale');
+  card('baleia','Baleia Estelar','aquaticos',5,4,8,'Último suspiro: invoca dois Peixinhos 3/3. Cada invocação herda uma vez os buffs permanentes do invocador.',[],'whale',{inheritSummonBuffs:true});
   card('fenix','Fênix do Alvorecer','aves',5,3,4,'Renascer. Ao jogar: escolha outra Ave para receber +2/+2 e Renascer permanentes. Renascer não acumula cargas.',['reborn'],'phoenixGift');
   card('dragon-esmeralda','Dragão de Esmeralda','dragoes',5,3,5,'Fim do turno: receba 1 dragão aleatório de até o nível da sua taverna na próxima rodada.',[],'dragonSupply');
   card('panda','Panda dos Ecos','neutros',5,2,4,'Seus efeitos de fim do turno ativam duas vezes. Apenas o maior multiplicador se aplica.',[],'echoEnd');
   card("dente-sabre","Dente-de-Sabre","felinos",6,5,6,"Escudo. Varredura. Ao jogar: descubra um Felino de nível três a cinco.",["shield","cleave"],"catDiscovery");
   card("fenrir","Fenrir da Lua","canideos",6,3,5,"Ao jogar: descubra um Canídeo de nível três até o nível da taverna (ou inferior se obtido cedo), exceto Fenrir. Fim do turno: prepare a mesma descoberta para a próxima taverna.",[],"wolfDiscovery");
-  card('rainha','Rainha do Enxame','insetos',6,5,7,'Último suspiro: invoca três Soldados 4/4.',[],'queen');
-  card("leviata","Leviatã Abissal","aquaticos",6,3,9,"Provocar. Último suspiro: causa a todos os inimigos dano igual a um quarto da sua vida de recrutamento, arredondado para cima.",["taunt"],"leviathan");
+  card('rainha','Rainha do Enxame','insetos',6,5,7,'Último suspiro: invoca três Soldados 4/4. Cada invocação herda uma vez os buffs permanentes do invocador.',[],'queen',{inheritSummonBuffs:true});
+  card("leviata","Leviatã Abissal","aquaticos",6,3,9,"Provocar. Último suspiro: causa 3 de dano a todos os inimigos, mais 2 por Maré usada neste animal.",["taunt"],"leviathan");
   card('roc','Roc Celestial','aves',6,3,5,'Ataque duplo. Ao jogar: descubra uma Ave de nível três até sua taverna, sem ultrapassá-la, exceto Roc. Início do combate: as duas primeiras outras Aves recebem Escudo, +3/+3 e Ataque duplo neste combate.',['windfury'],'roc');
   card("dragon-ancestral","Dragão Ancestral","dragoes",6,3,6,"Ao jogar: seus outros Dragões recebem +2/+2. Fim do turno: seus outros Dragões recebem +1/+1.",[],"ancient");
   card('cervo','Cervo da Alvorada','neutros',5,2,5,'Seus efeitos de início do combate ativam duas vezes. Apenas o maior multiplicador se aplica.',[],'echoStart');
-  // Expansão: duas linhas de composição por família, 84 recrutáveis ao todo.
+  // Expansão: duas linhas de composição por família; Camarão amplia a geração Aquática.
   card("gato-deserto","Gato do Deserto","felinos",1,2,3,"Ao jogar: escolha um aliado de outra família para receber +1/+1.",[],"desertCat");
   card("jaguatirica","Jaguatirica dos Ecos","felinos",2,2,3,"Último suspiro: o primeiro aliado sobrevivente à sua direita recebe +2/+2 neste combate.",[],"ocelot");
   card('guepardo','Guepardo Veloz','felinos',3,4,4,'Ataque duplo.',['windfury']);
   card("sucuarana","Suçuarana Mentora","felinos",4,3,5,"Depois que você jogar um Felino, dê +1/+1 aos dois outros Felinos com menor vida que já estavam no campo.",[],"catMentor");
   card("onca","Onça dos Espíritos","felinos",5,3,5,"Último suspiro: dois aliados de famílias diferentes recebem +4/+4 neste combate.",[],"jaguar");
   card('leoa','Leoa Matriarca','felinos',6,3,5,'Quando outro aliado morre, três outros felinos recebem um sexto do ataque e da vida de recrutamento desta Leoa, arredondado para cima.',[],'lioness');
-  card('filhote','Filhote da Matilha','canideos',1,1,2,'Último suspiro: invoca um Lobinho 2/2.',[],'pup');
+  card('filhote','Filhote da Matilha','canideos',1,1,2,'Último suspiro: invoca um Lobinho 2/2. As invocações são básicas, sem herdar buffs.',[],'pup');
   card('chacal','Chacal do Ocaso','canideos',2,2,3,'Último suspiro: seus canídeos recebem +2 de ataque neste combate.',[],'jackal');
   card('dingo','Dingo Protetor','canideos',3,2,3,'Seus canídeos invocados recebem +4/+4 neste combate.',[],'dingo');
-  card('coiote','Coiote dos Ecos','canideos',4,3,5,'Último suspiro: invoca dois Lobinhos 3/3.',[],'coyote');
+  card('coiote','Coiote dos Ecos','canideos',4,3,5,'Último suspiro: invoca dois Lobinhos 3/3. As invocações são básicas, sem herdar buffs.',[],'coyote');
   card('raposa-artica','Raposa Ártica','canideos',5,4,6,'Quando outro canídeo morre, outros canídeos recebem um quarto do ataque e da vida de recrutamento desta Raposa, arredondado para cima.',[],'arcticFox');
-  card('lobo-ancestral','Lobo Ancestral','canideos',6,5,7,'Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar.',[],'spiritWolf');
+  card('lobo-ancestral','Lobo Ancestral','canideos',6,5,7,'Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar. Cada invocação herda uma vez os buffs permanentes do invocador.',[],'spiritWolf',{inheritSummonBuffs:true});
   card("cupim","Cupim Construtor","insetos",1,1,2,"Ao jogar: escolha um Inseto para receber +1/+1. Pode escolher este animal.",[],"termite");
   card('libelula','Libélula das Pontes','insetos',2,1,1,'Ao jogar: descubra um Inseto até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Libélula das Pontes.',[],'dragonfly');
   card('casulo','Casulo Guardião','insetos',3,1,5,'Provocar. Renascer.',['taunt','reborn']);
   card('escaravelho','Escaravelho Nutriz','insetos',4,2,4,'Seus insetos invocados recebem +7/+7 e Escudo neste combate.',[],'scarab');
-  card('aranha','Aranha Tecelã','insetos',5,4,6,'Início do combate: o inseto à sua direita recebe Escudo e Peçonha.',[],'spider');
+  card('aranha','Aranha Tecelã','insetos',5,4,6,'Início do combate: o vizinho imediato à sua direita, se for Inseto, recebe Escudo e Peçonha.',[],'spider');
   card("mariposa","Mariposa de Jade","insetos",6,2,4,"Início do combate: seus outros Insetos recebem +6/+6. Os que tiverem Escudo ou Peçonha também recebem Renascer.",[],"moth");
   card("cavalo-marinho","Cavalo-Marinho","aquaticos",1,2,1,"Ao vender: adicione um Alevino 2/2 sem habilidade à sua mão.",[],"sellFry");
   card('agua-viva','Água-Viva Luminosa','aquaticos',2,1,3,'Último suspiro: prepare uma Maré para a próxima taverna.',[],'tideJelly');
-  card('arraia','Arraia da Maré','aquaticos',3,2,4,'Nas primeiras três Marés usadas em outros Aquáticos por turno, recebe +1/+1 permanente.',[],'tideRay');
-  card('polvo','Polvo dos Abismos','aquaticos',4,2,5,'Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida, até cinco de ataque por Maré.',[],'tideOctopus');
-  card('moreia','Moreia das Profundezas','aquaticos',5,3,5,'Ao jogar: receba uma Maré. Fim do turno: prepare uma Maré para a próxima taverna.',[],'tideMoray');
-  card("kraken","Kraken das Marés","aquaticos",6,3,5,'Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, seus outros Aquáticos recebem +1/+1. Apenas o Kraken mais forte reage.',[],'tideKraken');
+  card('arraia','Arraia da Maré','aquaticos',3,2,4,'Sempre que você usar uma Maré em outro Aquático, recebe +1/+1 permanente.',[],'tideRay');
+  card('polvo','Polvo dos Abismos','aquaticos',3,1,4,'Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida.',[],'tideOctopus');
+  card('moreia','Moreia das Profundezas','aquaticos',5,3,5,'Ao jogar: receba duas Marés. Fim do turno: prepare duas Marés para a próxima taverna.',[],'tideMoray');
+  card("kraken","Kraken das Marés","aquaticos",6,3,5,'Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +2/+2, incluindo este Kraken. Apenas o Kraken mais forte reage.',[],'tideKraken');
   card('pica-pau','Pica-Pau Ritmista','aves',1,2,2,'Ao jogar: o custo da sua evolução atual diminui em 1. Não acumula para o próximo nível.',[],'upgradeDiscount');
   card("beija-flor","Beija-Flor Viajante","aves",2,2,3,"Ao jogar: receba uma renovação gratuita. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +1 de ataque.",[],"hummingbird");
-  card('flamingo','Flamingo das Lagoas','aves',3,2,4,'Último suspiro: invoca duas Plumas 3/2.',[],'flamingo');
+  card('flamingo','Flamingo das Lagoas','aves',3,2,4,'Último suspiro: invoca duas Plumas 3/2. As invocações são básicas, sem herdar buffs.',[],'flamingo');
   card('pavao','Pavão Inspirador','aves',4,2,4,'Nas primeiras três outras Aves jogadas por turno, sua outra Ave de menor vida que já estava no campo recebe +2/+2. Se ela tiver Escudo ou Ataque duplo, também recebe +1 de ataque. Empates seguem a ordem do campo.',[],'peacock');
   card('abutre','Abutre do Retorno','aves',5,3,4,'Quando outro aliado é invocado ou renasce, ele e este recebem +6/+4 neste combate.',[],'vulture');
-  card('garca','Garça dos Ciclos','aves',6,4,6,'Início do combate: dois aliados de outras famílias diferentes recebem Renascer e +5/+5.',[],'heron');
+  card('garca','Garça dos Ciclos','aves',6,4,6,'Início do combate: os dois primeiros aliados sem Renascer, de outras famílias diferentes, recebem Renascer e +5/+5.',[],'heron');
   card("dragon-musgo","Dragão de Musgo","dragoes",1,1,3,"Ao jogar: receba uma renovação gratuita.",[],"moss");
   card('dragon-areia','Dragão de Areia','dragoes',2,2,2,'Último suspiro: na próxima taverna, descubra um Dragão até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Dragão de Areia.',[],'sand');
   card('dragon-nevoa','Dragão de Névoa','dragoes',3,3,4,'Ao jogar: escolha um aliado de outra família para receber +2/+2.',[],'mist');
@@ -113,92 +114,121 @@
   card('token-alevino','Alevino','aquaticos',1,2,2,'Criatura gerada na mão. Sem habilidade. Não aparece na loja.');
   CARDS.filter(c=>c.id.indexOf('token-')===0).forEach(c=>c.token=true);
   const INDEX=Object.fromEntries(CARDS.map(c=>[c.id,c]));
-  const SHORT_TEXT={
-    cao:'Sem habilidade própria. Combina com a matilha.',tartaruga:'Provocar.',caranguejo:'Provocar.',
-    gatinho:'Ao jogar: +1 ataque a outro felino.',peixe:'Ao jogar: +1/+1 a outro aquático.',pardal:'Ao jogar: +1 vida a outro aliado.',
-    dragonete:'Fim do turno: +1 ataque.',lince:'Ao jogar: escolha um felino; +2/+1.',lobo:'Fim: 1 canídeo de até nível dois na próxima taverna.',
-    formiga:'Ao morrer: uma Larva 1/1.',abelha:'Ao morrer: duas Larvas 1/1.',coruja:'Ao jogar: +1 vida a um aliado de cada outra família.',
-    'dragon-cobre':'Ao jogar: +3 ataque a outro dragão.',raposa:'Ao vender: +2 ouros extras.',pantera:'Ao jogar: escolha um aliado; +3 ataque.',
-    husky:'Ao jogar: +1/+1 a dois outros canídeos.',besouro:'Escudo.',tubarao:'Aliado morre em combate: +2 ataque.',
-    pelicano:'Ao jogar: +1/+1 a dois aquáticos.',capivara:'Fim: +1 ao limite de ouro, até quinze.',
-    tigre:'Ao jogar: +2 ataque aos outros felinos.','lobo-alfa':'Fim: vizinhos canídeos recebem +2/+2.',
-    'vaga-lume':'Fim: 1 inseto de até nível três na próxima taverna.',orca:'Ao jogar: +2 vida a dois outros aquáticos.',aguia:'Ataque duplo.',
-    'dragon-coral':'Escudo. Fim do turno: +1/+1 por outro dragão ou aquático, até três.',elefante:'Provocar. Ao jogar: escolha um aliado; Provocar e +2 vida.',
-    leao:'Ao morrer: +2/+2 aos felinos em combate.',cerbero:'Início: vizinhos canídeos recebem +4/+4.','louva-deus':'Peçonha.',baleia:'Ao morrer: dois Peixinhos 3/3.',fenix:'Renascer.',
-    'dragon-esmeralda':'Fim: 1 dragão de até seu nível na próxima taverna.',panda:'Fim do turno ativa duas vezes. Não acumula.',
-    fenrir:'Fim: 1 descoberta de canídeo na próxima taverna.',rainha:'Ao morrer: três Soldados 4/4.',
-    leviata:'Provocar. Ao morrer: ¼ da vida de recrutamento em dano a todos os inimigos.',
-    'dragon-ancestral':'Ao jogar: outros dragões +2/+2. Fim do turno: este +2/+2.',
-    cervo:'Início do combate ativa duas vezes. Não acumula.',
-    'dragon-nevoa':'Ao jogar: escolha outra família; +2/+2.',
-    leoa:'Aliado morre: três felinos ganham ⅙ dos atributos de recrutamento desta.',
-    'raposa-artica':'Canídeo morre: outros canídeos ganham ¼ dos atributos de recrutamento desta.',
-    sucuarana:'Jogue um felino: +1/+1 a dois outros felinos.',
-    kraken:'Jogue um aquático: +1/+1 a dois outros aquáticos.',arraia:'Jogue outro aquático: +1/+2 para este.',
-    pavao:'Jogue outra ave: +2/+2 a um aliado com Escudo ou Ataque duplo.',moreia:'Morte de aliado: 2 de dano a um inimigo.',
-    filhote:'Ao morrer: um Lobinho 2/2.',coiote:'Ao morrer: dois Lobinhos 3/3.',flamingo:'Ao morrer: duas Plumas 3/2.',
-    'lobo-ancestral':'Ao morrer: dois Lobos Espirituais 7/7 com Provocar.',
-    dingo:'Canídeos invocados: +4/+4 em combate.',escaravelho:'Insetos invocados: +7/+7 e Escudo.',
-    aranha:'Início: inseto à direita ganha Escudo e Peçonha.',
-    mariposa:'Início: outros insetos +9/+9; com Escudo ou Peçonha: Renascer.',
-    abutre:'Ao invocar ou renascer: este e o aliado ganham +6/+4.',
-    garca:'Início: dois aliados de outras famílias +5/+5 e Renascer.',
-    sagui:'Seus Ao jogar ativam duas vezes. Não acumula.',tatu:'Seus Últimos suspiros ativam duas vezes. Não acumula.',
-    ornitorrinco:'Todas as famílias. Uma criatura para diversidade.',quimera:'Todas as famílias. Uma criatura para diversidade.',
-    'dragon-prismatico':'Jogue outra família: +1/+1 a dois aliados de famílias diferentes.',
-    'dragon-rubi':'Início: 1 de dano em área por família, até cinco famílias.',
-    bisao:'Morte de aliado: +3/+4 a um aliado de cada outra família, em combate.'
-  };
-  Object.assign(SHORT_TEXT,{"gatinho":"Ao jogar: escolha um felino, inclusive este; +1 ataque.","gato-deserto":"Ao jogar: escolha um aliado de outra família para receber +1/+1.","lince":"Ao jogar: escolha outro Felino para receber +2/+2.","jaguatirica":"Último suspiro: o primeiro aliado sobrevivente à sua direita recebe +2/+2 neste combate.","pantera":"Ao jogar: escolha outro aliado para receber +3/+2.","tigre":"Ao jogar: seus outros Felinos recebem +2/+1.","sucuarana":"Jogue um felino: dois outros já no campo, de menor vida, ganham +1/+1.","leao":"Último suspiro: seus Felinos recebem +3/+3 neste combate.","onca":"Último suspiro: dois aliados de famílias diferentes recebem +4/+4 neste combate.","dente-sabre":"Escudo. Varredura. Ao jogar: descubra um Felino de nível três a cinco.","cao":"Sem habilidade própria.","lobo":"Fim do turno: receba um Canídeo aleatório de nível um na próxima taverna.","husky":"Ao jogar: seus até dois vizinhos Canídeos recebem +1/+1.","fenrir":"Ao jogar e fim: descubra um Canídeo de nível três a seis, exceto Fenrir. Fim entrega na próxima taverna.","cupim":"Ao jogar: escolha um inseto, inclusive este; +1/+1.","mariposa":"Início do combate: seus outros Insetos recebem +6/+6. Os que tiverem Escudo ou Peçonha também recebem Renascer.","peixe":"Ao jogar: escolha um aquático, inclusive este; +1/+1.","cavalo-marinho":"Ao vender: adicione um Alevino 2/2 sem habilidade à sua mão.","orca":"Ao jogar: escolha outro Aquático para receber +6 de vida.","leviata":"Provocar. Último suspiro: causa a todos os inimigos dano igual a um quarto da sua vida de recrutamento, arredondado para cima.","kraken":"Jogue um aquático: aquáticos já no campo ganham +1/+1.","beija-flor":"Ao jogar: uma renovação grátis. Com três famílias: +1 ataque a um aliado de cada outra família.","pelicano":"Ao jogar: escolha outro aliado para receber +2 de vida. Se ele for Aquático, também recebe +2 de ataque.","pavao":"Depois que você jogar outra Ave, o aliado com menor vida que já estava no campo e tem Escudo ou Ataque duplo recebe +2/+2.","roc":"Ataque duplo. Início: duas primeiras outras Aves ganham Escudo, +3/+3 e Ataque duplo.","dragon-musgo":"Ao jogar: receba uma renovação gratuita.","dragon-cobre":"Ao jogar: escolha outro Dragão para receber +2/+2.","dragon-areia":"Último suspiro: causa 2 de dano ao inimigo sobrevivente com menor vida. Empates usam a ordem do campo.","dragon-coral":"Escudo. Fim do turno: recebe +1/+1 por outro Dragão aliado, até dois.","dragon-rubi":"Início do combate: causa 1 de dano a todos os inimigos por família diferente no grupo, até cinco famílias.","dragon-ancestral":"Ao jogar: seus outros Dragões recebem +2/+2. Fim do turno: seus outros Dragões recebem +1/+1.","dragon-prismatico":"Jogue outra família: +1/+1 a um aliado já no campo de cada família, até cinco.","tartaruga":"Provocar. Ao jogar: evolução atual custa 1 a menos.","quimera":"Todas as famílias. Provocar. Conta como uma criatura para diversidade."});
-  for(const id of ['coruja','libelula','agua-viva','dragon-areia'])SHORT_TEXT[id]=INDEX[id].text;
-  const SPELLS=[{id:'spell-mare',name:'Maré',family:'aquaticos',tier:0,attack:0,health:1,keywords:[],effect:'tideSpell',type:'spell',token:true,text:'Habilidade de custo zero. Escolha um aliado de qualquer família para receber atributos permanentes. Começa em +1/+1; Orca e Polvo aprimoram suas Marés até +5/+5. Não é animal, não forma tripla e descartar não concede ouro.'}];
+  const SPELLS=[{id:'spell-mare',name:'Maré',family:'aquaticos',tier:0,attack:0,health:1,keywords:[],effect:'tideSpell',type:'spell',token:true,text:'Habilidade de custo zero. Escolha um aliado de qualquer família para receber atributos permanentes. Começa em +1/+1; Orca e Polvo aprimoram suas Marés sem teto de balanceamento. Não é animal, não forma tripla e descartar não concede ouro.'}];
   SPELLS.forEach(c=>{INDEX[c.id]=c;});
-  for(const id of ['peixe','caranguejo','agua-viva','arraia','tubarao','orca','polvo','moreia','kraken','lobo','vaga-lume','fenrir','coruja','libelula','dragon-areia'])SHORT_TEXT[id]=INDEX[id].text;
   function economicTier(level){return Math.min(level,Math.max(2,level-1));}
   function economicDiscovery(u,level=2){const c=getCard(u);return {kind:'discover',tier:economicTier(level),atMost:true,family:c.family,exclude:[c.id],source:c.name};}
   function isSpell(u){return getCard(u)?.type==='spell';}
   function tidePower(p){return {attack:p.tide?.attack??1,health:p.tide?.health??1};}
+  function leviathanDamage(u){return Math.min(9999,(u.golden?2:1)*(3+2*(u.tidesReceived||0)));}
   function ensureTide(p){return p.tide??={attack:1,health:1,krakenUses:0};}
-  function reservedHand(state,p){return p.hand.length+(p.turnRewards?.length||0)+(p.id===state.humanId?(state.pendingRewards||0):(p.externalRecruit?.pendingRewards||0));}
-  function generateTides(state,p,n){for(let i=0;i<n&&reservedHand(state,p)<10;i++)p.hand.push(unit(state,'spell-mare'));}
-  function upgradeTides(p,a,h){const t=ensureTide(p);t.attack=Math.min(5,t.attack+a);t.health=Math.min(5,t.health+h);}
+  // A temporary reservation is never serialized, and applies equally to real plays and previews.
+  const tripleReservations=new WeakMap();
+  function reservedHand(state,p){return p.hand.length+(tripleReservations.get(p)||0)+(p.turnRewards?.length||0)+(p.id===state.humanId?(state.pendingRewards||0):(p.externalRecruit?.pendingRewards||0));}
+  function generateTides(state,p,n){let received=0;for(;received<n&&reservedHand(state,p)<10;received++)p.hand.push(unit(state,'spell-mare'));if(received<n&&p.id===state.humanId)appendLog(state,'Mão cheia ou reservada: '+(n-received)+' Maré(s) não recebida(s).');}
+  function upgradeTides(p,a,h){const t=ensureTide(p);t.attack=Math.min(9999,t.attack+a);t.health=Math.min(9999,t.health+h);}
   function castTideFor(state,p,index,targetUid){
     const spell=p.hand[index],target=p.board.find(u=>u.uid===targetUid);
     if(!isSpell(spell)||!target)return fail('Escolha um aliado do seu campo para receber a Maré.');
     const power=tidePower(p);p.hand.splice(index,1);
+    target.tidesReceived=Math.min(9999,(target.tidesReceived||0)+1);
     withBuffSource(spell,'spell','permanent',()=>buff(target,power.attack,power.health));
+    if(target.golden&&getCard(target).effect==='tideCrab')withBuffSource(target,'spellReaction','permanent',()=>buff(target,power.attack,power.health));
     for(const u of p.board){const e=getCard(u).effect,m=u.golden?2:1,used=u.tideUses||0;
-      const crab=e==='tideCrab'&&u===target&&used<1,shark=e==='tideShark'&&u===target&&used<3,ray=e==='tideRay'&&u!==target&&hasFamily(target,'aquaticos')&&used<3;
-      if(crab||shark||ray){u.tideUses=used+1;withBuffSource(u,'spellReaction','permanent',()=>buff(u,shark?2*m:ray?m:0,crab?2*m:ray?m:0));}
+      const crab=e==='tideCrab'&&u===target&&used<1,shark=e==='tideShark'&&u===target&&used<3,ray=e==='tideRay'&&u!==target&&hasFamily(target,'aquaticos');
+      if(crab||shark||ray){if(!ray)u.tideUses=used+1;withBuffSource(u,'spellReaction','permanent',()=>buff(u,shark?2*m:ray?m:0,crab?2*m:ray?m:0));}
     }
     const kraken=p.board.filter(u=>getCard(u).effect==='tideKraken').sort((a,b)=>Number(b.golden)-Number(a.golden))[0],t=ensureTide(p);
-    if(kraken&&hasFamily(target,'aquaticos')&&t.krakenUses<3){t.krakenUses++;const m=kraken.golden?2:1;withBuffSource(kraken,'spellReaction','permanent',()=>eligible(p.board,'aquaticos',target).forEach(u=>buff(u,m,m)));}
-    return ok('Maré: +'+power.attack+'/+'+power.health+' em '+getCard(target).name+'.');
+    if(kraken&&hasFamily(target,'aquaticos')&&t.krakenUses<3){t.krakenUses++;const m=kraken.golden?2:1;withBuffSource(kraken,'spellReaction','permanent',()=>eligible(p.board,'aquaticos',target).forEach(u=>buff(u,2*m,2*m)));}
+    const strength=target.golden&&getCard(target).effect==='tideCrab'?2:1;return ok('Maré: +'+(power.attack*strength)+'/+'+(power.health*strength)+' em '+getCard(target).name+'.');
   }
 
-  for(const id of ['pardal','pica-pau','pelicano','aguia','pavao','fenix','roc'])SHORT_TEXT[id]=INDEX[id].text;
+  // Explicit golden effects: counts, caps, keywords and numerical strength are independent.
+  const GOLDEN_TEXT={
+  "catSmall": "Ao jogar: escolha um Felino para receber +2 de ataque. Pode escolher este animal.",
+  "larva": "Último suspiro: invoca uma Larva 2/2. As invocações são básicas, sem herdar buffs.",
+  "tideFish": "Ao jogar: receba duas Marés.",
+  "birdSmall": "Ao jogar: escolha um aliado, inclusive este, para receber +2 de vida.",
+  "emberGrow": "Fim do turno: recebe +2 de ataque.",
+  "upgradeDiscount": "Ao jogar: reduza em 2 o custo da evolução atual da sua taverna, até o mínimo de zero. Não acumula para o próximo nível.",
+  "catMedium": "Ao jogar: escolha outro Felino para receber +4/+4.",
+  "wolfSupply": "Fim do turno: receba dois Canídeos aleatórios de até um nível abaixo da taverna, mínimo um, exceto Lobo Cinzento. Entrega na próxima taverna.",
+  "larvae": "Último suspiro: invoca duas Larvas 2/2. As invocações são básicas, sem herdar buffs.",
+  "tideCrab": "Provocar. Cada Maré aplicada a este animal concede o dobro dos atributos. A primeira por turno também concede +4 de vida permanente.",
+  "tideShrimp": "Depois que você jogar outro animal Aquático, receba duas Marés. Respeita as vagas da mão.",
+  "owl": "Ao jogar: descubra duas Aves até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia.",
+  "copper": "Ao jogar: escolha outro Dragão para receber +4/+4.",
+  "merchant": "Ao vender: recebe 4 moedas extras.",
+  "pantherGift": "Ao jogar: escolha outro aliado para receber +6/+4.",
+  "husky": "Ao jogar: seus até dois vizinhos Canídeos recebem +2/+2.",
+  "tideShark": "Ao receber uma Maré, ganha também +4 de ataque permanente, até três vezes por turno.",
+  "pelican": "Ao jogar: escolha outro aliado para receber +4 de vida. Se ele for Ave ou Aquático, também recebe +4 de ataque.",
+  "goldReserve": "Fim do turno: aumente seu limite de ouro em 2, até cinco acima do limite inicial da sala. O ouro adicional é reposto nas próximas rodadas.",
+  "tiger": "Ao jogar: seus outros Felinos recebem +4/+2.",
+  "alpha": "Fim do turno: seus vizinhos Canídeos recebem +4/+4.",
+  "insectSupply": "Fim do turno: receba dois Insetos aleatórios de até o nível da taverna, exceto Vaga-lume Solar. Entrega na próxima taverna.",
+  "tideOrca": "Ao jogar: suas Marés concedem +2/+2 adicional pelo resto da partida.",
+  "eagleFlock": "Ataque duplo. Depois que você jogar outra Ave, recebe +4/+2 permanente, até três vezes por turno.",
+  "coral": "Escudo. Fim do turno: recebe +2/+2 por outro Dragão aliado, até dois.",
+  "elephant": "Provocar. Ao jogar: escolha outro aliado para receber Provocar e +4 de vida.",
+  "lion": "Último suspiro: seus Felinos recebem +6/+6 neste combate.",
+  "cerberus": "Início do combate: seus vizinhos Canídeos recebem +8/+8.",
+  "whale": "Último suspiro: invoca dois Peixinhos 6/6. Cada invocação herda uma vez os buffs permanentes do invocador.",
+  "phoenixGift": "Renascer. Ao jogar: escolha outra Ave para receber +4/+4 e Renascer permanentes. Renascer não acumula cargas.",
+  "dragonSupply": "Fim do turno: receba dois Dragões aleatórios de até o nível da sua taverna na próxima rodada.",
+  "echoEnd": "Seus efeitos de fim do turno ativam três vezes. Apenas o maior multiplicador se aplica.",
+  "catDiscovery": "Escudo. Varredura. Ao jogar: descubra dois Felinos de nível três a cinco.",
+  "wolfDiscovery": "Ao jogar: descubra dois Canídeos de nível três até o nível da taverna (ou inferior se obtido cedo), exceto Fenrir. Fim do turno: prepare duas dessas descobertas para a próxima taverna.",
+  "queen": "Último suspiro: invoca três Soldados 8/8. Cada invocação herda uma vez os buffs permanentes do invocador.",
+  "leviathan": "Provocar. Último suspiro: causa 6 de dano a todos os inimigos, mais 4 por Maré usada neste animal. A tripla soma as Marés das três cópias.",
+  "roc": "Ataque duplo. Ao jogar: descubra duas Aves de nível três até sua taverna, sem ultrapassá-la, exceto Roc. Início do combate: as duas primeiras outras Aves recebem Escudo, +6/+6 e Ataque duplo neste combate.",
+  "ancient": "Ao jogar: seus outros Dragões recebem +4/+4. Fim do turno: seus outros Dragões recebem +2/+2.",
+  "echoStart": "Seus efeitos de início do combate ativam três vezes. Apenas o maior multiplicador se aplica.",
+  "desertCat": "Ao jogar: escolha um aliado de outra família para receber +2/+2.",
+  "ocelot": "Último suspiro: o primeiro aliado sobrevivente de cada lado recebe +2/+2 neste combate. Considera os lados antes das mortes simultâneas; não redistribui o bônus se faltar um lado.",
+  "catMentor": "Depois que você jogar um Felino, dê +2/+2 aos dois outros Felinos com menor vida que já estavam no campo.",
+  "jaguar": "Último suspiro: dois aliados de famílias diferentes recebem +8/+8 neste combate.",
+  "lioness": "Quando outro aliado morre, até três outros Felinos recebem o dobro de um sexto do ataque e da vida de recrutamento desta Leoa, arredondando cada fração para cima antes de dobrar. Bônus apenas neste combate.",
+  "pup": "Último suspiro: invoca um Lobinho 4/4. As invocações são básicas, sem herdar buffs.",
+  "jackal": "Último suspiro: seus Canídeos recebem +4 de ataque neste combate.",
+  "dingo": "Seus Canídeos invocados recebem +8/+8 neste combate.",
+  "coyote": "Último suspiro: invoca dois Lobinhos 6/6. As invocações são básicas, sem herdar buffs.",
+  "arcticFox": "Quando outro Canídeo morre, outros Canídeos recebem o dobro de um quarto do ataque e da vida de recrutamento desta Raposa, arredondando cada fração para cima antes de dobrar. Bônus apenas neste combate.",
+  "spiritWolf": "Último suspiro: invoca dois Lobos Espirituais 14/14 com Provocar. Cada invocação herda uma vez os buffs permanentes do invocador.",
+  "termite": "Ao jogar: escolha um Inseto para receber +2/+2. Pode escolher este animal.",
+  "dragonfly": "Ao jogar: descubra dois Insetos até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Libélula das Pontes.",
+  "scarab": "Seus Insetos invocados recebem +14/+14 e Escudo neste combate.",
+  "spider": "Início do combate: cada vizinho imediato, à esquerda e à direita, que for Inseto recebe Escudo e Peçonha.",
+  "moth": "Início do combate: seus outros Insetos recebem +12/+12. Os que tiverem Escudo ou Peçonha também recebem Renascer.",
+  "sellFry": "Ao vender: adicione dois Alevinos 2/2 sem habilidade à sua mão.",
+  "tideJelly": "Último suspiro: prepare duas Marés para a próxima taverna.",
+  "tideRay": "Sempre que você usar uma Maré em outro Aquático, recebe +2/+2 permanente.",
+  "tideOctopus": "Fim do turno: suas Marés concedem +2 de ataque adicional pelo resto da partida.",
+  "tideMoray": "Ao jogar: receba quatro Marés. Fim do turno: prepare quatro Marés para a próxima taverna.",
+  "tideKraken": "Ao jogar: receba quatro Marés. Nas primeiras três Marés usadas em Aquáticos por turno, os Aquáticos além do alvo recebem +4/+4, incluindo este Kraken. Apenas o Kraken mais forte reage.",
+  "hummingbird": "Ao jogar: receba duas renovações gratuitas. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +2 de ataque.",
+  "flamingo": "Último suspiro: invoca duas Plumas 6/4. As invocações são básicas, sem herdar buffs.",
+  "peacock": "Nas primeiras três outras Aves jogadas por turno, sua outra Ave de menor vida que já estava no campo recebe +4/+4. Se ela tiver Escudo ou Ataque duplo, também recebe +2 de ataque. Empates seguem a ordem do campo.",
+  "vulture": "Quando outro aliado é invocado ou renasce, ele e este recebem +12/+8 neste combate.",
+  "heron": "Início do combate: os dois primeiros aliados sem Renascer, de outras famílias diferentes, recebem Renascer e +10/+10.",
+  "moss": "Ao jogar: receba duas renovações gratuitas.",
+  "sand": "Último suspiro: na próxima taverna, descubra dois Dragões até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Dragão de Areia.",
+  "mist": "Ao jogar: escolha um aliado de outra família para receber +4/+4.",
+  "storm": "Sempre que jogar um animal de outra família, recebe +4/+4.",
+  "ruby": "Início do combate: causa 2 de dano a todos os inimigos por família diferente no grupo, até cinco famílias.",
+  "prismatic": "Depois que você jogar um animal de outra família, dê +2/+2 a um aliado que já estava no campo de cada família diferente, até cinco aliados.",
+  "boar": "Quando outro aliado morre, um aliado de outra família recebe +4/+2 neste combate.",
+  "echoPlay": "Seus efeitos Ao jogar ativam três vezes. Apenas o maior multiplicador se aplica.",
+  "echoDeath": "Seus Últimos suspiros ativam três vezes enquanto este aliado vive. Apenas o maior multiplicador se aplica.",
+  "bison": "Quando outro aliado morre, um aliado de cada outra família recebe +6/+8 neste combate."
+};
+  // Summon inheritance is opt-in per card; text and execution share the same flag.
   function getCardText(value,compact=false){
-    const c=getCard(value),text=compact?(SHORT_TEXT[c.id]||c.text):c.text;
-    if(value.golden&&c.effect==='roc')return c.text.replace('uma Ave','duas Aves').replace('+3/+3','+6/+6');
-    if(value.golden&&c.effect==='peacock')return c.text.replace('+2/+2','+4/+4').replace('+1 de ataque','+2 de ataque');
-    if(value.golden&&c.effect?.startsWith('tide')){
-      const texts={tideFish:'Ao jogar: receba duas Marés.',tideCrab:'Provocar. A primeira Maré recebida por turno também concede +4 de vida permanente.',tideJelly:'Último suspiro: prepare duas Marés para a próxima taverna.',tideRay:'Nas primeiras três Marés usadas em outros Aquáticos por turno, recebe +2/+2 permanente.',tideShark:'Ao receber uma Maré, ganha também +4 de ataque permanente, até três vezes por turno.',tideOrca:'Ao jogar: suas Marés concedem +2 de vida adicional pelo resto da partida, até cinco de vida por Maré.',tideOctopus:'Fim do turno: suas Marés concedem +2 de ataque adicional pelo resto da partida, até cinco de ataque por Maré.',tideMoray:'Ao jogar: receba duas Marés. Fim do turno: prepare duas Marés para a próxima taverna.',tideKraken:'Ao jogar: receba quatro Marés. Nas primeiras três Marés usadas em Aquáticos por turno, seus outros Aquáticos recebem +2/+2. Apenas o Kraken mais forte reage.'};
-      return texts[c.effect]||text;
-    }
-    if(value.golden&&['echoPlay','echoDeath','echoEnd','echoStart'].includes(c.effect))return text.replace('duas vezes','três vezes');
-    if(value.golden){
-      if(['owl','dragonfly','jellyfish','sand'].includes(c.effect))return c.text.replace('uma Ave','duas Aves').replace('um Inseto','dois Insetos').replace('um Aquático','dois Aquáticos').replace('um Dragão','dois Dragões');
-      if(c.effect==='sellFry')return 'Ao vender: adicione dois Alevinos 2/2 sem habilidade à sua mão.';
-      if(c.effect==='catDiscovery')return 'Escudo. Varredura. Ao jogar: descubra dois Felinos de nível três a cinco.';
-      if(c.effect==='wolfDiscovery')return text.replace('um Canídeo','dois Canídeos').replace('a mesma descoberta','duas dessas descobertas');
-      if(c.effect==='moss')return 'Ao jogar: receba duas renovações gratuitas.';
-      if(c.effect==='hummingbird')return 'Ao jogar: receba duas renovações gratuitas. Com pelo menos três famílias, um aliado de cada outra família recebe +2 de ataque.';
-      if(c.effect==='insectSupply')return text.replace('um Inseto aleatório','dois Insetos aleatórios');
-      if(c.effect==='wolfSupply')return text.replace('um Canídeo aleatório','dois Canídeos aleatórios');
-    }
-    // Target/summon counts are spelled out. Golden effects double numerical strength,
-    // not their target count, keyword charges or family composition bonuses.
-    return value.golden&&c.effect?text.replace(/\d+/g,n=>String(Number(n)*2)):text;
+    const c=getCard(value)||getCard(value?.id);let text=value.golden&&c.effect?GOLDEN_TEXT[c.effect]||c.text:c.text;
+    if(value.golden&&c.id==='tartaruga')text='Provocar. '+text;
+    if(c.keywords.includes('reborn')||['phoenixGift','heron','moth'].includes(c.effect))text+=' Renascer: volta com ataque básico normal/dourado e 1 de vida, sem buffs permanentes; uma carga.';
+    if(c.effect==='leviathan'&&value.tidesReceived!==undefined)text+=' Marés recebidas: '+value.tidesReceived+'. Dano atual: '+leviathanDamage(value)+'.';
+    return text;
   }
   const RECRUITS=CARDS.filter(c=>!c.token);
   const STRATEGIES=[
@@ -208,7 +238,7 @@
     {id:'canideos-morte',family:'canideos',name:'Matilha ancestral',plan:'invocação',core:['lobo-ancestral','coiote','raposa-artica','dingo','tatu','fenrir'],cycle:['filhote','chacal','husky']},
     {id:'insetos-enxame',family:'insetos',name:'Enxame nutrido',plan:'invocação',core:['rainha','rainha','escaravelho','casulo','tatu','vaga-lume'],cycle:['cupim','libelula','ornitorrinco']},
     {id:'insetos-carapaca',family:'insetos',name:'Carapaça venenosa',plan:'escudo, peçonha e início do combate',core:['casulo','besouro','aranha','louva-deus','mariposa','cervo'],cycle:['cupim','libelula','ornitorrinco']},
-    {id:'aquaticos-jogar',family:'aquaticos',name:'Marés de crescimento',plan:'Marés e crescimento coletivo',core:['kraken','moreia','arraia','polvo','tubarao','caranguejo'],cycle:['peixe','orca','pelicano']},
+    {id:'aquaticos-jogar',family:'aquaticos',name:'Marés de crescimento',plan:'Marés e crescimento coletivo',core:['kraken','camarao','moreia','arraia','polvo','caranguejo'],cycle:['peixe','orca','pelicano','cavalo-marinho']},
     {id:'aquaticos-morte',family:'aquaticos',name:'Profundezas explosivas',plan:'Marés e ao morrer',core:['leviata','baleia','agua-viva','moreia','tatu','kraken'],cycle:['peixe','pelicano','orca']},
     {id:'aves-ataque',family:'aves',name:'Bando de assalto',plan:'ciclos de Aves, escudos e ataques duplos',core:['roc','aguia','pavao','fenix','cervo','pelicano'],cycle:['beija-flor','coruja','pardal']},
     {id:'aves-retorno',family:'aves',name:'Ciclo das plumas',plan:'renascer e menagerie',core:['abutre','fenix','flamingo','tatu','garca','roc'],cycle:['beija-flor','coruja','elefante']},
@@ -217,8 +247,8 @@
     {id:'neutros-turno',family:'neutros',name:'Jardim dos ecos',plan:'fim do turno, economia e menagerie',core:['panda','dragon-coral','dragon-ancestral','capivara','lobo-alfa','ornitorrinco'],cycle:['elefante','coruja','beija-flor']},
     {id:'neutros-morte',family:'neutros',name:'Pacto dos retornos',plan:'morte e menagerie',core:['bisao','casulo','tatu','rainha','baleia','flamingo'],cycle:['beija-flor','coruja','elefante']}
   ];
-  const DEFAULT_RULES=Object.freeze({maxBoard:7,recruitSeconds:0});
-  function normalizeRules(r={}){return {maxBoard:Number.isInteger(r.maxBoard)&&r.maxBoard>=5&&r.maxBoard<=10?r.maxBoard:7,recruitSeconds:[0,60,120].includes(r.recruitSeconds)?r.recruitSeconds:0};}
+  const DEFAULT_RULES=Object.freeze({maxBoard:7,recruitSeconds:0,startingHealth:40,maxGold:10});
+  function normalizeRules(r={}){return {maxBoard:Number.isInteger(r.maxBoard)&&r.maxBoard>=5&&r.maxBoard<=10?r.maxBoard:7,recruitSeconds:[0,60,120].includes(r.recruitSeconds)?r.recruitSeconds:0,startingHealth:Number.isInteger(r.startingHealth)&&r.startingHealth>=10&&r.startingHealth<=100?r.startingHealth:40,maxGold:Number.isInteger(r.maxGold)&&r.maxGold>=5&&r.maxGold<=20?r.maxGold:10};}
   function boardLimit(value){return normalizeRules(value?.rules||{maxBoard:value?.boardLimit}).maxBoard;}
   const UPGRADE_COSTS=[0,5,7,8,9,10,0];
   const SHOP_SIZE=[0,3,4,4,5,5,6];
@@ -242,7 +272,7 @@
   function createUnit(cardId,uid,golden) {
     const c=INDEX[cardId];if(!c)throw new Error('Carta desconhecida: '+cardId);
     const u={uid:uid||'external-'+(++externalUid),cardId:c.id,attack:c.attack*(golden?2:1),health:c.health*(golden?2:1),golden:!!golden};
-    c.keywords.forEach(k=>u[k]=true);return u;
+    c.keywords.forEach(k=>u[k]=true);if(c.type!=='spell')u.tidesReceived=0;return u;
   }
   function unit(state,cardId,golden) {return createUnit(cardId,'u'+(++state.uid),golden);}
   function getHuman(state){return state.players.find(p=>p.id===state.humanId);}
@@ -317,12 +347,12 @@
       return score(b)-score(a);
     })[0]||null;
   }
-  function tideTargetScore(p,u){const e=getCard(u).effect,water=hasFamily(u,'aquaticos');return (u.shield?2:0)+(u.windfury?2:0)+(u.cleave?4:0)+(u.reborn?0.3:0)+(e==='whale'?3:0)+(e==='leviathan'?3:0)+(e==='tideCrab'&&!u.tideUses?2:0)+(e==='tideShark'&&(u.tideUses||0)<3?2:0)+(water?p.board.filter(v=>getCard(v).effect==='tideRay'&&v!==u&&(v.tideUses||0)<3).length*2:0)+(water&&p.board.some(v=>getCard(v).effect==='tideKraken')&&(p.tide?.krakenUses||0)<3?eligible(p.board,'aquaticos',u).length*2:0)+Math.log2(1+u.attack+u.health)*.1;}
-  function goldIncome(state,p){return Math.min(10,state.round+2)+(p.goldCap||10)-10;}
+  function tideTargetScore(p,u){const e=getCard(u).effect,water=hasFamily(u,'aquaticos');return (u.shield?2:0)+(u.windfury?2:0)+(u.cleave?4:0)+(u.reborn?0.3:0)+(e==='whale'?3:0)+(e==='leviathan'?8*(u.golden?2:1):0)+(e==='tideCrab'?(!u.tideUses?2:0)+(u.golden?tidePower(p).attack+tidePower(p).health:0):0)+(e==='tideShark'&&(u.tideUses||0)<3?2:0)+(water?p.board.filter(v=>getCard(v).effect==='tideRay'&&v!==u).length*2:0)+(water&&p.board.some(v=>getCard(v).effect==='tideKraken')&&(p.tide?.krakenUses||0)<3?eligible(p.board,'aquaticos',u).length*4:0)+Math.log2(1+u.attack+u.health)*.1;}
+  function goldIncome(state,p){const base=normalizeRules(state.rules).maxGold;return Math.min(base,state.round+2)+(p.goldCap??base)-base;}
   // Recruitment saves must not carry transient combat flags. Preserve permanent buffs.
   function normalizeState(state){
     state.rules=normalizeRules(state.rules);
-    for(const p of state.players){p.boardLimit=state.rules.maxBoard;p.goldCap??=10;p.turnRewards??=[];p.freeRefreshes??=0;ensureTide(p);
+    for(const p of state.players){p.boardLimit=state.rules.maxBoard;p.goldCap??=state.rules.maxGold;p.baseGoldCap=state.rules.maxGold;p.turnRewards??=[];p.freeRefreshes??=0;ensureTide(p);
       for(const u of p.board.concat(p.hand,p.shop)){delete u.swarm;delete u.combatSummon;if(!getCard(u).keywords.includes('cleave'))delete u.cleave;captureBuffHistory(u);}
     }
     if(!state.botView||state.botView.round!==state.round)captureBotView(state);
@@ -333,7 +363,7 @@
     if(PLAY_EFFECTS.has(c.effect))list.push('play');
     if(DEATH_EFFECTS.has(c.effect))list.push('death');
     if(END_EFFECTS.has(c.effect))list.push('end');
-    if(['catMentor','peacock','eagleFlock','storm','prismatic'].includes(c.effect))list.push('onPlay');
+    if(['catMentor','tideShrimp','peacock','eagleFlock','storm','prismatic'].includes(c.effect))list.push('onPlay');
     if(START_EFFECTS.has(c.effect))list.push('start');
     if(['lioness','arcticFox','boar','bison'].includes(c.effect))list.push('allyDeath');
     if(['dingo','scarab','vulture'].includes(c.effect))list.push('summon');
@@ -352,12 +382,12 @@
   // Compatibility for external simulators: no count-based family bonuses remain.
   function getSynergies(board) {return getFamilyCounts(board).map(f=>({...f,active:false,level:0}));}
   function recruitGuard(state,allowDiscovery){if(state.phase!=='recruit')return fail('Aguarde a fase de recrutamento.');if(!allowDiscovery&&state.discovery.length)return fail('Escolha primeiro a descoberta pendente.');return null;}
-  function fillShop(state,p){p.shop=[];const pool=RECRUITS.filter(c=>c.tier<=p.level);for(let i=0;i<SHOP_SIZE[p.level];i++)p.shop.push(unit(state,pick(state,pool).id));}
+  function fillShop(state,p,keep=false){if(!keep)p.shop=[];const pool=RECRUITS.filter(c=>c.tier<=p.level);while(p.shop.length<SHOP_SIZE[p.level])p.shop.push(unit(state,pick(state,pool).id));}
   function initPlayer(id,name,avatar,f){return {id,name,avatar,family:f,hp:40,level:1,gold:3,goldCap:10,turnRewards:[],tide:{attack:1,health:1,krakenUses:0},freeRefreshes:0,upgradeCost:5,board:[],hand:[],shop:[],frozen:false,dead:false,rank:null};}
   function createGame(options) {
     options=options||{};const seed=numberSeed(options.seed),rules=normalizeRules(options.rules);
     const state={version:1,rules,seed,rng:seed,uid:0,round:1,phase:'recruit',difficulty:['easy','normal','hard'].includes(options.difficulty)?options.difficulty:'normal',humanId:'human',opponentId:null,players:[initPlayer('human','Você','🧭','neutros'),...HEROES.map(h=>initPlayer(...h))],log:[],combat:null,discovery:[],pendingRewards:0,placement:null,pairings:[],lastOpponent:null};
-    state.players.forEach((p,i)=>{p.boardLimit=rules.maxBoard;if(i)p.strategy=STRATEGIES.filter(s=>s.family===p.family)[(seed+i)%2].id;fillShop(state,p);});schedule(state);captureBotView(state);appendLog(state,'A taverna abriu. Recrute seu primeiro animal!');return state;
+    state.players.forEach((p,i)=>{p.boardLimit=rules.maxBoard;p.hp=rules.startingHealth;p.goldCap=rules.maxGold;p.baseGoldCap=rules.maxGold;if(i&&Array.isArray(options.bots)&&['easy','normal','hard'].includes(options.bots[i-1]))p.botDifficulty=options.bots[i-1];if(i)p.strategy=STRATEGIES.filter(s=>s.family===p.family)[(seed+i)%2].id;fillShop(state,p);});schedule(state);captureBotView(state);appendLog(state,'A taverna abriu. Recrute seu primeiro animal!');return state;
   }
   function schedule(state){
     const alive=state.players.filter(p=>!p.dead),human=getHuman(state);
@@ -370,7 +400,7 @@
     let made=0;
     for(const c of RECRUITS.concat(INDEX['token-alevino'])){let matches=p.board.concat(p.hand).filter(u=>u.cardId===c.id&&!u.golden);
       while(matches.length>=3){const selected=matches.slice(0,3),ids=new Set(selected.map(u=>u.uid));
-        const g=unit(state,c.id,true);g.buffHistory=[];g.tideUses=Math.min(3,selected.reduce((n,u)=>n+(u.tideUses||0),0));g.birdUses=Math.min(3,selected.reduce((n,u)=>n+(u.birdUses||0),0));
+        const g=unit(state,c.id,true);g.buffHistory=[];g.tidesReceived=Math.min(9999,selected.reduce((n,u)=>n+(u.tidesReceived||0),0));g.tideUses=Math.min(3,selected.reduce((n,u)=>n+(u.tideUses||0),0));g.birdUses=Math.min(3,selected.reduce((n,u)=>n+(u.birdUses||0),0));
         for(const u of selected){captureBuffHistory(u);g.attack+=Math.max(0,u.attack-c.attack);g.health+=Math.max(0,u.health-c.health);if(u.taunt)g.taunt=true;if(u.reborn)g.reborn=true;
           for(const entry of u.buffHistory){rememberBuff(g,entry,entry.attack,entry.health);for(const keyword of entry.keywords)rememberBuff(g,entry,0,0,keyword);}
         }
@@ -390,9 +420,10 @@
   function battlecryBody(state,p,u,target){const c=getCard(u),m=u.golden?2:1,other=eligible(p.board,null,u);
     switch(c.effect){
       case 'catSmall':buff(target,m,0);break;
-      case 'tideFish':case 'tideMoray':generateTides(state,p,m);break;
+      case 'tideFish':generateTides(state,p,m);break;
+      case 'tideMoray':generateTides(state,p,2*m);break;
       case 'tideKraken':generateTides(state,p,2*m);break;
-      case 'tideOrca':upgradeTides(p,0,m);break;
+      case 'tideOrca':upgradeTides(p,m,m);break;
       case 'birdSmall':buff(target,0,m);break;
       case 'phoenixGift':if(target){buff(target,2*m,2*m);grantKeyword(target,'reborn');}break;
       case 'roc':for(let n=0;n<m;n++)enqueueDiscovery(state,p,{tier:p.level,minTier:Math.min(3,p.level),atMost:true,family:'aves',exclude:['roc'],source:c.name});break;
@@ -420,6 +451,7 @@
   function otherBirdTarget(p,source,played){return p.board.filter(v=>v!==source&&v!==played&&hasFamily(v,'aves')).sort((a,b)=>a.health-b.health)[0];}
   function onPlay(state,p,played){
     for(const u of eligible(p.board,null,played)){const c=getCard(u),m=u.golden?2:1;withBuffSource(u,'onPlay','permanent',()=>{switch(c.effect){
+      case 'tideShrimp':if(hasFamily(played,'aquaticos'))generateTides(state,p,m);break;
       case 'catMentor':if(hasFamily(played,'felinos'))eligible(p.board,'felinos',u).filter(v=>v!==played).sort((a,b)=>a.health-b.health).slice(0,2).forEach(v=>buff(v,m,m));break;
       case 'ray':if(hasFamily(played,'aquaticos'))buff(u,m,2*m);break;
       case 'kraken':if(hasFamily(played,'aquaticos'))eligible(p.board,'aquaticos',played).forEach(v=>buff(v,m,m));break;
@@ -448,16 +480,20 @@
     // Normal games never set externalPlayers and retain the original path.
     if(state.externalPlayers?.includes(p.id)&&state.externalActing!==p.id)
       return withRecruitPlayer(state,p.id,()=>enqueueDiscovery(state,p,spec));
-    if(p.id===state.humanId){const queue=discoveryQueue(state,p);if(p.hand.length+queue.length>=10)return;
+    if(p.id===state.humanId){const queue=discoveryQueue(state,p);if(p.hand.length+queue.length+(tripleReservations.get(p)||0)>=10)return;
       queue.push(spec);state.pendingRewards=queue.length;if(!state.discovery.length)offerDiscovery(state,p,spec);
-    }else if(p.hand.length<10){const choices=offerDiscovery(state,p,spec);const choice=p.botPolicy==='legacy'?choices.reduce((a,b)=>scoreUnit(p,b)>scoreUnit(p,a)?b:a):choices[botChooseDiscovery(state,p,choices)];p.hand.push(choice);checkTriples(state,p);}
+    }else if(p.hand.length+(tripleReservations.get(p)||0)<10){const choices=offerDiscovery(state,p,spec);const choice=p.botPolicy==='legacy'?choices.reduce((a,b)=>scoreUnit(p,b)>scoreUnit(p,a)?b:a):choices[botChooseDiscovery(state,p,choices)];p.hand.push(choice);checkTriples(state,p);}
+  }
+  function playedEffects(state,p,u,target){
+    if(u.tripleReward)tripleReservations.set(p,1);
+    try{battlecry(state,p,u,target);onPlay(state,p,u);}finally{tripleReservations.delete(p);}
   }
   function playFor(state,p,index,slot,targetUid){
     const u=p.hand[index];if(!u)return fail('Escolha uma carta da mão.');if(isSpell(u))return castTideFor(state,p,index,targetUid||bestPlayTarget(p,u)?.uid);if(p.board.length>=boardLimit(p))return fail('Seu campo está cheio. Venda um animal primeiro.');
     const target=targetUid?playTargets(p,u).find(v=>v.uid===targetUid):bestPlayTarget(p,u);
     if(targetUid&&!target)return fail('Esse aliado não pode receber esta habilidade.');
     p.hand.splice(index,1);const pos=Number.isInteger(slot)?Math.max(0,Math.min(slot,p.board.length)):p.board.length;p.board.splice(pos,0,u);
-    battlecry(state,p,u,target);onPlay(state,p,u);
+    playedEffects(state,p,u,target);
     if(u.tripleReward){delete u.tripleReward;enqueueDiscovery(state,p,{tier:Math.min(6,p.level+1),source:'Tripla dourada'});}
     return ok(getCard(u).name+' entrou no campo.'+(target?' Alvo: '+getCard(target).name+'.':''));
   }
@@ -518,12 +554,12 @@
     for(const u of sources){const c=getCard(u),m=u.golden?2:1;
       for(let repeat=0;repeat<repeats;repeat++)withBuffSource(u,'end','permanent',()=>{switch(c.effect){
         case 'tideOctopus':upgradeTides(p,m,0);break;
-        case 'tideMoray':for(let n=0;n<m;n++)queueTurnReward(state,p,{kind:'spell',cardId:'spell-mare',source:c.name});break;
+        case 'tideMoray':for(let n=0;n<2*m;n++)queueTurnReward(state,p,{kind:'spell',cardId:'spell-mare',source:c.name});break;
         case 'emberGrow':buff(u,m,0);break;
         case 'alpha':adjacentAllies(p.board,u).filter(v=>hasFamily(v,'canideos')).forEach(v=>buff(v,2*m,2*m));break;
         case 'coral':{const n=Math.min(2,eligible(p.board,'dragoes',u).length);buff(u,n*m,n*m);break;}
         case 'ancient':eligible(p.board,'dragoes',u).forEach(v=>buff(v,m,m));break;
-        case 'goldReserve':p.goldCap=Math.min(15,(p.goldCap||10)+m);break;
+        case 'goldReserve':p.goldCap=Math.min((p.baseGoldCap||10)+5,(p.goldCap||10)+m);break;
         case 'wolfSupply':case 'insectSupply':case 'dragonSupply':{
           const f=c.effect==='wolfSupply'?'canideos':c.effect==='insectSupply'?'insetos':'dragoes';
           const tier=c.effect==='wolfSupply'?Math.max(1,p.level-1):p.level;
@@ -546,7 +582,7 @@
       c.effect==='peacock'?synergyTargets.filter(v=>v.shield||v.windfury).length*3:
       c.effect==='echoEnd'?synergyTargets.filter(v=>END_EFFECTS.has(getCard(v).effect)).length*6:
       c.effect==='echoStart'?synergyTargets.filter(v=>START_EFFECTS.has(getCard(v).effect)).length*7:
-      c.effect==='goldReserve'?((p.goldCap||10)<15?8:-20):0;
+      c.effect==='goldReserve'?((p.goldCap||10)<(p.baseGoldCap||10)+5?8:-20):0;
     return u.attack+u.health*.9+c.tier*.7+(hasFamily(u,p.family)?3+same*(mixed?.6:1.5):0)+(u.golden?8:0)+(u.shield?5:0)+(u.cleave?7:0)+(u.poisonous?10:0)+(u.reborn?4:0)+(u.windfury?4:0)+synergy+role;
   }
   function botTidePlan(ctx,p,card){
@@ -574,16 +610,17 @@
       if(effect==='ancient')stats+=other.filter(v=>hasFamily(v,'dragoes')).length*2*m*end;
       if(effect==='coral')stats+=Math.min(2,other.filter(v=>hasFamily(v,'dragoes')).length)*2*m*end*1.25;
       if(effect==='alpha')stats+=adjacentAllies(board,u).filter(v=>hasFamily(v,'canideos')).length*4*m*end;
-      if(effect==='goldReserve')economy+=Math.min(15-(p.goldCap||10),m*end)*4;
+      if(effect==='goldReserve')economy+=Math.min((p.baseGoldCap||10)+5-(p.goldCap||10),m*end)*4;
       if(effect==='wolfSupply'||effect==='insectSupply')economy+=Math.min(10-p.hand.length,m*end)*4;
       if(effect==='dragonSupply'||effect==='wolfDiscovery')economy+=Math.min(10-p.hand.length,m*end)*(effect==='wolfDiscovery'?7:6);
       if(effect==='catMentor')cycles+=Math.min(2,other.filter(v=>hasFamily(v,'felinos')).length)*2*m;
-      if(effect==='tideKraken')cycles+=Math.max(0,board.filter(v=>hasFamily(v,'aquaticos')).length-1)*2*m*Math.min(3,1+board.filter(v=>['tideMoray','tideJelly'].includes(getCard(v).effect)).length);
-      if(effect==='tideMoray')stats+=Math.min(10-p.hand.length,m*end)*(tidePower(p).attack+tidePower(p).health);
-      if(effect==='tideOctopus')cycles+=(5-tidePower(p).attack)*m*end;
+      if(effect==='tideKraken')cycles+=Math.max(0,board.filter(v=>hasFamily(v,'aquaticos')).length-1)*4*m*Math.min(3,1+board.filter(v=>['tideMoray','tideJelly'].includes(getCard(v).effect)).length);
+      if(effect==='tideMoray')stats+=Math.min(Math.max(0,10-p.hand.length),2*m*end)*(tidePower(p).attack+tidePower(p).health);
+      if(effect==='tideShrimp')cycles+=m*(tidePower(p).attack+tidePower(p).health)*Math.min(2,other.filter(v=>hasFamily(v,'aquaticos')).length);
+      if(effect==='tideOctopus')cycles+=m*end*Math.min(4,1+other.filter(v=>['tideShrimp','tideMoray','tideJelly'].includes(getCard(v).effect)).length);
       if(effect==='tideJelly')stats+=m*triggerMultiplier(board,'echoDeath')*(tidePower(p).attack+tidePower(p).health)*.7;
       if(effect==='tideCrab'||effect==='tideShark')cycles+=2*m;
-      if(effect==='tideRay')cycles+=2.5*m;
+      if(effect==='tideRay')cycles+=2*m*Math.min(6,1+other.reduce((n,v)=>n+(['tideShrimp','tideMoray'].includes(getCard(v).effect)?2*(v.golden?2:1):getCard(v).effect==='tideJelly'?1:0),0));
       if(effect==='peacock'&&other.some(v=>hasFamily(v,'aves')))cycles+=5*m;
       if(effect==='eagleFlock')cycles+=3*m;
       if(effect==='storm')cycles+=4*m;
@@ -608,7 +645,7 @@
     const b=p.board,death=1+(triggerMultiplier(b,'echoDeath')-1)*.75,start=triggerMultiplier(b,'echoStart');let value=b.reduce((n,u)=>n+botBody(u),0);
     const spawned=b.reduce((n,u)=>n+(BOT_SUMMONS[getCard(u).effect]?.[0]||0)+(u.reborn?1:0),0)*death;
     for(const u of b){const c=getCard(u),m=u.golden?2:1,other=b.filter(v=>v!==u),family=other.filter(v=>hasFamily(v,c.family)),summon=BOT_SUMMONS[c.effect];
-      if(summon){const bonus=Math.max(0,u.attack-c.attack*m)+Math.max(0,u.health-c.health*m);value+=summon[0]*(summon[1]*m+summon[2]*m+bonus)*death*.8;}
+      if(summon){const bonus=c.inheritSummonBuffs===true?Math.max(0,u.attack-c.attack*m)+Math.max(0,u.health-c.health*m):0;value+=summon[0]*(summon[1]*m+summon[2]*m+bonus)*death*.8;}
       if(c.effect==='scarab')value+=Math.min(7,b.reduce((n,v)=>n+(hasFamily(v,'insetos')?BOT_SUMMONS[getCard(v).effect]?.[0]||0:0)+(hasFamily(v,'insetos')&&v.reborn?1:0),0))*13*m*death;
       if(c.effect==='dingo')value+=Math.min(6,b.reduce((n,v)=>n+(hasFamily(v,'canideos')?BOT_SUMMONS[getCard(v).effect]?.[0]||0:0),0))*7*m*death;
       if(c.effect==='vulture')value+=Math.min(8,spawned)*13*m;
@@ -616,10 +653,10 @@
       if(c.effect==='jackal')value+=family.length*1.5*m*death;
       if(c.effect==='octopus')value+=family.length*3.8*m*death;
       if(c.effect==='jaguar')value+=Math.min(2,uniqueFamilies(other).length)*6*m*death;
-      if(c.effect==='ocelot'&&b.indexOf(u)<b.length-1)value+=3*m*death;
-      if(c.effect==='leviathan')value+=Math.ceil(u.health/4)*4*death;
-      if(c.effect==='arcticFox')value+=family.length*Math.min(4,family.length)*((u.attack+u.health)/4)*.55;
-      if(c.effect==='lioness')value+=Math.min(3,family.length)*Math.min(4,other.length)*(u.attack+u.health)/6*.6;
+      if(c.effect==='ocelot')value+=3*death*((b.indexOf(u)<b.length-1?1:0)+(u.golden&&b.indexOf(u)>0?1:0));
+      if(c.effect==='leviathan')value+=leviathanDamage(u)*4*death;
+      if(c.effect==='arcticFox')value+=family.length*Math.min(4,family.length)*(Math.ceil(u.attack/4)+Math.ceil(u.health/4))*m*.55;
+      if(c.effect==='lioness')value+=Math.min(3,family.length)*Math.min(4,other.length)*(Math.ceil(u.attack/6)+Math.ceil(u.health/6))*m*.6;
       if(c.effect==='bison')value+=uniqueFamilies(other,null,c.family).length*18*m;
       if(c.effect==='moray')value+=Math.min(9,other.length+spawned)*1.8*m;
       if(c.effect==='shark')value+=Math.min(9,other.length+spawned)*1.1*m;
@@ -629,7 +666,7 @@
       if(c.effect==='heron')value+=Math.min(2,uniqueFamilies(other,null,c.family).length)*(12*m*start+7);
       if(c.effect==='ruby')value+=Math.min(5,uniqueFamilies(b).length)*4*m*start;
       if(c.effect==='cerberus')value+=adjacentAllies(b,u).filter(v=>hasFamily(v,'canideos')).length*7*m*start;
-      if(c.effect==='spider'){const target=b[b.indexOf(u)+1];if(target&&hasFamily(target,'insetos'))value+=(target.poisonous?0:22)+(target.shield?0:10);}
+      if(c.effect==='spider')for(const target of (u.golden?adjacentAllies(b,u):[b[b.indexOf(u)+1]]))if(target&&hasFamily(target,'insetos'))value+=(target.poisonous?0:22)+(target.shield?0:10);
     }
     return value;
   }
@@ -643,7 +680,7 @@
     const positional=b=>b.reduce((value,u,i)=>{
       const e=getCard(u).effect,m=u.golden?2:1;
       if(e==='alpha'||e==='cerberus')return value+[b[i-1],b[i+1]].filter(v=>v&&hasFamily(v,'canideos')).length*(e==='alpha'?12:8)*m;
-      const v=b[i+1];if(e==='ocelot'&&v)value+=3*m*(1+(v.shield?.5:0)+(v.windfury?.5:0));return value+(e==='spider'&&v&&hasFamily(v,'insetos')?(v.poisonous?0:22)+(v.shield?0:10):0);
+      for(const v of (u.golden?[b[i-1],b[i+1]]:[b[i+1]]).filter(Boolean)){if(e==='ocelot')value+=3*(1+(v.shield?.5:0)+(v.windfury?.5:0));if(e==='spider'&&hasFamily(v,'insetos'))value+=(v.poisonous?0:22)+(v.shield?0:10);}return value;
     },0);
     let value=positional(best);
     if(best.some(u=>['alpha','cerberus','spider','ocelot'].includes(getCard(u).effect)))for(let pass=0;pass<2;pass++){let found=null,next=value;for(let i=0;i<best.length;i++)for(let j=i+1;j<best.length;j++){const trial=best.slice();[trial[i],trial[j]]=[trial[j],trial[i]];const v=positional(trial);if(v>next+.01){found=trial;next=v;}}if(!found)break;best=found;value=next;}
@@ -701,7 +738,7 @@
       for(const target of targetList)for(const slot of slots){
         const q=botPlayer(prepared),random={...preparedState,players:[q],discovery:[],rewardQueue:[],log:[]};
         const u=q.hand.find(v=>v.uid===playable.uid);q.hand=q.hand.filter(v=>v!==u);q.board.splice(slot,0,u);
-        battlecry(random,q,u,target?q.board.find(v=>v.uid===target):null);onPlay(random,q,u);
+        playedEffects(random,q,u,target?q.board.find(v=>v.uid===target):null);
         q.board=botOrder(q.board);const reward=u.tripleReward?7+Math.min(6,q.level+1)*2:0;delete u.tripleReward;
         const pair=duplicates===2&&!source.golden&&q.board.concat(q.hand).filter(v=>v.cardId===source.cardId&&!v.golden).length===2?2+q.level*.5:0;
         const discoveryValue=random.rewardQueue.reduce((n,r)=>n+4+r.tier*1.2,0);
@@ -730,7 +767,7 @@
     if(!choices.length)return 0;const ctx=botContext(state,p);
     return choices.map((u,i)=>({i,plan:botPlanCard(ctx,p,u)})).sort((a,b)=>(b.plan?.quick||0)-(a.plan?.quick||0))[0].i;
   }
-  const COMPOSITION_CATALOG=[{"id":"felinos-jogar","name":"Ao jogar / Felinos","mechanism":"ao-jogar","family":"felinos","menagerie":false,"keys":["sucuarana","sagui"]},{"id":"felinos-morte","name":"Ao morrer / Felinos","mechanism":"ao-morrer","family":"felinos","menagerie":false,"keys":["leoa","tatu"]},{"id":"canideos-turno","name":"Fim do turno / Canídeos","mechanism":"fim-turno","family":"canideos","menagerie":false,"keys":["lobo-alfa","fenrir","panda"]},{"id":"canideos-inicio","name":"Início do combate / Canídeos","mechanism":"inicio-combate","family":"canideos","menagerie":false,"keys":["cerbero","cervo"]},{"id":"canideos-morte","name":"Ao morrer / Canídeos","mechanism":"ao-morrer","family":"canideos","menagerie":false,"keys":["dingo","raposa-artica","tatu"]},{"id":"insetos-enxame","name":"Ao morrer / Insetos","mechanism":"ao-morrer","family":"insetos","menagerie":false,"keys":["escaravelho","tatu"]},{"id":"insetos-carapaca","name":"Início do combate / Insetos","mechanism":"inicio-combate","family":"insetos","menagerie":false,"keys":["aranha","mariposa","cervo"]},{"id":"insetos-jogar","name":"Ao jogar / Insetos","mechanism":"ao-jogar","family":"insetos","menagerie":false,"keys":["sagui","vaga-lume"]},{"id":"aquaticos-jogar","name":"Marés / Aquáticos","mechanism":"mares","family":"aquaticos","menagerie":false,"keys":["moreia","kraken"]},{"id":"aquaticos-morte","name":"Marés + Ao morrer / Aquáticos","mechanism":"ao-morrer","family":"aquaticos","menagerie":false,"keys":["baleia","leviata","tatu"]},{"id":"aves-ataque","name":"Início + Ataque duplo / Aves","mechanism":"inicio-combate","family":"aves","menagerie":false,"keys":["roc","pavao","cervo"]},{"id":"aves-retorno","name":"Invocação + Renascer / Aves","mechanism":"invocacao","family":"aves","menagerie":false,"keys":["abutre","garca"]},{"id":"dragoes-turno","name":"Fim do turno / Dragões","mechanism":"fim-turno","family":"dragoes","menagerie":false,"keys":["dragon-coral","dragon-ancestral","panda"]},{"id":"menagerie-dragoes-jogar","name":"Ao jogar / Menagerie · Dragões","mechanism":"ao-jogar","family":null,"menagerie":true,"keys":["dragon-tempestade","dragon-prismatico","sagui"]},{"id":"menagerie-dragoes-inicio","name":"Início do combate / Menagerie · Dragões","mechanism":"inicio-combate","family":null,"menagerie":true,"keys":["dragon-rubi","cervo"]},{"id":"menagerie-aves-retorno","name":"Renascer / Menagerie · Aves","mechanism":"invocacao","family":null,"menagerie":true,"keys":["garca","abutre"]},{"id":"menagerie-morte","name":"Ao morrer / Menagerie","mechanism":"ao-morrer","family":null,"menagerie":true,"keys":["bisao","tatu"]},{"id":"menagerie-turno","name":"Fim do turno / Menagerie","mechanism":"fim-turno","family":null,"menagerie":true,"keys":["panda"]},{"id":"menagerie-jogar","name":"Ao jogar / Menagerie","mechanism":"ao-jogar","family":null,"menagerie":true,"keys":["sagui"]},{"id":"formacao","name":"Tempo / Em formação","mechanism":"tempo","family":null,"menagerie":false,"keys":[]}];
+  const COMPOSITION_CATALOG=[{"id":"felinos-jogar","name":"Ao jogar / Felinos","mechanism":"ao-jogar","family":"felinos","menagerie":false,"keys":["sucuarana","sagui"]},{"id":"felinos-morte","name":"Ao morrer / Felinos","mechanism":"ao-morrer","family":"felinos","menagerie":false,"keys":["leoa","tatu"]},{"id":"canideos-turno","name":"Fim do turno / Canídeos","mechanism":"fim-turno","family":"canideos","menagerie":false,"keys":["lobo-alfa","fenrir","panda"]},{"id":"canideos-inicio","name":"Início do combate / Canídeos","mechanism":"inicio-combate","family":"canideos","menagerie":false,"keys":["cerbero","cervo"]},{"id":"canideos-morte","name":"Ao morrer / Canídeos","mechanism":"ao-morrer","family":"canideos","menagerie":false,"keys":["dingo","raposa-artica","tatu"]},{"id":"insetos-enxame","name":"Ao morrer / Insetos","mechanism":"ao-morrer","family":"insetos","menagerie":false,"keys":["escaravelho","tatu"]},{"id":"insetos-carapaca","name":"Início do combate / Insetos","mechanism":"inicio-combate","family":"insetos","menagerie":false,"keys":["aranha","mariposa","cervo"]},{"id":"insetos-jogar","name":"Ao jogar / Insetos","mechanism":"ao-jogar","family":"insetos","menagerie":false,"keys":["sagui","vaga-lume"]},{"id":"aquaticos-jogar","name":"Marés / Aquáticos","mechanism":"mares","family":"aquaticos","menagerie":false,"keys":["camarao","moreia","kraken"]},{"id":"aquaticos-morte","name":"Marés + Ao morrer / Aquáticos","mechanism":"ao-morrer","family":"aquaticos","menagerie":false,"keys":["baleia","leviata","tatu"]},{"id":"aves-ataque","name":"Início + Ataque duplo / Aves","mechanism":"inicio-combate","family":"aves","menagerie":false,"keys":["roc","pavao","cervo"]},{"id":"aves-retorno","name":"Invocação + Renascer / Aves","mechanism":"invocacao","family":"aves","menagerie":false,"keys":["abutre","garca"]},{"id":"dragoes-turno","name":"Fim do turno / Dragões","mechanism":"fim-turno","family":"dragoes","menagerie":false,"keys":["dragon-coral","dragon-ancestral","panda"]},{"id":"menagerie-dragoes-jogar","name":"Ao jogar / Menagerie · Dragões","mechanism":"ao-jogar","family":null,"menagerie":true,"keys":["dragon-tempestade","dragon-prismatico","sagui"]},{"id":"menagerie-dragoes-inicio","name":"Início do combate / Menagerie · Dragões","mechanism":"inicio-combate","family":null,"menagerie":true,"keys":["dragon-rubi","cervo"]},{"id":"menagerie-aves-retorno","name":"Renascer / Menagerie · Aves","mechanism":"invocacao","family":null,"menagerie":true,"keys":["garca","abutre"]},{"id":"menagerie-morte","name":"Ao morrer / Menagerie","mechanism":"ao-morrer","family":null,"menagerie":true,"keys":["bisao","tatu"]},{"id":"menagerie-turno","name":"Fim do turno / Menagerie","mechanism":"fim-turno","family":null,"menagerie":true,"keys":["panda"]},{"id":"menagerie-jogar","name":"Ao jogar / Menagerie","mechanism":"ao-jogar","family":null,"menagerie":true,"keys":["sagui"]},{"id":"formacao","name":"Tempo / Em formação","mechanism":"tempo","family":null,"menagerie":false,"keys":[]}];
   function classifyComposition(board,E){
  const has=id=>board.some(u=>u.cardId===id),fam=f=>board.filter(u=>E.hasFamily(u,f)).length;
  const any=ids=>ids.some(has),skills=u=>E.getCardSkills(u),death=f=>board.filter(u=>skills(u).includes('death')&&(!f||E.hasFamily(u,f))).length;
@@ -745,7 +782,7 @@
   'insetos-enxame':fam('insetos')>=3&&death('insetos')>=1&&any(['escaravelho','tatu']),
   'insetos-carapaca':fam('insetos')>=3&&any(['aranha','mariposa']),
   'insetos-jogar':fam('insetos')>=3&&has('sagui')&&has('vaga-lume')&&any(['louva-deus','besouro','casulo','aranha','mariposa']),
-  'aquaticos-jogar':fam('aquaticos')>=3&&any(['arraia','kraken','moreia']),
+  'aquaticos-jogar':fam('aquaticos')>=3&&any(['camarao','arraia','kraken','moreia']),
   'aquaticos-morte':fam('aquaticos')>=3&&death('aquaticos')>=1&&any(['baleia','leviata','tatu']),
   'aves-ataque':fam('aves')>=3&&any(['roc','pavao']),
   'aves-retorno':fam('aves')>=3&&returns>=1&&any(['abutre','garca']),
@@ -796,6 +833,11 @@
     report.reordered=p.board.some((u,i)=>u.uid!==original[i].uid);
   }
   function botRecruit(state,p){
+    const difficulty=state.difficulty;
+    try{if(['easy','normal','hard'].includes(p.botDifficulty))state.difficulty=p.botDifficulty;return botRecruitCore(state,p);}
+    finally{state.difficulty=difficulty;}
+  }
+  function botRecruitCore(state,p){
     if(p.dead||state.phase!=='recruit')return null;
     const ctx=botContext(state,p),report={policy:'search-v2-cards',round:state.round,buys:0,plays:0,sales:0,rolls:0,upgrades:0,sequences:0,combats:0,evaluations:0,cards:[],positionGain:0,reordered:false,planBefore:botComposition(p)};
     p.frozen=false;let steps=0;
@@ -899,29 +941,29 @@
     function summon(side,id,attack,health,index,origin='card',summoner){
       if(boards[side].length>=capacity)return false;
       const u=createUnit(id,'summon-'+side+'-'+(++serial));u.attack=attack;u.health=health;u.baseAttack=attack;u.baseHealth=health;u.buffHistory=[];u.combatSummon=true;
-      // Summons inherit recruitment buffs once, including family larvae. Rebirth is separate.
-      const bonus=permanentBonuses[side].get(summoner?.uid)||[0,0];withBuffSource({id:'inherit:'+(summoner?.cardId||id),name:'Herança de '+(summoner?getCard(summoner).name:getCard(u).name)},'inherit','combat',()=>buff(u,bonus[0],bonus[1]));
+      // Only explicitly marked cards pass permanent stats to summons. Keywords and counters never transfer.
+      const bonus=getCard(summoner)?.inheritSummonBuffs===true?(permanentBonuses[side].get(summoner.uid)||[0,0]):[0,0];withBuffSource({id:'inherit:'+(summoner?.cardId||id),name:'Herança de '+(summoner?getCard(summoner).name:getCard(u).name)},'inherit','combat',()=>buff(u,bonus[0],bonus[1]));
       insertSummon(side,u,index);onSummon(side,u,summoner);record('summon',(summoner?getCard(summoner).name+' · ':'')+(origin==='synergy'?'Sinergia dos insetos':'Último suspiro')+': invoca '+getCard(u).name+' '+u.attack+'/'+u.health+'.',summoner?.uid,u.uid,origin);return true;
     }
     function onDeath(side,dead){
       for(const source of living(side)){if(source.health<=0)continue;const c=getCard(source),m=source.golden?2:1;withBuffSource(source,'allyDeath','combat',()=>{switch(c.effect){
         case 'shark':buff(source,2*m,0);break;
-        case 'lioness':{const bonus=permanentBonuses[side].get(source.uid)||[0,0],a=Math.ceil((c.attack*m+bonus[0])/6),h=Math.ceil((c.health*m+bonus[1])/6);shuffle(random,living(side).filter(v=>v!==source&&hasFamily(v,'felinos'))).slice(0,3).forEach(v=>buff(v,a,h));break;}
-        case 'arcticFox':if(hasFamily(dead,'canideos')){const bonus=permanentBonuses[side].get(source.uid)||[0,0],a=Math.ceil((c.attack*m+bonus[0])/4),h=Math.ceil((c.health*m+bonus[1])/4);living(side).filter(v=>v!==source&&hasFamily(v,'canideos')).forEach(v=>buff(v,a,h));}break;
+        case 'lioness':{const bonus=permanentBonuses[side].get(source.uid)||[0,0],a=m*Math.ceil((c.attack*m+bonus[0])/6),h=m*Math.ceil((c.health*m+bonus[1])/6);shuffle(random,living(side).filter(v=>v!==source&&hasFamily(v,'felinos'))).slice(0,3).forEach(v=>buff(v,a,h));break;}
+        case 'arcticFox':if(hasFamily(dead,'canideos')){const bonus=permanentBonuses[side].get(source.uid)||[0,0],a=m*Math.ceil((c.attack*m+bonus[0])/4),h=m*Math.ceil((c.health*m+bonus[1])/4);living(side).filter(v=>v!==source&&hasFamily(v,'canideos')).forEach(v=>buff(v,a,h));}break;
         case 'moray':{const target=pick(random,living(1-side));hit(target,2*m,null);break;}
         case 'boar':buffRandom(random,living(side).filter(v=>foreignTo(v,c.family)),2*m,m);break;
         case 'bison':uniqueFamilies(shuffle(random,living(side)),null,c.family).forEach(v=>buff(v,3*m,4*m));break;
       }});}
     }
-    function deathrattle(side,u,index,right){return withBuffSource(u,'death','combat',()=>deathrattleBody(side,u,index,right));}
-    function deathrattleBody(side,u,index,right){const c=getCard(u),m=u.golden?2:1;switch(c.effect){
+    function deathrattle(side,u,index,right,left){return withBuffSource(u,'death','combat',()=>deathrattleBody(side,u,index,right,left));}
+    function deathrattleBody(side,u,index,right,left){const c=getCard(u),m=u.golden?2:1;switch(c.effect){
       case 'larva':summon(side,'token-larva',m,m,index,'card',u);break;
       case 'larvae':for(let n=0;n<2;n++)summon(side,'token-larva',m,m,index+n,'card',u);break;
       case 'lion':living(side).filter(v=>hasFamily(v,'felinos')).forEach(v=>buff(v,3*m,3*m));record('buff','O último rugido fortaleceu os felinos.');break;
       case 'whale':for(let n=0;n<2;n++)summon(side,'token-peixe',3*m,3*m,index+n,'card',u);break;
       case 'queen':for(let n=0;n<3;n++)summon(side,'token-soldado',4*m,4*m,index+n,'card',u);break;
-      case 'leviathan':{const bonus=permanentBonuses[side].get(u.uid)||[0,0],damage=Math.ceil((c.health*m+bonus[1])/4);living(1-side).forEach(v=>hit(v,damage,null));record('effect','Leviatã atingiu todos os inimigos com '+damage+' de dano.',u.uid);break;}
-      case 'ocelot':buff(right.map(id=>living(side).find(v=>v.uid===id)).find(Boolean),2*m,2*m);break;
+      case 'leviathan':{const damage=leviathanDamage(u);living(1-side).forEach(v=>hit(v,damage,null));record('effect','Leviatã atingiu todos os inimigos com '+damage+' de dano.',u.uid);break;}
+      case 'ocelot':for(const ids of (u.golden?[right,left]:[right]))buff(ids.map(id=>living(side).find(v=>v.uid===id)).find(Boolean),2,2);break;
       case 'jaguar':uniqueFamilies(shuffle(random,living(side))).slice(0,2).forEach(v=>buff(v,4*m,4*m));break;
       case 'pup':summon(side,'token-lobinho',2*m,2*m,index,'card',u);break;
       case 'jackal':living(side).filter(v=>hasFamily(v,'canideos')).forEach(v=>buff(v,2*m,0));break;
@@ -939,16 +981,16 @@
     function deaths(){
       let loop=0;
       while(loop++<50){const dead=[];
-        for(let side=0;side<2;side++)boards[side].forEach((u,index)=>{if(u.health<=0)dead.push({side,u,index,right:boards[side].slice(index+1).map(v=>v.uid)});});
+        for(let side=0;side<2;side++)boards[side].forEach((u,index)=>{if(u.health<=0)dead.push({side,u,index,right:boards[side].slice(index+1).map(v=>v.uid),left:boards[side].slice(0,index).reverse().map(v=>v.uid)});});
         if(!dead.length)return;
         for(let side=0;side<2;side++)boards[side]=boards[side].filter(u=>u.health>0);
         // Only auras surviving the simultaneous death batch can repeat its deathrattles.
         const repeats=boards.map(board=>triggerMultiplier(board,'echoDeath'));
-        for(const {side,u,index,right} of dead){const c=getCard(u);
+        for(const {side,u,index,right,left} of dead){const c=getCard(u);
           record('death',c.name+' caiu.',null,u.uid);
           onDeath(side,u);
           if(u.reborn&&boards[side].length<capacity){const reborn=createUnit(u.cardId,'reborn-'+side+'-'+(++serial),u.golden);reborn.health=1;reborn.baseHealth=1;reborn.buffHistory=[];reborn.reborn=false;reborn.combatSummon=true;insertSummon(side,reborn,index);onSummon(side,reborn);record('reborn',c.name+' renasceu.',null,reborn.uid);}
-          for(let n=0;n<repeats[side];n++)deathrattle(side,u,index,right);
+          for(let n=0;n<repeats[side];n++)deathrattle(side,u,index,right,left);
         }
       }
     }
@@ -959,7 +1001,7 @@
     for(const effect of ['spider','heron','roc','moth','cerberus'])for(let side=0;side<2;side++)for(const u of boards[side]){
       if(getCard(u).effect!==effect)continue;const m=u.golden?2:1;
       for(let repeat=0;repeat<openingRepeats[side];repeat++)withBuffSource(u,'start','combat',()=>{
-      if(effect==='spider'){const next=boards[side][boards[side].indexOf(u)+1];if(next&&hasFamily(next,'insetos')){grantKeyword(next,'shield');grantKeyword(next,'poisonous');}}
+      if(effect==='spider')for(const next of (u.golden?adjacentAllies(boards[side],u):[boards[side][boards[side].indexOf(u)+1]]))if(next&&hasFamily(next,'insetos')){grantKeyword(next,'shield');grantKeyword(next,'poisonous');}
       if(effect==='heron')uniqueFamilies(eligible(boards[side],null,u).filter(v=>!v.reborn),null,'aves').slice(0,2).forEach(v=>{grantKeyword(v,'reborn');buff(v,5*m,5*m);});
       if(effect==='roc')eligible(boards[side],'aves',u).slice(0,2).forEach(v=>{grantKeyword(v,'shield');grantKeyword(v,'windfury');buff(v,3*m,3*m);});
       if(effect==='moth')eligible(boards[side],'insetos',u).forEach(v=>{buff(v,6*m,6*m);if(v.shield||v.poisonous)grantKeyword(v,'reborn');});
@@ -1048,7 +1090,7 @@
     if(state.phase!=='combat')return fail('O combate ainda não terminou.');
     if(state.placement&&(!options.spectator||state.players.filter(p=>!p.dead).length<=1||state.tiebreak)){state.phase='finished';return ok(state.placement===1?'Você é o campeão dos reinos!':'Você terminou em '+state.placement+'º lugar.');}
     delete state.recruitClock;state.round++;state.phase='recruit';state.combat=null;state.discovery=[];state.pendingRewards=0;state.rewardQueue=[];state.discoverySource='';
-    for(const p of state.players.filter(p=>!p.dead)){p.gold=goldIncome(state,p);ensureTide(p).krakenUses=0;for(const u of p.board.concat(p.hand)){if(u.tideUses!==undefined)u.tideUses=0;if(u.birdUses!==undefined)u.birdUses=0;}if(p.level<6)p.upgradeCost=Math.max(0,p.upgradeCost-1);if(p.frozen){p.frozen=false;}else fillShop(state,p);deliverTurnRewards(state,p);}
+    for(const p of state.players.filter(p=>!p.dead)){p.gold=goldIncome(state,p);ensureTide(p).krakenUses=0;for(const u of p.board.concat(p.hand)){if(u.tideUses!==undefined)u.tideUses=0;if(u.birdUses!==undefined)u.birdUses=0;}if(p.level<6)p.upgradeCost=Math.max(0,p.upgradeCost-1);fillShop(state,p,p.frozen);p.frozen=false;deliverTurnRewards(state,p);}
     schedule(state);captureBotView(state);return ok('Rodada '+state.round+' · '+getHuman(state).gold+' moedas disponíveis.');
   }
   function validateState(state,options={}) {
@@ -1058,13 +1100,15 @@
       if(!integer(state.round,1,35)||!integer(state.rng,1,4294967295)||!integer(state.uid,0,10000000))return fail('Dados de rodada inválidos.');
       if(!Array.isArray(state.players)||state.players.length!==8||state.humanId!=='human')return fail('Lista de jogadores inválida.');
       if(state.rules!==undefined&&(!state.rules||!integer(state.rules.maxBoard,5,10)||![0,60,120].includes(state.rules.recruitSeconds)))return fail('Opções de jogo inválidas.');
-      const capacity=boardLimit(state);
+      const capacity=boardLimit(state),roomRules=normalizeRules(state.rules);
+      if(state.rules?.startingHealth!==undefined&&!integer(state.rules.startingHealth,10,100)||state.rules?.maxGold!==undefined&&!integer(state.rules.maxGold,5,20))return fail('Vida ou ouro da partida inválidos.');
       if(state.recruitClock!==undefined&&(!state.recruitClock||state.recruitClock.round!==state.round||!integer(state.recruitClock.deadline,1,8640000000000000)))return fail('Cronômetro inválido.');
       const playerIds=new Set(),unitIds=new Set();
       const validHistory=u=>(u.baseAttack===undefined||integer(u.baseAttack,0,9999))&&(u.baseHealth===undefined||integer(u.baseHealth,1,9999))&&(u.buffHistory===undefined||(Array.isArray(u.buffHistory)&&u.buffHistory.length<=256&&u.buffHistory.every(b=>b&&typeof b.source==='string'&&b.source.length<=100&&typeof b.label==='string'&&b.label.length<=120&&['play','onPlay','end','start','family','summon','inherit','death','allyDeath','triple','legacy','spell','spellReaction'].includes(b.reason)&&['permanent','combat'].includes(b.scope)&&integer(b.attack,-99999,99999)&&integer(b.health,-99999,99999)&&Array.isArray(b.keywords)&&b.keywords.length<=7&&b.keywords.every(k=>['taunt','shield','reborn','poisonous','windfury','cleave','allFamilies'].includes(k)))));
-      const validReward=r=>r&&typeof r.source==='string'&&r.source.length<=80&&(r.kind==='spell'?r.cardId==='spell-mare':r.kind==='card'?INDEX[r.cardId]&&!INDEX[r.cardId].token:integer(r.tier,1,6)&&(r.family===undefined||FAMILIES.some(f=>f.id===r.family))&&(r.atMost===undefined||typeof r.atMost==='boolean')&&(r.minTier===undefined||integer(r.minTier,1,r.tier))&&(r.exclude===undefined||(Array.isArray(r.exclude)&&r.exclude.length<=84&&r.exclude.every(id=>INDEX[id]&&!INDEX[id].token))));
+      const validReward=r=>r&&typeof r.source==='string'&&r.source.length<=80&&(r.kind==='spell'?r.cardId==='spell-mare':r.kind==='card'?INDEX[r.cardId]&&!INDEX[r.cardId].token:integer(r.tier,1,6)&&(r.family===undefined||FAMILIES.some(f=>f.id===r.family))&&(r.atMost===undefined||typeof r.atMost==='boolean')&&(r.minTier===undefined||integer(r.minTier,1,r.tier))&&(r.exclude===undefined||(Array.isArray(r.exclude)&&r.exclude.length<=RECRUITS.length&&r.exclude.every(id=>INDEX[id]&&!INDEX[id].token))));
       const validUnit=(u,unique)=>{
         if(!u||!INDEX[u.cardId]||typeof u.uid!=='string'||u.uid.length>80||!integer(u.attack,0,9999)||!integer(u.health,1,9999)||typeof u.golden!=='boolean'||!validHistory(u)||u.buffHistory?.some(b=>b.scope!=='permanent'))return false;
+        if(u.tidesReceived!==undefined&&(!integer(u.tidesReceived,0,9999)||isSpell(u)&&u.tidesReceived!==0))return false;
         if(u.tideUses!==undefined&&!integer(u.tideUses,0,3))return false;
         if(u.birdUses!==undefined&&!integer(u.birdUses,0,3))return false;
         if(isSpell(u)&&(u.attack!==0||u.health!==1||u.golden||u.tripleReward||u.buffHistory?.length||['taunt','shield','reborn','poisonous','cleave','windfury','allFamilies'].some(k=>u[k])))return false;
@@ -1075,11 +1119,13 @@
         if(!p||typeof p.id!=='string'||playerIds.has(p.id)||typeof p.name!=='string'||p.name.length>60||typeof p.avatar!=='string'||p.avatar.length>30||!FAMILIES.some(f=>f.id===p.family))return fail('Jogador inválido.');
         playerIds.add(p.id);
         if(p.strategy!==undefined&&!STRATEGIES.some(s=>s.id===p.strategy&&s.family===p.family))return fail('Estratégia de jogador inválida.');
-        if(!integer(p.hp,-9999,40)||!integer(p.level,1,6)||!integer(p.gold,0,1000)||!integer(p.upgradeCost,0,10)||typeof p.dead!=='boolean'||typeof p.frozen!=='boolean')return fail('Atributos de jogador inválidos.');
-        if(p.tide!==undefined&&(!p.tide||!integer(p.tide.attack,1,5)||!integer(p.tide.health,1,5)||!integer(p.tide.krakenUses,0,3)))return fail('Melhorias de Maré inválidas.');
+        if(!integer(p.hp,-9999,roomRules.startingHealth)||!integer(p.level,1,6)||!integer(p.gold,0,1000)||!integer(p.upgradeCost,0,10)||typeof p.dead!=='boolean'||typeof p.frozen!=='boolean')return fail('Atributos de jogador inválidos.');
+        if(p.tide!==undefined&&(!p.tide||!integer(p.tide.attack,1,9999)||!integer(p.tide.health,1,9999)||!integer(p.tide.krakenUses,0,3)))return fail('Melhorias de Maré inválidas.');
         if(p.boardLimit!==undefined&&p.boardLimit!==capacity)return fail('Limite do campo divergente.');
         if(p.freeRefreshes!==undefined&&!integer(p.freeRefreshes,0,9999))return fail('Renovações gratuitas inválidas.');
-        if(p.goldCap!==undefined&&!integer(p.goldCap,10,15))return fail('Limite de ouro inválido.');
+        if(p.baseGoldCap!==undefined&&p.baseGoldCap!==roomRules.maxGold)return fail('Ouro base divergente.');
+        if(p.botDifficulty!==undefined&&!['easy','normal','hard'].includes(p.botDifficulty))return fail('Nível de bot inválido.');
+        if(p.goldCap!==undefined&&!integer(p.goldCap,roomRules.maxGold,roomRules.maxGold+5))return fail('Limite de ouro inválido.');
         if(p.turnRewards!==undefined&&(!Array.isArray(p.turnRewards)||p.turnRewards.length>10||!p.turnRewards.every(r=>['card','discover','spell'].includes(r.kind)&&validReward(r))))return fail('Recompensas de fim do turno inválidas.');
         if(p.rank!==null&&!integer(p.rank,1,8))return fail('Classificação inválida.');
         for(const [key,slotCapacity] of [['board',capacity],['hand',10],['shop',6]])if(!Array.isArray(p[key])||p[key].length>slotCapacity||!p[key].every(u=>validUnit(u,true)&&(key==='hand'||!isSpell(u))))return fail('Cartas inválidas na partida.');
@@ -1089,7 +1135,7 @@
       if(state.botView!==undefined){
         const v=state.botView,seen=new Set();
         if(!v||!integer(v.round,1,state.round)||!Array.isArray(v.players)||v.players.length!==8)return fail('Observação pública inválida.');
-        for(const p of v.players){if(!p||!playerIds.has(p.id)||seen.has(p.id)||!integer(p.level,1,6)||!integer(p.hp,-9999,40)||typeof p.dead!=='boolean'||!Array.isArray(p.board)||p.board.length>capacity||!p.board.every(u=>validUnit(u,false)&&!isSpell(u)))return fail('Observação pública inválida.');seen.add(p.id);}
+        for(const p of v.players){if(!p||!playerIds.has(p.id)||seen.has(p.id)||!integer(p.level,1,6)||!integer(p.hp,-9999,roomRules.startingHealth)||typeof p.dead!=='boolean'||!Array.isArray(p.board)||p.board.length>capacity||!p.board.every(u=>validUnit(u,false)&&!isSpell(u)))return fail('Observação pública inválida.');seen.add(p.id);}
       }
       if(!playerIds.has('human')||!Array.isArray(state.pairings)||state.pairings.length>4||state.pairings.some(pair=>!Array.isArray(pair)||!playerIds.has(pair[0])||!playerIds.has(pair[1])))return fail('Confrontos inválidos.');
       // Optional for compatibility with expeditions saved before damage summaries existed.
@@ -1097,7 +1143,7 @@
         const r=state.lastRound,seen=new Set();
         if(!r||!integer(r.round,1,state.round)||!['win','loss','tie'].includes(r.result)||!playerIds.has(r.opponentId)&&!(options.spectator&&r.opponentId===null)||typeof r.ghost!=='boolean'||!Array.isArray(r.players)||r.players.length!==8)return fail('Resumo da rodada inválido.');
         for(const p of r.players){
-          if(!p||!playerIds.has(p.id)||seen.has(p.id)||!integer(p.before,-9999,40)||!integer(p.after,-9999,40)||!integer(p.damage,0,100)||p.damage!==Math.max(0,p.before-p.after))return fail('Dano da rodada inválido.');
+          if(!p||!playerIds.has(p.id)||seen.has(p.id)||!integer(p.before,-9999,roomRules.startingHealth)||!integer(p.after,-9999,roomRules.startingHealth)||!integer(p.damage,0,100)||p.damage!==Math.max(0,p.before-p.after))return fail('Dano da rodada inválido.');
           seen.add(p.id);
         }
       }
@@ -1150,7 +1196,7 @@
       if(previousActing===undefined)delete state.externalActing;else state.externalActing=previousActing;
     }
   }
-  return {DEFAULT_RULES,SPELLS,isSpell,tidePower,castTideFor,normalizeRules,boardLimit,getCompositions,COMPOSITION_CATALOG,withRecruitPlayer,getBuffSummary,CARDS,FAMILIES,STRATEGIES,createGame,createUnit,getCard,getCardText,getCardSkills,getHuman,getOpponent,getFamilyCounts,getSynergies,familiesOf,hasFamily,uniqueFamilies,PLAY_EFFECTS,DEATH_EFFECTS,END_EFFECTS,START_EFFECTS,playTargets,bestPlayTarget,goldIncome,normalizeState,buy,play,sell,sellHand,reorder,refresh,freeze,upgrade,discover,endTurn,nextRound,simulateCombat,validateState,endEffects,deliverTurnRewards,botRecruit,botChooseDiscovery,botComposition,scoreUnit};
+  return {DEFAULT_RULES,SPELLS,isSpell,tidePower,leviathanDamage,castTideFor,normalizeRules,boardLimit,getCompositions,COMPOSITION_CATALOG,withRecruitPlayer,getBuffSummary,CARDS,FAMILIES,STRATEGIES,createGame,createUnit,getCard,getCardText,getCardSkills,getHuman,getOpponent,getFamilyCounts,getSynergies,familiesOf,hasFamily,uniqueFamilies,PLAY_EFFECTS,DEATH_EFFECTS,END_EFFECTS,START_EFFECTS,playTargets,bestPlayTarget,goldIncome,normalizeState,buy,play,sell,sellHand,reorder,refresh,freeze,upgrade,discover,endTurn,nextRound,simulateCombat,validateState,endEffects,deliverTurnRewards,botRecruit,botChooseDiscovery,botComposition,scoreUnit};
 });
 
 

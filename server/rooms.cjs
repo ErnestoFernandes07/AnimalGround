@@ -5,24 +5,25 @@ const clone=x=>JSON.parse(JSON.stringify(x));
 const clean=(s,fallback)=>String(s||fallback).normalize('NFC').replace(/[\u0000-\u001f\u007f]/g,'').trim().slice(0,28)||fallback;
 const fail=message=>({ok:false,message});
 class Rooms{
-  constructor({now=Date.now,onChange=()=>{},seed=()=>crypto.randomInt(1,0xffffffff)}={}){this.rooms=new Map();this.now=now;this.onChange=onChange;this.seed=seed;}
-  list(){return [...this.rooms.values()].filter(r=>!r.state).map(r=>({id:r.id,name:r.name,players:r.seats.length,max:8,rules:r.rules,host:r.seats.find(s=>s.token===r.host)?.name||''}));}
+  constructor({now=Date.now,onChange=()=>{},onResult=()=>{},seed=()=>crypto.randomInt(1,0xffffffff)}={}){this.rooms=new Map();this.now=now;this.onChange=onChange;this.seed=seed;this.onResult=onResult;}
+  list(){return [...this.rooms.values()].filter(r=>!r.state&&!r.private).map(r=>({id:r.id,name:r.name,players:r.seats.length,max:8,rules:r.rules,host:r.seats.find(s=>s.token===r.host)?.name||''}));}
   find(token){return [...this.rooms.values()].find(r=>r.seats.some(s=>s.token===token));}
   changed(r){r.revision++;r.updated=this.now();this.onChange(r);}
-  create(token,{name,roomName,rules}={}){
+  create(token,{name,roomName,rules,bots,difficulty,private:privateRoom,accountId}={}){
     if(this.find(token))return fail('Saia da sala atual primeiro.');if(this.rooms.size>=32)return fail('Servidor com muitas salas abertas.');
-    const r={id:crypto.randomBytes(3).toString('hex').toUpperCase(),name:clean(roomName,'Mesa da floresta'),rules:E.normalizeRules(rules&&typeof rules==='object'?rules:{}),host:token,seats:[{token,name:clean(name,'Guardião'),id:'human',connected:true,lastSeen:this.now()}],state:null,revision:0,updated:this.now(),ready:new Set(),done:new Set(),fights:new Map(),deadline:null};
+    const r={id:crypto.randomBytes(3).toString('hex').toUpperCase(),name:clean(roomName,'Mesa da floresta'),rules:E.normalizeRules(rules&&typeof rules==='object'?rules:{}),host:token,private:!!privateRoom,difficulty:['easy','normal','hard'].includes(difficulty)?difficulty:'normal',bots:Array.from({length:7},(_,i)=>['easy','normal','hard'].includes(bots?.[i])?bots[i]:difficulty||'normal'),matchId:crypto.randomUUID(),seats:[{token,accountId,name:clean(name,'Guardião'),id:'human',connected:true,lastSeen:this.now()}],state:null,revision:0,updated:this.now(),ready:new Set(),done:new Set(),fights:new Map(),deadline:null};
     this.rooms.set(r.id,r);this.changed(r);return {ok:true};
   }
-  join(token,{id,name}){
+  join(token,{id,name,accountId}){
     const prior=this.find(token);if(prior)return prior.id===id?{ok:true}:fail('Você já está em outra sala.');
-    const r=this.rooms.get(String(id).toUpperCase());if(!r)return fail('Sala não encontrada.');if(r.state)return fail('Esta partida já começou.');if(r.seats.length>=8)return fail('Sala cheia.');
+    const r=this.rooms.get(String(id).toUpperCase());if(!r)return fail('Sala não encontrada.');if(r.private)return fail('Esta é uma expedição individual.');if(r.state)return fail('Esta partida já começou.');if(r.seats.length>=8)return fail('Sala cheia.');
     const ids=['human',...Array.from({length:7},(_,i)=>'bot-'+(i+1))],seat=ids.find(id=>!r.seats.some(s=>s.id===id));
-    r.seats.push({token,id:seat,name:clean(name,'Guardião'),connected:true,lastSeen:this.now()});this.changed(r);return {ok:true};
+    r.seats.push({token,accountId,id:seat,name:clean(name,'Guardião'),connected:true,lastSeen:this.now()});this.changed(r);return {ok:true};
   }
   connection(token,connected){const r=this.find(token),s=r?.seats.find(s=>s.token===token);if(s){s.connected=connected;s.lastSeen=this.now();this.changed(r);}}
   leave(token){
     const r=this.find(token);if(!r)return {ok:true};const seat=r.seats.find(s=>s.token===token);
+    if(r.state){const p=r.state.players.find(p=>p.id===seat.id);this.result(r,seat,p,true);}
     r.seats=r.seats.filter(s=>s!==seat);r.ready.delete(seat.id);r.done.delete(seat.id);
     if(r.state){r.state.externalPlayers=r.seats.map(s=>s.id);const p=r.state.players.find(p=>p.id===seat.id);if(p){p.name='Bot · '+seat.name;delete p.externalRecruit;}}
     if(r.host===token)r.host=r.seats[0]?.token;
@@ -30,10 +31,11 @@ class Rooms{
   }
   start(token){
     const r=this.find(token);if(!r||r.host!==token)return fail('Somente quem criou a sala pode iniciar.');if(r.state)return fail('A partida já começou.');
-    const s=r.state=E.createGame({seed:this.seed(),rules:r.rules});s.externalPlayers=r.seats.map(p=>p.id);
+    const s=r.state=E.createGame({seed:this.seed(),rules:r.rules,bots:r.bots,difficulty:r.difficulty});s.externalPlayers=r.seats.map(p=>p.id);
     for(const seat of r.seats){const p=s.players.find(p=>p.id===seat.id);p.name=seat.name;}
     r.deadline=r.rules.recruitSeconds?this.now()+r.rules.recruitSeconds*1000:null;this.changed(r);return {ok:true};
   }
+  result(r,seat,p,abandoned=false){if(seat.accountId&&(p.rank||abandoned))this.onResult(seat.accountId,{matchId:r.matchId+':'+p.id,rank:p.rank||null,abandoned:!p.rank&&abandoned,composition:E.botComposition(p),rules:r.rules});}
   active(r){return r.seats.filter(seat=>!r.state.players.find(p=>p.id===seat.id).dead);}
   settleChoices(r,p){
     E.withRecruitPlayer(r.state,p.id,()=>{let n=0;while(r.state.discovery.length&&n++<10){const result=E.discover(r.state,E.botChooseDiscovery(r.state,p,r.state.discovery));if(!result.ok)throw Error(result.message);}});
@@ -93,6 +95,7 @@ class Rooms{
         r.fights.set(leftId,combat);
         if(!ghost)r.fights.set(rightId,{...combat,opponentId:leftId,result:combat.result==='win'?'loss':combat.result==='loss'?'win':'tie',initialA:combat.initialB,initialB:combat.initialA,finalA:combat.finalB,finalB:combat.finalA,rewardsA:combat.rewardsB,rewardsB:combat.rewardsA,events:combat.events.map(e=>({...e,a:e.b,b:e.a,...(e.side!==undefined?{side:1-e.side}:{})}))});
       }});
+      for(const seat of r.seats)this.result(r,seat,s.players.find(p=>p.id===seat.id));
       r.ready.clear();r.done.clear();r.deadline=this.now()+90000;this.changed(r);
     }finally{r.advancing=false;}
     // With no human left alive, the scheduled tick continues the spectator lobby.
@@ -102,7 +105,7 @@ class Rooms{
   }
   tick(){
     const now=this.now();for(const r of this.rooms.values()){
-      if(!r.seats.some(s=>s.connected)&&now-r.updated>30*60*1000){this.rooms.delete(r.id);continue;}
+      if(!r.seats.some(s=>s.connected)&&now-r.updated>30*60*1000){for(const seat of r.seats)if(r.state)this.result(r,seat,r.state.players.find(p=>p.id===seat.id),true);this.rooms.delete(r.id);continue;}
       if(!r.state||r.state.phase==='finished')continue;
       const expired=r.deadline!==null&&now>=r.deadline;
       for(const seat of this.active(r))if(expired||!seat.connected&&now-seat.lastSeen>=60000){
@@ -116,7 +119,7 @@ class Rooms{
   }
   view(token){
     const r=this.find(token);if(!r)return {room:null,game:null};const seat=r.seats.find(s=>s.token===token);
-    const room={id:r.id,name:r.name,rules:r.rules,revision:r.revision,host:r.host===token,seats:r.seats.map(s=>({id:s.id,name:s.name,connected:s.connected,host:s.token===r.host})),bots:8-r.seats.length,started:!!r.state};
+    const room={id:r.id,name:r.name,rules:r.rules,botLevels:r.bots,difficulty:r.difficulty,revision:r.revision,host:r.host===token,seats:r.seats.map(s=>({id:s.id,name:s.name,connected:s.connected,host:s.token===r.host})),bots:8-r.seats.length,started:!!r.state};
     if(!r.state)return {room,game:null};
     const s=r.state,p=s.players.find(p=>p.id===seat.id),humanIds=new Set(r.seats.map(p=>p.id)),context=p.externalRecruit||{discovery:[],pendingRewards:0,rewardQueue:[],discoverySource:''};
     const observed=s.botView?.players||[],combat=r.fights.get(p.id)||null;

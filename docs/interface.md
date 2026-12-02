@@ -1,6 +1,10 @@
 # Interface, cartas e sons
 
-**Atualização 3.1.0 · 02/12/2026:** Maré fica na mão durante a seleção, funciona com campo cheio e é consumida apenas ao clicar em um aliado. Escape/botão direito cancelam; a imagem é um SVG próprio. Descritivo mostra origem Maré e reações; a seção Marés no dicionário explica as melhorias do jogador. Pardal e Fênix usam a mesma seta de escolha de alvo dos animais.
+**3.4.0:** detalhe do Leviatã mostra Marés recebidas e dano atual, normal/dourado. Glossário e guia esclarecem invocações básicas e três exceções escritas; buffs dados depois por aliados mantêm sua origem. Seis protocolos de navegador reexecutados; [QA atual](reports/verificacao-aquaticos-340.json).
+
+**3.3.0:** prévias e descrições explícitas normais/douradas, retrato do Camarão e poder de Maré acima de cinco. O detalhe mostra herança/Renascer e origem do multiplicador do Caranguejo. Catálogo 93 definições. QA específico inclui a descoberta da tripla com a última vaga reservada; cancelamento preserva o save. [Verificação](reports/verificacao-douradas.json).
+
+**Atualização 3.1.0 · 02/12/2026:** Maré fica na mão durante a seleção, funciona com campo cheio e é consumida ao confirmar um aliado (por clique ou, desde 3.3.1, por arraste direto). Escape/botão direito cancelam; a imagem é um SVG próprio. Descritivo mostra origem Maré e reações; a seção Marés no dicionário explica as melhorias do jogador. Pardal e Fênix usam a mesma seta de escolha de alvo dos animais.
 
 Resumo autoral da interface 2.9.1, revisado em 01/12/2026. Fontes: [apresentação](../src/app.js), [áudio](../src/audio.js), [contornos](../src/card-ui.js), [motor](../src/engine.js) e [estilos](../src/style.css). As versões revisadas constam no [manifesto](manifest.json); as verificações estão em [telas](reports/verificacao-ui.json), [feedback](reports/verificacao-feedback.json) e [áudio](reports/verificacao-audio.json).
 
@@ -98,3 +102,12 @@ O painel Estatísticas mantém a preferência de aberto/fechado nas rodadas segu
 O Dicionário separa **Cartas** e **Composições**. As 14 sugestões têm duas ou três cartas obrigatórias e opções suplementares, com retratos pequenos clicáveis e nível. Obrigatórias significa núcleo da sugestão específica, não requisito para toda variante viável. Suplementares não devem ocupar todas as vagas simultaneamente: incluem peças de combate e cartas para jogar/vender. Busca por nome, carta, família ou plano funciona na aba; o filtro por nível continua exclusivo da consulta de cartas.
 
 Os núcleos editoriais estão em `compositionKeys` no app. Não alteram `STRATEGIES`, classificação estatística, política dos bots ou motor. As sugestões menagerie continuam identificadas como misturas de famílias. Ao mudar habilidades, revisar a relevância de obrigatórias e suplementares, não apenas os nomes. Sem novas simulações de equilíbrio nesta revisão.
+
+
+A entrada 3.2.0 tem abas Jogar/Minha conta e opções recolhíveis com dropdowns. Vida/renda, níveis por bot, perfil persistente e palavras de habilidade coloridas: [guia completo e escopo de QA](contas-e-partidas.md). Os protocolos integrais 3.1.0 citados acima permanecem históricos; a 3.2.0 tem conferência dirigida e regressões automatizadas.
+
+## Recrutamento 3.3.1
+
+Arraste uma Maré da mão diretamente sobre a carta de um aliado: o alvo recebe um contorno azul. Soltar em uma lacuna ou fora do campo cancela, sem consumir a Maré. Campo cheio é permitido; clique/seleção de alvo e teclado continuam disponíveis. As descrições agora explicam o arraste.
+
+A camada externa mantém auras sobre a divisória. Atualizações comuns usam um único quadro; somente transições de hover/queda acompanham vários quadros. Eventos entre filhos da mesma carta não reiniciam varreduras; geometria da pista é compartilhada e estilos/markup inalterados não são reescritos. A animação da aura original fica pausada, enquanto a cópia visível continua suave. O fantasma usa transform e a prévia só muda ao trocar destino. Não se mediu FPS no computador do usuário.
