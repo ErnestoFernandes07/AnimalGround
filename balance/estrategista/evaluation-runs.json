@@ -1,0 +1,72 @@
+{
+  "phase": "evaluation",
+  "sources": {
+    "balance/estrategista/build.cjs": "2096776f268168b27a533c3506b846e8faf1f64601531fad1adb0cc0feb4eff5",
+    "balance/estrategista/decisions.js": "9f262c0b08b9d0c88a3e94057e96d01e98805c6ca2de9c4d3ea15e27d2fd811f",
+    "balance/estrategista/frozen-v1.cjs": "013a7623896c22d5ab21f8d392578309cc2829c0986d9d64833896c777a6cb29",
+    "balance/estrategista/run.cjs": "199532cb4467ae17c5e1218bd67a1298bff3dbd7c2eaa3e4e5c783c93bba60a6",
+    "src/engine.js": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89"
+  },
+  "jobs": [
+    {
+      "id": "20261202044525960-2ad644",
+      "protocol": {
+        "name": "Reserva Estrategista 4x4 A",
+        "games": 40,
+        "seed": 14000001,
+        "bots": [
+          "estrategista-v1",
+          "estrategista-v1",
+          "estrategista-v1",
+          "estrategista-v1",
+          "adaptativo-280",
+          "adaptativo-280",
+          "adaptativo-280",
+          "adaptativo-280"
+        ],
+        "rotation": false
+      },
+      "seconds": 100.811
+    },
+    {
+      "id": "20261202044706771-1c01d6",
+      "protocol": {
+        "name": "Reserva Estrategista 4x4 B",
+        "games": 40,
+        "seed": 14000001,
+        "bots": [
+          "adaptativo-280",
+          "adaptativo-280",
+          "adaptativo-280",
+          "adaptativo-280",
+          "estrategista-v1",
+          "estrategista-v1",
+          "estrategista-v1",
+          "estrategista-v1"
+        ],
+        "rotation": false
+      },
+      "seconds": 104.763
+    },
+    {
+      "id": "20261202044851533-8c1236",
+      "protocol": {
+        "name": "Reserva Estrategista misto",
+        "games": 80,
+        "seed": 14010001,
+        "bots": [
+          "estrategista-v1",
+          "adaptativo-280",
+          "explorador-v1",
+          "arquiteto-v1",
+          "estrategista-v1",
+          "adaptativo-280",
+          "explorador-v1",
+          "arquiteto-v1"
+        ],
+        "rotation": true
+      }
+    }
+  ],
+  "started": "2026-12-02T04:45:25.959Z"
+}

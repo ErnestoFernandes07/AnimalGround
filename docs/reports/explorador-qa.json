@@ -1,0 +1,28 @@
+{
+  "htmlSha256": "162e169ef410bfaaa78064f5780a16e3eff6902e96831e46268d99c4450125c1",
+  "dataSha256": "7c4c99b8884aa1bfe38cbeffa5a6748182e23a2fbf85a76b6bbc68aaf3815a3a",
+  "toolSha256": "a26f329ae715025c51dfb73f88b5b6389457db471ffa22244d6a46e439deaa93",
+  "checks": [
+    {
+      "width": 1440,
+      "height": 980,
+      "compositions": 60,
+      "cores": 42,
+      "batches": 10,
+      "filters": true,
+      "download": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "compositions": 60,
+      "cores": 42,
+      "batches": 10,
+      "filters": true,
+      "download": true,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

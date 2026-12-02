@@ -1,5 +1,9 @@
 # Método, contrato de dados e integração
 
+**GUI local, 01/12/2026:** [GUI.md](GUI.md) é o contrato separado para novas execuções com oito bots selecionáveis e partida inteira. Inclui compras exatas, TXT/CSV/JSONL, fontes arquivadas, parada/retomada e regeneração sem simular. Equivalência observada versus controle sem instrumentação e QA funcional/visual passaram. Isso valida `app/trace.cjs`/`app/match.cjs`; não amplia retroativamente a cobertura do protótipo abaixo nem dos coletores históricos descritos no restante deste documento.
+
+**Extensão 01/12/2026:** [cartas no percurso e registro integral](../docs/cartas-percurso.md). A nova página deriva taxas por participante de arquivos existentes, sem partidas. Próximas coletas devem preservar recrutamento e partida inteira. `registro-integral.cjs` atende futuras coletas Adaptativas; JSONL `complete-match-archive`, schema 1, manifesto/estados/combates/completion. Preserva contratos históricos. Fixtures validadas; equivalência de partida completa pendente da próxima coleta autorizada.
+
 **Versão do contrato: 1 · revisão 30/11/2026.** Este documento permite criar um simulador independente, consumir os resultados em outros modelos e implementar outro dashboard sem depender do chat. É uma especificação autoral da implementação atual. Fontes: [simular.cjs](simular.cjs), [auditor](auditar.cjs), [relatório](relatorio.cjs) e [motor](../src/engine.js). Hashes e validação estão no [manifesto](../docs/manifest.json).
 
 **Extensão para balanceamento por fases:** [FASES.md](FASES.md) descreve a coleta antes/depois do recrutamento, frequência, ecos, pivôs, concentração e diagnósticos pareados. Contrato: `kind: phase-analysis`, [schema-fases.json](schema-fases.json). A [referência atual de 400 lobbies](resultados/analise-fases.md) usa bots adaptativos; os 1.400 lobbies da política anterior são históricos. Não somar protocolos diferentes.

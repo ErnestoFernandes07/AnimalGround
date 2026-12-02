@@ -4,6 +4,16 @@
 
 ## Jogar
 
+**Estrategista v1 (02/12):** sexta política na [GUI](simulador/GUI.md), sequências e ciclos sem composição-alvo. [Regras e continuidade](docs/estrategista.md); [avaliação reservada de 160 lobbies](docs/reports/estrategista.md). Oito pilotos separados, fontes e partidas integrais preservadas. Experimental, sem substituir o bot do jogo normal.
+
+**Simulador com GUI (01/12):** abra [ABRIR_SIMULADOR.cmd](simulador/ABRIR_SIMULADOR.cmd). Escolha oito bots entre cinco políticas, quantidade de lobbies, seeds, regras, campo e paralelismo. Sem IA/tokens durante a execução; registros integrais, TXT/CSV, métricas por bot/carta, histogramas e inspetor de rodada. [Guia e significado de cada índice](simulador/GUI.md). Três testes focados passaram, incluindo parada/retomada e equivalência sem instrumentação; QA visual/funcional em desktop/celular. Somente partidas de verificação, sem novo estudo de equilíbrio. Fontes e replays por execução em `simulador/execucoes/gui`, preservados localmente.
+
+**Cartas no percurso (01/12):** [histogramas individuais](docs/reports/cartas-percurso.html) e [método/continuidade](docs/cartas-percurso.md). Reanálise dos 80 lobbies com mão/campo e dos 200 + 300 Exploradores com campo, sem novas partidas. Taxas por exposto e campeões que já não tinham a carta no final; compras exatas não estão nos registros antigos. Gerador/base portáteis preservados. Próximas coletas devem salvar a partida inteira.
+
+**Explorador v1 (01/12):** [dashboard 200 + 300](docs/reports/explorador.html) e [método/continuidade](docs/explorador.md). Um novo bot, quatro Adaptativos e três Tradicionais. Desenvolvimento: 46/200 vitórias, 194 decisões explícitas do assistente; demais ações por scripts. Avaliação congelada: **67/300 (22,33%)**, frente a 19,42% por participação Adaptativa; diferença ainda inconclusiva. Dezessete composições finais reconhecidas, 133/300 fecharam algum núcleo; **235 testes passaram**. Não é RL; política experimental separada do jogo normal.
+
+**Laboratório Arquiteto v1 (01/12):** [dashboard 3/3/2](docs/reports/arquiteto.html) e [método/continuidade](docs/arquiteto.md). Foram 80 lobbies reservados e 233 testes passaram. A política nova foca núcleos, expectativa de loja e ciclos econômicos, mas ficou pior que o Adaptativo atual nesta amostra. Ela permanece experimental; regras e bots normais da versão publicada estão preservados.
+
 - Offline: [index.html](index.html) ou [JOGAR.cmd](JOGAR.cmd), sem servidor.
 - Online: [SERVIDOR.cmd](SERVIDOR.cmd), depois http://localhost:3000 → Jogar online com amigos. Criar/buscar sala, informar nome, esperar amigos e iniciar; vagas restantes são bots. [Conexão pela rede/internet e limitações](docs/online.md).
 - Campo de 5 a 10 animais, padrão 7. Recrutamento de 60 s, 120 s ou sem tempo, padrão. Escolhas expiradas são resolvidas automaticamente. [Regras e estimador](docs/opcoes-e-combate.md).

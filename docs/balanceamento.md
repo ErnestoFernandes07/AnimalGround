@@ -1,5 +1,7 @@
 # Balanceamento — 2.8.0, descobertas econômicas e opções de regras
 
+Experimento posterior, separado destas coortes: [Explorador, 200 + 300 lobbies](explorador.md), com [dashboard e glossário](reports/explorador.html). Mede uma política nova sob regras preservadas; não substitui os resultados de equilíbrio do jogo normal. Suíte completa após esta adição: 235 testes passaram; contagens menores nas coortes abaixo são históricas.
+
 Quatro cartas T2 agora oferecem descobertas econômicas; corpos foram reduzidos. São 84 recrutáveis e sete fichas, sem novas cartas nesta revisão. Veja o [antes/depois](propostas/economia-2.8.0.md). Campos variam de 5 a 10, com padrão 7. As medições abaixo usam o padrão; limites alternativos têm auditoria funcional separada. O painel durante a luta estima chances e atributos mobilizados, sem usar o resultado real como previsão.
 
 Os resultados abaixo foram recalculados. A [comparação reservada 4 × 4](reports/bots.md) mede diretamente os novos bots contra os antigos, com regras iguais. O [histórico 2.5.0](reports/historico/2.5.0/README.md) conserva a política anterior; o [2.4.3](reports/historico/2.4.3/README.md) conserva os bônus automáticos de família. A [comparação histórica 2.5→2.7](reports/cartas-comparacao.md) isola a revisão anterior de cartas sob a política tradicional; não mede as quatro descobertas 2.8.0. O [dashboard de composições](../simulador/resultados/composicoes.html) separa mecanismos, famílias e menageries na versão integrada. Não somar protocolos como um experimento único.
@@ -48,10 +50,15 @@ As antigas tabelas por preferência não descrevem partidas forçadas com aquela
 
 ## Verificação e reprodução
 
-**226 testes passaram, 0 falharam.** Incluem ausência de bônus automáticos, efeitos explícitos, fila, ecos, invocações, saves, proveniência, áudio e busca dos bots. Os 196 pares de núcleos são uma regressão histórica 2.7.0. Testes atuais cobrem 5–10 vagas, descobertas, tempo, servidor, estimador, espionagem, prévia de posição, atribuição de dano, velocidades/passos e ouro acima do orçamento. O teste histórico 2.1→2.4.3 continua separado. Interface conferida em 4 tamanhos de tela, com 0 erros de JavaScript.
+**235 testes passaram, 0 falharam.** Incluem ausência de bônus automáticos, efeitos explícitos, fila, ecos, invocações, saves, proveniência, áudio e busca dos bots, além dos laboratórios Arquiteto/Explorador. Os 196 pares de núcleos são uma regressão histórica 2.7.0. Testes atuais cobrem 5–10 vagas, descobertas, tempo, servidor, estimador, espionagem, prévia de posição, atribuição de dano, velocidades/passos e ouro acima do orçamento. O teste histórico 2.1→2.4.3 continua separado. Interface conferida em 4 tamanhos de tela, com 0 erros de JavaScript.
 
 Comandos: `node --test --test-reporter=tap tests/*.test.cjs`, `node balance/full-games.cjs --samples 64 --seed 8600001 --out docs/reports/partidas-completas.json`, `node balance/turn-report.cjs` e `python balance/plots.py --revision turns`.
 
 Motor SHA-256: `54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89`. [Dados completos](reports/dados-finais.json), [partidas](reports/partidas-completas.json), [catálogo](reports/catalogo.html). As medições refletem os bots, não demonstram equilíbrio humano nem ausência de todo bug. Um combate já gravado num save antigo conserva seu replay; novos combates seguem a regra atual.
 
 A interface 2.9.0 adiciona [recursos táticos](tatica.md), sem alterar o motor ou repetir estas coletas estatísticas. A regressão de ouro confirma comportamento já existente. [QA tático](reports/verificacao-tatica.json).
+
+
+## Cartas durante a trajetória — 01/12/2026
+
+[Histogramas por carta](reports/cartas-percurso.html) reutilizam 80 lobbies Adaptativos e 200/300 Exploradores, em coortes separadas, sem novas partidas. Taxas por participante exposto, presença antes do campo final, mão quando disponível e filtros por fase. Compra exata e causalidade não são medidas. [Fontes, gerador e registro integral futuro](cartas-percurso.md). Três testes novos de agregação/gravação sintética passaram; a suíte completa de 235 da entrega anterior não foi repetida, pois inclui simulações.

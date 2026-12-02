@@ -1,0 +1,11 @@
+✔ journey deduplicates copies and phases, retains sold champion cards and separates hand (1.6647ms)
+✔ archive persists synthetic events, completion and identical gzip without overwriting (51.0068ms)
+✔ instrumentation records real fixture transitions without recording cloned projections (2.1539ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 137.3658

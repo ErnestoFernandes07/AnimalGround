@@ -121,3 +121,7 @@ Ativações exatas dos ecos, contrafactuais de recrutamento/economia e validaç�
 ## Revisão 2.8.0
 
 A referência atual usa campo 7: 80 lobbies por fases (8400001–8400080), oito snapshots por carta/fase e quatro seeds por lado; 28 lobbies auditados separados (8200001–8200028). As quatro descobertas econômicas mudaram as regras; 2.7.0 é histórico. Campo 5–10 tem auditoria funcional separada, sem reunir taxas entre variantes. `parameters.rules` é aditivo, com defaults 7/sem tempo para arquivos antigos. Eventos de descoberta econômica têm tipo `reward`; recursos retornam em `rewardsA/B` e só são aplicados à partida real. O servidor humano é separado desses experimentos. Consulte [a interpretação atual](resultados/analise-fases.md) antes de citar números.
+
+## Consulta retrospectiva por participante — 01/12/2026
+
+O [painel de cartas no percurso](../docs/reports/cartas-percurso.html) deduplica a presença por jogador-partida e mede campeões entre expostos, inclusive quando a carta já não está no campo final. Reutiliza estes 80 lobbies e mantém duas coortes Explorador separadas. Não é taxa de compra. Base portátil e gerador sem simulações em [continuidade](../docs/cartas-percurso.md); futuras coletas precisam salvar a partida inteira.

@@ -1,0 +1,21 @@
+{
+  "checks": [
+    {
+      "width": 1440,
+      "height": 980,
+      "rows": 42,
+      "filters": true,
+      "download": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "rows": 42,
+      "filters": true,
+      "download": true,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

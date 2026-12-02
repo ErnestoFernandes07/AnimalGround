@@ -1,0 +1,7751 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "parameters": {
+    "seed": 10100001,
+    "seeds": 10,
+    "rotations": 8,
+    "allocation": "3 Arquiteto / 3 Adaptativo 2.8 / 2 Intermediário 2.7 adaptado",
+    "difficulty": "normal",
+    "board": 7
+  },
+  "sources": {
+    "balance/arquiteto/policy.cjs": "760b5ca1cc1d42a9329620469cca96b62b32149bf0474b547f5627ed8ae34c4e",
+    "balance/arquiteto/cores.json": "d92f27a236d723ad31dadf64127d7ecf700fe45b11ded4b5e417f87fa5bed167",
+    "balance/arquiteto/run.cjs": "6c8a4d822afacdcc7d8c18ac911a9a796fa220d24b778c332226c3fb1c779ae4",
+    "balance/baselines/2.8.0.cjs": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
+    "balance/baselines/2.7.0.cjs": "e6405856b5999671852bf8caadec26c72187a04c6f78c79730300cc77e19145a",
+    "simulador/auditar.cjs": "c5865dcdc1e4282ef33026a616c948c32734e7b245332b5049359244f9c59665"
+  },
+  "raw": {
+    "file": "outputs/arquiteto/reservado-v1.json",
+    "sha256": "d4728f0a23e63a120d0a5adaa2f994c6bc12cb94c26cd7124d8fd313c586835a"
+  },
+  "reportSha256": "17a7d0bcd371768e541db9e53205df2c8396aa592eeb347eb12e374fb328e4e2",
+  "keys": {
+    "felinos-jogar": [
+      "sucuarana",
+      "sagui"
+    ],
+    "felinos-morte": [
+      "leao",
+      "leoa",
+      "tatu"
+    ],
+    "canideos-turno": [
+      "lobo-alfa",
+      "panda"
+    ],
+    "canideos-morte": [
+      "lobo-ancestral",
+      "dingo",
+      "tatu"
+    ],
+    "insetos-enxame": [
+      "rainha",
+      "escaravelho"
+    ],
+    "insetos-carapaca": [
+      "aranha",
+      "mariposa"
+    ],
+    "aquaticos-jogar": [
+      "kraken",
+      "sagui"
+    ],
+    "aquaticos-morte": [
+      "leviata",
+      "tatu"
+    ],
+    "aves-ataque": [
+      "roc",
+      "pavao"
+    ],
+    "aves-retorno": [
+      "garca",
+      "abutre"
+    ],
+    "dragoes-turno": [
+      "dragon-ancestral",
+      "panda"
+    ],
+    "dragoes-misto": [
+      "dragon-prismatico",
+      "dragon-tempestade"
+    ],
+    "neutros-turno": [
+      "panda",
+      "capivara"
+    ],
+    "neutros-morte": [
+      "bisao",
+      "tatu"
+    ]
+  },
+  "stats": [
+    {
+      "kind": "architect",
+      "entries": 240,
+      "wins": 30,
+      "placement": 4.4875,
+      "top4": 121,
+      "closed": 92,
+      "finalClosed": 82,
+      "cycles": 1,
+      "plannedRolls": 264,
+      "gold": 0.10454217736121124,
+      "compositions": [
+        {
+          "id": "felinos-jogar",
+          "closed": 2,
+          "rate": 0.008333333333333333,
+          "winners": 1,
+          "championRate": 0.5,
+          "firstRound": 8.5,
+          "combats": 6,
+          "combatWins": 3,
+          "ties": 0,
+          "combatIndex": 0.5,
+          "lobbies": 2,
+          "closureCI": [
+            0,
+            0.020833333333333332
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "felinos-morte",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "canideos-turno",
+          "closed": 9,
+          "rate": 0.0375,
+          "winners": 4,
+          "championRate": 0.4444444444444444,
+          "firstRound": 8.666666666666666,
+          "combats": 19,
+          "combatWins": 13,
+          "ties": 0,
+          "combatIndex": 0.6842105263157895,
+          "lobbies": 9,
+          "closureCI": [
+            0.020833333333333332,
+            0.05416666666666667
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "canideos-morte",
+          "closed": 10,
+          "rate": 0.041666666666666664,
+          "winners": 3,
+          "championRate": 0.3,
+          "firstRound": 11.6,
+          "combats": 19,
+          "combatWins": 8,
+          "ties": 2,
+          "combatIndex": 0.47368421052631576,
+          "lobbies": 9,
+          "closureCI": [
+            0.025,
+            0.058333333333333334
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "insetos-enxame",
+          "closed": 36,
+          "rate": 0.15,
+          "winners": 2,
+          "championRate": 0.05555555555555555,
+          "firstRound": 11.88888888888889,
+          "combats": 79,
+          "combatWins": 24,
+          "ties": 7,
+          "combatIndex": 0.34810126582278483,
+          "lobbies": 30,
+          "closureCI": [
+            0.07916666666666666,
+            0.225
+          ],
+          "combatCI": [
+            0.2777777777777778,
+            0.41228070175438597
+          ]
+        },
+        {
+          "id": "insetos-carapaca",
+          "closed": 9,
+          "rate": 0.0375,
+          "winners": 0,
+          "championRate": 0,
+          "firstRound": 11,
+          "combats": 16,
+          "combatWins": 9,
+          "ties": 0,
+          "combatIndex": 0.5625,
+          "lobbies": 9,
+          "closureCI": [
+            0.0125,
+            0.06666666666666667
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aquaticos-jogar",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aquaticos-morte",
+          "closed": 8,
+          "rate": 0.03333333333333333,
+          "winners": 2,
+          "championRate": 0.25,
+          "firstRound": 11.125,
+          "combats": 13,
+          "combatWins": 11,
+          "ties": 1,
+          "combatIndex": 0.8846153846153846,
+          "lobbies": 8,
+          "closureCI": [
+            0.0125,
+            0.05416666666666667
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aves-ataque",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aves-retorno",
+          "closed": 31,
+          "rate": 0.12916666666666668,
+          "winners": 4,
+          "championRate": 0.12903225806451613,
+          "firstRound": 11.903225806451612,
+          "combats": 47,
+          "combatWins": 29,
+          "ties": 1,
+          "combatIndex": 0.6276595744680851,
+          "lobbies": 29,
+          "closureCI": [
+            0.09166666666666666,
+            0.175
+          ],
+          "combatCI": [
+            0.46153846153846156,
+            0.7430555555555556
+          ]
+        },
+        {
+          "id": "dragoes-turno",
+          "closed": 2,
+          "rate": 0.008333333333333333,
+          "winners": 1,
+          "championRate": 0.5,
+          "firstRound": 10.5,
+          "combats": 6,
+          "combatWins": 4,
+          "ties": 1,
+          "combatIndex": 0.75,
+          "lobbies": 2,
+          "closureCI": [
+            0,
+            0.020833333333333332
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "dragoes-misto",
+          "closed": 2,
+          "rate": 0.008333333333333333,
+          "winners": 2,
+          "championRate": 1,
+          "firstRound": 14.5,
+          "combats": 2,
+          "combatWins": 2,
+          "ties": 0,
+          "combatIndex": 1,
+          "lobbies": 2,
+          "closureCI": [
+            0,
+            0.020833333333333332
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "neutros-turno",
+          "closed": 7,
+          "rate": 0.029166666666666667,
+          "winners": 3,
+          "championRate": 0.42857142857142855,
+          "firstRound": 8,
+          "combats": 8,
+          "combatWins": 4,
+          "ties": 0,
+          "combatIndex": 0.5,
+          "lobbies": 6,
+          "closureCI": [
+            0.008333333333333333,
+            0.05
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "neutros-morte",
+          "closed": 30,
+          "rate": 0.125,
+          "winners": 11,
+          "championRate": 0.36666666666666664,
+          "firstRound": 12.6,
+          "combats": 59,
+          "combatWins": 29,
+          "ties": 4,
+          "combatIndex": 0.5254237288135594,
+          "lobbies": 25,
+          "closureCI": [
+            0.07083333333333333,
+            0.17916666666666667
+          ],
+          "combatCI": [
+            0.43548387096774194,
+            0.6311475409836066
+          ]
+        }
+      ],
+      "winRate": 0.125,
+      "closureRate": 0.38333333333333336,
+      "placementCI": [
+        4.320833333333333,
+        4.645833333333334
+      ],
+      "winCI": [
+        0.09166666666666666,
+        0.15833333333333333
+      ],
+      "closureCI": [
+        0.31666666666666665,
+        0.45
+      ]
+    },
+    {
+      "kind": "advanced",
+      "entries": 240,
+      "wins": 35,
+      "placement": 4.279166666666667,
+      "top4": 131,
+      "closed": 100,
+      "finalClosed": 86,
+      "cycles": 0,
+      "plannedRolls": 0,
+      "gold": 0.10057061340941512,
+      "compositions": [
+        {
+          "id": "felinos-jogar",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "felinos-morte",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "canideos-turno",
+          "closed": 11,
+          "rate": 0.04583333333333333,
+          "winners": 4,
+          "championRate": 0.36363636363636365,
+          "firstRound": 9.545454545454545,
+          "combats": 19,
+          "combatWins": 10,
+          "ties": 0,
+          "combatIndex": 0.5263157894736842,
+          "lobbies": 11,
+          "closureCI": [
+            0.016666666666666666,
+            0.08333333333333333
+          ],
+          "combatCI": [
+            0.15384615384615385,
+            0.75
+          ]
+        },
+        {
+          "id": "canideos-morte",
+          "closed": 6,
+          "rate": 0.025,
+          "winners": 2,
+          "championRate": 0.3333333333333333,
+          "firstRound": 11.166666666666666,
+          "combats": 16,
+          "combatWins": 9,
+          "ties": 1,
+          "combatIndex": 0.59375,
+          "lobbies": 6,
+          "closureCI": [
+            0.008333333333333333,
+            0.041666666666666664
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "insetos-enxame",
+          "closed": 31,
+          "rate": 0.12916666666666668,
+          "winners": 4,
+          "championRate": 0.12903225806451613,
+          "firstRound": 11.35483870967742,
+          "combats": 74,
+          "combatWins": 29,
+          "ties": 4,
+          "combatIndex": 0.4189189189189189,
+          "lobbies": 28,
+          "closureCI": [
+            0.07916666666666666,
+            0.175
+          ],
+          "combatCI": [
+            0.32,
+            0.5
+          ]
+        },
+        {
+          "id": "insetos-carapaca",
+          "closed": 9,
+          "rate": 0.0375,
+          "winners": 1,
+          "championRate": 0.1111111111111111,
+          "firstRound": 10.777777777777779,
+          "combats": 17,
+          "combatWins": 10,
+          "ties": 0,
+          "combatIndex": 0.5882352941176471,
+          "lobbies": 9,
+          "closureCI": [
+            0.016666666666666666,
+            0.058333333333333334
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aquaticos-jogar",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aquaticos-morte",
+          "closed": 15,
+          "rate": 0.0625,
+          "winners": 6,
+          "championRate": 0.4,
+          "firstRound": 11,
+          "combats": 20,
+          "combatWins": 16,
+          "ties": 0,
+          "combatIndex": 0.8,
+          "lobbies": 12,
+          "closureCI": [
+            0.029166666666666667,
+            0.10416666666666667
+          ],
+          "combatCI": [
+            0.6,
+            0.9375
+          ]
+        },
+        {
+          "id": "aves-ataque",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aves-retorno",
+          "closed": 39,
+          "rate": 0.1625,
+          "winners": 14,
+          "championRate": 0.358974358974359,
+          "firstRound": 11.512820512820513,
+          "combats": 59,
+          "combatWins": 31,
+          "ties": 2,
+          "combatIndex": 0.5423728813559322,
+          "lobbies": 30,
+          "closureCI": [
+            0.12083333333333333,
+            0.2
+          ],
+          "combatCI": [
+            0.4,
+            0.6571428571428571
+          ]
+        },
+        {
+          "id": "dragoes-turno",
+          "closed": 2,
+          "rate": 0.008333333333333333,
+          "winners": 1,
+          "championRate": 0.5,
+          "firstRound": 9.5,
+          "combats": 8,
+          "combatWins": 5,
+          "ties": 0,
+          "combatIndex": 0.625,
+          "lobbies": 2,
+          "closureCI": [
+            0,
+            0.020833333333333332
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "dragoes-misto",
+          "closed": 6,
+          "rate": 0.025,
+          "winners": 3,
+          "championRate": 0.5,
+          "firstRound": 11,
+          "combats": 11,
+          "combatWins": 6,
+          "ties": 0,
+          "combatIndex": 0.5454545454545454,
+          "lobbies": 5,
+          "closureCI": [
+            0.008333333333333333,
+            0.041666666666666664
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "neutros-turno",
+          "closed": 5,
+          "rate": 0.020833333333333332,
+          "winners": 2,
+          "championRate": 0.4,
+          "firstRound": 8,
+          "combats": 6,
+          "combatWins": 2,
+          "ties": 1,
+          "combatIndex": 0.4166666666666667,
+          "lobbies": 5,
+          "closureCI": [
+            0.004166666666666667,
+            0.0375
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "neutros-morte",
+          "closed": 40,
+          "rate": 0.16666666666666666,
+          "winners": 11,
+          "championRate": 0.275,
+          "firstRound": 12.1,
+          "combats": 75,
+          "combatWins": 39,
+          "ties": 3,
+          "combatIndex": 0.54,
+          "lobbies": 36,
+          "closureCI": [
+            0.14166666666666666,
+            0.19166666666666668
+          ],
+          "combatCI": [
+            0.36,
+            0.6510416666666666
+          ]
+        }
+      ],
+      "winRate": 0.14583333333333334,
+      "closureRate": 0.4166666666666667,
+      "placementCI": [
+        4.1625,
+        4.404166666666667
+      ],
+      "winCI": [
+        0.1125,
+        0.18333333333333332
+      ],
+      "closureCI": [
+        0.37916666666666665,
+        0.45
+      ]
+    },
+    {
+      "kind": "intermediate",
+      "entries": 160,
+      "wins": 15,
+      "placement": 4.85,
+      "top4": 68,
+      "closed": 49,
+      "finalClosed": 41,
+      "cycles": 0,
+      "plannedRolls": 0,
+      "gold": 0.10225988700564972,
+      "compositions": [
+        {
+          "id": "felinos-jogar",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "felinos-morte",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "canideos-turno",
+          "closed": 7,
+          "rate": 0.04375,
+          "winners": 1,
+          "championRate": 0.14285714285714285,
+          "firstRound": 8.857142857142858,
+          "combats": 11,
+          "combatWins": 6,
+          "ties": 1,
+          "combatIndex": 0.5909090909090909,
+          "lobbies": 6,
+          "closureCI": [
+            0.01875,
+            0.06875
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "canideos-morte",
+          "closed": 2,
+          "rate": 0.0125,
+          "winners": 1,
+          "championRate": 0.5,
+          "firstRound": 11,
+          "combats": 4,
+          "combatWins": 2,
+          "ties": 0,
+          "combatIndex": 0.5,
+          "lobbies": 2,
+          "closureCI": [
+            0,
+            0.0375
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "insetos-enxame",
+          "closed": 15,
+          "rate": 0.09375,
+          "winners": 3,
+          "championRate": 0.2,
+          "firstRound": 11.133333333333333,
+          "combats": 45,
+          "combatWins": 22,
+          "ties": 1,
+          "combatIndex": 0.5,
+          "lobbies": 15,
+          "closureCI": [
+            0.05625,
+            0.1375
+          ],
+          "combatCI": [
+            0.36904761904761907,
+            0.6122448979591837
+          ]
+        },
+        {
+          "id": "insetos-carapaca",
+          "closed": 7,
+          "rate": 0.04375,
+          "winners": 1,
+          "championRate": 0.14285714285714285,
+          "firstRound": 10.714285714285714,
+          "combats": 11,
+          "combatWins": 3,
+          "ties": 1,
+          "combatIndex": 0.3181818181818182,
+          "lobbies": 7,
+          "closureCI": [
+            0.0125,
+            0.08125
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aquaticos-jogar",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aquaticos-morte",
+          "closed": 10,
+          "rate": 0.0625,
+          "winners": 3,
+          "championRate": 0.3,
+          "firstRound": 11.5,
+          "combats": 10,
+          "combatWins": 8,
+          "ties": 0,
+          "combatIndex": 0.8,
+          "lobbies": 10,
+          "closureCI": [
+            0.025,
+            0.1
+          ],
+          "combatCI": [
+            0.6,
+            1
+          ]
+        },
+        {
+          "id": "aves-ataque",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "aves-retorno",
+          "closed": 23,
+          "rate": 0.14375,
+          "winners": 9,
+          "championRate": 0.391304347826087,
+          "firstRound": 11.043478260869565,
+          "combats": 42,
+          "combatWins": 28,
+          "ties": 0,
+          "combatIndex": 0.6666666666666666,
+          "lobbies": 20,
+          "closureCI": [
+            0.09375,
+            0.20625
+          ],
+          "combatCI": [
+            0.43478260869565216,
+            0.8857142857142857
+          ]
+        },
+        {
+          "id": "dragoes-turno",
+          "closed": 0,
+          "rate": 0,
+          "winners": 0,
+          "championRate": null,
+          "firstRound": null,
+          "combats": 0,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": null,
+          "lobbies": 0,
+          "closureCI": [
+            0,
+            0
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "dragoes-misto",
+          "closed": 1,
+          "rate": 0.00625,
+          "winners": 0,
+          "championRate": 0,
+          "firstRound": 10,
+          "combats": 2,
+          "combatWins": 0,
+          "ties": 0,
+          "combatIndex": 0,
+          "lobbies": 1,
+          "closureCI": [
+            0,
+            0.01875
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "neutros-turno",
+          "closed": 5,
+          "rate": 0.03125,
+          "winners": 2,
+          "championRate": 0.4,
+          "firstRound": 8.2,
+          "combats": 8,
+          "combatWins": 3,
+          "ties": 1,
+          "combatIndex": 0.4375,
+          "lobbies": 5,
+          "closureCI": [
+            0,
+            0.075
+          ],
+          "combatCI": null
+        },
+        {
+          "id": "neutros-morte",
+          "closed": 20,
+          "rate": 0.125,
+          "winners": 7,
+          "championRate": 0.35,
+          "firstRound": 12.3,
+          "combats": 35,
+          "combatWins": 17,
+          "ties": 3,
+          "combatIndex": 0.5285714285714286,
+          "lobbies": 19,
+          "closureCI": [
+            0.06875,
+            0.18125
+          ],
+          "combatCI": [
+            0.4444444444444444,
+            0.6212121212121212
+          ]
+        }
+      ],
+      "winRate": 0.09375,
+      "closureRate": 0.30625,
+      "placementCI": [
+        4.55,
+        5.15
+      ],
+      "winCI": [
+        0.05625,
+        0.13125
+      ],
+      "closureCI": [
+        0.2625,
+        0.35
+      ]
+    }
+  ],
+  "counts": {
+    "lobbies": 80,
+    "combatsWithoutGhost": 3558,
+    "turns": 7348,
+    "alerts": 0
+  },
+  "placementGain": -0.20833333333333304,
+  "placementGainCI": [
+    -0.41666666666666696,
+    -0.012499999999999557
+  ],
+  "bootstrap": {
+    "unit": "seed (8 rotations retained together)",
+    "resamples": 1500
+  },
+  "games": [
+    {
+      "seed": 10100001,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aquaticos-morte": 12
+          },
+          "final": [
+            "aquaticos-morte"
+          ],
+          "target": "aquaticos-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 10
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100001,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "insetos-enxame": 9,
+            "aves-retorno": 9,
+            "neutros-morte": 10
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {
+            "canideos-turno": 9,
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100001,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "neutros-morte": 10
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "canideos-turno": 9,
+            "canideos-morte": 14
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100001,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {
+            "insetos-carapaca": 10
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "insetos-enxame": 14
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100001,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {
+            "aves-retorno": 10
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {
+            "aquaticos-morte": 10,
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 10,
+            "aquaticos-morte": 11,
+            "neutros-morte": 13
+          },
+          "final": [
+            "aves-retorno",
+            "neutros-morte"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100001,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "neutros-morte": 11,
+            "aves-retorno": 12,
+            "canideos-morte": 13
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 9,
+            "insetos-enxame": 13,
+            "neutros-morte": 13
+          },
+          "final": [
+            "insetos-enxame",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100001,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 13,
+            "neutros-morte": 13
+          },
+          "final": [
+            "aves-retorno",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "felinos-jogar": 7
+          },
+          "final": [
+            "felinos-jogar"
+          ],
+          "target": "felinos-jogar"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {
+            "canideos-turno": 8
+          },
+          "final": [
+            "canideos-turno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "dragoes-misto": 12,
+            "insetos-enxame": 13
+          },
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100001,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100002,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "aquaticos-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "neutros-turno": 7,
+            "canideos-turno": 8
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {
+            "insetos-carapaca": 11,
+            "aquaticos-morte": 12,
+            "neutros-morte": 12
+          },
+          "final": [
+            "aquaticos-morte",
+            "neutros-morte"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100002,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-turno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100002,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "canideos-turno": 11,
+            "aves-retorno": 13,
+            "neutros-morte": 13
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "neutros-turno": 8,
+            "aves-retorno": 10,
+            "neutros-morte": 14
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100002,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "canideos-turno": 11,
+            "aves-retorno": 13,
+            "neutros-morte": 13
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "neutros-turno": 8,
+            "aves-retorno": 10,
+            "neutros-morte": 14
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100002,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "insetos-enxame": 11,
+            "neutros-morte": 11
+          },
+          "final": [
+            "insetos-enxame",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-carapaca": 11
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100002,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 13
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 10,
+            "neutros-morte": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "felinos-jogar": 10
+          },
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "canideos-morte": 10
+          },
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100002,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100002,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "canideos-turno": 7,
+            "neutros-turno": 7,
+            "neutros-morte": 9,
+            "aquaticos-morte": 10,
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100003,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "neutros-turno": 9,
+            "dragoes-turno": 11
+          },
+          "final": [
+            "dragoes-turno"
+          ],
+          "target": "dragoes-turno"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "neutros-turno": 8,
+            "aves-retorno": 10
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "insetos-carapaca": 10
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100003,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 13,
+            "insetos-enxame": 15
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 15
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100003,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "insetos-carapaca": 10,
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 10,
+            "aves-retorno": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100003,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {
+            "neutros-turno": 9,
+            "canideos-turno": 10
+          },
+          "final": [
+            "canideos-turno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100003,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "dragoes-misto": 10
+          },
+          "final": [
+            "dragoes-misto"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 14
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100003,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "neutros-turno": 8,
+            "insetos-enxame": 9,
+            "aves-retorno": 10
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 11,
+            "neutros-morte": 13
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {
+            "canideos-turno": 9
+          },
+          "final": [
+            "canideos-turno"
+          ],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100003,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 17
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {
+            "insetos-enxame": 9
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "insetos-enxame": 11,
+            "aves-retorno": 12
+          },
+          "final": [
+            "insetos-enxame",
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 10,
+            "neutros-morte": 14,
+            "insetos-enxame": 15
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100003,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {
+            "aves-retorno": 12
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "dragoes-misto": 14,
+            "neutros-morte": 16
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "insetos-enxame": 9
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 11,
+            "aquaticos-morte": 12,
+            "neutros-morte": 14
+          },
+          "final": [
+            "insetos-enxame",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 10,
+            "neutros-morte": 14,
+            "aquaticos-morte": 16
+          },
+          "final": [
+            "aquaticos-morte",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100004,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "dragoes-turno": 10
+          },
+          "final": [
+            "dragoes-turno"
+          ],
+          "target": "dragoes-turno"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 13
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100004,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {
+            "aves-retorno": 12,
+            "neutros-morte": 12
+          },
+          "final": [
+            "aves-retorno",
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "neutros-morte": 13
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "aves-retorno": 12
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100004,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "aquaticos-morte": 10,
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100004,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 10,
+            "aquaticos-morte": 10,
+            "insetos-carapaca": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 11,
+            "neutros-morte": 15
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "canideos-turno": 8,
+            "neutros-turno": 8,
+            "canideos-morte": 10
+          },
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100004,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 12,
+            "neutros-morte": 13
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "neutros-morte": 13
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 10
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100004,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "neutros-morte": 9,
+            "insetos-enxame": 10
+          },
+          "final": [
+            "insetos-enxame",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "canideos-morte": 12
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100004,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 9
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "dragoes-turno": 11
+          },
+          "final": [
+            "dragoes-turno"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100004,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 9,
+            "insetos-enxame": 11,
+            "aquaticos-morte": 12,
+            "neutros-morte": 13
+          },
+          "final": [
+            "insetos-enxame",
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {
+            "canideos-turno": 10
+          },
+          "final": [
+            "canideos-turno"
+          ],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "canideos-morte": 10
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100005,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "canideos-morte": 11,
+            "aves-retorno": 11,
+            "insetos-enxame": 13
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "canideos-turno": 8,
+            "neutros-morte": 10
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 14
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100005,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "felinos-jogar"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "neutros-morte": 11
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 10
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "felinos-jogar"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100005,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-carapaca": 12
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 11,
+            "aves-retorno": 12,
+            "neutros-morte": 13
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100005,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 12,
+            "aquaticos-morte": 12,
+            "neutros-morte": 12,
+            "aves-retorno": 13
+          },
+          "final": [
+            "insetos-enxame",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "canideos-turno": 8,
+            "canideos-morte": 10,
+            "aquaticos-morte": 12
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "insetos-enxame": 12,
+            "insetos-carapaca": 12
+          },
+          "final": [
+            "insetos-enxame",
+            "insetos-carapaca"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {
+            "neutros-turno": 7
+          },
+          "final": [],
+          "target": "insetos-carapaca"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100005,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "canideos-turno": 8,
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 12
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aquaticos-morte": 10,
+            "neutros-morte": 10,
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100005,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 11,
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "canideos-turno": 10,
+            "aquaticos-morte": 12,
+            "neutros-morte": 12
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "neutros-turno": 8,
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {
+            "insetos-enxame": 10
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "insetos-carapaca": 11
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100005,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "canideos-turno": 9,
+            "canideos-morte": 12
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "aquaticos-morte": 11,
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "neutros-morte": 15
+          },
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "insetos-enxame": 10
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100005,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "aves-retorno": 10,
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "aquaticos-morte": 11,
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "aquaticos-morte": 11,
+            "aves-retorno": 14
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aquaticos-morte": 9
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {
+            "insetos-enxame": 10,
+            "aquaticos-morte": 10,
+            "neutros-morte": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100006,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "neutros-turno": 8,
+            "canideos-turno": 10,
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-carapaca": 11
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "insetos-enxame": 9
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100006,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 12,
+            "neutros-morte": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "insetos-carapaca": 12
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "canideos-turno": 10,
+            "aves-retorno": 11
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "aquaticos-morte": 10,
+            "neutros-morte": 13
+          },
+          "final": [],
+          "target": "aquaticos-morte"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100006,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "neutros-morte": 12,
+            "insetos-enxame": 13
+          },
+          "final": [
+            "insetos-enxame",
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "canideos-turno": 10
+          },
+          "final": [
+            "canideos-turno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 10,
+            "neutros-morte": 13,
+            "aves-retorno": 14
+          },
+          "final": [
+            "insetos-enxame",
+            "aves-retorno"
+          ],
+          "target": "insetos-enxame"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100006,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "neutros-turno": 10,
+            "aquaticos-morte": 12,
+            "neutros-morte": 12
+          },
+          "final": [
+            "aquaticos-morte",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 12,
+            "neutros-morte": 14
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "felinos-jogar"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aquaticos-morte": 10,
+            "neutros-morte": 10,
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100006,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "canideos-turno": 11,
+            "canideos-morte": 12
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "aquaticos-morte"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "neutros-turno": 7
+          },
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100006,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 12
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 11,
+            "insetos-carapaca": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "felinos-jogar"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "neutros-morte": 11,
+            "insetos-enxame": 12,
+            "aves-retorno": 12
+          },
+          "final": [
+            "insetos-enxame",
+            "aves-retorno",
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100006,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "neutros-turno": 9,
+            "aves-retorno": 12
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {
+            "canideos-morte": 11
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "neutros-morte": 11,
+            "aves-retorno": 12
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100006,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 10
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-turno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "canideos-turno": 10
+          },
+          "final": [
+            "canideos-turno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "insetos-carapaca": 9
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100007,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aquaticos-morte": 10,
+            "neutros-morte": 11
+          },
+          "final": [
+            "aquaticos-morte",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 13,
+            "neutros-morte": 13
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {
+            "insetos-carapaca": 10
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100007,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "felinos-jogar"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 11,
+            "neutros-morte": 14
+          },
+          "final": [
+            "aves-retorno",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100007,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 12
+          },
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {
+            "insetos-carapaca": 12
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "canideos-turno": 7,
+            "canideos-morte": 14
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": "canideos-morte"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100007,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 9,
+            "insetos-enxame": 15,
+            "neutros-morte": 15
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 11,
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100007,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 10,
+            "neutros-morte": 11
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "aquaticos-morte": 14,
+            "neutros-morte": 14
+          },
+          "final": [
+            "aquaticos-morte",
+            "neutros-morte"
+          ],
+          "target": "aquaticos-morte"
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100007,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 11,
+            "aves-retorno": 14
+          },
+          "final": [
+            "insetos-enxame",
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "felinos-jogar"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100007,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {
+            "insetos-carapaca": 11
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 10,
+            "neutros-morte": 11
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "neutros-morte": 13
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "dragoes-misto": 10
+          },
+          "final": [
+            "dragoes-misto"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100007,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {
+            "insetos-carapaca": 10
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "canideos-morte": 10,
+            "neutros-morte": 10,
+            "aves-retorno": 14
+          },
+          "final": [
+            "aves-retorno",
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "neutros-morte": 10,
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "aves-retorno": 10
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 12
+          },
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100008,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "aves-ataque"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "aquaticos-morte": 10,
+            "aves-retorno": 11,
+            "neutros-morte": 11
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "dragoes-misto": 10,
+            "aves-retorno": 13
+          },
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100008,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {
+            "neutros-morte": 11
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 10,
+            "neutros-morte": 14
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "neutros-morte": 12
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100008,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "neutros-morte": 14
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "canideos-turno": 8,
+            "neutros-turno": 8
+          },
+          "final": [],
+          "target": "insetos-carapaca"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100008,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "dragoes-misto": 11
+          },
+          "final": [
+            "dragoes-misto"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 10
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "neutros-morte": 10
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 10,
+            "aquaticos-morte": 11,
+            "canideos-morte": 12
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": "canideos-morte"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100008,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 9
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 11,
+            "neutros-morte": 11
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100008,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "aquaticos-morte": 11,
+            "insetos-enxame": 13,
+            "neutros-morte": 13
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "felinos-jogar"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "aquaticos-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "dragoes-misto": 10
+          },
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100008,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "neutros-turno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 10,
+            "neutros-morte": 13,
+            "aves-retorno": 14
+          },
+          "final": [
+            "insetos-enxame",
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 10
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 11,
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100008,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "neutros-morte": 14,
+            "insetos-enxame": 15
+          },
+          "final": [
+            "insetos-enxame",
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 10,
+            "aquaticos-morte": 11,
+            "neutros-morte": 11
+          },
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100009,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 13,
+            "neutros-morte": 13
+          },
+          "final": [
+            "aves-retorno",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100009,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "aquaticos-morte": 10,
+            "canideos-morte": 12,
+            "aves-retorno": 12,
+            "neutros-morte": 16
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "neutros-morte": 16
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "neutros-morte": 11
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100009,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "neutros-morte": 16
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 13,
+            "aves-retorno": 14
+          },
+          "final": [
+            "insetos-enxame",
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100009,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "canideos-turno": 9
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "insetos-carapaca": 11
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {
+            "canideos-turno": 9
+          },
+          "final": [
+            "canideos-turno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "dragoes-misto": 15
+          },
+          "final": [
+            "dragoes-misto"
+          ],
+          "target": "dragoes-misto"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100009,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 13
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 12,
+            "insetos-enxame": 14
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {
+            "neutros-morte": 13
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100009,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "dragoes-misto": 13
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "aves-retorno": 11
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 12,
+            "aves-retorno": 13
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": "aquaticos-jogar"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100009,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "aves-retorno": 12
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 12
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100009,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 14,
+            "neutros-morte": 15
+          },
+          "final": [
+            "aves-retorno",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "aves-ataque"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "insetos-carapaca": 12
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100010,
+      "rotation": 0,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 1,
+          "ever": {
+            "canideos-morte": 10,
+            "neutros-morte": 14
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "felinos-jogar"
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 11,
+            "aves-retorno": 13
+          },
+          "final": [
+            "insetos-enxame",
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 2,
+          "ever": {
+            "insetos-carapaca": 11,
+            "aves-retorno": 12,
+            "aquaticos-morte": 14,
+            "neutros-morte": 14
+          },
+          "final": [
+            "aquaticos-morte",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100010,
+      "rotation": 1,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-carapaca": 10,
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aquaticos-morte": 10,
+            "aves-retorno": 10,
+            "neutros-morte": 10
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "canideos-turno": 9
+          },
+          "final": [
+            "canideos-turno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100010,
+      "rotation": 2,
+      "players": [
+        {
+          "id": "human",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-carapaca": 10,
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aquaticos-morte": 10,
+            "aves-retorno": 10,
+            "neutros-morte": 10
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 5,
+          "ever": {
+            "canideos-turno": 9
+          },
+          "final": [
+            "canideos-turno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "intermediate",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 15
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100010,
+      "rotation": 3,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "dragoes-turno": 8,
+            "neutros-turno": 8
+          },
+          "final": [
+            "dragoes-turno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "aves-retorno": 13
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "advanced",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {
+            "neutros-morte": 10,
+            "insetos-enxame": 12
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-carapaca": 12,
+            "insetos-enxame": 14
+          },
+          "final": [
+            "insetos-enxame",
+            "insetos-carapaca"
+          ],
+          "target": "insetos-carapaca"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "canideos-turno"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100010,
+      "rotation": 4,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {
+            "neutros-morte": 11
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "neutros-morte": 10,
+            "aquaticos-morte": 13
+          },
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {
+            "neutros-morte": 11
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": "neutros-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-6",
+          "kind": "architect",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100010,
+      "rotation": 5,
+      "players": [
+        {
+          "id": "human",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 3,
+          "ever": {
+            "canideos-morte": 12
+          },
+          "final": [
+            "canideos-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "canideos-morte"
+        },
+        {
+          "id": "bot-5",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100010,
+      "rotation": 6,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "intermediate",
+          "rank": 4,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": "canideos-turno"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-4",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {},
+          "final": [],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 1,
+          "ever": {
+            "aves-retorno": 11,
+            "neutros-morte": 14
+          },
+          "final": [
+            "aves-retorno",
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-carapaca": 11
+          },
+          "final": [
+            "insetos-carapaca"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "advanced",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    },
+    {
+      "seed": 10100010,
+      "rotation": 7,
+      "players": [
+        {
+          "id": "human",
+          "kind": "intermediate",
+          "rank": 1,
+          "ever": {
+            "canideos-morte": 10,
+            "neutros-morte": 12
+          },
+          "final": [
+            "neutros-morte"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-1",
+          "kind": "architect",
+          "rank": 5,
+          "ever": {},
+          "final": [],
+          "target": "dragoes-misto"
+        },
+        {
+          "id": "bot-2",
+          "kind": "architect",
+          "rank": 6,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": "insetos-enxame"
+        },
+        {
+          "id": "bot-3",
+          "kind": "architect",
+          "rank": 4,
+          "ever": {
+            "aves-retorno": 12
+          },
+          "final": [
+            "aves-retorno"
+          ],
+          "target": "aves-retorno"
+        },
+        {
+          "id": "bot-4",
+          "kind": "advanced",
+          "rank": 3,
+          "ever": {
+            "insetos-enxame": 10,
+            "insetos-carapaca": 10
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-5",
+          "kind": "advanced",
+          "rank": 7,
+          "ever": {},
+          "final": [],
+          "target": null
+        },
+        {
+          "id": "bot-6",
+          "kind": "advanced",
+          "rank": 2,
+          "ever": {
+            "insetos-enxame": 11
+          },
+          "final": [
+            "insetos-enxame"
+          ],
+          "target": null
+        },
+        {
+          "id": "bot-7",
+          "kind": "intermediate",
+          "rank": 8,
+          "ever": {},
+          "final": [],
+          "target": null
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

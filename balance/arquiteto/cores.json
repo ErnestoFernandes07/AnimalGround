@@ -1,0 +1,60 @@
+{
+  "felinos-jogar": [
+    "sucuarana",
+    "sagui"
+  ],
+  "felinos-morte": [
+    "leao",
+    "leoa",
+    "tatu"
+  ],
+  "canideos-turno": [
+    "lobo-alfa",
+    "panda"
+  ],
+  "canideos-morte": [
+    "lobo-ancestral",
+    "dingo",
+    "tatu"
+  ],
+  "insetos-enxame": [
+    "rainha",
+    "escaravelho"
+  ],
+  "insetos-carapaca": [
+    "aranha",
+    "mariposa"
+  ],
+  "aquaticos-jogar": [
+    "kraken",
+    "sagui"
+  ],
+  "aquaticos-morte": [
+    "leviata",
+    "tatu"
+  ],
+  "aves-ataque": [
+    "roc",
+    "pavao"
+  ],
+  "aves-retorno": [
+    "garca",
+    "abutre"
+  ],
+  "dragoes-turno": [
+    "dragon-ancestral",
+    "panda"
+  ],
+  "dragoes-misto": [
+    "dragon-prismatico",
+    "dragon-tempestade"
+  ],
+  "neutros-turno": [
+    "panda",
+    "capivara"
+  ],
+  "neutros-morte": [
+    "bisao",
+    "tatu"
+  ]
+}

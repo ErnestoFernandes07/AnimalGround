@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "date": "2026-12-02",
+  "scope": "QA funcional; não é estudo de equilíbrio",
+  "games": 1,
+  "seed": 13100201,
+  "board": 10,
+  "errors": [],
+  "checks": [
+    "loopback, origem, validação e trava de servidor",
+    "seis políticas, oito seletores, predefinições, lobby completo com campo 10",
+    "91 cartas, filtro por bot/busca, histograma, 8 participantes e 1 campeão",
+    "inspetor de mãos/campo/loja/ações; CSV e registro gzip íntegros",
+    "histórico após recarga, desktop 1440×1000 e celular 390×844 sem overflow externo"
+  ],
+  "raw": {
+    "folder": "outputs/simulator-gui-tests/ui-1796186914503",
+    "job": "20261202044837437-a53002",
+    "archive": {
+      "sha256": "e1013faa2dd42483a85d80ebbcdd81eb30199b048cb3c0b9ac565df163f5e3ad",
+      "records": 3335
+    }
+  },
+  "sourceHashes": {
+    "simulador/app/catalog.cjs": "c273ecfc1a677e12cbe1c5bdf1af5148d21e0e229a4dfe796b10e75f266bf5f8",
+    "simulador/app/export.cjs": "a4f6214260666406ff467eb913a8a01ee2b43edac02d31e3f82dafa366767d60",
+    "simulador/app/io.cjs": "8b8cd7824e681d36f4ca71f5105b72d9e9c297cd3716d1a6d2d45d66f9fc7b10",
+    "simulador/app/jobs.cjs": "fe39cdc3a40cabc9621f8adeb539662e8d381d42890524b46d7d5d9a2d8402cf",
+    "simulador/app/match.cjs": "6eea0751f20546db7c4ed93aa95e3a8e1f616ae808faef7a26ef6e77aa816926",
+    "simulador/app/server.cjs": "dc2c84b69876ad8c97877acc6db00512cd5cf7ec88140663d8cee9cf09c796d3",
+    "simulador/app/trace.cjs": "58b111642c71774e8cdaae2adb706f22328f688a2547880b9dfe22414be82873",
+    "simulador/app/verify.cjs": "7d3989d9f244e3acf989fa0212e0e78935815752e35eefea546fbf88386392dd",
+    "simulador/app/web/app.js": "695e9ec18475763de765848ccef0327ed32eac1951b0b8e9d0c9f3e22871c03b",
+    "simulador/app/web/index.html": "92f5ba967a63d907cccf75ca2f77ced08a2654c1f774d04b4a8fb6ac559d9d38",
+    "simulador/app/web/style.css": "382e2d2c088cb36473b805babe64b50fda1901c1192f698d677ec54192cd5f94",
+    "simulador/app/worker.cjs": "a410035601a1e100fe280d0c93be4050838f6ad03cc1628a0941ddd44aa22e85",
+    "simulador/ABRIR_SIMULADOR.cmd": "d85b587a14e8516eca241c09818838b9f27c71855e7123dbc62c3dc0efadd062",
+    "simulador/GUI.md": "c0b9b1da31890c60576b5a4b524d36192ae8ecc40d7830fd23b4536382db532c",
+    "tests/simulator-gui.test.cjs": "38ebb1019fc6c57d3a1d0b6de40c77a46bd8c51a3b51e21668d146f20ed1b1a3",
+    "src/engine.js": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
+    "src/tactics.js": "a388e362dac7c98969fa59933e5103b8689e2b60ac934a443446e610b2b9c634",
+    "simulador/auditar.cjs": "c5865dcdc1e4282ef33026a616c948c32734e7b245332b5049359244f9c59665",
+    "balance/estrategista/decisions.js": "9f262c0b08b9d0c88a3e94057e96d01e98805c6ca2de9c4d3ea15e27d2fd811f",
+    "balance/baselines/2.8.0-tradicional.cjs": "b0ee6100aa6be04157533ed6becca9f2e67197fd5212a8b67c6b08a1c719db4a",
+    "balance/baselines/2.7.0.cjs": "e6405856b5999671852bf8caadec26c72187a04c6f78c79730300cc77e19145a",
+    "balance/baselines/2.8.0.cjs": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
+    "balance/arquiteto/arquiteto-v1.cjs": "1ce13a9a2315bfe8842a86df896763abc70a44e30a7d487dba01115bd7d076c7",
+    "balance/explorador/frozen-v1.cjs": "8696f7c0bbd0db2068867ebda3b38e33fdd5d6a6ba02c56e1259622f84c39049"
+  }
+}

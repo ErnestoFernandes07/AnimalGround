@@ -1,0 +1,11 @@
+✔ GUI validates eight compatible policies and exact settings (46.0599ms)
+✔ CSV quotes delimiters/newlines and prevents spreadsheet formula evaluation without changing numbers (2.3748ms)
+✔ mixed lobby archive, parallel stop/resume, exact purchases and uninstrumented equivalence (15312.0892ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15531.766

@@ -1,5 +1,9 @@
 # Bots convencionais adaptativos — continuidade
 
+Novo laboratório separado: [Explorador v1](explorador.md), 200 lobbies de desenvolvimento com 194 ações explícitas do assistente e 300 autônomos. Amplia busca, ajusta evolução/descobertas e protege ciclos conforme vida e orçamento. Não substitui a política normal nem é aprendizado por reforço. [Resultados e denominadores](reports/explorador.html).
+
+Experimento separado: [Arquiteto v1](arquiteto.md) acrescenta foco em núcleo, renovação por expectativa e ciclos para revenda. O [dashboard 3/3/2](reports/arquiteto.html) registra o resultado desfavorável frente ao Adaptativo 2.8; a política publicada abaixo permanece intacta.
+
 Versão 2.8.0, 30/11/2026. A integração ocorreu depois de o chat Bot_strat terminar a busca 2.6.0. O [motor anterior](../balance/baselines/2.6.0.cjs) e seus [resultados](reports/historico/2.6.0/README.md) permanecem históricos. As 34 mudanças aprovadas e o Alevino da 2.7.0 foram preservados como histórico; a 2.8.0 altera mais quatro habilidades econômicas e o limite opcional do campo; a política atual é `search-v2-cards`, sem rede neural ou treinamento.
 
 ## Como decide

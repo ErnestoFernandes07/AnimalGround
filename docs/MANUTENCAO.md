@@ -4,6 +4,14 @@ Tipo: orientação autoral. Revisão: **01/12/2026 · 2.9.3**. Consulte este arq
 
 ## Antes de editar
 
+Para novas coletas com interface, revisar [GUI.md](../simulador/GUI.md), `simulador/app` e seus testes. A GUI tem contrato próprio e cinco políticas sob regras comuns, snapshots por execução, compras reais e retomada sem sobrescrita. Os testes incluem lobbies funcionais, controle sem instrumentação e regeneração sem jogar; isso não é nova evidência de equilíbrio. Ao mudar o motor, conferir os adaptadores e preservar os runtimes anteriores. Ao mudar só relatórios/documentação, reextrair registros existentes, sem repetir partidas.
+
+Para estatísticas individuais históricas, consultar [percurso das cartas](cartas-percurso.md), base portátil e gerador. Não chamar presença antiga de compra. Regenerar pela base não requer partidas. Toda nova coleta deve preservar recrutamento, transições, combates, RNG, fontes e hashes. O protótipo `registro-integral.cjs` foi validado somente com fixtures; a GUI posterior usa outro coletor, validado com partidas funcionais.
+
+Para o Explorador, revisar [protocolo 200 + 300](explorador.md), manifesto/snapshot congelados, configurações R0/R1/R2, decisões assistidas e dashboard. Preservar os hashes das fontes; uma pesquisa posterior requer outra versão e novas sementes reservadas. Não ajustar pelos 300 resultados nem chamar buscas internas de treinamento neural. Os arquivos brutos e fontes arquivadas ficam em `outputs/explorador`; alterações apenas no relatório não exigem repetir partidas.
+
+Para a política experimental Arquiteto, revisar [método](arquiteto.md), chaves congeladas, gerador e snapshot v1, runner 3/3/2, relatório e QA. Não sobrescrever o snapshot v1 nem ajustar pelos testes reservados; preservar sementes, regras comuns e denominadores por participação/combate. O experimento não substitui o relatório da política normal.
+
 1. Leia as últimas entradas do [progress log](PROGRESS_LOG.md) e o documento da área afetada.
 2. Localize a regra com `rg` em `src/engine.js` e a apresentação em `src/app.js`/`src/card-ui.js`. Confira saves antigos, douradas, ecos e efeitos temporários antes de escolher a implementação.
 3. Execute `node scripts/docs-check.cjs` para identificar documentação ou dados já desatualizados. Não confunda uma pendência anterior com a mudança atual.
@@ -106,3 +114,7 @@ Auras móveis: revisar `src/aura-layer.js`, posição após resize/scroll, atual
 Consulta 2.9.3: revisar `compositionKeys` quando habilidades mudarem. Testar persistência de Estatísticas entre fases e no navegador, dimensões compactas, abas independentes, busca e miniaturas. Núcleos editoriais não substituem os detectores do simulador.
 
 Antes de enviar ao GitHub, execute `node scripts/github-check.cjs`: mudanças nas exclusões devem manter a seleção de Git e pacote consistente. Não desenvolver dentro de `dist/github`, pois essa saída é regenerada.
+
+## Política Estrategista v1
+
+Revisar [regras e protocolo](estrategista.md), construtor, snippet de decisões, snapshot e lock antes de alterar. Não ajustar pelos 160 lobbies reservados. O construtor recebe o motor escolhido, mas avaliações de novos efeitos/economia ainda exigem revisão. Sem composição-alvo; rótulos finais são apenas estatística. Preservar registros integrais e avaliar mudanças futuras em nova versão/seeds.

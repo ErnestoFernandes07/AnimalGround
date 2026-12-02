@@ -1,5 +1,15 @@
 # Regras e consulta
 
+- [Estrategista v1](estrategista.md): regras flexíveis e [teste reservado](reports/estrategista.md).
+
+- [Simulador com interface](../simulador/GUI.md): escolher bots e quantidade, salvar partidas inteiras, consultar estatísticas de cartas e exportar TXT/CSV sem IA durante a execução. [Abrir](../simulador/ABRIR_SIMULADOR.cmd).
+
+- [Cartas no caminho da vitória](reports/cartas-percurso.html): histogramas, passagem antes do campo final e [fontes/gerador/registro futuro](cartas-percurso.md).
+
+- [Explorador v1](explorador.md): desenvolvimento assistido em 200 lobbies, 300 autônomos com código congelado; [dashboard, índices e composições](reports/explorador.html).
+
+- [Arquiteto v1](arquiteto.md): bot com foco em composição e economia; [dashboard comparativo 3/3/2](reports/arquiteto.html), taxas por núcleo e limitações.
+
 O [laboratório de aprendizado](../aprendizado/README.md) treina quatro redes contra quatro bots históricos. A referência publicada ainda usa o motor 2.4.3, anterior à remoção dos bônus automáticos. Consulte as [estatísticas de evolução](../aprendizado/resultados/index.html) separadamente das medições de equilíbrio dos bots tradicionais.
 
 Para continuar o desenvolvimento em outro chat, use [COMECE_AQUI.md](../COMECE_AQUI.md). Para simular partidas e inspecionar campeões, use o [laboratório](../simulador/README.md).

@@ -25,6 +25,7 @@
     "ui:check": "node balance/verify-ui.cjs && node balance/verify-feedback.cjs",
     "audio:check": "node balance/verify-audio.cjs",
     "simulate": "node simulador/simular.cjs",
+    "simulate:gui": "node simulador/app/server.cjs --open",
     "simulate:publish": "node simulador/simular.cjs --games 28 --seed 8200001 --trace-games all --publish",
     "simulate:check": "node simulador/verificar-relatorio.cjs",
     "simulate:phases": "node simulador/analise-fases.cjs --games 80 --seed 8400001 --samples 8 --combat-seeds 4 --publish",

@@ -1,5 +1,7 @@
 # Desenvolvimento de Reinos da Fauna
 
+Novas coletas devem salvar a partida inteira: operações de recrutamento, mão/loja/campo, estados por rodada, combates completos, resultado, sementes e fontes com hashes. Não guardar apenas agregados ou campo final. Consulte [o contrato integral](docs/cartas-percurso.md). Preserve coletores históricos e adapte a gravação antes de novas coletas. Não execute partidas quando o usuário pedir somente análise dos dados existentes.
+
 Antes de modificar o projeto, leia [COMECE_AQUI.md](COMECE_AQUI.md), [o roteiro de manutenção](docs/MANUTENCAO.md) e as últimas entradas do [progress log](docs/PROGRESS_LOG.md). Consulte as dependências da área afetada antes de decidir a implementação.
 
 Toda alteração concluída deve atualizar o progress log e os documentos/derivados afetados. Novas cartas devem seguir a lista específica do roteiro, incluindo efeitos, atributos, estratégia, arte, catálogo, estatísticas e compatibilidade de saves. Alterações apenas de documentação não exigem repetir simulações.

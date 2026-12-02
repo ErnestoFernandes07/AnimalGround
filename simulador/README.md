@@ -1,5 +1,15 @@
 # Laboratório de partidas
 
+## Interface para novas execuções
+
+**02/12:** disponível também Estrategista v1, sexta política experimental. [Regras e teste](../docs/estrategista.md). Execuções anteriores preservadas.
+
+Abra [ABRIR_SIMULADOR.cmd](ABRIR_SIMULADOR.cmd): seleção de oito bots entre Iniciante, Intermediário, Adaptativo, Arquiteto e Explorador; quantidade, seed, rotação, regras, campo 5–10 e 1–4 partidas simultâneas. Node.js 22+, sem instalação de pacotes ou API de IA. Execuções sem consumo de tokens.
+
+O [guia GUI.md](GUI.md) explica todos os índices, arquivos e limitações. O painel compara bots, compras/posse de cartas, cartas ausentes do campo final e histogramas, com inspeção por partida/jogador/rodada. Gera TXT, CSV e registro integral gzip, arquiva fontes e permite parar/retomar ou regenerar derivados sem jogar. Saída: `simulador/execucoes/gui/ID`; comece pelo `resumo.txt` dessa execução. [QA funcional](../docs/reports/simulador-gui-qa.json), separado das amostras abaixo.
+
+## Protocolos e referências anteriores
+
 Para treinar agentes, use o [laboratório de aprendizado 4 × 4](../aprendizado/README.md). Ele compartilha as regras do motor, mas usa aprendizes e sementes próprias; suas taxas não devem ser somadas aos resultados dos bots tradicionais deste diretório.
 
 Última revisão: **30/11/2026 · 2.8.0, regras e descobertas econômicas**. Comece pelo [painel de composições](resultados/composicoes.html), [TXT compacto](resultados/composicoes-resumo.txt) e [interpretação](resultados/analise-fases.md). Menageries aparecem separadas de famílias. [Comparação controlada das cartas](../docs/reports/cartas-comparacao.md), [bots 4 × 4](../docs/reports/bots.md) e [continuidade](../COMECE_AQUI.md) são protocolos distintos.
@@ -108,3 +118,7 @@ O comando reclassifica o bruto existente sem repetir lobbies. Sempre use o motor
 ## Capacidade e versão 2.8.0
 
 `simular.cjs --max-board 10` seleciona a capacidade do campo para todos. O JSON registra `parameters.rules`; versões antigas sem esse campo equivalem a 7/sem tempo. `combat.maxBoard` guia o auditor; TXT identifica o campo e `D` identifica descoberta pendente na próxima taverna. Bots headless não esperam o cronômetro humano. A coleta publicada usa 28 lobbies auditados/80 por fases e não mistura o online humano às amostras. `balance/verify-rule-lobbies.cjs` cobre quatro lobbies por capacidade.
+
+## Registro obrigatório para novas coletas
+
+Novas simulações devem salvar a partida inteira, incluindo recrutamento e todas as zonas. Prefira a [GUI e seu contrato integral](GUI.md), validada com lobbies funcionais. O [protótipo anterior](../docs/cartas-percurso.md) permanece identificado com sua cobertura limitada de testes. As CLIs históricas deste documento preservam referências antigas e não passam a gravar automaticamente o que não registravam. Para consultar cartas antigas, abra [o painel de percurso](../docs/reports/cartas-percurso.html); regenerá-lo não exige simular.

@@ -1,0 +1,30 @@
+{
+  "htmlSha256": "a13266260ce7b8d738c33c654cd502bdaac43a1931326d73df14410b55a8b734",
+  "dataSha256": "82bdaeb6c775d4baefdc3716718b7d72d5fb7e0c9fb1c5f424ba357e604cfe11",
+  "toolSha256": "30ba5ce291ebad5e82c14f77abb8c9fc6b38f395f8eaff34d651d8652def6a46",
+  "checks": [
+    {
+      "width": 1440,
+      "height": 1050,
+      "cards": 84,
+      "withTokens": 91,
+      "filters": true,
+      "histogram": true,
+      "pagination": true,
+      "download": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "cards": 84,
+      "withTokens": 91,
+      "filters": true,
+      "histogram": true,
+      "pagination": true,
+      "download": true,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

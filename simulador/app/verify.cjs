@@ -1,0 +1,83 @@
+'use strict';
+// One functional lobby. Never publish its win rates as balance evidence.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {create}=require('./server.cjs'),{root,hash}=require('./catalog.cjs');
+const {walk,hashes}=require('../../scripts/project-files.cjs');
+async function verify(playwrightPath){
+  const playwright=require(playwrightPath||'playwright');
+  const folder='outputs/simulator-gui-tests/ui-'+Date.now(),out=path.join(root,folder);
+  fs.mkdirSync(out,{recursive:true});
+  const app=create({base:path.join(out,'runs')}),errors=[],checks=[];
+  await new Promise(resolve=>app.server.listen(0,'127.0.0.1',resolve));
+  const url='http://127.0.0.1:'+app.server.address().port;
+  let browser;
+  try{
+    assert.throws(()=>create({base:path.join(out,'runs')}),/já está aberto/);
+    assert.equal((await fetch(url+'/api/config',{headers:{Origin:'https://example.invalid'}})).status,403);
+    const hostStatus=await new Promise((resolve,reject)=>require('node:http').get(url+'/api/config',{headers:{Host:'example.invalid'}},r=>{r.resume();resolve(r.statusCode);}).on('error',reject));
+    assert.equal(hostStatus,403);
+    assert.equal((await fetch(url+'/api/jobs',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({games:0})})).status,400);
+    checks.push('loopback, origem, validação e trava de servidor');
+    browser=await playwright.chromium.launch({headless:true,channel:'msedge'});
+    const page=await browser.newPage({viewport:{width:1440,height:1000},acceptDownloads:true});
+    page.on('pageerror',e=>errors.push(e.message));
+    await page.goto(url);await page.waitForSelector('.seat select');
+    assert.equal(await page.locator('.seat select').count(),8);
+    await page.locator('#preset').selectOption('architect');
+    assert.equal(await page.locator('.seat select').nth(0).inputValue(),'arquiteto-v1');
+    await page.locator('#preset').selectOption('explorer');
+    await page.locator('.seat select').nth(2).selectOption('arquiteto-v1');
+    await page.locator('.seat select').nth(3).selectOption('intermediario-280');
+    await page.locator('.seat select').nth(4).selectOption('estrategista-v1');
+    await page.locator('#name').fill('QA da interface · não é balanceamento');
+    await page.locator('#games').fill('1');await page.locator('#seed').fill('13100201');
+    await page.locator('#board').selectOption('10');
+    await page.screenshot({path:path.join(out,'desktop-config.png')});
+    const started=page.waitForResponse(r=>r.url().endsWith('/api/jobs')&&r.request().method()==='POST');
+    await page.locator('#start').click();const response=await started;assert.equal(response.status(),201);const manifest=await response.json();
+    const deadline=Date.now()+120000;let progress;
+    do{progress=await (await fetch(url+'/api/job/'+manifest.id)).json();if(Date.now()>deadline)throw Error('Partida de QA excedeu prazo');if(['running','stopping'].includes(progress.manifest.status))await new Promise(r=>setTimeout(r,300));}while(['running','stopping'].includes(progress.manifest.status));
+    assert.equal(progress.manifest.status,'complete',progress.manifest.message);
+    await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('Concluído'),null,{timeout:15000});
+    assert.equal(await page.locator('#cards tr').count(),91);
+    await page.locator('#cards [data-card]').first().click();
+    assert.equal(await page.locator('.histogram > div').count(),8);
+    await page.locator('#card-search').fill('Sagui');assert.equal(await page.locator('#cards tr').count(),1);
+    await page.locator('#card-search').fill('');await page.locator('#bot-filter').selectOption('adaptativo-280');
+    assert.equal(await page.locator('#cards tr').count(),91);await page.locator('#bot-filter').selectOption('todos');
+    await page.locator('#cards [data-card]').first().click();
+    await page.locator('#results').screenshot({path:path.join(out,'desktop-resultados.png')});
+    await page.locator('#match').selectOption('0');await page.waitForFunction(()=>document.querySelectorAll('#player option').length===8);
+    await page.waitForSelector('#snapshot article');
+    assert.equal(await page.locator('#snapshot article').count(),3);assert.ok(await page.locator('#actions tr').count()>0);
+    await page.locator('#round').selectOption({index:1});await page.locator('#player').selectOption({index:2});
+    await page.locator('#inspector').screenshot({path:path.join(out,'desktop-partida.png')});
+    const report=await (await fetch(url+'/api/job/'+manifest.id+'/report')).json();
+    assert.equal(report.games,1);assert.equal(report.players,8);assert.equal(report.alerts,0);
+    assert.equal(report.bots.reduce((n,b)=>n+b.campeoes,0),1);
+    assert.equal(report.cards.filter(c=>c.bot==='todos').length,91);
+    const download=page.waitForEvent('download');await page.getByRole('link',{name:'Cartas CSV',exact:true}).click();
+    const d=await download;assert.equal(d.suggestedFilename(),'cartas.csv');await d.saveAs(path.join(out,'download-cartas.csv'));
+    assert.ok(fs.readFileSync(path.join(out,'download-cartas.csv'),'utf8').includes('campeoes_compradores'));
+    const match=progress.manifest.matches[0];
+    const raw=await fetch(url+'/files/'+manifest.id+'/'+match.directory+'/eventos.jsonl.gz');assert.equal(raw.status,200);
+    assert.equal(hash(Buffer.from(await raw.arrayBuffer())),match.archive.sha256);
+    assert.equal((await fetch(url+'/files/'+manifest.id+'/%2e%2e%2fmanifest.json')).status,403);
+    checks.push('seis políticas, oito seletores, predefinições, lobby completo com campo 10');
+    checks.push('91 cartas, filtro por bot/busca, histograma, 8 participantes e 1 campeão');
+    checks.push('inspetor de mãos/campo/loja/ações; CSV e registro gzip íntegros');
+    await page.reload();await page.waitForFunction(()=>document.querySelectorAll('#cards tr').length===91);
+    for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){
+      await page.setViewportSize(viewport);await page.evaluate(()=>window.scrollTo(0,0));
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+      await page.screenshot({path:path.join(out,'layout-'+viewport.width+'.png')});
+    }
+    checks.push('histórico após recarga, desktop 1440×1000 e celular 390×844 sem overflow externo');
+    assert.deepEqual(errors,[]);
+    const result={schema:1,date:'2026-12-02',scope:'QA funcional; não é estudo de equilíbrio',games:1,seed:13100201,board:10,errors,checks,raw:{folder,job:manifest.id,archive:match.archive},sourceHashes:hashes([...walk('simulador/app'),'simulador/ABRIR_SIMULADOR.cmd','simulador/GUI.md','tests/simulator-gui.test.cjs','src/engine.js','src/tactics.js','simulador/auditar.cjs',...require('./catalog.cjs').bots.map(b=>b.source)])};
+    fs.writeFileSync(path.join(root,'docs/reports/simulador-gui-qa.json'),JSON.stringify(result,null,2)+'\n');
+    console.log(JSON.stringify({folder,checks:checks.length,errors}));return result;
+  }finally{if(browser)await browser.close();await app.close();}
+}
+module.exports={verify};
+if(require.main===module)verify(process.argv[2]).catch(e=>{console.error(e);process.exitCode=1;});

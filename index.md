@@ -1,5 +1,15 @@
 # Documentação — Reinos da Fauna
 
+[Estrategista v1](docs/estrategista.md): sequências sem composição-alvo; [resultados reservados](docs/reports/estrategista.md).
+
+[Simulador com interface](simulador/GUI.md): oito bots selecionáveis, lobbies completos sem IA/tokens, registros integrais e métricas por bot/carta em TXT/CSV. [Iniciador](simulador/ABRIR_SIMULADOR.cmd).
+
+[Cartas no caminho da vitória](docs/reports/cartas-percurso.html): reanálise sem partidas, histogramas e trajetória. [Método e continuidade](docs/cartas-percurso.md).
+
+[Explorador v1 — 200 assistidas + 300 autônomas](docs/reports/explorador.html): resultados, composições, núcleos e glossário dos índices. [Método, código congelado e continuidade](docs/explorador.md).
+
+[Arquiteto v1 — dashboard experimental](docs/reports/arquiteto.html): 3 bots novos, 3 adaptativos e 2 intermediários, composição por composição. [Método e resultado](docs/arquiteto.md).
+
 Jogo de animais com taverna, compra e venda, batalhas automáticas, modo offline e salas online hospedadas pelo usuário.
 
 **Novo chat:** abra [COMECE_AQUI.md](COMECE_AQUI.md) para a última atualização, resultados e instruções de continuidade. Para análise de partidas, entre no [laboratório](simulador/README.md).
