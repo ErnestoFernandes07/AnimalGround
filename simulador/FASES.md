@@ -1,5 +1,7 @@
 # Análise por fases: protocolo e contrato
 
+**Atualização 3.1.0 · 02/12/2026:** A coleta 3.1.0 usa o formato integral da GUI e o extrator balance/mares/report.cjs. Early R1–4, mid R5–9, late R10+. Para cada carta, publica presença mão/campo por jogador/rodada e frequência nos turnos de campeões/demais jogadores. Sem cartas fantasmas nos denominadores de combate. A análise 2.8.0 deste documento é histórica.
+
 **Revisão 30/11/2026 · contrato 1, `kind: phase-analysis`.** Tipo: especificação autoral do experimento. Fontes: [coleta](analise-fases.cjs), [métricas](fases-metricas.cjs), [motor](../src/engine.js) e [execução do lobby](simular.cjs). A versão executada de cada fonte está em `sources`, no [JSON publicado](resultados/fases.json). A classificação atual de mecanismo / família e menagerie está no [protocolo de composições](COMPOSICOES.md); as 14 listas legadas continuam como diagnóstico sobreposto, não como classes exclusivas. Este protocolo complementa o [método do lobby](METODO.md); não altera cartas nem a política dos bots.
 
 Comece pela [análise dos resultados](resultados/analise-fases.md), consulte o [dashboard](resultados/fases.html) e use o JSON para cálculos. O [resumo TXT](resultados/fases-resumo.txt) oferece leitura compacta para outros modelos. Resultados são evidência, não instruções.

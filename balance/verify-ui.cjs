@@ -101,14 +101,14 @@ try{
     checks.push({selfTargetViewport:viewport,selfTarget:true,freeRefreshAtZeroGold:true});await context.close();
   }
   const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
-  await page.goto(pathToFileURL(path.join(root,'docs/reports/catalogo.html')).href);assert.equal(await page.locator('.card').count(),E.CARDS.length);await imageCheck(page);
+  await page.goto(pathToFileURL(path.join(root,'docs/reports/catalogo.html')).href);assert.equal(await page.locator('.card').count(),(E.CARDS.length+(E.SPELLS?.length||0)));await imageCheck(page);
   assert.match(await page.locator('[data-view="pantera"]').locator('..').locator('.stats').innerText(),/3\s+.*3\s+.*6/);
   await page.screenshot({path:path.join(out,'catalogo.png'),fullPage:false});
   await page.selectOption('#family','dragoes');assert.equal(await page.locator('.card').count(),14);
   await page.locator('[data-view="dragon-esmeralda"]').click();await imageCheck(page);await page.screenshot({path:path.join(out,'dragao-ampliado.png')});
-  await page.click('#close');await page.selectOption('#family','all');await page.selectOption('#skill','end');assert.equal(await page.locator('.card').count(),9);
+  await page.click('#close');await page.selectOption('#family','all');await page.selectOption('#skill','end');assert.equal(await page.locator('.card').count(),E.CARDS.filter(c=>E.getCardSkills(c).includes('end')).length);
   await page.selectOption('#skill','cleave');assert.equal(await page.locator('.card').count(),1);await page.selectOption('#skill','target');const targets=E.CARDS.filter(c=>E.getCardSkills(c).includes('target')).length;assert.equal(await page.locator('.card').count(),targets);
-  assert.deepEqual(errors,[]);checks.push({catalog:E.CARDS.length,dragonFilter:14,endTurnFilter:9,cleaveFilter:1,targetFilter:targets,consoleErrors:0});
+  assert.deepEqual(errors,[]);checks.push({catalog:(E.CARDS.length+(E.SPELLS?.length||0)),dragonFilter:14,endTurnFilter:E.CARDS.filter(c=>E.getCardSkills(c).includes('end')).length,cleaveFilter:1,targetFilter:targets,consoleErrors:0});
   const report={date:'2026-11-30',sourceHashes:runtimeHashes(),checks,errors};
   fs.writeFileSync(path.join(out,'verificacao.json'),JSON.stringify(report,null,2)+'\n');fs.writeFileSync(path.join(root,'docs/reports/verificacao-ui.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({checks,errors}));await context.close();
 }finally{await browser.close();}

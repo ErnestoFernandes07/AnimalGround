@@ -1,5 +1,7 @@
 # Documentação — Reinos da Fauna
 
+**Versão 3.1.0 — 02/12/2026:** [Aquáticos/economia](docs/propostas/mares-3.0.0.md), [Aves](docs/propostas/aves-3.1.0.md) e [estatísticas atuais](docs/reports/familias-3.1.0.md). As análises 2.8.0 são históricas.
+
 [Estrategista v1](docs/estrategista.md): sequências sem composição-alvo; [resultados reservados](docs/reports/estrategista.md).
 
 [Simulador com interface](simulador/GUI.md): oito bots selecionáveis, lobbies completos sem IA/tokens, registros integrais e métricas por bot/carta em TXT/CSV. [Iniciador](simulador/ABRIR_SIMULADOR.cmd).

@@ -1,5 +1,7 @@
 # Composições: classificação, estatísticas e reprodução
 
+**Atualização 3.1.0 · 02/12/2026:** Na 3.1.0 os IDs Aquáticos foram preservados, com rótulos Marés / Aquáticos e Marés + Ao morrer / Aquáticos. Menagerie continua separada. O detector histórico 2.8 foi preservado e é usado com motores antigos; o motor atual e o detector externo têm equivalência testada.
+
 Revisão autoral de 30/11/2026. O detector usa as peças presentes no campo. A preferência inicial do bot, a família mais numerosa e a criatura com mais atributos são informações diferentes; nenhuma delas determina sozinha uma composição.
 
 ## Contrato

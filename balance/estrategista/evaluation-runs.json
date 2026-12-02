@@ -65,8 +65,10 @@
           "arquiteto-v1"
         ],
         "rotation": true
-      }
+      },
+      "seconds": 212.7
     }
   ],
-  "started": "2026-12-02T04:45:25.959Z"
+  "started": "2026-12-02T04:45:25.959Z",
+  "finished": "2026-12-02T04:52:24.234Z"
 }

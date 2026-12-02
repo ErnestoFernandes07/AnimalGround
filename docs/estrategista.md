@@ -2,6 +2,8 @@
 
 02/12/2026. Política convencional experimental, selecionável na GUI como **Estrategista v1 · sequências flexíveis**. ID `estrategista-v1`. Não substitui o bot do jogo normal, não aprende durante a partida e não muda os snapshots anteriores. [Resultados reservados](reports/estrategista.md) e [dados](reports/estrategista.json).
 
+**Resultado:** a v1 ficou pior que o Adaptativo na reserva 4×4 e teve a menor taxa de campeões no misto. Não recomendar sua promoção; manter como experimento para investigar as decisões.
+
 ## Objetivo e ordem das decisões
 
 Melhorar a formação disponível e a economia sem perseguir uma receita final. Não existe família-alvo, lista de cartas obrigatórias, recompensa por fechar composição ou compromisso persistente com uma composição. Os rótulos do dicionário são usados para relatar o campo; não são metas do planejador novo.
@@ -15,6 +17,8 @@ Melhorar a formação disponível e a economia sem perseguir uma receita final. 
 7. No posicionamento, ampliar de quatro para oito candidatas no normal; difícil de oito para doze. Confirmar a melhoria com sementes diferentes, como no método herdado. A combinação completa foi testada; não foi isolada a contribuição do posicionamento.
 
 `botReport.decisions` registra as três melhores alternativas, carta, ramo de ciclo, ganho estimado, possível compra seguinte e ouro projetado. `uncertainDecisions` conta validações adicionais; `sequenceActions` conta vendas do ramo de ciclo, inclusive recursos. Esses campos ficam nos checkpoints integrais das partidas. Uma alternativa registrada pode perder para a evolução, que é comparada depois; `selected` é a melhor compra proposta, não necessariamente a ação final. A ação efetiva deve ser conferida no log de transações.
+
+**Compatibilidade desta evidência:** durante a finalização, o motor recebeu alterações paralelas de Marés/economia. As 160 partidas usaram o motor anterior, SHA `54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89`, preservado em `balance/baselines/2.8.0.cjs` e nos runtimes. Não usar estas taxas como validação do motor novo. A verificação documental/pacote global ficou pendente pela mudança externa; fontes e resultados desta reserva foram preservados.
 
 ## Adaptar a mudanças de regras
 

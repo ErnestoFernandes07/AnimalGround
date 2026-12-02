@@ -9,7 +9,7 @@ const make=(id,golden=false)=>{
   return {s,p,source};
 };
 function delta(before,after){return before.map(v=>{const u=after.find(u=>u.uid===v.uid);return [u.attack-v.attack,u.health-v.health];});}
-for(const id of ['gatinho','peixe','pardal','lince','dragon-cobre','husky','pelicano','tigre','orca','elefante','dragon-ancestral']){
+for(const id of ['gatinho','pardal','lince','dragon-cobre','husky','pelicano','tigre','elefante','dragon-ancestral']){
   test('golden battlecry doubles numeric improvements: '+id,()=>{
     const results=[false,true].map(golden=>{const {s,p,source}=make(id,golden);p.hand=[source];const before=structuredClone(p.board);assert.equal(E.play(s,0,id==='husky'?1:undefined,E.playTargets(p,source)[0]?.uid).ok,true);return delta(before,p.board);});
     assert.deepEqual(results[1],results[0].map(d=>d.map(n=>n*2)));
@@ -53,7 +53,7 @@ test('bees summon exactly two card larvae with no extra swarm larva, including g
     assert.ok(summons.every(e=>e.attackerUid==='bee'));
   }
 });
-test('leviathan uses recruitment health; golden shark growth doubles without doubling keyword charges',()=>{
+test('leviathan uses recruitment health; shark no longer grows on deaths; keyword charges remain single',()=>{
   for(const golden of [false,true]){
     const leviathan=E.createUnit('leviata','leviathan',golden),enemy=E.createUnit('cao','enemy');enemy.attack=1000;enemy.health=9999;
     const r=E.simulateCombat({board:[leviathan],level:1},{board:[enemy],level:1},2);
@@ -63,8 +63,8 @@ test('leviathan uses recruitment health; golden shark growth doubles without dou
     const fight=E.simulateCombat({board:[bait,shark],level:1},{board:[enemy],level:1},2);
     const dead=fight.events.findIndex(e=>e.type==='death'&&e.targetUid==='bait');
     const after=fight.events.slice(dead+1).find(e=>e.a.some(u=>u.uid==='shark'));
-    assert.equal(after.a.find(u=>u.uid==='shark').attack-shark.attack,golden?4:2);
-    for(const id of ['fenix','aguia','besouro'])assert.equal(E.getCardText(E.createUnit(id,'keyword',true)),E.getCard(id).text);
+    assert.equal(after.a.find(u=>u.uid==='shark').attack-shark.attack,0);
+    for(const id of E.CARDS.filter(c=>!c.effect&&c.keywords.length).map(c=>c.id))assert.equal(E.getCardText(E.createUnit(id,'keyword',true)),E.getCard(id).text);
   }
 });
 test('golden lion buffs and sale bonuses double',()=>{
@@ -77,7 +77,7 @@ test('golden lion buffs and sale bonuses double',()=>{
   }
 });
 test('all golden descriptions agree with doubled numbers and preserve spelled-out target counts',()=>{
-  for(const c of E.CARDS.filter(c=>!['owl','dragonfly','sand','jellyfish','wolfSupply','moss','hummingbird','catDiscovery','wolfDiscovery','sellFry'].includes(c.effect))){const u=E.createUnit(c.id,'text',true),text=E.getCardText(u);const expected=['echoPlay','echoDeath','echoEnd','echoStart'].includes(c.effect)?c.text.replace('duas vezes','três vezes'):c.effect?c.text.replace(/\d+/g,n=>String(Number(n)*2)):c.text;assert.equal(text,expected);assert.ok(E.getCardText(u,true).length>0);}
+  for(const c of E.CARDS.filter(c=>!c.effect?.startsWith('tide')&&!['roc','peacock','insectSupply','owl','dragonfly','sand','jellyfish','wolfSupply','moss','hummingbird','catDiscovery','wolfDiscovery','sellFry'].includes(c.effect))){const u=E.createUnit(c.id,'text',true),text=E.getCardText(u);const expected=['echoPlay','echoDeath','echoEnd','echoStart'].includes(c.effect)?c.text.replace('duas vezes','três vezes'):c.effect?c.text.replace(/\d+/g,n=>String(Number(n)*2)):c.text;assert.equal(text,expected);assert.ok(E.getCardText(u,true).length>0);}
   assert.match(E.getCardText(E.createUnit('abelha','bee',true)),/duas Larvas 2\/2/);
 });
 test('round damage ledger matches every actual health change and persists into the tavern',()=>{

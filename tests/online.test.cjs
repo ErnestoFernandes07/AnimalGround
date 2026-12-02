@@ -2,6 +2,15 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const {Rooms}=require('../server/rooms.cjs'),{createServer}=require('../server/index.cjs'),E=require('../src/engine.js');
 function room(rules={}){let now=100000;const r=new Rooms({now:()=>now,seed:()=>821});r.create('host',{name:'Ana',roomName:'Amigos',rules});const id=r.list()[0].id;r.join('guest',{id,name:'Beto'});return {r,id,advance:ms=>{now+=ms;r.tick();}};}
+
+test('online Maré targeting is transactional on a full field and upgrades remain private',()=>{
+ const {r}=room();r.start('host');const s=r.find('host').state,p=s.players[0];
+ p.board=Array.from({length:7},(_,i)=>E.createUnit('cao','spell-target-'+i));p.hand=[E.createUnit('spell-mare','private-tide')];p.tide={attack:4,health:5,krakenUses:2};
+ const command={type:'drop',round:1,source:{zone:'hand',uid:'private-tide'},target:{zone:'board'}};
+ E.withRecruitPlayer(s,p.id,()=>{});const before=JSON.stringify(s);assert.ok(r.action('host',command).needsTarget);assert.equal(JSON.stringify(s),before);
+ const own=r.view('host').game.players[0],hidden=r.view('guest').game.players[0];assert.deepEqual(own.tide,p.tide);assert.equal(hidden.tide,undefined);assert.deepEqual(hidden.hand,[]);
+ const result=r.action('host',{...command,target:{...command.target,targetUid:p.board[0].uid}});assert.ok(result.ok,result.message);assert.equal(p.hand.length,0);assert.equal(p.board[0].attack,7);assert.equal(p.board[0].health,8);
+});
 test('rooms are searchable, eight seats maximum, host starts with bot fill and golden human identities',()=>{
  const {r,id}=room({maxBoard:10,recruitSeconds:120});assert.equal(r.list()[0].players,2);assert.equal(r.start('guest').ok,false);
  for(let n=0;n<6;n++)assert.ok(r.join('g'+n,{id,name:'Nome '+n}).ok);assert.equal(r.join('extra',{id}).ok,false);

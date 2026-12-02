@@ -1,3 +1,13 @@
+# Balanceamento — referência 3.1.0
+
+Resumo autoral · 02/12/2026. [Mudanças Aquáticos/economia](propostas/mares-3.0.0.md), [Aves](propostas/aves-3.1.0.md), [histograma das 92 cartas](reports/catalogo.html) e [64 lobbies com registros integrais](reports/familias-3.1.0.md). Os resultados ainda não demonstram equilíbrio entre classes: Aves/retorno ganhou 6 de suas 32 participações finais; Aquáticos teve somente oito participações finais, sem campeão. Não interpretar menagerie como uma classe.
+
+Os corpos dos motores e geradores foram reduzidos; ciclos de Marés, Águia e Pavão têm limites explícitos. A avaliação por fase e os campos campeões estão no JSON. A soma permanente campeã média foi 233,84, com 35,77% em média na maior criatura. Vitória não depende apenas desses atributos.
+
+## Histórico 2.8.0 preservado
+
+Todo o texto e resultados abaixo se referem às regras 2.8.0. Os gráficos de coleção atuais acima foram regenerados na 3.1.0; os gráficos antigos estão em [histórico 2.9.3](reports/historico/2.9.3/README.md).
+
 # Balanceamento — 2.8.0, descobertas econômicas e opções de regras
 
 Experimento posterior, separado destas coortes: [Explorador, 200 + 300 lobbies](explorador.md), com [dashboard e glossário](reports/explorador.html). Mede uma política nova sob regras preservadas; não substitui os resultados de equilíbrio do jogo normal. Suíte completa após esta adição: 235 testes passaram; contagens menores nas coortes abaixo são históricas.
@@ -62,3 +72,7 @@ A interface 2.9.0 adiciona [recursos táticos](tatica.md), sem alterar o motor o
 ## Cartas durante a trajetória — 01/12/2026
 
 [Histogramas por carta](reports/cartas-percurso.html) reutilizam 80 lobbies Adaptativos e 200/300 Exploradores, em coortes separadas, sem novas partidas. Taxas por participante exposto, presença antes do campo final, mão quando disponível e filtros por fase. Compra exata e causalidade não são medidas. [Fontes, gerador e registro integral futuro](cartas-percurso.md). Três testes novos de agregação/gravação sintética passaram; a suíte completa de 235 da entrega anterior não foi repetida, pois inclui simulações.
+
+## Estrategista v2 — coorte Marés congelada
+
+[Resultados reservados](reports/estrategista-v2.md) e [dashboard](reports/estrategista-v2.html) separam desenvolvimento, comparação mista e confronto com a v1 sob regras comuns. Não misturar estas taxas com as amostras antigas da 2.8; nenhuma carta foi balanceada por este experimento. A metodologia e as fontes externas estão em [Estrategista v2](estrategista-v2.md).

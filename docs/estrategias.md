@@ -1,6 +1,6 @@
 # Estratégias de fim de jogo
 
-**Cartas e bots 2.8.0:** as listas abaixo descrevem combinações possíveis, mas já não forçam as compras do computador. Os bots avaliam a mesa inteira, investigam substituições e duas compras consecutivas, simulam combates, decidem evolução/congelamento e podem mudar de composição. Consulte [como a busca funciona](bots.md) e [a comparação com os bots antigos](reports/bots.md).
+**Cartas 3.1.0 e busca adaptada:** as listas abaixo descrevem combinações possíveis, mas já não forçam as compras do computador. Os bots avaliam a mesa inteira, investigam substituições e duas compras consecutivas, simulam combates, decidem evolução/congelamento e podem mudar de composição. Consulte [como a busca funciona](bots.md) e [a comparação com os bots antigos](reports/bots.md).
 
 Estas listas também orientam o prior inicial do [laboratório de aprendizado](../aprendizado/README.md). Os quatro aprendizes ajustam decisões por PPO; os quatro adversários mantêm a política tradicional. A referência publicada ainda usa o motor 2.4.3, com bônus automáticos; resultados dessa disputa histórica ficam no [relatório próprio](../aprendizado/resultados/index.html) e não alteram as recomendações ou demonstram equilíbrio humano.
 
@@ -8,7 +8,7 @@ Desde a versão 2.5.0, as famílias não dão bônus por quantidade. As combina�
 
 Cada família tem pelo menos duas linhas possíveis; a classificação estatística detalha 19 composições e um estado “Em formação”. São pontos de partida para escolher cartas oferecidas pela loja, não receitas obrigatórias. *Menagerie* significa combinar famílias diferentes para aproveitar efeitos de diversidade. Os núcleos completos e as cartas de rotação aparecem no dicionário do jogo e em `STRATEGIES`, no motor.
 
-No padrão de sete vagas, uma composição pode guardar seis peças e usar a sétima vaga para jogar e vender apoios. Com a mesa cheia, venda antes de jogar. Comprar custa três ouros, vender devolve um e renovar custa um; três ciclos com uma renovação cada gastam nove ouros líquidos. Na partida, encontrar as cartas certas pode custar mais renovações.
+No padrão de sete vagas, uma composição pode guardar seis peças e usar a sétima vaga para jogar e vender apoios. Com a mesa cheia, venda antes de jogar outro animal. Marés podem ser usadas sem abrir espaço no campo. Comprar custa três ouros, vender devolve um e renovar custa um; três ciclos com uma renovação cada gastam nove ouros líquidos. Na partida, encontrar as cartas certas pode custar mais renovações.
 
 | Família | Linha | Peças e funcionamento |
 | --- | --- | --- |
@@ -16,12 +16,12 @@ No padrão de sete vagas, uma composição pode guardar seis peças e usar a sé
 | Felinos | Legado dos espíritos | Leão e Onça distribuem atributos ao morrer; Tatu repete seus efeitos. Leoa converte suas melhorias permanentes em buffs durante as mortes. Onça também ajuda formações mistas. |
 | Canídeos | Matilha crescente | Lobo Alfa fortalece os vizinhos canídeos e Panda repete esse fim de turno. Cérbero fortalece vizinhos no início e Cervo repete o efeito. Fenrir fornece descobertas; Lobo Ancestral mantém presença com invocações. |
 | Canídeos | Matilha ancestral | Dingo melhora as invocações de Coiote e Lobo Ancestral; Raposa Ártica fortalece a matilha quando outro canídeo morre. Tatu repete os suspiros, com Fenrir fornecendo descobertas de canídeos. |
-| Insetos | Enxame nutrido | Rainha cria Soldados que herdam seus buffs permanentes; Escaravelho concede atributos e Escudo. Tatu repete a Rainha. Cupim dá atributos e Libélula descobre outro Inseto T1–2; Vaga-lume fornece insetos para jogar, combinar ou vender. |
+| Insetos | Enxame nutrido | Rainha cria Soldados que herdam seus buffs permanentes; Escaravelho concede atributos e Escudo. Tatu repete a Rainha. Cupim dá atributos e Libélula descobre outro Inseto até o teto econômico da taverna; Vaga-lume fornece insetos para jogar, combinar ou vender. |
 | Insetos | Carapaça venenosa | Aranha concede Escudo e Peçonha ao inseto imediatamente à direita; Mariposa melhora os demais e dá Renascer aos que têm Escudo ou Peçonha. Besouro, Casulo e Louva-a-deus completam a defesa. Cervo repete a preparação; palavras-chave não acumulam cargas. |
-| Aquáticos | Marés de crescimento | Kraken e Arraia reagem ao jogar aquáticos. Sagui repete entradas de Peixe, Pelicano e Orca. Os atributos acumulados sustentam os atacantes e o dano do Leviatã. |
-| Aquáticos | Profundezas explosivas | Leviatã causa dano em área baseado na vida de recrutamento; Polvo fortalece sobreviventes e Baleia invoca Peixinhos. Tatu repete os suspiros e Moreia reage às mortes. |
-| Aves | Asas de assalto · menagerie | Pavão transforma novas aves em buffs para aliados com Escudo ou Ataque duplo. Roc concede Escudo, +3/+3 e Ataque duplo às duas primeiras outras Aves; Águia e o próprio Roc também têm Ataque duplo. Garça e Cervo acrescentam proteção e Renascer a outras famílias. Coruja busca Aves T1–2; Beija-Flor oferece renovação e recompensa diversidade. |
-| Aves | Ciclo das plumas · menagerie | Garça dá Renascer e atributos a dois aliados de outras famílias distintas; Abutre fortalece quem retorna ou é invocado. Rainha e Escaravelho combinam com Flamingo e Tatu. |
+| Aquáticos | Marés de crescimento | Peixe/Moreia geram Marés, Orca e Polvo melhoram seu poder. Kraken amplia as primeiras três usadas em Aquáticos; Arraia, Tubarão e Caranguejo são receptores. As melhorias podem apoiar outras famílias. |
+| Aquáticos | Profundezas explosivas | Use Marés em Baleia, cujas invocações herdam bônus permanentes uma vez, e Leviatã, que converte vida de recrutamento em dano em área. Água-Viva prepara Marés futuras; Tatu repete os suspiros. |
+| Aves | Bando de assalto | Águia cresce com até três outras Aves jogadas por turno; Pavão melhora outra Ave de menor vida. Roc fornece um pivô por descoberta e prepara duas Aves com Escudo e Ataque duplo. Fênix concede Renascer; Coruja, Pardal e Pelicano alimentam os ciclos. |
+| Aves | Ciclo das plumas | Fênix dá Renascer a outra Ave; Flamingo invoca duas Plumas. Abutre melhora cada retorno/invocação e Tatu repete suspiros. Garça continua sendo um motor separado de menagerie, com beneficiários de outras famílias. |
 | Dragões | Ninhada ancestral | Esmeralda gera dragões; Ancestral melhora os outros Dragões ao jogar e no fim do turno; Coral cresce por outros Dragões, até dois. Panda repete o fim do turno. Rubi pressiona no início, repetido por Cervo. Use os dragões recebidos para entradas, triplas e vendas. |
 | Dragões | Prisma dos reinos · menagerie | Tempestade e Prismático reagem a cartas de outras famílias. Rubi converte diversidade em dano inicial; Cervo repete o início do combate, e Roc e Ornitorrinco sustentam uma mesa mista. |
 | Neutros | Jardim dos ecos · menagerie | Panda repete o crescimento de Coral, o suporte coletivo de Ancestral e o buff posicional do Lobo Alfa. Capivara financia compras até o limite de 15 de ouro; depois de alcançar o limite, sua vaga pode ser substituída. Ornitorrinco facilita os encaixes. |
@@ -46,6 +46,8 @@ Campos híbridos recebem uma categoria principal para evitar contagem dupla e ta
 
 As [medições atuais](balanceamento.md) usam partidas com ofertas reais, incluindo ouro, geração de cartas, escolhas, ecos e a fila de ataques corrigida. As medições antigas estão identificadas como históricas. Não há garantia de que uma dessas listas vença qualquer adversário; adapte-se à loja e às ameaças.
 
-## Economia 2.8.0
+## Economia atual
 
-Coruja/Libélula oferecem escolhas imediatas; Água-Viva/Areia trocam dano direto por descoberta futura ao morrer. Corpos reduzidos compensam o recurso, mas a amostra atual não isola causalmente o efeito dessas trocas. O bot atribui às descobertas de morte valor econômico futuro, sem contá-las como dano atual. Veja [antes/depois](propostas/economia-2.8.0.md). Todas as estatísticas de referência usam sete vagas; campos maiores abrem espaço para mais motores e menores tornam a ocupação mais cara.
+Coruja/Libélula oferecem escolhas imediatas; Água-Viva gera Maré futura; Areia gera uma descoberta cujo teto acompanha a taverna. Corpos reduzidos compensam o recurso, mas a amostra atual não isola causalmente o efeito dessas trocas. O bot atribui às descobertas de morte valor econômico futuro, sem contá-las como dano atual. Veja [antes/depois](propostas/economia-2.8.0.md). Todas as estatísticas de referência usam sete vagas; campos maiores abrem espaço para mais motores e menores tornam a ocupação mais cara.
+
+Os motores listados são hipóteses de composição, não prova de força equivalente. Use a [amostra 3.1.0](reports/familias-3.1.0.md), mantendo os estudos 2.8.0 separados.

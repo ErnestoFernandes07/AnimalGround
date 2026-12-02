@@ -1,5 +1,7 @@
 # Reinos da Fauna
 
+**Versão 3.1.0 — 02/12/2026:** [Aquáticos/economia](docs/propostas/mares-3.0.0.md), [Aves](docs/propostas/aves-3.1.0.md) e [estatísticas atuais](docs/reports/familias-3.1.0.md). As análises 2.8.0 são históricas.
+
 **Interface 2.9.3:** queda suave ao jogar, auras acima das divisórias, ampulheta giratória e caveira com balanço; [detalhes e acessibilidade](docs/interface.md). [Espiar, prévia de bônus, resumo da luta e velocidades](docs/tatica.md). Regras e evidências de equilíbrio permanecem na referência 2.8.0.
 
 **Histórico de aprendizado por reforço:** [laboratório 4 × 4](aprendizado/README.md) · [curvas e estatísticas 2.4.3](aprendizado/resultados/index.html). Os pesos foram preservados; os bots do jogo 2.8.0 usam busca convencional, sem treinamento.

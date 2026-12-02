@@ -1,5 +1,7 @@
 # Opções de jogo e leitura do combate
 
+**Atualização 3.1.0 · 02/12/2026:** Coruja/Libélula/Areia acompanham o teto econômico min(taverna, max(2, taverna−1)); Água-Viva agora gera Maré. Roc também descobre uma Ave, de min(3, taverna) até a taverna, sem Roc. As descrições históricas 2.8.0 abaixo devem ser lidas como histórico; os detalhes atuais estão nas propostas Marés/Aves.
+
 Resumo autoral · 2.9.0 · 30/11/2026. Fontes: [motor](../src/engine.js), [estimador](../src/combat-analysis.js), [interface](../src/app.js), [testes](../tests/lobby-rules.test.cjs). Hashes e validação estão no [manifesto](manifest.json).
 
 ## Opções antes da partida

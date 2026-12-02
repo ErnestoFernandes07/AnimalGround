@@ -2,8 +2,8 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {root,sha}=require('../scripts/project-files.cjs');
 function validate(d){
-  assert.equal(d.schema,1);assert.equal(d.kind,'conventional-bot-comparison');assert.equal(d.engineSha256,sha('src/engine.js'));assert.equal(d.baselineSha256,sha('balance/baselines/2.8.0-tradicional.cjs'));
-  for(const [file,hash]of Object.entries(d.sources))assert.equal(sha(file),hash,file);
+  assert.equal(d.schema,1);assert.equal(d.kind,'conventional-bot-comparison');require('../scripts/historical-sources.cjs').source('src/engine.js',d.engineSha256);assert.equal(d.baselineSha256,sha('balance/baselines/2.8.0-tradicional.cjs'));
+  for(const [file,hash]of Object.entries(d.sources))require('../scripts/historical-sources.cjs').source(file,hash);
   const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-8,`${a} != ${b}`),mean=a=>a.reduce((n,x)=>n+x,0)/a.length;
   assert.equal(d.games.length,d.parameters.pairs*2);assert.equal(d.counts.lobbies,d.games.length);assert.equal(d.counts.seedPairs,d.parameters.pairs);
   for(let i=0;i<d.parameters.pairs;i++)for(let flip=0;flip<2;flip++){

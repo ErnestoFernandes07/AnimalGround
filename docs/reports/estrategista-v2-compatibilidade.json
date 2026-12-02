@@ -1,0 +1,8 @@
+{
+  "seed": 15000001,
+  "before": "20261202051105462-68d98f",
+  "after": "20261202053130372-2b6fd7",
+  "metricsEquivalent": true,
+  "excluded": "archive: hash do registro contém metadados de execução diferentes",
+  "notIndependentEvidence": true
+}

@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "htmlSha256": "65d4fdc310b19ef7ff3831d6bdb28017cf1a284105570c7bad8060da63f5a6d8",
+  "dataSha256": "004620a4b9f357b2c99ffc6c12f8d890aafc5df92ca53990ac2688073ee04cac",
+  "toolSha256": "2adcd0b1d2cd1f4a71d133ee9ceb21d03524b1ad98fbe2e21a6fa15a7d07dc70",
+  "checks": [
+    "tabelas reservadas e filtro por composição conferidos contra JSON",
+    "desktop e celular sem overflow externo; tabelas têm rolagem interna"
+  ],
+  "errors": [],
+  "screenshots": [
+    "outputs/estrategista-v2/dashboard/1440.png",
+    "outputs/estrategista-v2/dashboard/390.png"
+  ]
+}

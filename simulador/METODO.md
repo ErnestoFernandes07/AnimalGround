@@ -161,3 +161,13 @@ Cada resumo de jogador/campeão inclui `composition` (principal exclusiva) e `co
 ## Revisão 2.8.0
 
 A referência atual usa campo 7: 80 lobbies por fases (8400001–8400080), oito snapshots por carta/fase e quatro seeds por lado; 28 lobbies auditados separados (8200001–8200028). As quatro descobertas econômicas mudaram as regras; 2.7.0 é histórico. Campo 5–10 tem auditoria funcional separada, sem reunir taxas entre variantes. `parameters.rules` é aditivo, com defaults 7/sem tempo para arquivos antigos. Eventos de descoberta econômica têm tipo `reward`; recursos retornam em `rewardsA/B` e só são aplicados à partida real. O servidor humano é separado desses experimentos. Consulte [a interpretação atual](resultados/analise-fases.md) antes de citar números.
+
+## Extensão 3.1.0 — habilidades e rastreio integral
+
+A GUI é o coletor atual; a CLI deste documento é histórica. `player.tide = {attack, health, krakenUses}` guarda upgrades 1–5 e contador 0–3. Marés na mão usam cardId `spell-mare`, tipo definido em `SPELLS`. Seus campos internos attack=0/health=1 são sentinelas de validação, não força de combate. Usar o poder do jogador para exibir a habilidade e excluí-la de somatórios de animais.
+
+`E.play(state, handIndex, slot, targetUid)` resolve a habilidade, inclusive com campo cheio. Sem alvo, retorna `needsTarget`, sem modificar o recrutamento. Buffs permanentes registram fontes `spell-mare`, Caranguejo, Arraia, Tubarão ou Kraken. `tideUses` e `birdUses` sobrevivem a salvamento/tripla e zeram ao abrir a próxima taverna.
+
+O coletor intercepta `playFor`, `castTideFor` e `generateTides` e salva antes/depois com RNG e estado real. São operações aninhadas: contar um uso por `castTideFor` bem-sucedido, sem somar também o playFor envolvente. Efeitos de busca em clones não entram no registro. Ações, ofertas, geração, recompensa futura e venda são categorias diferentes.
+
+O runtime arquivado normaliza CRLF para LF: `sources.originals` contém o SHA dos arquivos de origem; `sources.runtime` contém o SHA dos bytes realmente compilados. Ambos são preservados; uma diferença de hash por newline não deve ser mascarada. O extrator publica seeds, hashes dos gzips, fases, composições, cartas e campos campeões sem caminhos pessoais.

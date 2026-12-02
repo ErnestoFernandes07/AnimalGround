@@ -1,5 +1,9 @@
 # Regras e consulta
 
+**Versão 3.1.0 — 02/12/2026:** [Aquáticos/economia](propostas/mares-3.0.0.md), [Aves](propostas/aves-3.1.0.md) e [estatísticas atuais](reports/familias-3.1.0.md). As análises 2.8.0 são históricas.
+
+- [Estrategista v2](estrategista-v2.md): pesquisa em fontes primárias, revisão das decisões e [avaliação reservada](reports/estrategista-v2.md) com [dashboard](reports/estrategista-v2.html).
+
 - [Estrategista v1](estrategista.md): regras flexíveis e [teste reservado](reports/estrategista.md).
 
 - [Simulador com interface](../simulador/GUI.md): escolher bots e quantidade, salvar partidas inteiras, consultar estatísticas de cartas e exportar TXT/CSV sem IA durante a execução. [Abrir](../simulador/ABRIR_SIMULADOR.cmd).

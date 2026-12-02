@@ -1,5 +1,7 @@
 # Jogar online com amigos
 
+**Atualização 3.1.0 · 02/12/2026:** A visão privada do próprio jogador inclui suas melhorias de Maré; outros jogadores não recebem esse campo nem a mão. O servidor aplica alvos, custo, reações e limites autoritativamente. Um servidor já aberto mantém o motor carregado: conclua as salas e reinicie SERVIDOR.cmd para usar regras novas. Reiniciar encerra salas em memória.
+
 Revisão 2.9.0 · 30/11/2026. Implementação: [servidor HTTP](../server/index.cjs), [salas e regras](../server/rooms.cjs), [cliente](../src/online.js). Sem dependências npm adicionais; Node.js 22 ou mais recente. O modo offline continua abrindo por `index.html`.
 
 ## Abrir o servidor no seu computador

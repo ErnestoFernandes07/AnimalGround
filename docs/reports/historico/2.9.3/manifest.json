@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "status": "historical",
+  "reference": "2.8.0 rules / 2.9.3 interface",
+  "artifacts": {
+    "docs/reports/simulador-gui-qa.json": "c7d4b05b99c7511a29c4b974716adce76c6f99d5b247b1ecc20777ab2c4af748",
+    "docs/reports/cartas-percurso.json": "82bdaeb6c775d4baefdc3716718b7d72d5fb7e0c9fb1c5f424ba357e604cfe11",
+    "docs/reports/cartas-percurso-base.json": "b81063ebda343090d6f04d9daf6f30ebde6772b98e8a8d4a1fa5214fafdac849",
+    "docs/reports/explorador.json": "7c4c99b8884aa1bfe38cbeffa5a6748182e23a2fbf85a76b6bbc68aaf3815a3a",
+    "docs/reports/arquiteto.json": "092790820249ab0df2cb88676e52d46896be37ba5922c96fd694c0ec6625baa9",
+    "docs/reports/bots.json": "f912dc6b024b5bfdd16a84332ad71629790ad7cb65a8741bd51eb294c0f92e32",
+    "simulador/resultados/fases.json": "eb56d57a170ecb964fa7d44f9727e09caf70da3b3166bb2e10234549a8280d35",
+    "simulador/resultados/composicoes.json": "e5cc87aa616af38c7aa159d4c2f442c68cac98ba7c0842f9f96a5e959e75d521",
+    "docs/reports/cartas-comparacao.json": "b2265eb7e27f84f5112bacb233b941aae32f00dfe7894402515d0326bab640fb",
+    "docs/reports/partidas-completas.json": "b6c8dbfc91868c60b4b2eebb6eafcd93b202f7a562fdad9d381ed6e2d4dc3d69",
+    "docs/reports/limites-campo.json": "9d31d4fdec08f797fb226c5df510458f2ccdb938f75c025b03691c88b7aa1537",
+    "simulador/resultados/dados.json": "a8c327f6f6d5dd891aaacf25e150fd4ff849530f3a2353f2079eb207f1c1052c",
+    "docs/propostas/economia-2.8.0.json": "9212c42f7873cea764122ef61f4015751e2f5f4f5a96c274d44be5bfdd9586e2"
+  },
+  "sourceSnapshots": {
+    "simulador/app/catalog.cjs@c273ecfc1a677e12cbe1c5bdf1af5148d21e0e229a4dfe796b10e75f266bf5f8": "balance/baselines/release-2.9.3/simulador/app/catalog.cjs",
+    "simulador/app/jobs.cjs@fe39cdc3a40cabc9621f8adeb539662e8d381d42890524b46d7d5d9a2d8402cf": "balance/baselines/release-2.9.3/simulador/app/jobs.cjs",
+    "simulador/app/trace.cjs@58b111642c71774e8cdaae2adb706f22328f688a2547880b9dfe22414be82873": "balance/baselines/release-2.9.3/simulador/app/trace.cjs",
+    "src/engine.js@54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89": "balance/baselines/2.8.0.cjs",
+    "simulador/composicoes.cjs@3ab0e18af05004ae8ab6bfd568142210dacdb0c4310a736582abeb55054172fa": "balance/baselines/composicoes-2.8.0.cjs",
+    "simulador/app/export.cjs@a4f6214260666406ff467eb913a8a01ee2b43edac02d31e3f82dafa366767d60": "balance/baselines/release-2.9.3/simulador/app/export.cjs",
+    "simulador/app/verify.cjs@7d3989d9f244e3acf989fa0212e0e78935815752e35eefea546fbf88386392dd": "balance/baselines/release-2.9.3/simulador/app/verify.cjs",
+    "simulador/app/web/app.js@695e9ec18475763de765848ccef0327ed32eac1951b0b8e9d0c9f3e22871c03b": "balance/baselines/release-2.9.3/simulador/app/web/app.js",
+    "simulador/GUI.md@c0b9b1da31890c60576b5a4b524d36192ae8ecc40d7830fd23b4536382db532c": "balance/baselines/release-2.9.3/simulador/GUI.md"
+  }
+}

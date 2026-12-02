@@ -1,6 +1,6 @@
 # Roteiro obrigatório de manutenção
 
-Tipo: orientação autoral. Revisão: **01/12/2026 · 2.9.3**. Consulte este arquivo antes e depois de cada alteração. As [instruções do projeto](../AGENTS.md) exigem essa consulta; o [manifesto](manifest.json) registra as fontes e versões revisadas. Não há monitoramento em segundo plano: a próxima execução do verificador identifica divergências.
+Tipo: orientação autoral. Revisão: **02/12/2026 · 3.1.0**. Consulte este arquivo antes e depois de cada alteração. As [instruções do projeto](../AGENTS.md) exigem essa consulta; o [manifesto](manifest.json) registra as fontes e versões revisadas. Não há monitoramento em segundo plano: a próxima execução do verificador identifica divergências.
 
 ## Antes de editar
 
@@ -118,3 +118,19 @@ Antes de enviar ao GitHub, execute `node scripts/github-check.cjs`: mudanças na
 ## Política Estrategista v1
 
 Revisar [regras e protocolo](estrategista.md), construtor, snippet de decisões, snapshot e lock antes de alterar. Não ajustar pelos 160 lobbies reservados. O construtor recebe o motor escolhido, mas avaliações de novos efeitos/economia ainda exigem revisão. Sem composição-alvo; rótulos finais são apenas estatística. Preservar registros integrais e avaliar mudanças futuras em nova versão/seeds.
+
+## Política Estrategista v2
+
+[Pesquisa, regras e continuidade](estrategista-v2.md). Preservar `balance/estrategista-v2/lock.json`, snapshot e replays. Parâmetros foram escolhidos em desenvolvimento; não reajustar pela reserva. O construtor usa o motor recebido, mas requer o contrato de Marés. As opções experimentais `refine` e `opportunity` existem no código e estão desativadas na configuração selecionada; não documentá-las como comportamento ativo. A expectativa de loja assume sorteio uniforme com reposição e precisa mudar junto de `fillShop`. O relatório lê fontes arquivadas, sem novas partidas.
+
+## Dependências de Marés e Aves — 3.1.0
+
+- `CARDS` mantém 91 animais; `SPELLS` contém Maré. Contagens completas usam ambas; arte de animais continua com 91 retratos. Maré usa `assets/mare.svg`, sem entrar no manifesto de retratos.
+- Toda geração precisa respeitar vagas reservadas de mão. Maré não é animal, não tem valor de venda, não pode entrar em loja/campo/tripla e não ativa Ao jogar/reação a animal.
+- Melhorias do jogador ficam em `player.tide`; limites por carta em `tideUses`/`birdUses`, e limite do Kraken é compartilhado. Testar recarga, tripla, venda/substituição e nova rodada. Renascer concedido pela Fênix deve sobreviver à tripla e continuar com uma carga.
+- Bot normal, políticas compostas da GUI e ações legais do ambiente precisam reconhecer habilidades. Não editar snapshots congelados; adaptar somente o runtime. Os pesos PPO antigos são incompatíveis e continuam históricos.
+- Nova coleta: `node balance/mares/run.cjs --games 64 --seed NOVA_SEED`; reanálise, sem jogar: `node balance/mares/report.cjs CAMINHO_DA_EXECUCAO`. A GUI arquiva fontes, catálogo, regras e todas as ações/estados/combates. Coletores antigos descritos acima são históricos e não atendem sozinhos ao contrato integral.
+- Catálogo atual: `node balance/mares/catalog.cjs`, depois `python balance/plots.py --revision turns`. Os gráficos incluem 84 recrutáveis, sete invocações e uma habilidade.
+- Validar `tests/mares.test.cjs`, `tests/aves.test.cjs`, suíte geral, seis protocolos de navegador e `scripts/docs-check.cjs`. Só depois registrar o manifesto e empacotar. Os hashes históricos precisam de snapshot explícito; nunca remapear resultados antigos para o motor novo.
+
+QA atual do simulador: `node simulador/app/verify.cjs CAMINHO_PLAYWRIGHT` escreve `docs/reports/simulador-gui-qa-atual.json`. Preservar `simulador-gui-qa.json`, que está vinculado ao manifesto histórico 2.9.3. A predefinição Explorador usa uma lista explícita, independente dos bots padrão. Testes devem obter o número de cartas/recursos do catálogo vigente.

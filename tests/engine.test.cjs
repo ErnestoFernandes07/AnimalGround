@@ -6,7 +6,7 @@ const E = require('../src/engine.js');
 
 const fresh = (seed = 42, difficulty = 'normal') => E.createGame({ seed, difficulty });
 const human = s => E.getHuman(s);
-const definition = u => E.CARDS.find(c => c.id === u.cardId);
+const definition = u => E.getCard(u);
 let serial = 90000;
 function unit(card, extra = {}) {
   const keywords = card.keywords || [];

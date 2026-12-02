@@ -1,5 +1,7 @@
 # Bots convencionais adaptativos — continuidade
 
+**Atualização 3.1.0 · 02/12/2026:** A busca normal reconhece Marés sem vender animais para abrir espaço, mantém upgrades do jogador isolados nas projeções e valoriza os motores Águia/Pavão. Isso é adaptação convencional, sem treino. A avaliação 3.1.0 está em reports/familias-3.1.0.md; a comparação 4×4 abaixo continua histórica 2.8.0.
+
 Novo laboratório separado: [Explorador v1](explorador.md), 200 lobbies de desenvolvimento com 194 ações explícitas do assistente e 300 autônomos. Amplia busca, ajusta evolução/descobertas e protege ciclos conforme vida e orçamento. Não substitui a política normal nem é aprendizado por reforço. [Resultados e denominadores](reports/explorador.html).
 
 Experimento separado: [Arquiteto v1](arquiteto.md) acrescenta foco em núcleo, renovação por expectativa e ciclos para revenda. O [dashboard 3/3/2](reports/arquiteto.html) registra o resultado desfavorável frente ao Adaptativo 2.8; a política publicada abaixo permanece intacta.

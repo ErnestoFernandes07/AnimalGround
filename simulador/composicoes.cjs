@@ -9,8 +9,8 @@ const CATALOG=[
  ['insetos-enxame','Ao morrer / Insetos','ao-morrer','insetos',['escaravelho','tatu']],
  ['insetos-carapaca','Início do combate / Insetos','inicio-combate','insetos',['aranha','mariposa','cervo']],
  ['insetos-jogar','Ao jogar / Insetos','ao-jogar','insetos',['sagui','vaga-lume']],
- ['aquaticos-jogar','Ao jogar / Aquáticos','ao-jogar','aquaticos',['arraia','kraken','sagui']],
- ['aquaticos-morte','Ao morrer / Aquáticos','ao-morrer','aquaticos',['moreia','leviata','tatu']],
+ ['aquaticos-jogar','Marés / Aquáticos','mares','aquaticos',['moreia','kraken']],
+ ['aquaticos-morte','Marés + Ao morrer / Aquáticos','ao-morrer','aquaticos',['baleia','leviata','tatu']],
  ['aves-ataque','Início + Ataque duplo / Aves','inicio-combate','aves',['roc','pavao','cervo']],
  ['aves-retorno','Invocação + Renascer / Aves','invocacao','aves',['abutre','garca']],
  ['dragoes-turno','Fim do turno / Dragões','fim-turno','dragoes',['dragon-coral','dragon-ancestral','panda']],
@@ -24,6 +24,7 @@ const CATALOG=[
 ].map(([id,name,mechanism,family,keys])=>({id,name,mechanism,family,menagerie:id.startsWith('menagerie-'),keys}));
 
 function classify(board,E){
+ if(!E.SPELLS)return require('../balance/baselines/composicoes-2.8.0.cjs').classify(board,E);
  const has=id=>board.some(u=>u.cardId===id),fam=f=>board.filter(u=>E.hasFamily(u,f)).length;
  const any=ids=>ids.some(has),skills=u=>E.getCardSkills(u),death=f=>board.filter(u=>skills(u).includes('death')&&(!f||E.hasFamily(u,f))).length;
  const diversity=E.uniqueFamilies(board).length,ends=board.filter(u=>skills(u).includes('end'));
@@ -37,8 +38,8 @@ function classify(board,E){
   'insetos-enxame':fam('insetos')>=3&&death('insetos')>=1&&any(['escaravelho','tatu']),
   'insetos-carapaca':fam('insetos')>=3&&any(['aranha','mariposa']),
   'insetos-jogar':fam('insetos')>=3&&has('sagui')&&has('vaga-lume')&&any(['louva-deus','besouro','casulo','aranha','mariposa']),
-  'aquaticos-jogar':fam('aquaticos')>=3&&any(['arraia','kraken','sagui']),
-  'aquaticos-morte':fam('aquaticos')>=3&&death('aquaticos')>=1&&any(['moreia','tatu']),
+  'aquaticos-jogar':fam('aquaticos')>=3&&any(['arraia','kraken','moreia']),
+  'aquaticos-morte':fam('aquaticos')>=3&&death('aquaticos')>=1&&any(['baleia','leviata','tatu']),
   'aves-ataque':fam('aves')>=3&&any(['roc','pavao']),
   'aves-retorno':fam('aves')>=3&&returns>=1&&any(['abutre','garca']),
   'dragoes-turno':fam('dragoes')>=3&&any(['dragon-coral','dragon-ancestral']),

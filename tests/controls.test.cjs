@@ -30,14 +30,14 @@ test('drop insertion boundaries reorder in both directions and preserve buffs',(
   const s=fresh(),p=E.getHuman(s);p.board=['a','b','c','d'].map(id=>E.createUnit('cao',id));p.board[0].attack=12;
   assert.equal(C.drop(s,{zone:'board',uid:'a'},{zone:'board',beforeUid:'d'}).ok,true);
   assert.deepEqual(p.board.map(u=>u.uid),['b','c','a','d']);
-  assert.equal(C.drop(s,{zone:'board',uid:'d'},{zone:'board',beforeUid:'b'}).ok,true);
+  assert.equal(C.drop(s,{zone:'board',uid:'d'},{zone:'board',beforeUid:'b',targetUid:'a'}).ok,true);
   assert.deepEqual(p.board.map(u=>u.uid),['d','b','c','a']);assert.equal(p.board[3].attack,12);
   assert.equal(C.drop(s,{zone:'board',uid:'d'},{zone:'board',beforeUid:null}).ok,true);
   assert.deepEqual(p.board.map(u=>u.uid),['b','c','a','d']);assert.equal(p.gold,3);
 });
 test('dragging a hand card into a gap plays it at that position once',()=>{
   const s=fresh(),p=E.getHuman(s);p.board=[E.createUnit('cao','a'),E.createUnit('cao','b')];p.hand=[E.createUnit('pardal','bird')];
-  assert.equal(C.drop(s,{zone:'hand',uid:'bird'},{zone:'board',beforeUid:'b'}).ok,true);
+  assert.equal(C.drop(s,{zone:'hand',uid:'bird'},{zone:'board',beforeUid:'b',targetUid:'a'}).ok,true);
   assert.deepEqual(p.board.map(u=>u.uid),['a','bird','b']);
   assert.equal(p.board[0].health+p.board[2].health,7);
   assert.equal(C.drop(s,{zone:'hand',uid:'bird'},{zone:'board'}).ok,false);

@@ -1,5 +1,7 @@
 # Continuidade do treinamento — leitura para outro chat
 
+**Atualização 3.1.0 · 02/12/2026:** A 3.1.0 amplia o catálogo de features com Maré e poder global de Marés, e oferece ações legais de habilidade mesmo com campo cheio. Não houve treino; pesos/resultados PPO publicados permanecem da 2.4.3 e são rejeitados como compatíveis com regras novas.
+
 **Integração 2.7.0:** o usuário pediu fortalecer os bots convencionais, sem RL. A [busca adaptativa](../docs/bots.md) e a [comparação 4 × 4](../docs/reports/bots.md) são experimentos separados deste laboratório. Nenhum treino novo ocorreu e os pesos abaixo foram preservados. `compatibilidade.json` registra o motor novo apenas para comprovar que a referência continua histórica, sem remapear o hash de treinamento.
 
 **Referência histórica — motor 2.4.3:** os bônus automáticos de família foram removidos na versão 2.5.0. Estes resultados e pesos preservam o treino anterior; não validam o equilíbrio atual. Retomar/avaliar o modelo antigo com o motor atual é bloqueado por hash. Para a versão atual, inicie um novo treino em outra pasta. Para conferir somente a integridade histórica: `node aprendizado/validar.cjs --historical`.

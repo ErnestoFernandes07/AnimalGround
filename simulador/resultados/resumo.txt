@@ -1,3 +1,12 @@
+REFERÊNCIA ATUAL — 02/12/2026 — 3.1.0 (Aves + Marés)
+Resumo: docs/reports/familias-3.1.0.md; dados: docs/reports/familias-3.1.0.json
+64 lobbies integrais; seeds=15100001..15100064; 512 participações; alertas=0
+Replays: simulador/execucoes/gui/20261202052956877-6edbb1
+Motor executado: b38c6e02ee1951b90268af4e5a2023f1dcc574388da9912e8082e2f237e54323
+Aves/retorno: 6/32 campeões por participação final; Aquáticos: 0/8. Amostras pequenas; sem paridade comprovada.
+Identifique coortes por execução + hashes + seed. Números de sementes podem se repetir entre estudos de regras diferentes.
+Abaixo: resumo histórico 2.8.0 preservado, não misturar com a referência atual.
+
 REINOS DA FAUNA · SIMULAÇÃO · 2026-11-30
 engine=54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89
 N=28 seeds=8200001..8200028 rodadas=396 combates=1291 auditados=1291 alertas=0 desempates35=0

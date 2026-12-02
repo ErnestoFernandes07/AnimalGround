@@ -1,0 +1,342 @@
+{
+  "status": "implemented",
+  "version": "3.1.0",
+  "entries": [
+    {
+      "number": 1,
+      "id": "pardal",
+      "before": {
+        "id": "pardal",
+        "name": "Pardal Mensageiro",
+        "family": "aves",
+        "tier": 1,
+        "attack": 2,
+        "health": 3,
+        "text": "Ao jogar: outro aliado recebe +1 de vida.",
+        "keywords": [],
+        "effect": "birdSmall"
+      },
+      "after": {
+        "id": "pardal",
+        "name": "Pardal Mensageiro",
+        "family": "aves",
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: escolha um aliado, inclusive este, para receber +1 de vida.",
+        "keywords": [],
+        "effect": "birdSmall"
+      },
+      "changed": true
+    },
+    {
+      "number": 2,
+      "id": "coruja",
+      "before": {
+        "id": "coruja",
+        "name": "Coruja Sábia",
+        "family": "aves",
+        "tier": 2,
+        "attack": 1,
+        "health": 2,
+        "text": "Ao jogar: descubra uma Ave até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia.",
+        "keywords": [],
+        "effect": "owl"
+      },
+      "after": {
+        "id": "coruja",
+        "name": "Coruja Sábia",
+        "family": "aves",
+        "tier": 2,
+        "attack": 1,
+        "health": 2,
+        "text": "Ao jogar: descubra uma Ave até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia.",
+        "keywords": [],
+        "effect": "owl"
+      },
+      "changed": false
+    },
+    {
+      "number": 3,
+      "id": "pelicano",
+      "before": {
+        "id": "pelicano",
+        "name": "Pelicano Pescador",
+        "family": "aves",
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: escolha outro aliado para receber +2 de vida. Se ele for Aquático, também recebe +2 de ataque.",
+        "keywords": [],
+        "effect": "pelican"
+      },
+      "after": {
+        "id": "pelicano",
+        "name": "Pelicano Pescador",
+        "family": "aves",
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: escolha outro aliado para receber +2 de vida. Se ele for Ave ou Aquático, também recebe +2 de ataque.",
+        "keywords": [],
+        "effect": "pelican"
+      },
+      "changed": true
+    },
+    {
+      "number": 4,
+      "id": "aguia",
+      "before": {
+        "id": "aguia",
+        "name": "Águia Real",
+        "family": "aves",
+        "tier": 4,
+        "attack": 5,
+        "health": 5,
+        "text": "Ataque duplo: ataca duas vezes em sua vez.",
+        "keywords": [
+          "windfury"
+        ],
+        "effect": null
+      },
+      "after": {
+        "id": "aguia",
+        "name": "Águia Real",
+        "family": "aves",
+        "tier": 4,
+        "attack": 4,
+        "health": 4,
+        "text": "Ataque duplo. Depois que você jogar outra Ave, recebe +2/+1 permanente, até três vezes por turno.",
+        "keywords": [
+          "windfury"
+        ],
+        "effect": "eagleFlock"
+      },
+      "changed": true
+    },
+    {
+      "number": 5,
+      "id": "fenix",
+      "before": {
+        "id": "fenix",
+        "name": "Fênix do Alvorecer",
+        "family": "aves",
+        "tier": 5,
+        "attack": 6,
+        "health": 5,
+        "text": "Renascer: retorna uma vez com 1 de vida.",
+        "keywords": [
+          "reborn"
+        ],
+        "effect": null
+      },
+      "after": {
+        "id": "fenix",
+        "name": "Fênix do Alvorecer",
+        "family": "aves",
+        "tier": 5,
+        "attack": 3,
+        "health": 4,
+        "text": "Renascer. Ao jogar: escolha outra Ave para receber +2/+2 e Renascer permanentes. Renascer não acumula cargas.",
+        "keywords": [
+          "reborn"
+        ],
+        "effect": "phoenixGift"
+      },
+      "changed": true
+    },
+    {
+      "number": 6,
+      "id": "roc",
+      "before": {
+        "id": "roc",
+        "name": "Roc Celestial",
+        "family": "aves",
+        "tier": 6,
+        "attack": 4,
+        "health": 6,
+        "text": "Ataque duplo. Início do combate: as duas primeiras outras Aves, da esquerda para a direita, recebem Escudo, +3/+3 e Ataque duplo neste combate.",
+        "keywords": [
+          "windfury"
+        ],
+        "effect": "roc"
+      },
+      "after": {
+        "id": "roc",
+        "name": "Roc Celestial",
+        "family": "aves",
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Ataque duplo. Ao jogar: descubra uma Ave de nível três até sua taverna, sem ultrapassá-la, exceto Roc. Início do combate: as duas primeiras outras Aves recebem Escudo, +3/+3 e Ataque duplo neste combate.",
+        "keywords": [
+          "windfury"
+        ],
+        "effect": "roc"
+      },
+      "changed": true
+    },
+    {
+      "number": 7,
+      "id": "pica-pau",
+      "before": {
+        "id": "pica-pau",
+        "name": "Pica-Pau Ritmista",
+        "family": "aves",
+        "tier": 1,
+        "attack": 3,
+        "health": 2,
+        "text": "Ao jogar: outro aliado recebe +1 de ataque.",
+        "keywords": [],
+        "effect": "woodpecker"
+      },
+      "after": {
+        "id": "pica-pau",
+        "name": "Pica-Pau Ritmista",
+        "family": "aves",
+        "tier": 1,
+        "attack": 2,
+        "health": 2,
+        "text": "Ao jogar: o custo da sua evolução atual diminui em 1. Não acumula para o próximo nível.",
+        "keywords": [],
+        "effect": "upgradeDiscount"
+      },
+      "changed": true
+    },
+    {
+      "number": 8,
+      "id": "beija-flor",
+      "before": {
+        "id": "beija-flor",
+        "name": "Beija-Flor Viajante",
+        "family": "aves",
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Ao jogar: receba uma renovação gratuita. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +1 de ataque.",
+        "keywords": [],
+        "effect": "hummingbird"
+      },
+      "after": {
+        "id": "beija-flor",
+        "name": "Beija-Flor Viajante",
+        "family": "aves",
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Ao jogar: receba uma renovação gratuita. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +1 de ataque.",
+        "keywords": [],
+        "effect": "hummingbird"
+      },
+      "changed": false
+    },
+    {
+      "number": 9,
+      "id": "flamingo",
+      "before": {
+        "id": "flamingo",
+        "name": "Flamingo das Lagoas",
+        "family": "aves",
+        "tier": 3,
+        "attack": 2,
+        "health": 4,
+        "text": "Último suspiro: invoca duas Plumas 3/2.",
+        "keywords": [],
+        "effect": "flamingo"
+      },
+      "after": {
+        "id": "flamingo",
+        "name": "Flamingo das Lagoas",
+        "family": "aves",
+        "tier": 3,
+        "attack": 2,
+        "health": 4,
+        "text": "Último suspiro: invoca duas Plumas 3/2.",
+        "keywords": [],
+        "effect": "flamingo"
+      },
+      "changed": false
+    },
+    {
+      "number": 10,
+      "id": "pavao",
+      "before": {
+        "id": "pavao",
+        "name": "Pavão Inspirador",
+        "family": "aves",
+        "tier": 4,
+        "attack": 2,
+        "health": 3,
+        "text": "Depois que você jogar outra Ave, o aliado com menor vida que já estava no campo e tem Escudo ou Ataque duplo recebe +2/+2.",
+        "keywords": [],
+        "effect": "peacock"
+      },
+      "after": {
+        "id": "pavao",
+        "name": "Pavão Inspirador",
+        "family": "aves",
+        "tier": 4,
+        "attack": 2,
+        "health": 4,
+        "text": "Nas primeiras três outras Aves jogadas por turno, sua outra Ave de menor vida que já estava no campo recebe +2/+2. Se ela tiver Escudo ou Ataque duplo, também recebe +1 de ataque. Empates seguem a ordem do campo.",
+        "keywords": [],
+        "effect": "peacock"
+      },
+      "changed": true
+    },
+    {
+      "number": 11,
+      "id": "abutre",
+      "before": {
+        "id": "abutre",
+        "name": "Abutre do Retorno",
+        "family": "aves",
+        "tier": 5,
+        "attack": 3,
+        "health": 4,
+        "text": "Quando outro aliado é invocado ou renasce, ele e este recebem +6/+4 neste combate.",
+        "keywords": [],
+        "effect": "vulture"
+      },
+      "after": {
+        "id": "abutre",
+        "name": "Abutre do Retorno",
+        "family": "aves",
+        "tier": 5,
+        "attack": 3,
+        "health": 4,
+        "text": "Quando outro aliado é invocado ou renasce, ele e este recebem +6/+4 neste combate.",
+        "keywords": [],
+        "effect": "vulture"
+      },
+      "changed": false
+    },
+    {
+      "number": 12,
+      "id": "garca",
+      "before": {
+        "id": "garca",
+        "name": "Garça dos Ciclos",
+        "family": "aves",
+        "tier": 6,
+        "attack": 4,
+        "health": 6,
+        "text": "Início do combate: dois aliados de outras famílias diferentes recebem Renascer e +5/+5.",
+        "keywords": [],
+        "effect": "heron"
+      },
+      "after": {
+        "id": "garca",
+        "name": "Garça dos Ciclos",
+        "family": "aves",
+        "tier": 6,
+        "attack": 4,
+        "health": 6,
+        "text": "Início do combate: dois aliados de outras famílias diferentes recebem Renascer e +5/+5.",
+        "keywords": [],
+        "effect": "heron"
+      },
+      "changed": false
+    }
+  ]
+}

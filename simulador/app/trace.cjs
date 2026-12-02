@@ -5,7 +5,7 @@ function compile(source,emit=()=>{},enabled=true){
  if(!enabled){const box={module:{exports:{}}};vm.runInNewContext(source,box);box.module.exports.labBind=()=>{};return box.module.exports;}
  source=source.replace(';p.hand.push(choice);checkTriples(state,p);',";if(p.botPolicy==='legacy'&&labReal(state,p))labEmit({type:'choice',round:state.round,player:p.id,choices,index:choices.indexOf(choice)});p.hand.push(choice);checkTriples(state,p);");
  const marker=source.lastIndexOf('  return {');assert.ok(marker>0);
- const functions=['buyFor','playFor','onSale','fillShop','upgradeFor','offerDiscovery','enqueueDiscovery','checkTriples','endEffects','deliverTurnRewards','botRecruit','battlecryOnce','onPlay'];for(const n of functions)assert.ok(source.includes('function '+n+'('),n);
+ const functions=['buyFor','playFor','onSale','fillShop','upgradeFor','offerDiscovery','enqueueDiscovery','checkTriples','endEffects','deliverTurnRewards','botRecruit','battlecryOnce','onPlay'];for(const n of ['castTideFor','generateTides'])if(source.includes('function '+n+'('))functions.push(n);for(const n of functions)assert.ok(source.includes('function '+n+'('),n);
  const injection=`
  let labState=null,labCalls=[],labCounter=0;
  function labBind(state){labState=state;}

@@ -1,5 +1,9 @@
 # Laboratório de partidas
 
+**Atualização 3.1.0 · 02/12/2026:** Referência atual: docs/reports/familias-3.1.0.md (na raiz do projeto). Replays completos em simulador/execucoes/gui/20261202052956877-6edbb1. Os painéis tradicionais em resultados continuam históricos 2.8.0. Para novas coletas, use GUI.md ou balance/mares/run.cjs, sempre preservando a partida integral.
+
+**Experimento Estrategista v2:** [continuidade e pesquisa](../docs/estrategista-v2.md), [resultados](../docs/reports/estrategista-v2.md), [dashboard](../docs/reports/estrategista-v2.html). Registros integrais por execução; análise pode ser regenerada sem jogar.
+
 ## Interface para novas execuções
 
 **02/12:** disponível também Estrategista v1, sexta política experimental. [Regras e teste](../docs/estrategista.md). Execuções anteriores preservadas.

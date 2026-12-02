@@ -55,7 +55,7 @@ test('target selection is transactional, validates eligibility and repeats on th
 
 test('elephant grants permanent taunt only to the chosen ally, and targetless play is legal',()=>{
   const {s,p}=setup([unit('cao','a'),unit('pardal','b')]);p.hand=[unit('elefante','e')];
-  E.play(s,0,undefined,'b');assert.equal(p.board[0].taunt,undefined);assert.equal(p.board[1].taunt,true);assert.equal(p.board[1].health,5);
+  E.play(s,0,undefined,'b');assert.equal(p.board[0].taunt,undefined);assert.equal(p.board[1].taunt,true);assert.equal(p.board[1].health,4);
   E.endTurn(s);E.nextRound(s);assert.equal(p.board.find(u=>u.uid==='b').taunt,true);
   const empty=setup([]);empty.p.hand=[unit('lince')];assert.equal(E.play(empty.s,0).ok,true);
 });
@@ -82,7 +82,7 @@ test('gold reserve changes future income, persists after sale and caps at fiftee
 });
 
 test('generated cards and discoveries arrive next recruitment, scale with echoes and respect the hand limit',()=>{
-  for(const [id,family,tier] of [['lobo','canideos',1],['vaga-lume','insetos',3],['dragon-esmeralda','dragoes',6]]){
+  for(const [id,family,tier] of [['lobo','canideos',5],['vaga-lume','insetos',6],['dragon-esmeralda','dragoes',6]]){
     const {s,p}=setup([unit(id,'source',true),unit('panda','echo',true)]);E.endEffects(s,p);
     assert.equal(p.hand.length,0);assert.equal(p.turnRewards.length,6);
     assert.ok(p.turnRewards.every(r=>E.hasFamily(r.cardId,family)&&E.getCard(r.cardId).tier<=tier&&!E.getCard(r.cardId).token));

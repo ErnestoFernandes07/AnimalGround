@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('fs'),path=require('path'),assert=require('assert/strict'),crypto=require('crypto'),{build}=require('./build.cjs');
+const root=path.resolve(__dirname,'../..'),hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+assert.ok(!fs.existsSync(path.join(__dirname,'lock.json')),'Preserve o congelamento existente');
+const development=Array.from({length:7},(_,i)=>'dev'+String(i+1).padStart(2,'0')+'.json').map(file=>{const d=JSON.parse(fs.readFileSync(path.join(__dirname,file)));assert.equal(d.status,'complete');return {...d,file,row:d.report.bots.find(b=>b.bot==='estrategista-v2')};});
+development.sort((a,b)=>b.row.taxa_vitoria-a.row.taxa_vitoria||a.row.colocacao_media-b.row.colocacao_media);
+const winner=development[0],config={...winner.policy,refine:!!winner.policy.refine,opportunity:!!winner.policy.opportunity};
+fs.writeFileSync(path.join(__dirname,'config.json'),JSON.stringify(config,null,2)+'\n');
+const snapshot=JSON.parse(fs.readFileSync(path.join(__dirname,'sources-start.json'))),source=build(snapshot.base,config);fs.writeFileSync(path.join(__dirname,'frozen-v2.cjs'),source);
+const files=['build.cjs','decisions.js','config.json','engine-reference.cjs','sources-start.json','frozen-v2.cjs'].map(f=>'balance/estrategista-v2/'+f),policySources=Object.fromEntries(files.map(f=>[f,hash(fs.readFileSync(path.join(root,f)))]));
+const infrastructure=['simulador/app/jobs.cjs','simulador/app/match.cjs','simulador/app/trace.cjs','simulador/app/io.cjs','simulador/app/export.cjs','simulador/app/worker.cjs','simulador/auditar.cjs','src/tactics.js','balance/estrategista-v2/run.cjs'];
+const lock={frozenAt:new Date().toISOString(),selection:'Maior taxa de campeões no desenvolvimento; desempate por menor colocação média. Escolha exploratória, não prova de superioridade.',selected:winner.file,config,development:development.map(d=>({file:d.file,id:d.id,policyHash:d.report.sources.runtime['policy-estrategista-v2.cjs']})),policySha256:hash(source),rulesSha256:hash(snapshot.base),policySources,sources:{...policySources,...Object.fromEntries(infrastructure.map(f=>[f,hash(fs.readFileSync(path.join(root,f)))]))},protocols:[{label:'reserve-mixed',mode:'mixed',games:160,seed:15100001},{label:'reserve-v1',mode:'v1',games:80,seed:15200001}]};
+fs.writeFileSync(path.join(__dirname,'lock.json'),JSON.stringify(lock,null,2));console.log(JSON.stringify({selected:lock.selected,config,protocols:lock.protocols}));

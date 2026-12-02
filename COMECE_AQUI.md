@@ -1,12 +1,25 @@
 # Comece aqui — continuidade do projeto
 
-**01/12/2026 · versão 2.9.3.** Leia [AGENTS.md](AGENTS.md), [manutenção](docs/MANUTENCAO.md) e o último [progress log](docs/PROGRESS_LOG.md). Esta versão compacta as estatísticas, preserva sua preferência de exibição e separa composições em uma aba com obrigatórias/suplementares, preservando a espionagem da formação conhecida, prévias de posição, resumo de combate e reprodução 1×/2×/4× com avanço por ataque. Regras, cartas e política dos bots permanecem idênticas à 2.8.0; as estatísticas dessa referência foram preservadas.
+**02/12/2026 · versão 3.1.0.** Leia [AGENTS.md](AGENTS.md), [manutenção](docs/MANUTENCAO.md) e o último [progress log](docs/PROGRESS_LOG.md). Aquáticos usam Marés; Aves têm abertura útil, crescimento por jogadas e pivôs. IDs, save offline, entrada index.html e retratos foram preservados.
+
+**Histórico — 01/12/2026 · versão 2.9.3.** Leia [AGENTS.md](AGENTS.md), [manutenção](docs/MANUTENCAO.md) e o último [progress log](docs/PROGRESS_LOG.md). Esta versão compacta as estatísticas, preserva sua preferência de exibição e separa composições em uma aba com obrigatórias/suplementares, preservando a espionagem da formação conhecida, prévias de posição, resumo de combate e reprodução 1×/2×/4× com avanço por ataque. Regras, cartas e política dos bots permanecem idênticas à 2.8.0; as estatísticas dessa referência foram preservadas.
+
+## Referência atual — 3.1.0
+
+[Alterações dos Aquáticos/economia](docs/propostas/mares-3.0.0.md) · [alterações das Aves](docs/propostas/aves-3.1.0.md) · [64 lobbies integrados](docs/reports/familias-3.1.0.md) · [histograma e catálogo](docs/reports/catalogo.html). Foram 262 testes aprovados; seis protocolos de navegador verificam jogo, áudio, tática, salas e Marés em desktop/celular emulado.
+
+Os registros completos estão em `simulador/execucoes/gui/20261202052956877-6edbb1`: 64 lobbies, seeds 15100001–15100064, 512 participações, zero alertas auditados. Oito bots Adaptativos Famílias, sete vagas. Aves/retorno: 6 campeões em 32 composições finais; Aquáticos: oito composições finais, nenhuma campeã. Isso não prova paridade com o topo. A baixa exposição exige analisar decisões dos bots e os registros antes de alterar mais números.
+
+A coleta [Marés 3.0, anterior às Aves](docs/reports/mares-3.0.0.md) permanece separada. Os estudos 2.8.0 abaixo são históricos e não representam as regras novas. Snapshots e hashes estão preservados. Não iniciar novos estudos com os coletores antigos: usar a [GUI integral](simulador/GUI.md) ou `node balance/mares/run.cjs`.
 
 ## Jogar
 
-**Estrategista v1 (02/12):** sexta política na [GUI](simulador/GUI.md), sequências e ciclos sem composição-alvo. [Regras e continuidade](docs/estrategista.md); [avaliação reservada de 160 lobbies](docs/reports/estrategista.md). Oito pilotos separados, fontes e partidas integrais preservadas. Experimental, sem substituir o bot do jogo normal.
+**Estrategista v2 (02/12):** [pesquisa e continuidade](docs/estrategista-v2.md), [resultados e intervalos](docs/reports/estrategista-v2.md) e [dashboard](docs/reports/estrategista-v2.html). 224 lobbies de desenvolvimento e 240 reservados, com regras Marés congeladas e replays integrais. Melhor colocação contra a v1, sem superioridade sobre todos os fortes; permanece experimental. Esta coorte não valida as alterações posteriores de Aves/Famílias.
 
-**Simulador com GUI (01/12):** abra [ABRIR_SIMULADOR.cmd](simulador/ABRIR_SIMULADOR.cmd). Escolha oito bots entre cinco políticas, quantidade de lobbies, seeds, regras, campo e paralelismo. Sem IA/tokens durante a execução; registros integrais, TXT/CSV, métricas por bot/carta, histogramas e inspetor de rodada. [Guia e significado de cada índice](simulador/GUI.md). Três testes focados passaram, incluindo parada/retomada e equivalência sem instrumentação; QA visual/funcional em desktop/celular. Somente partidas de verificação, sem novo estudo de equilíbrio. Fontes e replays por execução em `simulador/execucoes/gui`, preservados localmente.
+
+**Estrategista v1 (02/12):** sexta política na [GUI](simulador/GUI.md), sequências e ciclos sem composição-alvo. [Regras e continuidade](docs/estrategista.md); [avaliação reservada de 160 lobbies](docs/reports/estrategista.md). Oito pilotos separados, fontes e partidas integrais preservadas. Resultado desfavorável frente ao Adaptativo; não promover esta v1. Sem substituir o bot do jogo normal.
+
+**Simulador com GUI (01/12):** abra [ABRIR_SIMULADOR.cmd](simulador/ABRIR_SIMULADOR.cmd). Escolha oito bots entre oito políticas, quantidade de lobbies, seeds, regras, campo e paralelismo. Sem IA/tokens durante a execução; registros integrais, TXT/CSV, métricas por bot/carta, histogramas e inspetor de rodada. [Guia e significado de cada índice](simulador/GUI.md). Três testes focados passaram, incluindo parada/retomada e equivalência sem instrumentação; QA visual/funcional em desktop/celular. Somente partidas de verificação, sem novo estudo de equilíbrio. Fontes e replays por execução em `simulador/execucoes/gui`, preservados localmente.
 
 **Cartas no percurso (01/12):** [histogramas individuais](docs/reports/cartas-percurso.html) e [método/continuidade](docs/cartas-percurso.md). Reanálise dos 80 lobbies com mão/campo e dos 200 + 300 Exploradores com campo, sem novas partidas. Taxas por exposto e campeões que já não tinham a carta no final; compras exatas não estão nos registros antigos. Gerador/base portáteis preservados. Próximas coletas devem salvar a partida inteira.
 
@@ -22,7 +35,7 @@ A revisão de movimento 2.9.2 foi preservada; seu [relatório dirigido](docs/rep
 
 Esta atualização inclui filtro por nível, estatísticas recolhíveis na mesa e seleção de Ao jogar diretamente no campo com seta curva/cancelamento. Consulte [interface](docs/interface.md).
 
-## O que mudou
+## Histórico anterior à 3.1.0
 
 **Interface 2.9.0:** Espiar troca a loja pela formação conhecida no início da rodada, mantendo seu campo editável. Bônus de posição aparecem durante o arraste. O resumo de cinco segundos destaca fontes de dano, invocações e habilidades e pode ser reaberto no Menu. Há 1×/2×/4×, pausa real e próximo ataque. Ouro acima do orçamento já funcionava; o exemplo 10 + quatro vendas = 14, retornando a 10, agora tem regressão online/offline e texto explícito. [Guia, definições e limites](docs/tatica.md). Motor sem alterações; nenhuma nova coleta de equilíbrio.
 
@@ -34,7 +47,7 @@ Imagens têm espaço reservado; descrições longas são prévias com “Ler car
 
 O servidor Node usa o mesmo motor. Compras, recursos, prazos e resultados são autoritativos; mão/loja/descobertas ficam privadas. Pessoas têm borda dourada, bots têm fundo uniforme. Atualizar a página reconecta; sair entrega a vaga a um bot. Salas são mantidas em memória; reiniciar o processo as encerra. O save offline não é sobrescrito.
 
-## Evidências atuais — protocolos separados
+## Evidências históricas 2.8.0 — protocolos separados
 
 | Protocolo | Amostra |
 | --- | --- |
@@ -43,7 +56,7 @@ O servidor Node usa o mesmo motor. Compras, recursos, prazos e resultados são a
 | [Limites 5–10](docs/reports/limites-campo.json) | Quatro lobbies por limite, 24 no total, seeds 9000001–9000024; 1.116 combates auditados, zero alertas. Cobertura funcional. |
 | [Bots 4 × 4](docs/reports/bots.md) | 12 pares de seeds 8800001–8800012, 24 lobbies; regras iguais, 1.095 combates auditados. 24 campeões adaptativos, zero tradicionais. Amostra menor que a histórica; não demonstra equilíbrio entre classes. |
 | [Focal](docs/reports/partidas-completas.json) | 64 partidas, seeds 8600001–8600064; 738 rodadas, zero estados inválidos/desempates. Encerra na colocação do observador. |
-| [Testes](docs/reports/testes.txt) | 230 testes passaram. Incluem partidas online completas, privacidade, prazos, reconexão, capacidades, regras de cartas e estimador. |
+| Testes históricos | 230 testes passaram na referência 2.8.0; a saída atual foi substituída pelos 262 testes da 3.1.0. Incluem partidas online completas, privacidade, prazos, reconexão, capacidades, regras de cartas e estimador. |
 | [Tática](docs/reports/verificacao-tatica.json) | Quatro telas; espionagem sem revelar mudanças, reordenação, prévia por mouse/toque emulado, cancelamento, 1×/2×/4× e passos, resumo e reabertura. |
 | [Interface/online](docs/reports/verificacao-opcoes-online.json) | Quatro tamanhos; dez cartas, imagens uniformes, texto integral, chances e duas sessões reais de navegador. Sem erro JS/overflow nos cenários. |
 
@@ -51,7 +64,7 @@ O servidor Node usa o mesmo motor. Compras, recursos, prazos e resultados são a
 
 ## Arquivos e reprodução
 
-Motor atual, inalterado na interface 2.9.0: [snapshot 2.8.0](balance/baselines/2.8.0.cjs). O SHA está nos relatórios. Baseline tradicional com as mesmas regras: [2.8.0-tradicional.cjs](balance/baselines/2.8.0-tradicional.cjs). Não misturar com o controle histórico 2.7.0.
+Motor histórico 2.8.0, inalterado na interface 2.9.0: [snapshot 2.8.0](balance/baselines/2.8.0.cjs). O SHA está nos relatórios. Baseline tradicional com as mesmas regras: [2.8.0-tradicional.cjs](balance/baselines/2.8.0-tradicional.cjs). Não misturar com o controle histórico 2.7.0.
 
 Brutos locais: `simulador/execucoes/regras-280-8200001-28`, `regras-280-8400001-80`, `limites-280-9000001`; comparação de bots em `outputs/bots/validacao-8800001-12.json`. Cada coleta conserva o motor executado. [Método](simulador/METODO.md), [fases](simulador/FASES.md) e [composições](simulador/COMPOSICOES.md) descrevem formatos e denominadores. [Histórico 2.7.0](docs/reports/historico/2.7.0/README.md) preserva as amostras maiores anteriores.
 

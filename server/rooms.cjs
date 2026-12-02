@@ -123,7 +123,7 @@ class Rooms{
     const players=s.players.map(q=>({id:q.id,name:q.name,avatar:q.avatar,family:q.family,level:q.level,hp:q.hp,dead:q.dead,rank:q.rank,
       isHuman:humanIds.has(q.id),connected:r.seats.find(v=>v.id===q.id)?.connected??false,boardLimit:E.boardLimit(s),knownBoard:clone(observed.find(v=>v.id===q.id)?.board||[]),
       board:clone(q.id===p.id||s.phase!=='recruit'?q.board:observed.find(v=>v.id===q.id)?.board||[]),
-      hand:q.id===p.id?clone(q.hand):[],shop:q.id===p.id?clone(q.shop):[],gold:q.id===p.id?q.gold:0,goldCap:q.id===p.id?q.goldCap:10,
+      tide:q.id===p.id?clone(q.tide||{attack:1,health:1,krakenUses:0}):undefined,hand:q.id===p.id?clone(q.hand):[],shop:q.id===p.id?clone(q.shop):[],gold:q.id===p.id?q.gold:0,goldCap:q.id===p.id?q.goldCap:10,
       upgradeCost:q.id===p.id?q.upgradeCost:0,freeRefreshes:q.id===p.id?q.freeRefreshes:0,frozen:q.id===p.id?q.frozen:false}));
     const pair=s.pairings.find(v=>v[0]===p.id||!v[2]&&v[1]===p.id),opponentId=pair?pair[0]===p.id?pair[1]:pair[0]:null;
     const emptyCombat={opponentId:null,result:'tie',damage:0,events:[],initialA:[],initialB:[],finalA:[],finalB:[]};

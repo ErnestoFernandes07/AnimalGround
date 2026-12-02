@@ -183,3 +183,15 @@ node scripts/docs-check.cjs
 Os dois primeiros executam **poucos lobbies de QA**, separados de balanceamento. O teste confere compras/dano, parada/retomada, preservação e equivalência com controle sem instrumentação. O controle não observado não entra nas taxas. O QA da GUI verifica configuração, relatório, histograma, downloads, acesso local e layout desktop/celular. Evidência: `docs/reports/simulador-gui-qa.json`; brutos/capturas em `outputs`.
 
 Dashboards antigos de Arquiteto, Explorador e cartas no percurso continuam históricos. Compras exatas novas não completam retroativamente lacunas antigas. Revise documentos dependentes antes de `docs-check --write` e de gerar o pacote. Mudança apenas documental não exige repetir simulações.
+
+## Políticas adicionadas com Marés — 02/12/2026
+
+O catálogo atual tem oito políticas, preservando os seis IDs anteriores. `adaptativo-mares` usa a busca do motor atual; `estrategista-v2` é a revisão convencional do Estrategista, com avaliação de compras, sequência visível e ciclos restritos a vaga livre. Ambos exigem regras atuais. O padrão atual da GUI é Adaptativo Famílias (`adaptativo-mares`); a v2 é selecionável explicitamente. [Regras, pesquisa e limites da v2](../docs/estrategista-v2.md).
+
+O runner específico da v2 substitui a origem `current` por um snapshot declarado; leia `ruleFile`/hashes no manifesto, não somente o nome do seletor. Esses experimentos aparecem no histórico e têm todos os eventos, como as demais execuções. Novas partidas iniciadas diretamente pela GUI usam o `src/engine.js` vigente e constituem outra coorte se o hash diferir.
+
+## Regras atuais 3.1.0
+
+A predefinição atual usa oito Adaptativos Famílias (`adaptativo-mares`). As demais políticas preservam seus snapshots e recebem somente adaptação de legalidade para Marés quando as regras atuais forem escolhidas. O bot atual exige regras atuais; escolha os IDs históricos ao selecionar frozen280. Maré aparece separada no catálogo de execução (`spells`), e nas próximas exportações também na tabela de cartas: ela é recebida/usada, nunca comprada. Portanto, taxa de compradores não se aplica a ela.
+
+Cada arquivo inclui estado global de melhorias e contadores. `castTideFor` identifica cada uso real; `generateTides` permite medir capacidade e cartas geradas. O novo relatório portátil por fases é produzido por `node balance/mares/report.cjs PASTA_DA_EXECUCAO`; o comando apenas lê registros existentes. Não somar as amostras 3.0 e 3.1 como um experimento único.

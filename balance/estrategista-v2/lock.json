@@ -1,0 +1,91 @@
+{
+  "frozenAt": "2026-12-02T05:25:40.908Z",
+  "selection": "Maior taxa de campeões no desenvolvimento; desempate por menor colocação média. Escolha exploratória, não prova de superioridade.",
+  "selected": "dev02.json",
+  "config": {
+    "growth": 1.5,
+    "upgrade": 1.15,
+    "width": 4,
+    "cycles": true,
+    "refine": false,
+    "opportunity": false
+  },
+  "development": [
+    {
+      "file": "dev02.json",
+      "id": "20261202051105462-68d98f",
+      "policyHash": "828bdd289df101112b056c6282b9c53ada7fac4314edc60e13ce12e521b1ccb5"
+    },
+    {
+      "file": "dev05.json",
+      "id": "20261202051755642-b27833",
+      "policyHash": "42ffaba121bdd32fe76ffef4bfd4a9b54f203aa14b8ac82d39dc89478a091a03"
+    },
+    {
+      "file": "dev06.json",
+      "id": "20261202052059106-d9ee45",
+      "policyHash": "573890fb14fa6ea36f363933cef49e8b4d43c0d9b32461ba2fceecbe9da3d3cb"
+    },
+    {
+      "file": "dev07.json",
+      "id": "20261202052335350-f08649",
+      "policyHash": "db39769e5da5184ad7506e2a0a032f920b0b53ac05583b0b4fb6bfe0fd051c72"
+    },
+    {
+      "file": "dev04.json",
+      "id": "20261202051524655-81f8ff",
+      "policyHash": "286882e841d9f305b9cd899ac26dcc9bbf5f5c8350cc75ecca72b55833dcccf5"
+    },
+    {
+      "file": "dev03.json",
+      "id": "20261202051344035-9072cd",
+      "policyHash": "121a96a73de26849969cb20ec09b54e83cf715a68d069f66a00cbb1a9ac11c4f"
+    },
+    {
+      "file": "dev01.json",
+      "id": "20261202050550743-2af28c",
+      "policyHash": "fcffbcf78b54c4841b62ec9e59ae09ab2d463c0b0fc78dcdeb25d920bd4c739e"
+    }
+  ],
+  "policySha256": "cfc80ae25cf45320a4f9154b6372f37b4e2955bbaad777fe6c23aa56ddea5578",
+  "rulesSha256": "a0bf85338b294810ab88c944854d8099b216dada41e6051b148f8857ec97cf0f",
+  "policySources": {
+    "balance/estrategista-v2/build.cjs": "72e435601bcb2987164506b7e44b77b5ef6069b0e07e0889f8872489e0b61767",
+    "balance/estrategista-v2/decisions.js": "fc98800ba7081de3e8edf8ff2c8dddcacf13b8a0d5b1941962d8e58934be0470",
+    "balance/estrategista-v2/config.json": "62e3fe5afcce992bcab7fb9d2ca3fa952f7431078d97ff552a87fa0be9400bda",
+    "balance/estrategista-v2/engine-reference.cjs": "a0bf85338b294810ab88c944854d8099b216dada41e6051b148f8857ec97cf0f",
+    "balance/estrategista-v2/sources-start.json": "9f460f1f148c27a60e5fa76f3b2b0407303dd564018daddfc58c285e05b47829",
+    "balance/estrategista-v2/frozen-v2.cjs": "cfc80ae25cf45320a4f9154b6372f37b4e2955bbaad777fe6c23aa56ddea5578"
+  },
+  "sources": {
+    "balance/estrategista-v2/build.cjs": "72e435601bcb2987164506b7e44b77b5ef6069b0e07e0889f8872489e0b61767",
+    "balance/estrategista-v2/decisions.js": "fc98800ba7081de3e8edf8ff2c8dddcacf13b8a0d5b1941962d8e58934be0470",
+    "balance/estrategista-v2/config.json": "62e3fe5afcce992bcab7fb9d2ca3fa952f7431078d97ff552a87fa0be9400bda",
+    "balance/estrategista-v2/engine-reference.cjs": "a0bf85338b294810ab88c944854d8099b216dada41e6051b148f8857ec97cf0f",
+    "balance/estrategista-v2/sources-start.json": "9f460f1f148c27a60e5fa76f3b2b0407303dd564018daddfc58c285e05b47829",
+    "balance/estrategista-v2/frozen-v2.cjs": "cfc80ae25cf45320a4f9154b6372f37b4e2955bbaad777fe6c23aa56ddea5578",
+    "simulador/app/jobs.cjs": "51779fedb9534e13747c870ea8aeb2731016f69c47f9e9f62a09211764134353",
+    "simulador/app/match.cjs": "6eea0751f20546db7c4ed93aa95e3a8e1f616ae808faef7a26ef6e77aa816926",
+    "simulador/app/trace.cjs": "4e530acdb1c3e9960695616cd0c64da0e4e448df4794b34d86ed0125c183a03f",
+    "simulador/app/io.cjs": "8b8cd7824e681d36f4ca71f5105b72d9e9c297cd3716d1a6d2d45d66f9fc7b10",
+    "simulador/app/export.cjs": "18f944d45e025b7e054de933591d31486bb1576fcf365d65656beee1f8da6e01",
+    "simulador/app/worker.cjs": "a410035601a1e100fe280d0c93be4050838f6ad03cc1628a0941ddd44aa22e85",
+    "simulador/auditar.cjs": "c5865dcdc1e4282ef33026a616c948c32734e7b245332b5049359244f9c59665",
+    "src/tactics.js": "a388e362dac7c98969fa59933e5103b8689e2b60ac934a443446e610b2b9c634",
+    "balance/estrategista-v2/run.cjs": "e0918c4f1f7de4eb06c0def2cb1bf26afb404a4cf5102dfd8b767b23a70e03e9"
+  },
+  "protocols": [
+    {
+      "label": "reserve-mixed",
+      "mode": "mixed",
+      "games": 160,
+      "seed": 15100001
+    },
+    {
+      "label": "reserve-v1",
+      "mode": "v1",
+      "games": 80,
+      "seed": 15200001
+    }
+  ]
+}

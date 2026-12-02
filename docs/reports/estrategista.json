@@ -1,0 +1,668 @@
+{
+  "date": "2026-12-02",
+  "policy": "estrategista-v1",
+  "lock": {
+    "date": "2026-12-02T04:45:25.957Z",
+    "protocols": [
+      {
+        "name": "Reserva Estrategista 4x4 A",
+        "games": 40,
+        "seed": 14000001,
+        "bots": [
+          "estrategista-v1",
+          "estrategista-v1",
+          "estrategista-v1",
+          "estrategista-v1",
+          "adaptativo-280",
+          "adaptativo-280",
+          "adaptativo-280",
+          "adaptativo-280"
+        ],
+        "rotation": false
+      },
+      {
+        "name": "Reserva Estrategista 4x4 B",
+        "games": 40,
+        "seed": 14000001,
+        "bots": [
+          "adaptativo-280",
+          "adaptativo-280",
+          "adaptativo-280",
+          "adaptativo-280",
+          "estrategista-v1",
+          "estrategista-v1",
+          "estrategista-v1",
+          "estrategista-v1"
+        ],
+        "rotation": false
+      },
+      {
+        "name": "Reserva Estrategista misto",
+        "games": 80,
+        "seed": 14010001,
+        "bots": [
+          "estrategista-v1",
+          "adaptativo-280",
+          "explorador-v1",
+          "arquiteto-v1",
+          "estrategista-v1",
+          "adaptativo-280",
+          "explorador-v1",
+          "arquiteto-v1"
+        ],
+        "rotation": true
+      }
+    ],
+    "sources": {
+      "balance/estrategista/build.cjs": "2096776f268168b27a533c3506b846e8faf1f64601531fad1adb0cc0feb4eff5",
+      "balance/estrategista/decisions.js": "9f262c0b08b9d0c88a3e94057e96d01e98805c6ca2de9c4d3ea15e27d2fd811f",
+      "balance/estrategista/frozen-v1.cjs": "013a7623896c22d5ab21f8d392578309cc2829c0986d9d64833896c777a6cb29",
+      "balance/estrategista/run.cjs": "199532cb4467ae17c5e1218bd67a1298bff3dbd7c2eaa3e4e5c783c93bba60a6",
+      "src/engine.js": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89"
+    },
+    "policy": "Sem alterações após iniciar a reserva"
+  },
+  "run": {
+    "phase": "evaluation",
+    "sources": {
+      "balance/estrategista/build.cjs": "2096776f268168b27a533c3506b846e8faf1f64601531fad1adb0cc0feb4eff5",
+      "balance/estrategista/decisions.js": "9f262c0b08b9d0c88a3e94057e96d01e98805c6ca2de9c4d3ea15e27d2fd811f",
+      "balance/estrategista/frozen-v1.cjs": "013a7623896c22d5ab21f8d392578309cc2829c0986d9d64833896c777a6cb29",
+      "balance/estrategista/run.cjs": "199532cb4467ae17c5e1218bd67a1298bff3dbd7c2eaa3e4e5c783c93bba60a6",
+      "src/engine.js": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89"
+    },
+    "jobs": [
+      {
+        "id": "20261202044525960-2ad644",
+        "protocol": {
+          "name": "Reserva Estrategista 4x4 A",
+          "games": 40,
+          "seed": 14000001,
+          "bots": [
+            "estrategista-v1",
+            "estrategista-v1",
+            "estrategista-v1",
+            "estrategista-v1",
+            "adaptativo-280",
+            "adaptativo-280",
+            "adaptativo-280",
+            "adaptativo-280"
+          ],
+          "rotation": false
+        },
+        "seconds": 100.811
+      },
+      {
+        "id": "20261202044706771-1c01d6",
+        "protocol": {
+          "name": "Reserva Estrategista 4x4 B",
+          "games": 40,
+          "seed": 14000001,
+          "bots": [
+            "adaptativo-280",
+            "adaptativo-280",
+            "adaptativo-280",
+            "adaptativo-280",
+            "estrategista-v1",
+            "estrategista-v1",
+            "estrategista-v1",
+            "estrategista-v1"
+          ],
+          "rotation": false
+        },
+        "seconds": 104.763
+      },
+      {
+        "id": "20261202044851533-8c1236",
+        "protocol": {
+          "name": "Reserva Estrategista misto",
+          "games": 80,
+          "seed": 14010001,
+          "bots": [
+            "estrategista-v1",
+            "adaptativo-280",
+            "explorador-v1",
+            "arquiteto-v1",
+            "estrategista-v1",
+            "adaptativo-280",
+            "explorador-v1",
+            "arquiteto-v1"
+          ],
+          "rotation": true
+        },
+        "seconds": 212.7
+      }
+    ],
+    "started": "2026-12-02T04:45:25.959Z",
+    "finished": "2026-12-02T04:52:24.234Z"
+  },
+  "games": 160,
+  "paired": {
+    "rows": [
+      {
+        "bot": "estrategista-v1",
+        "n": 320,
+        "wins": 34,
+        "winRate": 0.10625,
+        "meanRank": 4.853125,
+        "top4": 140
+      },
+      {
+        "bot": "adaptativo-280",
+        "n": 320,
+        "wins": 46,
+        "winRate": 0.14375,
+        "meanRank": 4.146875,
+        "top4": 180
+      }
+    ],
+    "comparison": {
+      "opponent": "adaptativo-280",
+      "clusters": 40,
+      "deltaWin": -0.0375,
+      "deltaRank": -0.70625,
+      "winCI95": [
+        -0.09375,
+        0.01875
+      ],
+      "rankCI95": [
+        -1.11875,
+        -0.29375
+      ]
+    }
+  },
+  "mixed": {
+    "rows": [
+      {
+        "bot": "estrategista-v1",
+        "n": 160,
+        "wins": 11,
+        "winRate": 0.06875,
+        "meanRank": 4.975,
+        "top4": 63
+      },
+      {
+        "bot": "adaptativo-280",
+        "n": 160,
+        "wins": 25,
+        "winRate": 0.15625,
+        "meanRank": 4.1625,
+        "top4": 92
+      },
+      {
+        "bot": "explorador-v1",
+        "n": 160,
+        "wins": 22,
+        "winRate": 0.1375,
+        "meanRank": 4.3875,
+        "top4": 86
+      },
+      {
+        "bot": "arquiteto-v1",
+        "n": 160,
+        "wins": 22,
+        "winRate": 0.1375,
+        "meanRank": 4.475,
+        "top4": 79
+      }
+    ],
+    "comparisons": [
+      {
+        "opponent": "adaptativo-280",
+        "clusters": 80,
+        "deltaWin": -0.0875,
+        "deltaRank": -0.8125,
+        "winCI95": [
+          -0.1625,
+          -0.01875
+        ],
+        "rankCI95": [
+          -1.28125,
+          -0.35625
+        ]
+      },
+      {
+        "opponent": "explorador-v1",
+        "clusters": 80,
+        "deltaWin": -0.06875,
+        "deltaRank": -0.5875,
+        "winCI95": [
+          -0.1375,
+          0
+        ],
+        "rankCI95": [
+          -1.1,
+          -0.0875
+        ]
+      },
+      {
+        "opponent": "arquiteto-v1",
+        "clusters": 80,
+        "deltaWin": -0.06875,
+        "deltaRank": -0.5,
+        "winCI95": [
+          -0.14375,
+          -0.00625
+        ],
+        "rankCI95": [
+          -0.99375,
+          0.01875
+        ]
+      }
+    ]
+  },
+  "behaviour": {
+    "turns": 5272,
+    "decisions": 16769,
+    "cycleSales": 1544,
+    "uncertain": 11795,
+    "changesOfLabel": 921,
+    "internalCombats": 1196032
+  },
+  "compositions": [
+    {
+      "bot": "estrategista-v1",
+      "composition": "dragoes-turno",
+      "n": 25,
+      "wins": 1
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "canideos-morte",
+      "n": 37,
+      "wins": 0
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "menagerie-morte",
+      "n": 62,
+      "wins": 13
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "canideos-turno",
+      "n": 13,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "menagerie-aves-retorno",
+      "n": 56,
+      "wins": 18
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "menagerie-morte",
+      "n": 99,
+      "wins": 26
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "insetos-enxame",
+      "n": 57,
+      "wins": 6
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "formacao",
+      "n": 39,
+      "wins": 0
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "menagerie-dragoes-jogar",
+      "n": 60,
+      "wins": 6
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "insetos-carapaca",
+      "n": 23,
+      "wins": 1
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "aquaticos-jogar",
+      "n": 25,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "menagerie-dragoes-inicio",
+      "n": 20,
+      "wins": 3
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "menagerie-aves-retorno",
+      "n": 54,
+      "wins": 20
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "aquaticos-jogar",
+      "n": 14,
+      "wins": 2
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "insetos-enxame",
+      "n": 43,
+      "wins": 3
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "canideos-turno",
+      "n": 15,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "canideos-morte",
+      "n": 35,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "aquaticos-morte",
+      "n": 8,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "insetos-carapaca",
+      "n": 34,
+      "wins": 3
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "formacao",
+      "n": 89,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "menagerie-dragoes-jogar",
+      "n": 65,
+      "wins": 10
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "menagerie-dragoes-inicio",
+      "n": 20,
+      "wins": 1
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "felinos-jogar",
+      "n": 6,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "aves-retorno",
+      "n": 6,
+      "wins": 1
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "dragoes-turno",
+      "n": 14,
+      "wins": 1
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "felinos-jogar",
+      "n": 4,
+      "wins": 0
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "canideos-inicio",
+      "n": 7,
+      "wins": 0
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "aves-retorno",
+      "n": 10,
+      "wins": 0
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "menagerie-turno",
+      "n": 2,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "canideos-inicio",
+      "n": 9,
+      "wins": 1
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "aves-ataque",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "aquaticos-morte",
+      "n": 4,
+      "wins": 0
+    },
+    {
+      "bot": "estrategista-v1",
+      "composition": "aves-ataque",
+      "n": 2,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "insetos-jogar",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "menagerie-dragoes-jogar",
+      "n": 20,
+      "wins": 5
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "aves-retorno",
+      "n": 6,
+      "wins": 1
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "insetos-enxame",
+      "n": 26,
+      "wins": 3
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "dragoes-turno",
+      "n": 12,
+      "wins": 3
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "insetos-enxame",
+      "n": 16,
+      "wins": 1
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "menagerie-aves-retorno",
+      "n": 20,
+      "wins": 8
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "menagerie-aves-retorno",
+      "n": 23,
+      "wins": 9
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "menagerie-dragoes-jogar",
+      "n": 22,
+      "wins": 1
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "menagerie-morte",
+      "n": 26,
+      "wins": 6
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "formacao",
+      "n": 19,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "menagerie-morte",
+      "n": 27,
+      "wins": 2
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "formacao",
+      "n": 19,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "canideos-inicio",
+      "n": 5,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "insetos-carapaca",
+      "n": 6,
+      "wins": 0
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "aquaticos-jogar",
+      "n": 8,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "dragoes-turno",
+      "n": 5,
+      "wins": 1
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "canideos-morte",
+      "n": 10,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "menagerie-dragoes-inicio",
+      "n": 6,
+      "wins": 0
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "menagerie-dragoes-inicio",
+      "n": 5,
+      "wins": 1
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "canideos-turno",
+      "n": 6,
+      "wins": 1
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "canideos-morte",
+      "n": 10,
+      "wins": 0
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "canideos-inicio",
+      "n": 2,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "aquaticos-jogar",
+      "n": 5,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "canideos-turno",
+      "n": 3,
+      "wins": 1
+    },
+    {
+      "bot": "arquiteto-v1",
+      "composition": "insetos-carapaca",
+      "n": 8,
+      "wins": 0
+    },
+    {
+      "bot": "adaptativo-280",
+      "composition": "menagerie-turno",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "aquaticos-morte",
+      "n": 2,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "aves-ataque",
+      "n": 1,
+      "wins": 1
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "felinos-jogar",
+      "n": 1,
+      "wins": 0
+    },
+    {
+      "bot": "explorador-v1",
+      "composition": "aves-retorno",
+      "n": 1,
+      "wins": 0
+    }
+  ],
+  "engineReference": {
+    "original": "src/engine.js",
+    "snapshot": "balance/baselines/2.8.0.cjs",
+    "sha256": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89"
+  },
+  "sources": {
+    "balance/estrategista/build.cjs": "2096776f268168b27a533c3506b846e8faf1f64601531fad1adb0cc0feb4eff5",
+    "balance/estrategista/decisions.js": "9f262c0b08b9d0c88a3e94057e96d01e98805c6ca2de9c4d3ea15e27d2fd811f",
+    "balance/estrategista/frozen-v1.cjs": "013a7623896c22d5ab21f8d392578309cc2829c0986d9d64833896c777a6cb29",
+    "balance/estrategista/run.cjs": "199532cb4467ae17c5e1218bd67a1298bff3dbd7c2eaa3e4e5c783c93bba60a6",
+    "balance/baselines/2.8.0.cjs": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
+    "balance/estrategista/report.cjs": "92fec01dd0c9ef1a4821ee77a5fbc46e262e5907c1c64e9bf0f3ce440d053bd1"
+  },
+  "limitations": [
+    "Política convencional sem RL; não há composição-alvo.",
+    "Projeções econômicas usam um cenário de RNG de busca; não são garantia de renda.",
+    "Mais computação e todas as mudanças avaliadas juntas; não há ablação de componentes.",
+    "Composições finais são rótulos observados, não metas nem prova de fechamento.",
+    "Intervalos bootstrap por seed pareada ou lobby misto; não extrapolar para humanos."
+  ]
+}

@@ -1,5 +1,7 @@
 # Bots preservados para testes futuros
 
+**Atualização 3.1.0 · 02/12/2026:** A GUI acrescenta adaptativo-mares, exibido como Adaptativo Famílias, para as regras atuais. IDs e snapshots históricos continuam preservados. O adaptador tide-adapter.cjs dá legalidade de habilidades às políticas antigas sem editar seus arquivos; não presume que a avaliação antiga entenda plenamente o novo meta.
+
 Seleção visual adicional: [GUI do simulador](../simulador/GUI.md), com catálogo próprio de cinco políticas e regras comuns por lobby. Seus IDs `tradicional-280`, `intermediario-280`, `adaptativo-280`, `arquiteto-v1`, `explorador-v1` não substituem os IDs históricos abaixo. A adaptação de decisões às regras escolhidas é arquivada por execução.
 
 Referência experimental adicional: [Explorador v1](explorador.md), snapshot `balance/explorador/frozen-v1.cjs` e manifesto com hashes/configuração. O runner próprio executa 1 Explorador, 4 Adaptativos 2.8 e 3 Tradicionais 2.8. Não há novo alias no registro histórico; use os comandos do experimento. Os IDs abaixo permanecem intactos.
@@ -81,3 +83,7 @@ Reproduza com os comandos acima, trocando `--pairs` para `4` e `--seed` para o i
 ## Estrategista v1 — 02/12/2026
 
 Sexta política na GUI, ID `estrategista-v1`, com sequências e ciclos sem meta de composição. [Regras, adaptação a mudanças e evidência reservada](estrategista.md). O construtor usa as regras selecionadas; o snapshot testado e o manifesto congelado estão em `balance/estrategista`. Referências anteriores permanecem intactas.
+
+## Estrategista v2 — 02/12/2026
+
+ID `estrategista-v2` na GUI, sem substituir referências anteriores ou o bot padrão do jogo. Requer regras atuais com Marés; avaliação usa snapshot próprio comum a todos os participantes. [Política, fontes da pesquisa e critérios](estrategista-v2.md); [reserva independente](reports/estrategista-v2.md). Novas regras exigem nova validação.

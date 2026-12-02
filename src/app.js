@@ -53,6 +53,8 @@
   document.addEventListener('visibilitychange',()=>{if(document.hidden)audio?.stop();else updateRecruitClock();});
   function skills(c){return E.getCardSkills(c);}
   function cardView(u,zone,index){
+    if(E.isSpell(u)){const power=E.tidePower(human()),movable=zone==='hand'&&state.phase==='recruit'&&(!state.online||!state.ready&&!human().dead);return `<button class="animal-card spell-card" type="button" data-card-id="spell-mare" data-uid="${esc(u.uid)}" ${movable?`data-zone="hand" data-index="${index}"`:''} aria-label="Maré: +${power.attack}/+${power.health}. Clique e escolha um aliado; arraste para a loja para descartar sem ouro." draggable="false"><span class="card-tier">0 ✦</span><span class="card-art"><img src="assets/mare.svg" alt="" draggable="false"></span><span class="card-name">Maré</span><span class="card-family">Habilidade · qualquer aliado</span><span class="card-ability">Melhoria permanente. Não ocupa o campo.</span><span class="card-stats spell-power">+${power.attack}/+${power.health}</span><span class="card-read-more">Usar Maré ↗</span></button>`;}
+
     const c=E.getCard(u), f=families[c.family], movable=['shop','hand','board'].includes(zone)&&state.phase==='recruit'&&(!state.online||!state.ready&&!human().dead);
     const flags=['taunt','shield','cleave','poisonous','reborn','windfury','allFamilies'].filter(k=>u[k]);
     const base=c.attack*(u.golden?2:1),baseH=c.health*(u.golden?2:1);
@@ -72,7 +74,7 @@
   function render(){
     clearCardLandings();
     hideTooltip();const p=human(),recruit=state.phase==='recruit'&&(!state.online||!state.ready&&!p.dead),combat=state.phase==='combat',pending=!!state.discovery.length;
-    const provisional=targetRequest&&p.hand.find(u=>u.uid===targetRequest.sourceUid),displayBoard=p.board.slice();if(provisional)displayBoard.splice(targetRequest.slot,0,provisional);
+    const provisional=targetRequest&&p.hand.find(u=>u.uid===targetRequest.sourceUid),displayBoard=p.board.slice();if(provisional&&!E.isSpell(provisional))displayBoard.splice(targetRequest.slot,0,provisional);
     const connectionNote=document.querySelector('.offline-note');if(connectionNote)connectionNote.textContent=state.online?'Sala online · '+state.players.filter(p=>p.isHuman).length+' jogadores':'Você + 7 bots · offline';
     document.body.classList.toggle('combat-mode',combat);document.body.classList.toggle('discovery-pending',pending);document.body.classList.toggle('settling',settling);renderStandings();
     $('round-title').textContent='Rodada '+state.round;$('phase-label').textContent=recruit?'SAGUÃO · RECRUTAMENTO':combat?'CAMPO DE BATALHA':'EXPEDIÇÃO CONCLUÍDA';
@@ -91,7 +93,7 @@
     $('enemy-name').textContent=opponent?.name||'Adversário';$('divider-seal').textContent=combat?'⚔':'❧';
     $('board-count').textContent=displayBoard.length+'/'+E.boardLimit(state);
     $('synergies').innerHTML=E.getFamilyCounts(p.board).map(s=>`<span class="synergy-chip" style="--family:${families[s.family].color}" title="${esc(s.description)}"><span class="family-dot"></span><span class="synergy-name">${s.title}</span> ${s.count}</span>`).join('');
-    $('hand-count').innerHTML=(p.hand.length-(provisional?1:0))+' <small>/ 10</small>';$('hand').innerHTML=p.hand.length?p.hand.map((u,i)=>u===provisional?'':cardView(u,'hand',i)).join(''):'<p class="row-empty">Arraste uma oferta para cá.</p>';
+    $('hand-count').innerHTML=(p.hand.length-(provisional&&!E.isSpell(provisional)?1:0))+' <small>/ 10</small>';$('hand').innerHTML=p.hand.length?p.hand.map((u,i)=>u===provisional&&!E.isSpell(u)?'':cardView(u,'hand',i)).join(''):'<p class="row-empty">Arraste uma oferta para cá.</p>';
     if(combat)renderCombat();else{
       $('board').innerHTML=displayBoard.map((u,i)=>cardView(u,u===provisional?'pending':'board',i)).join('')+Array.from({length:Math.max(0,E.boardLimit(state)-displayBoard.length)},(_,i)=>`<div class="empty-slot"><span>✧</span>${!p.board.length&&i===0?'<small>Seu primeiro<br>aliado</small>':''}</div>`).join('');
       $('host-message').textContent=pending?'Recompensa pendente · analise a mesa e escolha.':p.frozen?'❄ Ofertas reservadas para a próxima rodada.':state.lastRound?'Último combate: '+({win:'vitória',loss:'derrota',tie:'empate'}[state.lastRound.result])+(lost?' · −'+lost+' de vida':' · sem dano recebido'):'Loja → mão: comprar · 3 ouros';
@@ -351,12 +353,12 @@
   function showTooltip(element){
     if(drag?.active||!element?.isConnected||element.dataset.chooseTarget!==undefined||element.dataset.discover!==undefined)return;const c=E.getCard(element.dataset.cardId);if(!c)return;
     const tip=$('card-tooltip'),current=element.dataset.currentAttack!==undefined;
-    tip.innerHTML=`<div class="tooltip-original">Carta original · sem buffs</div><img class="tooltip-art" src="assets/portraits/${c.id}.webp" alt=""><h3>${esc(c.name)}</h3><div class="tooltip-meta"><span>${familyLabel(c)}</span><span>Taverna ${c.tier}</span></div><div class="tooltip-stats"><b>⚔ ${c.attack} ataque</b><b>♥ ${c.health} vida</b></div><p class="tooltip-text">${esc(c.text)}</p>${current?`<p class="tooltip-current">Esta cópia: ${element.dataset.currentAttack}/${element.dataset.currentHealth}${element.dataset.golden==='true'?' · dourada (base e efeitos ampliados)':''}</p>`:''}<div class="tooltip-glossary">${skills(c).map(k=>`<p><strong>${glossary[k].name}:</strong> ${glossary[k].text}</p>`).join('')}</div>`;
+    tip.innerHTML=E.isSpell(c.id)?`<img class="tooltip-art" src="assets/mare.svg" alt=""><h3>Maré · +${E.tidePower(human()).attack}/+${E.tidePower(human()).health}</h3><p>${esc(c.text)}</p><p>As melhorias de Orca e Polvo acompanham o jogador, inclusive nas Marés guardadas. Sagui não repete o uso desta habilidade.</p>`:`<div class="tooltip-original">Carta original · sem buffs</div><img class="tooltip-art" src="assets/portraits/${c.id}.webp" alt=""><h3>${esc(c.name)}</h3><div class="tooltip-meta"><span>${familyLabel(c)}</span><span>Taverna ${c.tier}</span></div><div class="tooltip-stats"><b>⚔ ${c.attack} ataque</b><b>♥ ${c.health} vida</b></div><p class="tooltip-text">${esc(c.text)}</p>${current?`<p class="tooltip-current">Esta cópia: ${element.dataset.currentAttack}/${element.dataset.currentHealth}${element.dataset.golden==='true'?' · dourada (base e efeitos ampliados)':''}</p>`:''}<div class="tooltip-glossary">${skills(c).map(k=>`<p><strong>${glossary[k].name}:</strong> ${glossary[k].text}</p>`).join('')}</div>`;
     // Put the tooltip in the top layer too when hovering a discovery or inspection dialog.
     const dialog=element.closest('dialog');if(dialog)dialog.appendChild(tip);else document.body.appendChild(tip);
     if(current&&element.dataset.golden==='true')tip.innerHTML+=`<p class="tooltip-golden"><strong>Efeito da dourada:</strong> ${esc(E.getCardText({cardId:c.id,golden:true}))}</p>`;
     if(current){const uid=element.dataset.uid,live=element.dataset.scout?scoutUnits.get(uid):(state.phase==='combat'?combatA.concat(combatB):state.players.flatMap(p=>p.board.concat(p.hand,p.shop))).find(u=>u.uid===uid);
-      if(live){const summary=E.getBuffSummary(live),reasons={play:'Ao jogar',onPlay:'Reação a uma jogada',end:'Fim do turno',start:'Início do combate',family:'Bônus de família',death:'Ao morrer',allyDeath:'Morte de aliado',summon:'Aura de invocação',inherit:'Herança do invocador',triple:'Tripla',legacy:'Registro anterior'},signed=n=>(n>0?'+':'')+n;
+      if(live){const summary=E.getBuffSummary(live),reasons={spell:'Maré aplicada',spellReaction:'Reação a uma Maré',play:'Ao jogar',onPlay:'Reação a uma jogada',end:'Fim do turno',start:'Início do combate',family:'Bônus de família',death:'Ao morrer',allyDeath:'Morte de aliado',summon:'Aura de invocação',inherit:'Herança do invocador',triple:'Tripla',legacy:'Registro anterior'},signed=n=>(n>0?'+':'')+n;
         tip.innerHTML+=`<section class="tooltip-buffs"><h4>Melhorias desta cópia</h4>${summary.history.length?summary.history.map(b=>`<div class="buff-origin"><strong>${esc(b.label)}</strong><span>${[b.attack?`⚔ ${signed(b.attack)}`:'',b.health?`♥ ${signed(b.health)}`:'',...b.keywords.map(k=>glossary[k].name+(k==='shield'&&!live.shield?' (consumido)':''))].filter(Boolean).map(esc).join(' · ')}</span><small>${reasons[b.reason]||''} · ${b.scope==='combat'?'Só neste combate':'Permanente'}</small></div>`).join(''):(!summary.known&&(live.attack!==summary.base.attack||live.health!==summary.base.health)?'<p>Esta repetição antiga não registra a origem das melhorias.</p>':'<p>Sem melhorias registradas.</p>')}${summary.damage&&summary.known?`<p class="buff-damage">Dano recebido: ${summary.damage} · vida antes do dano: ${summary.maxHealth}.</p>`:''}${live.baseHealth!==undefined?`<p>Base desta invocação: ${summary.base.attack}/${summary.base.health}.</p>`:''}</section>`;
       }
       if(live?.taunt&&!c.keywords.includes('taunt'))tip.innerHTML+='<p class="tooltip-synergy"><strong>Provocar concedido:</strong> esta cópia também protege os aliados.</p>';
@@ -377,7 +379,7 @@
   function showTargetChoice(request){
     if(!human().hand.some(u=>u.uid===request.sourceUid))return;
     targetRequest=request;scouting=false;hideTooltip();render();
-    document.querySelector('#board .target-source')?.scrollIntoView({block:'nearest',inline:'nearest'});
+    document.querySelector('#board .target-source, #hand .target-source')?.scrollIntoView({block:'nearest',inline:'nearest'});
     document.querySelector('#board [data-choose-target]')?.focus({preventScroll:true});updateTargetArrow();
   }
   function renderTargeting(){
@@ -388,11 +390,12 @@
       if(el.dataset.uid===targetRequest.sourceUid)el.classList.add('target-source');
       if(targetRequest.targets.includes(el.dataset.uid)){el.dataset.chooseTarget=el.dataset.uid;el.classList.add('target-eligible');el.setAttribute('aria-label','Aplicar efeito em '+E.getCard(el.dataset.cardId).name);}
     }
+    for(const el of $('hand').querySelectorAll('[data-uid]'))if(el.dataset.uid===targetRequest.sourceUid)el.classList.add('target-source');
     updateTargetArrow();
   }
   function updateTargetArrow(event){
     if(!targetRequest)return;
-    const source=document.querySelector('#board .target-source');if(!source)return;
+    const source=document.querySelector('#board .target-source, #hand .target-source');if(!source)return;
     const a=source.getBoundingClientRect(),target=event?.target?.closest?.('[data-choose-target]'),b=target?.getBoundingClientRect();
     const x=a.left+a.width/2,y=a.top+a.height/3,tx=b?b.left+b.width/2:event?.clientX??x+70,ty=b?b.top+b.height/3:event?.clientY??y-85;
     $('target-curve').setAttribute('d',`M ${x} ${y} Q ${(x+tx)/2} ${Math.min(y,ty)-Math.max(60,Math.abs(tx-x)*.25)} ${tx} ${ty}`);
@@ -516,8 +519,8 @@
     'felinos-jogar':['sucuarana','sagui'],'felinos-morte':['leao','leoa','tatu'],
     'canideos-turno':['lobo-alfa','panda'],'canideos-morte':['lobo-ancestral','dingo','tatu'],
     'insetos-enxame':['rainha','escaravelho'],'insetos-carapaca':['aranha','mariposa'],
-    'aquaticos-jogar':['kraken','sagui'],'aquaticos-morte':['leviata','tatu'],
-    'aves-ataque':['roc','pavao'],'aves-retorno':['garca','abutre'],
+    'aquaticos-jogar':['moreia','kraken'],'aquaticos-morte':['baleia','leviata','tatu'],
+    'aves-ataque':['roc','pavao'],'aves-retorno':['abutre','fenix'],
     'dragoes-turno':['dragon-ancestral','panda'],'dragoes-misto':['dragon-prismatico','dragon-tempestade'],
     'neutros-turno':['panda','capivara'],'neutros-morte':['bisao','tatu']
   };
@@ -532,8 +535,9 @@
     $('dictionary-cards-tab').setAttribute('aria-pressed',String(!comps));$('dictionary-compositions-tab').setAttribute('aria-pressed',String(comps));
     $('card-search').placeholder=comps?'Buscar composição ou carta…':'Buscar carta ou habilidade…';
     if(comps){renderCompositions(term);return;}
-    $('dictionary-tier').disabled=dictionaryFilter==='skills';
-    $('dictionary-filters').innerHTML=[['all','Recrutáveis'],...E.FAMILIES.map(f=>[f.id,f.name]),['grant-taunt','Conceder Provocar'],['tokens','Invocações'],['skills','Habilidades']].map(([id,name])=>`<button class="filter-button ${dictionaryFilter===id?'active':''}" data-filter="${id}">${name}</button>`).join('');
+    $('dictionary-tier').disabled=['skills','spells'].includes(dictionaryFilter);
+    $('dictionary-filters').innerHTML=[['all','Recrutáveis'],...E.FAMILIES.map(f=>[f.id,f.name]),['grant-taunt','Conceder Provocar'],['tokens','Invocações'],['spells','Marés'],['skills','Habilidades']].map(([id,name])=>`<button class="filter-button ${dictionaryFilter===id?'active':''}" data-filter="${id}">${name}</button>`).join('');
+    if(dictionaryFilter==='spells'){$('dictionary-content').innerHTML='<p class="inspection-note">Maré: habilidade gerada, não aparece na loja e não forma tripla. Poder atual: +'+E.tidePower(human()).attack+'/+'+E.tidePower(human()).health+'.</p>'+E.SPELLS.map(c=>`<button class="dictionary-card" data-card-id="${c.id}"><img src="assets/mare.svg" alt=""><span><h3>${c.name}</h3><p>${esc(c.text)}</p></span></button>`).join('');return;}
     if(dictionaryFilter==='skills'){$('dictionary-content').innerHTML='<p class="inspection-note">As cartas mantêm seu formato. As habilidades aparecem como auras externas combináveis: Provocar e Escudo projetam escudos de luz, em prata e dourado. Peçonha tem gotas verdes, Renascer tem asas rosas e Ao morrer tem um selo com caveira roxa. Ao jogar usa ondas azuis; início do combate, labaredas; fim do turno, selo com ampulheta; Ataque duplo, correntes de vento; Varredura, garras laterais. Auras recebidas no combate aparecem na hora e somem ao voltar ao saguão; habilidades permanentes continuam. Consumir uma habilidade remove apenas sua aura. Ecos não recebem aura própria.</p>'+Object.entries(glossary).filter(([id,k])=>(k.name+' '+k.text).toLocaleLowerCase('pt-BR').includes(term)).map(([id,k])=>`<article class="glossary-entry">${V.frames[id]?`<span class="aura-swatch" style="--mark:${V.frames[id].color}" aria-hidden="true"></span>`:''}<strong>${k.symbol} ${k.name}</strong>${k.text}</article>`).join('');return;}
     const grouped=['all','tokens','grant-taunt'].includes(dictionaryFilter);
     const shown=E.FAMILIES.filter(f=>grouped||dictionaryFilter===f.id);
@@ -567,6 +571,7 @@
     const action=event.target.closest('[data-action]')?.dataset.action;
     if(action==='recap'&&lastCombatRecap){openInfo('Rodada '+lastCombatRecap.round+' · '+({win:'Vitória',loss:'Derrota',tie:'Empate'}[lastCombatRecap.result]),'ÚLTIMO COMBATE',recapHtml(lastCombatRecap,true));return;}
     if(action==='leave-online'){await network.leave();$('info-dialog').close();return;}if(action==='export'&&!state.online)exportSave();if(action==='restart')showWelcome();if(action==='result'){$('info-dialog').close();showResult();}
+    const spell=event.target.closest('.spell-card[data-zone="hand"]');if(spell&&canMove()){const uid=spell.dataset.uid,command={type:'drop',source:{zone:'hand',uid},target:{zone:'board',beforeUid:null},round:state.round};if(state.online){const r=await network.action(command);if(r.needsTarget)showTargetChoice({...r,onlineDrop:command});else handleResult(r,{type:'play'});}else handleResult(E.play(state,human().hand.findIndex(u=>u.uid===uid)),{type:'play'});return;}
     const card=event.target.closest('[data-card-id]');if(card){showTooltip(card);$('card-detail-content').innerHTML=$('card-tooltip').innerHTML;hideTooltip();if(!$('card-detail').open)$('card-detail').showModal();}else hideTooltip();
   });
   document.addEventListener('change',async event=>{if(event.target.id!=='import-file'||state.online)return;const file=event.target.files[0];if(!file)return;try{if(file.size>8000000)throw Error('Arquivo muito grande.');const imported=JSON.parse(await file.text()),validation=E.validateState(imported);if(!validation.ok)throw Error(validation.message);clearDrag();stopAnimation();cancelTarget();lastRecruitUnits=[];lastCombatRecap=null;scouting=false;state=E.normalizeState(imported);started=true;saved=state;discoveryMinimized=false;for(const id of ['info-dialog','discover-dialog','result-dialog','card-detail'])if($(id).open)$(id).close();save();render();if(state.phase==='combat')animateCombat();if(state.phase==='finished')showResult();notify('Expedição importada.');}catch(error){notify(error.message||'Não foi possível importar esta partida.',true);}});

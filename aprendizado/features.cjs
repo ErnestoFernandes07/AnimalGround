@@ -2,14 +2,15 @@
 const E=require('../src/engine.js');
 const TYPES=['buy','sell','sellHand','play','refresh','freeze','upgrade','reorder','discover','end'];
 const FLAGS=['shield','poisonous','cleave','windfury','reborn','taunt','golden','allFamilies'];
-const cardIndex=new Map(E.CARDS.map((c,i)=>[c.id,i]));
+const catalog=E.CARDS.concat(E.SPELLS||[]);
+const cardIndex=new Map(catalog.map((c,i)=>[c.id,i]));
 const squash=n=>Math.sign(n)*Math.log1p(Math.abs(n))/8;
 const sum=(a,f)=>a.reduce((s,u)=>s+f(u),0);
 const has=(u,f)=>u.allFamilies||E.getCard(u).family===f;
-function counts(units){const a=Array(E.CARDS.length).fill(0);for(const u of units)a[cardIndex.get(u.cardId)]+=1/3;return a;}
+function counts(units){const a=Array(catalog.length).fill(0);for(const u of units)a[cardIndex.get(u.cardId)]+=1/3;return a;}
 function stateFeatures(o){
   return Float64Array.from([
-    o.round/35,o.hp/40,o.gold/15,squash(o.freeRefreshes||0),o.goldCap/15,o.level/6,o.upgradeCost/10,+o.frozen,o.actionsLeft/48,
+    (o.tide?.attack||1)/5,(o.tide?.health||1)/5,o.round/35,o.hp/40,o.gold/15,squash(o.freeRefreshes||0),o.goldCap/15,o.level/6,o.upgradeCost/10,+o.frozen,o.actionsLeft/48,
     o.board.length/7,o.hand.length/10,o.shop.length/6,o.discovery.length/3,
     squash(sum(o.board,u=>u.attack)),squash(sum(o.board,u=>u.health)),
     squash(sum(o.opponentBoard,u=>u.attack)),squash(sum(o.opponentBoard,u=>u.health)),
@@ -38,7 +39,7 @@ function ordering(board){
 function actionFeatures(o,a){
   const u=['buy'].includes(a.type)?o.shop[a.index]:['play','sellHand'].includes(a.type)?o.hand[a.index]:
     a.type==='discover'?o.discovery[a.index]:['sell','reorder'].includes(a.type)?o.board[a.index]:null;
-  const ids=Array(E.CARDS.length).fill(0);if(u)ids[cardIndex.get(u.cardId)]=1;
+  const ids=Array(catalog.length).fill(0);if(u)ids[cardIndex.get(u.cardId)]=1;
   const target=a.target===undefined?null:a.target===-1?u:o.board[a.target];
   const same=u?o.board.filter(v=>has(v,E.getCard(u).family)).length:0;
   const dupes=u?o.hand.concat(o.board).filter(v=>!v.golden&&v.cardId===u.cardId).length:0;

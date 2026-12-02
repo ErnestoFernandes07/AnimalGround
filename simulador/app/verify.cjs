@@ -5,6 +5,7 @@ const {create}=require('./server.cjs'),{root,hash}=require('./catalog.cjs');
 const {walk,hashes}=require('../../scripts/project-files.cjs');
 async function verify(playwrightPath){
   const playwright=require(playwrightPath||'playwright');
+  const E=require('../../src/engine.js'),cardCount=E.CARDS.length+(E.SPELLS?.length||0);
   const folder='outputs/simulator-gui-tests/ui-'+Date.now(),out=path.join(root,folder);
   fs.mkdirSync(out,{recursive:true});
   const app=create({base:path.join(out,'runs')}),errors=[],checks=[];
@@ -26,9 +27,12 @@ async function verify(playwrightPath){
     await page.locator('#preset').selectOption('architect');
     assert.equal(await page.locator('.seat select').nth(0).inputValue(),'arquiteto-v1');
     await page.locator('#preset').selectOption('explorer');
+    assert.deepEqual(await page.locator('.seat select').evaluateAll(ss=>ss.map(s=>s.value)),['explorador-v1',...Array(4).fill('adaptativo-280'),...Array(3).fill('tradicional-280')]);
     await page.locator('.seat select').nth(2).selectOption('arquiteto-v1');
     await page.locator('.seat select').nth(3).selectOption('intermediario-280');
     await page.locator('.seat select').nth(4).selectOption('estrategista-v1');
+    await page.locator('.seat select').nth(5).selectOption('estrategista-v2');
+    await page.locator('.seat select').nth(6).selectOption('adaptativo-mares');
     await page.locator('#name').fill('QA da interface · não é balanceamento');
     await page.locator('#games').fill('1');await page.locator('#seed').fill('13100201');
     await page.locator('#board').selectOption('10');
@@ -39,12 +43,13 @@ async function verify(playwrightPath){
     do{progress=await (await fetch(url+'/api/job/'+manifest.id)).json();if(Date.now()>deadline)throw Error('Partida de QA excedeu prazo');if(['running','stopping'].includes(progress.manifest.status))await new Promise(r=>setTimeout(r,300));}while(['running','stopping'].includes(progress.manifest.status));
     assert.equal(progress.manifest.status,'complete',progress.manifest.message);
     await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('Concluído'),null,{timeout:15000});
-    assert.equal(await page.locator('#cards tr').count(),91);
+    await page.waitForFunction(count=>document.querySelectorAll('#cards tr').length===count,cardCount,{timeout:15000});
+    assert.equal(await page.locator('#cards tr').count(),cardCount);
     await page.locator('#cards [data-card]').first().click();
     assert.equal(await page.locator('.histogram > div').count(),8);
     await page.locator('#card-search').fill('Sagui');assert.equal(await page.locator('#cards tr').count(),1);
-    await page.locator('#card-search').fill('');await page.locator('#bot-filter').selectOption('adaptativo-280');
-    assert.equal(await page.locator('#cards tr').count(),91);await page.locator('#bot-filter').selectOption('todos');
+    await page.locator('#card-search').fill('');await page.locator('#bot-filter').selectOption('estrategista-v2');
+    assert.equal(await page.locator('#cards tr').count(),cardCount);await page.locator('#bot-filter').selectOption('todos');
     await page.locator('#cards [data-card]').first().click();
     await page.locator('#results').screenshot({path:path.join(out,'desktop-resultados.png')});
     await page.locator('#match').selectOption('0');await page.waitForFunction(()=>document.querySelectorAll('#player option').length===8);
@@ -55,7 +60,7 @@ async function verify(playwrightPath){
     const report=await (await fetch(url+'/api/job/'+manifest.id+'/report')).json();
     assert.equal(report.games,1);assert.equal(report.players,8);assert.equal(report.alerts,0);
     assert.equal(report.bots.reduce((n,b)=>n+b.campeoes,0),1);
-    assert.equal(report.cards.filter(c=>c.bot==='todos').length,91);
+    assert.equal(report.cards.filter(c=>c.bot==='todos').length,cardCount);
     const download=page.waitForEvent('download');await page.getByRole('link',{name:'Cartas CSV',exact:true}).click();
     const d=await download;assert.equal(d.suggestedFilename(),'cartas.csv');await d.saveAs(path.join(out,'download-cartas.csv'));
     assert.ok(fs.readFileSync(path.join(out,'download-cartas.csv'),'utf8').includes('campeoes_compradores'));
@@ -63,10 +68,10 @@ async function verify(playwrightPath){
     const raw=await fetch(url+'/files/'+manifest.id+'/'+match.directory+'/eventos.jsonl.gz');assert.equal(raw.status,200);
     assert.equal(hash(Buffer.from(await raw.arrayBuffer())),match.archive.sha256);
     assert.equal((await fetch(url+'/files/'+manifest.id+'/%2e%2e%2fmanifest.json')).status,403);
-    checks.push('seis políticas, oito seletores, predefinições, lobby completo com campo 10');
-    checks.push('91 cartas, filtro por bot/busca, histograma, 8 participantes e 1 campeão');
+    checks.push('oito políticas, oito seletores, predefinições, lobby completo com campo 10');
+    checks.push(cardCount+' cartas/recursos, filtro por bot/busca, histograma, 8 participantes e 1 campeão');
     checks.push('inspetor de mãos/campo/loja/ações; CSV e registro gzip íntegros');
-    await page.reload();await page.waitForFunction(()=>document.querySelectorAll('#cards tr').length===91);
+    await page.reload();await page.waitForFunction(count=>document.querySelectorAll('#cards tr').length===count,cardCount);
     for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){
       await page.setViewportSize(viewport);await page.evaluate(()=>window.scrollTo(0,0));
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
@@ -75,7 +80,7 @@ async function verify(playwrightPath){
     checks.push('histórico após recarga, desktop 1440×1000 e celular 390×844 sem overflow externo');
     assert.deepEqual(errors,[]);
     const result={schema:1,date:'2026-12-02',scope:'QA funcional; não é estudo de equilíbrio',games:1,seed:13100201,board:10,errors,checks,raw:{folder,job:manifest.id,archive:match.archive},sourceHashes:hashes([...walk('simulador/app'),'simulador/ABRIR_SIMULADOR.cmd','simulador/GUI.md','tests/simulator-gui.test.cjs','src/engine.js','src/tactics.js','simulador/auditar.cjs',...require('./catalog.cjs').bots.map(b=>b.source)])};
-    fs.writeFileSync(path.join(root,'docs/reports/simulador-gui-qa.json'),JSON.stringify(result,null,2)+'\n');
+    fs.writeFileSync(path.join(root,'docs/reports/simulador-gui-qa-atual.json'),JSON.stringify(result,null,2)+'\n');
     console.log(JSON.stringify({folder,checks:checks.length,errors}));return result;
   }finally{if(browser)await browser.close();await app.close();}
 }

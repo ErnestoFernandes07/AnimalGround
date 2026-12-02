@@ -10,11 +10,11 @@ const fight=(board,foes=[Object.assign(u('cao'),{attack:1,health:200})],seed=42)
 
 test('approved catalog matches all 91 reviewed entries, with only Alevino added',()=>{
  const proposal=require(path.join(root,'docs/propostas/cartas-v1.json'));assert.equal(E.CARDS.length,91);assert.equal(E.CARDS.filter(c=>!c.token).length,84);
- for(const e of proposal.entries){const c=E.getCard(e.id),expected=(!process.env.FAUNA_TEST_ENGINE&&require('../docs/propostas/economia-2.8.0.json').entries.find(r=>r.id===e.id)?.after)||(e.decision==='manter'?e.current:e.proposed);assert.deepEqual([c.attack,c.health],[expected.attack,expected.health],e.id);}
+ for(const e of proposal.entries){const c=E.getCard(e.id),expected=(!process.env.FAUNA_TEST_ENGINE&&[...require('../docs/propostas/aves-3.1.0.json').entries,...require('../docs/propostas/mares-3.0.0.json').entries].find(r=>r.id===e.id)?.after)||(e.decision==='manter'?e.current:e.proposed);assert.deepEqual([c.attack,c.health],[expected.attack,expected.health],e.id);}
  assert.equal(E.getCard('token-alevino').token,true);assert.deepEqual(E.getCard('roc').keywords,['windfury']);assert.ok(E.getCard('quimera').keywords.includes('taunt'));
 });
 test('three opening buffs work alone; choosing self/ally is transactional and repeatable',()=>{
- for(const [id,expected]of [['gatinho',[3,2]],['cupim',[2,3]],['peixe',[2,4]]]){const{s,p}=setup([],[id]);play(s);assert.deepEqual(stats(p.board[0]),expected);}
+ for(const [id,expected]of [['gatinho',[3,2]],['cupim',[2,3]],['peixe',[1,2]]]){const{s,p}=setup([],[id]);play(s);assert.deepEqual(stats(p.board[0]),expected);}
  const{s,p}=setup(['gatinho','sagui'],['gatinho']),before=JSON.stringify(s),source=p.hand[0];
  const request=E.play(s,0);assert.ok(request.needsTarget);assert.ok(request.targets.includes(source.uid));assert.equal(JSON.stringify(s),before);
  assert.equal(E.play(s,0,0,'missing').ok,false);assert.equal(JSON.stringify(s),before);
@@ -38,7 +38,7 @@ test('specific discoveries enforce tiers, exclude Fenrir, reserve hand slots and
   while(s.discovery.length){assert.ok(s.discovery.every(v=>E.getCard(v).tier>=3&&E.getCard(v).tier<=(id==='fenrir'?6:5)));assert.ok(s.discovery.every(v=>v.cardId!=='fenrir'));assert.ok(E.discover(s,0).ok);}
   assert.ok(E.validateState(s).ok);
  }
- const{s,p}=setup(['fenrir','panda']);p.level=5;E.endEffects(s,p);assert.equal(p.turnRewards.length,2);assert.equal(p.turnRewards[0].minTier,3);assert.equal(p.turnRewards[0].tier,6);assert.deepEqual(p.turnRewards[0].exclude,['fenrir']);
+ const{s,p}=setup(['fenrir','panda']);p.level=5;E.endEffects(s,p);assert.equal(p.turnRewards.length,2);assert.equal(p.turnRewards[0].minTier,3);assert.equal(p.turnRewards[0].tier,5);assert.deepEqual(p.turnRewards[0].exclude,['fenrir']);
 });
 test('selling seahorse yields normal gold and plain fry, golden count is two; no recursive sale loop',()=>{
  const{s,p}=setup(['cavalo-marinho','sagui','tatu']);const g=p.gold;assert.ok(E.sell(s,0).ok);assert.equal(p.gold,g+1);assert.equal(p.hand[0].cardId,'token-alevino');assert.deepEqual(stats(p.hand[0]),[2,2]);
@@ -51,24 +51,24 @@ test('full hand sale warns explicitly and respects capacity',()=>{
  const{s,p}=setup([u('cavalo-marinho',true)],Array.from({length:10},()=>u('cao')));const r=E.sell(s,0);assert.ok(r.ok);assert.match(r.message,/2 Alevino.*perdido/);assert.equal(p.hand.length,10);assert.match(s.log.at(-1),/Mão cheia/);
 });
 test('targeted buffs choose legal family, Husky uses actual neighbors',()=>{
- const{s,p}=setup(['cao','cao','pardal'],['husky']);play(s,0,1);assert.deepEqual(stats(p.board[0]),[4,4]);assert.deepEqual(stats(p.board[2]),[4,4]);assert.deepEqual(stats(p.board[3]),[2,3]);
- const x=setup(['leviata','cao','sagui'],['orca']);play(x.s,0,undefined,x.p.board[0].uid);assert.equal(x.p.board[0].health,21);assert.equal(x.p.board[1].health,3);
- const y=setup(['peixe','cao'],['pelicano']);play(y.s,0,undefined,y.p.board[0].uid);assert.deepEqual(stats(y.p.board[0]),[3,5]);
+ const{s,p}=setup(['cao','cao','pardal'],['husky']);play(s,0,1);assert.deepEqual(stats(p.board[0]),[4,4]);assert.deepEqual(stats(p.board[2]),[4,4]);assert.deepEqual(stats(p.board[3]),[2,2]);
+ const x=setup(['leviata','cao','sagui'],['orca']);play(x.s);assert.equal(x.p.board[0].health,9);assert.equal(x.p.board[1].health,3);assert.equal(x.p.tide.health,3);
+ const y=setup(['peixe','cao'],['pelicano']);play(y.s,0,undefined,y.p.board[0].uid);assert.deepEqual(stats(y.p.board[0]),[3,4]);
 });
 test('on-play engines exclude newcomer, use lowest health and distinct family bodies',()=>{
  const a=setup(['sucuarana','gatinho','lince','tigre'],['gatinho']);play(a.s,0,undefined,a.p.hand[0].uid);assert.deepEqual(a.p.board.map(stats),[[3,5],[3,3],[3,4],[4,4],[3,2]]);
- const b=setup(['kraken','peixe','cao'],['peixe']);play(b.s,0,undefined,b.p.hand[0].uid);assert.deepEqual(b.p.board.map(stats),[[4,6],[2,4],[3,3],[2,4]]);
- const c=setup(['pavao','besouro','aguia'],['aguia']);play(c.s);assert.deepEqual(stats(c.p.board[1]),[4,7]);assert.deepEqual(stats(c.p.board.at(-1)),[5,5]);
+ const b=setup(['kraken','peixe','cao'],['peixe']);play(b.s);assert.deepEqual(b.p.board.map(stats),[[3,5],[1,2],[3,3],[1,2]]);
+ const c=setup(['pavao','besouro','aguia'],['aguia']);play(c.s);assert.deepEqual(stats(c.p.board[1]),[2,5]);assert.deepEqual(stats(c.p.board.at(-1)),[4,4]);
  const d=setup(['dragon-prismatico','cao','peixe','gatinho','ornitorrinco'],['pardal']);play(d.s);const gains=d.p.board.filter(v=>v.buffHistory?.some(h=>h.source==='dragon-prismatico'));assert.equal(gains.length,5);assert.equal(gains.includes(d.p.board.at(-1)),false);
 });
 test('dragon end growth spreads to allies and Coral requires dragons, not aquatic bodies',()=>{
- const{s,p}=setup(['dragon-ancestral','dragon-coral','peixe']);E.endEffects(s,p);assert.deepEqual(p.board.map(stats),[[3,6],[5,7],[1,3]]);
+ const{s,p}=setup(['dragon-ancestral','dragon-coral','peixe']);E.endEffects(s,p);assert.deepEqual(p.board.map(stats),[[3,6],[5,7],[1,2]]);
  const q=setup(['dragon-coral','peixe','orca']);E.endEffects(q.s,q.p);assert.deepEqual(stats(q.p.board[0]),[3,5]);
- const w=setup(['lobo']);w.p.level=6;E.endEffects(w.s,w.p);assert.ok(w.p.turnRewards.every(r=>E.getCard(r.cardId).tier===1));
+ const w=setup(['lobo']);w.p.level=6;E.endEffects(w.s,w.p);assert.ok(w.p.turnRewards.every(r=>E.getCard(r.cardId).tier<=5&&r.cardId!=='lobo'));
 });
 test('Roc empowers fixed first two birds even across repeats; Moth gives six and preserves rebirth condition',()=>{
  const board=['roc','aguia','pardal','fenix','cervo'].map(id=>u(id)),r=fight(board),event=r.events.filter(e=>e.attackerUid===board[0].uid&&e.type==='buff').at(-1);
- const last=r.events.find(e=>e.type==='attackStart'),birds=last.a;assert.deepEqual(stats(birds.find(v=>v.uid===board[1].uid)),[11,11]);assert.ok(birds.find(v=>v.uid===board[2].uid).windfury);assert.equal(birds.find(v=>v.uid===board[3].uid).shield,undefined);assert.equal(birds.find(v=>v.uid===board[0].uid).shield,undefined);
+ const last=r.events.find(e=>e.type==='attackStart'),birds=last.a;assert.deepEqual(stats(birds.find(v=>v.uid===board[1].uid)),[10,10]);assert.ok(birds.find(v=>v.uid===board[2].uid).windfury);assert.equal(birds.find(v=>v.uid===board[3].uid).shield,undefined);assert.equal(birds.find(v=>v.uid===board[0].uid).shield,undefined);
  const b=['mariposa','besouro','formiga'].map(id=>u(id)),m=fight(b).events.find(e=>e.type==='attackStart').a;assert.deepEqual(stats(m[1]),[8,11]);assert.equal(m[1].reborn,true);assert.equal(!!m[2].reborn,false);
 });
 test('golden text doubles quantities without doubling discovery tiers, target counts or fry stats',()=>{

@@ -82,7 +82,9 @@ class Environment {
     if(p.gold>=3&&p.hand.length<10)p.shop.forEach((_,index)=>add({type:'buy',index}));
     p.board.forEach((_,index)=>add({type:'sell',index}));
     p.hand.forEach((_,index)=>add({type:'sellHand',index}));
-    if(p.board.length<7)p.hand.forEach((u,index)=>{
+    p.hand.forEach((u,index)=>{
+      if(E.isSpell(u)){p.board.forEach((v,target)=>add({type:'play',index,slot:0,target}));return;}
+      if(p.board.length>=E.boardLimit(this.state))return;
       const targets=E.playTargets(p,u);
       for(let slot=0;slot<=p.board.length;slot++){
         if(targets.length)targets.forEach(v=>add({type:'play',index,slot,target:p.board.indexOf(v)}));
@@ -101,7 +103,7 @@ class Environment {
     const opponent=pair?(pair[0]===p.id?pair[1]:pair[0]):null;
     return {done:false,agent:this.roles[p.id],playerId:p.id,round:this.state.round,
       hp:p.hp,gold:p.gold,goldCap:p.goldCap,freeRefreshes:p.freeRefreshes||0,level:p.level,upgradeCost:p.upgradeCost,frozen:p.frozen,
-      preferredFamily:p.family,initialStrategy:p.strategy,actionsLeft:Math.max(0,this.maxActions-this.turnSteps),
+      tide:E.tidePower(p),preferredFamily:p.family,initialStrategy:p.strategy,actionsLeft:Math.max(0,this.maxActions-this.turnSteps),
       board:p.board.map(publicUnit),hand:p.hand.map(publicUnit),shop:p.shop.map(publicUnit),
       discovery:(p.externalRecruit?.discovery||[]).map(publicUnit),
       opponentBoard:clone(this.publicBoards[opponent]||[]),

@@ -9,9 +9,9 @@ const {paired,aggregate}=require('../aprendizado/metricas.cjs');
 const config=require('../aprendizado/config.json');
 
 test('expanded environment exposes free rolls and a legal self-target with finite features',()=>{
- const env=new Environment({seed:4800901}),p=env.player;p.hand=[E.createUnit('peixe','self')];p.board=[];p.gold=0;p.freeRefreshes=1;
+ const env=new Environment({seed:4800901}),p=env.player;p.hand=[E.createUnit('cupim','self')];p.board=[];p.gold=0;p.freeRefreshes=1;
  const o=env.observe(),self=o.actions.find(a=>a.type==='play'&&a.target===-1);assert.ok(self);assert.ok(o.actions.some(a=>a.type==='refresh'));assert.equal(o.freeRefreshes,1);
- assert.ok(Array.from(actionFeatures(o,self)).every(Number.isFinite));assert.ok(new Network({hidden:4}).policy(o).logs.every(Number.isFinite));env.step(self.id);assert.equal(p.board[0].health,4);
+ assert.ok(Array.from(actionFeatures(o,self)).every(Number.isFinite));assert.ok(new Network({hidden:4}).policy(o).logs.every(Number.isFinite));env.step(self.id);assert.equal(p.board[0].health,3);
 });
 
 test('external recruiting preserves the human context even on failure',()=>{

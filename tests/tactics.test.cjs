@@ -2,6 +2,7 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const E=require('../src/engine.js'),T=require('../src/tactics.js'),{Rooms}=require('../server/rooms.cjs');
 const u=(id,uid=id,a,h)=>Object.assign(E.createUnit(id,uid),a===undefined?{}:{attack:a,health:h});
+const legacyCombat=(a,b)=>require('../balance/baselines/2.8.0.cjs').simulateCombat({level:1,board:a},{level:1,board:b},71);
 const combat=(a,b)=>E.simulateCombat({level:1,board:a},{level:1,board:b},71);
 test('scouting uses the frozen public board, never private recruitment changes',()=>{
  const s=E.createGame({seed:7}),p=E.getOpponent(s),seen=s.botView.players.find(x=>x.id===p.id);seen.board=[u('dente-sabre','known')];p.board=[u('cao','secret')];
@@ -51,14 +52,14 @@ test('recap distinguishes lethal poison and collateral cleave damage',()=>{
  const center=u('cao','center',0,2);center.taunt=true;const sweep=T.recap(combat([u('dente-sabre','sweep',10,80),u('cao','a1',0,1),u('cao','a2',0,1),u('cao','a3',0,1)],[u('cao','left',0,2),center,u('cao','right',0,2)]));
  assert.equal(sweep.sides[0].cleaveDamage,4);assert.equal(sweep.sides[0].damage,6);
 });
-test('summons, rebirth, real buff provenance and unknown damage are counted once',()=>{
- const bee=u('abelha');bee.reborn=true;const c=combat([bee,u('escaravelho'),u('moreia')],[u('cao','giant',500,900)]),r=T.recap(c);
+test('historical replay: summons, rebirth, real buff provenance and unknown damage are counted once',()=>{
+ const bee=u('abelha');bee.reborn=true;const c=legacyCombat([bee,u('escaravelho'),u('moreia')],[u('cao','giant',500,900)]),r=T.recap(c);
  assert.equal(r.sides[0].summons,c.events.filter(e=>e.type==='summon').length);assert.equal(r.sides[0].reborn,1);
  assert.ok(r.sides[0].sources.some(s=>s.source==='escaravelho'));assert.ok(r.sides[0].unknownDamage>0,'unrecorded Moray damage must not be dropped or assigned to the next attacker');
  const sources=r.sides[0].sources;assert.equal(sources.reduce((n,s)=>n+s.attack,0),r.sides[0].buffs.attack);
 });
-test('late death buffs flushed on attackStart are included in the recap',()=>{
- const c=combat([u('cao','first',1,1),u('tubarao','shark',1,200)],[u('cao','enemy',5,200)]),r=T.recap(c);
+test('historical replay: late death buffs flushed on attackStart are included in the recap',()=>{
+ const c=legacyCombat([u('cao','first',1,1),u('tubarao','shark',1,200)],[u('cao','enemy',5,200)]),r=T.recap(c);
  assert.ok(r.sides[0].sources.some(s=>s.source==='tubarao'&&s.attack>=2));
 });
 test('a lethal last breath keeps its dead source in the damage ranking',()=>{

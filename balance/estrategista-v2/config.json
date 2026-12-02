@@ -1,0 +1,8 @@
+{
+  "growth": 1.5,
+  "upgrade": 1.15,
+  "width": 4,
+  "cycles": true,
+  "refine": false,
+  "opportunity": false
+}

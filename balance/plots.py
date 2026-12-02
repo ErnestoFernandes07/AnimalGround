@@ -18,6 +18,8 @@ plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 11, 'figure.face
 def finish(fig, name):
     fig.savefig(OUT / f'{name}.png', dpi=170, bbox_inches='tight')
     fig.savefig(OUT / f'{name}.svg', bbox_inches='tight')
+    svg = OUT / f'{name}.svg'
+    svg.write_text('\n'.join(line.rstrip() for line in svg.read_text(encoding='utf-8').splitlines()) + '\n', encoding='utf-8')
     plt.close(fig)
 
 keys = sorted(data['labels'], key=lambda k: data['counts']['all'][k], reverse=True)
@@ -26,7 +28,7 @@ y = np.arange(len(keys))
 a = np.array([data['counts']['recruits'][k] for k in keys])
 b = np.array([data['counts']['tokens'][k] for k in keys])
 ax.barh(y, a, color='#79b9a0', label=f'{recruit_count} recrutáveis', height=.65)
-ax.barh(y, b, left=a, color='#d5b66d', label=f'{token_count} fichas', height=.65)
+ax.barh(y, b, left=a, color='#d5b66d', label=f'{token_count} cartas geradas', height=.65)
 for row, count in enumerate(a+b): ax.text(count+.25, row, str(count), va='center', fontweight='bold')
 ax.set_yticks(y, [data['labels'][k] for k in keys]); ax.invert_yaxis()
 ax.set_xlim(0, max(a+b)+3); ax.xaxis.set_major_locator(MaxNLocator(integer=True)); ax.set_xlabel('Cartas com a habilidade')
@@ -52,8 +54,8 @@ fig.text(.07,.01,f'{recruit_count} recrutáveis · A posição horizontal dentro
 
 if REVISION:
     types=data['endTypes']; y=np.arange(len(types));fig,ax=plt.subplots(figsize=(12,4.6))
-    ax.barh(y-.17,[r['before'] for r in types],height=.3,color='#6f8a7d',label='Antes · 11 cartas')
-    ax.barh(y+.17,[r['count'] for r in types],height=.3,color='#d5b66d',label='Agora · 9 cartas')
+    ax.barh(y-.17,[r['before'] for r in types],height=.3,color='#6f8a7d',label=f'Antes · {sum(r["before"] for r in types)} cartas' )
+    ax.barh(y+.17,[r['count'] for r in types],height=.3,color='#d5b66d',label=f'Agora · {sum(r["count"] for r in types)} cartas' )
     for i,r in enumerate(types):
         ax.text(r['before']+.12,i-.17,str(r['before']),va='center',fontsize=10)
         ax.text(r['count']+.12,i+.17,str(r['count']),va='center',fontsize=10)

@@ -48,7 +48,7 @@ test('search preserves an unaffordable composition key rather than rerolling it'
 });
 test('search sells the planned replacement to fund a stronger purchase at two gold',()=>{
   const {state,p}=fixture({gold:2,board:['cao','tartaruga','pardal','gatinho','peixe','cupim','dragon-musgo'],shop:['roc']});
-  E.botRecruit(state,p);assert.ok(p.board.some(u=>u.cardId==='roc'));assert.equal(p.board.length,7);assert.equal(p.gold,0);assert.equal(p.botReport.sales,1);
+  E.botRecruit(state,p);assert.ok(p.board.some(u=>u.cardId==='roc'));assert.equal(p.board.length,7);assert.equal(p.gold,0);assert.equal(p.botReport.sales,2); // replacement plus the bird discovered by Roc
 });
 test('financing a purchase never sells a stronger unit merely because the board is not full',()=>{
   const {state,p}=fixture({gold:2,board:[{id:'roc',stats:{attack:150,health:150}}],shop:['gatinho']});

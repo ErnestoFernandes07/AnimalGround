@@ -25,7 +25,7 @@ A **Tartaruga de Rio** reduz em 1 o custo da evolução atual ao ser jogada. O c
 
 O **Cavalo-Marinho** gera um **Alevino 2/2** na mão quando vendido, além da moeda normal. A venda da mão também funciona. Dourado gera dois Alevinos comuns. Mão cheia pode perder a ficha, com aviso; o Alevino vende por uma moeda e pode formar tripla, mas não gera outra ficha. Sagui e Tatu não repetem Ao vender.
 
-Gatinho, Cupim e Peixe podem escolher a própria carta. Se ela for o único alvo válido, recebe o buff ao entrar; com outros alvos, a própria carta provisória também fica selecionável. Cancelar não gasta nem move a carta.
+Gatinho, Cupim e Pardal podem escolher a própria carta. Se ela for o único alvo válido, recebe o buff ao entrar; com outros alvos, a própria carta provisória também fica selecionável. Cancelar não gasta nem move a carta.
 
 ## Triplas e cartas douradas
 
@@ -67,7 +67,7 @@ Os quatro ecos usam somente o maior multiplicador do seu tipo, sem somar ou mult
 
 ## Cartas e descobertas de fim do turno
 
-Lobo Cinzento reserva um canídeo de até nível 2; Vaga-lume, um inseto de até nível 3; Esmeralda, um dragão de até o nível da taverna. Fenrir prepara uma descoberta de canídeo de até o nível da taverna: escolha uma entre três cartas. Esses limites também respeitam o nível atual da taverna. As douradas geram duas cartas ou duas descobertas por ativação, e Panda pode repetir essas ativações.
+Lobo Cinzento reserva um canídeo até um nível abaixo da taverna (mínimo 1); Vaga-lume, um inseto até o nível da taverna; Esmeralda, um dragão de até o nível da taverna. Fenrir prepara uma descoberta de canídeo de até o nível da taverna: escolha uma entre três cartas. Esses limites também respeitam o nível atual da taverna. As douradas geram duas cartas ou duas descobertas por ativação, e Panda pode repetir essas ativações.
 
 As recompensas chegam **ao voltar à taverna depois do combate**. A formação entra no combate como estava: cartas geradas não provocam uma tripla que remova seus animais durante a batalha. A fila reserva apenas os espaços disponíveis na mão, até dez; o excedente não é criado e o histórico informa a falta de espaço. As descobertas são escolhidas uma por vez, mantêm suas opções ao salvar ou recolher e indicam a carta que as gerou.
 
@@ -123,7 +123,13 @@ Regras e catálogo: [engine.js](../src/engine.js). Verificação automática: [t
 
 ## Opções e descobertas 2.8.0
 
-Antes de começar, selecione 5–10 animais e recrutamento sem prazo, 60 s ou 120 s. O prazo inclui escolhas; ao terminar, o jogo resolve descobertas pendentes automaticamente. Coruja e Libélula descobrem ao jogar; Água-Viva e Areia descobrem na próxima taverna ao morrer. Cada escolha entrega uma carta entre três. Veja [opções e estimador](opcoes-e-combate.md) e [as quatro mudanças](propostas/economia-2.8.0.md).
+Antes de começar, selecione 5–10 animais e recrutamento sem prazo, 60 s ou 120 s. O prazo inclui escolhas; ao terminar, o jogo resolve descobertas pendentes automaticamente. Coruja e Libélula descobrem ao jogar; Areia descobre na próxima taverna ao morrer. Essas descobertas usam min(taverna, max(2, taverna−1)); Água-Viva gera Maré ao morrer. Cada escolha entrega uma carta entre três. Veja [opções e estimador](opcoes-e-combate.md) e [as quatro mudanças](propostas/economia-2.8.0.md).
 
 
 Para consultar a formação conhecida do próximo adversário, prever bônus de posição e controlar/revisar a reprodução do combate, consulte [os recursos táticos](tatica.md). São ferramentas de informação e apresentação; não modificam o resultado calculado.
+
+## Marés e Aves — 3.1.0
+
+Maré é uma habilidade gratuita da mão: escolha qualquer aliado para ganhar +1/+1 permanente. Orca/Polvo melhoram suas Marés até +5/+5; guardar a carta ou vender a fonte preserva o progresso. Não ocupa campo, não forma tripla, não ativa reações a jogar animais e descartar não dá ouro. A mão continua com dez vagas. A seta permite cancelar com Escape/botão direito sem consumir a carta.
+
+Águia e Pavão reagem no máximo três vezes por turno a outras Aves jogadas, inclusive cartas de todas as famílias; uma carta conta como uma jogada. Fênix concede Renascer a outra Ave, preservado na tripla. Só há uma carga; renascidos voltam básicos com 1 de vida. Roc descobre ao jogar e prepara as primeiras duas outras Aves no combate. Nenhuma família concede bônus automático por contagem. [Aquáticos e economia](propostas/mares-3.0.0.md) · [Aves](propostas/aves-3.1.0.md).

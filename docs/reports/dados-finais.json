@@ -1,7 +1,8 @@
 {
   "revision": "turns",
-  "date": "2026-11-30",
-  "engineSha256": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
+  "version": "3.1.0",
+  "engineSha256": "f01da6bce0480e8104274c47dc01ba76d1f568ad64b907cd5ac7153f40749873",
+  "date": "2026-12-02",
   "labels": {
     "play": "Ao jogar",
     "death": "Ao morrer / último suspiro",
@@ -23,7 +24,9 @@
     "echoStart": "Multiplica início do combate",
     "target": "Escolha de alvo",
     "sell": "Ao vender",
-    "none": "Sem habilidade própria"
+    "none": "Sem habilidade própria",
+    "tide": "Reação à Maré",
+    "spell": "Habilidade Maré"
   },
   "cards": [
     {
@@ -36,13 +39,13 @@
       "text": "Ao jogar: escolha um Felino para receber +1 de ataque. Pode escolher este animal.",
       "keywords": [],
       "effect": "catSmall",
-      "token": false,
       "skills": [
         "play",
         "target"
       ],
-      "new": false,
+      "token": false,
       "body": 4,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -56,12 +59,12 @@
       "text": "Sem habilidade própria.",
       "keywords": [],
       "effect": null,
-      "token": false,
       "skills": [
         "none"
       ],
-      "new": false,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -75,12 +78,12 @@
       "text": "Último suspiro: invoca uma Larva 1/1.",
       "keywords": [],
       "effect": "larva",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": false,
+      "token": false,
       "body": 3,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -90,18 +93,17 @@
       "family": "aquaticos",
       "tier": 1,
       "attack": 1,
-      "health": 3,
-      "text": "Ao jogar: escolha um Aquático para receber +1/+1. Pode escolher este animal.",
+      "health": 2,
+      "text": "Ao jogar: receba uma Maré.",
       "keywords": [],
-      "effect": "fishSmall",
-      "token": false,
+      "effect": "tideFish",
       "skills": [
-        "play",
-        "target"
+        "play"
       ],
+      "token": false,
+      "body": 3,
       "new": false,
-      "body": 4,
-      "support": false,
+      "support": true,
       "audit": null
     },
     {
@@ -110,16 +112,17 @@
       "family": "aves",
       "tier": 1,
       "attack": 2,
-      "health": 3,
-      "text": "Ao jogar: outro aliado recebe +1 de vida.",
+      "health": 2,
+      "text": "Ao jogar: escolha um aliado, inclusive este, para receber +1 de vida.",
       "keywords": [],
       "effect": "birdSmall",
-      "token": false,
       "skills": [
-        "play"
+        "play",
+        "target"
       ],
+      "token": false,
+      "body": 4,
       "new": false,
-      "body": 5,
       "support": false,
       "audit": null
     },
@@ -133,12 +136,12 @@
       "text": "Fim do turno: recebe +1 de ataque.",
       "keywords": [],
       "effect": "emberGrow",
-      "token": false,
       "skills": [
         "end"
       ],
-      "new": false,
+      "token": false,
       "body": 4,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -154,13 +157,13 @@
         "taunt"
       ],
       "effect": "upgradeDiscount",
-      "token": false,
       "skills": [
         "taunt",
         "play"
       ],
-      "new": false,
+      "token": false,
       "body": 4,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -174,13 +177,13 @@
       "text": "Ao jogar: escolha outro Felino para receber +2/+2.",
       "keywords": [],
       "effect": "catMedium",
-      "token": false,
       "skills": [
         "play",
         "target"
       ],
-      "new": false,
+      "token": false,
       "body": 5,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -189,17 +192,17 @@
       "name": "Lobo Cinzento",
       "family": "canideos",
       "tier": 2,
-      "attack": 2,
+      "attack": 1,
       "health": 3,
-      "text": "Fim do turno: receba um Canídeo aleatório de nível um na próxima taverna.",
+      "text": "Fim do turno: receba um Canídeo aleatório de até um nível abaixo da taverna, mínimo um, exceto Lobo Cinzento. Entrega na próxima taverna.",
       "keywords": [],
       "effect": "wolfSupply",
-      "token": false,
       "skills": [
         "end"
       ],
+      "token": false,
+      "body": 4,
       "new": false,
-      "body": 5,
       "support": false,
       "audit": null
     },
@@ -213,12 +216,12 @@
       "text": "Último suspiro: invoca duas Larvas 1/1.",
       "keywords": [],
       "effect": "larvae",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": false,
+      "token": false,
       "body": 5,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -228,19 +231,20 @@
       "family": "aquaticos",
       "tier": 2,
       "attack": 2,
-      "health": 5,
-      "text": "Provocar.",
+      "health": 4,
+      "text": "Provocar. A primeira Maré recebida por turno também concede +2 de vida permanente.",
       "keywords": [
         "taunt"
       ],
-      "effect": null,
-      "token": false,
+      "effect": "tideCrab",
       "skills": [
-        "taunt"
+        "taunt",
+        "tide"
       ],
+      "token": false,
+      "body": 6,
       "new": false,
-      "body": 7,
-      "support": false,
+      "support": true,
       "audit": null
     },
     {
@@ -250,15 +254,15 @@
       "tier": 2,
       "attack": 1,
       "health": 2,
-      "text": "Ao jogar: descubra uma Ave de até nível dois, exceto Coruja Sábia.",
+      "text": "Ao jogar: descubra uma Ave até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia.",
       "keywords": [],
       "effect": "owl",
-      "token": false,
       "skills": [
         "play"
       ],
-      "new": false,
+      "token": false,
       "body": 3,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -272,13 +276,13 @@
       "text": "Ao jogar: escolha outro Dragão para receber +2/+2.",
       "keywords": [],
       "effect": "copper",
-      "token": false,
       "skills": [
         "play",
         "target"
       ],
-      "new": false,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -292,12 +296,12 @@
       "text": "Ao vender: recebe 2 moedas extras.",
       "keywords": [],
       "effect": "merchant",
-      "token": false,
       "skills": [
         "sell"
       ],
-      "new": false,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -311,13 +315,13 @@
       "text": "Ao jogar: escolha outro aliado para receber +3/+2.",
       "keywords": [],
       "effect": "pantherGift",
-      "token": false,
       "skills": [
         "play",
         "target"
       ],
-      "new": false,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -331,12 +335,12 @@
       "text": "Ao jogar: seus até dois vizinhos Canídeos recebem +1/+1.",
       "keywords": [],
       "effect": "husky",
-      "token": false,
       "skills": [
         "play"
       ],
-      "new": false,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -352,12 +356,12 @@
         "shield"
       ],
       "effect": null,
-      "token": false,
       "skills": [
         "shield"
       ],
-      "new": false,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -366,18 +370,18 @@
       "name": "Tubarão de Recife",
       "family": "aquaticos",
       "tier": 3,
-      "attack": 5,
-      "health": 4,
-      "text": "Quando outro aliado morre em combate, recebe +2 de ataque.",
+      "attack": 4,
+      "health": 3,
+      "text": "Ao receber uma Maré, ganha também +2 de ataque permanente, até três vezes por turno.",
       "keywords": [],
-      "effect": "shark",
-      "token": false,
+      "effect": "tideShark",
       "skills": [
-        "allyDeath"
+        "tide"
       ],
+      "token": false,
+      "body": 7,
       "new": false,
-      "body": 9,
-      "support": false,
+      "support": true,
       "audit": null
     },
     {
@@ -387,16 +391,16 @@
       "tier": 3,
       "attack": 3,
       "health": 4,
-      "text": "Ao jogar: escolha outro aliado para receber +2 de vida. Se ele for Aquático, também recebe +2 de ataque.",
+      "text": "Ao jogar: escolha outro aliado para receber +2 de vida. Se ele for Ave ou Aquático, também recebe +2 de ataque.",
       "keywords": [],
       "effect": "pelican",
-      "token": false,
       "skills": [
         "play",
         "target"
       ],
-      "new": false,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -412,12 +416,12 @@
         "shield"
       ],
       "effect": null,
-      "token": false,
       "skills": [
         "shield"
       ],
-      "new": false,
+      "token": false,
       "body": 9,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -431,12 +435,12 @@
       "text": "Fim do turno: aumente seu limite de ouro em 1, até quinze. O ouro adicional é reposto nas próximas rodadas.",
       "keywords": [],
       "effect": "goldReserve",
-      "token": false,
       "skills": [
         "end"
       ],
-      "new": false,
+      "token": false,
       "body": 5,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -450,12 +454,12 @@
       "text": "Ao jogar: seus outros Felinos recebem +2/+1.",
       "keywords": [],
       "effect": "tiger",
-      "token": false,
       "skills": [
         "play"
       ],
-      "new": false,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -469,12 +473,12 @@
       "text": "Fim do turno: seus vizinhos canídeos recebem +2/+2.",
       "keywords": [],
       "effect": "alpha",
-      "token": false,
       "skills": [
         "end"
       ],
-      "new": false,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -484,16 +488,16 @@
       "family": "insetos",
       "tier": 4,
       "attack": 2,
-      "health": 4,
-      "text": "Fim do turno: receba 1 inseto aleatório de até nível três na próxima taverna.",
+      "health": 3,
+      "text": "Fim do turno: receba um Inseto aleatório de até o nível da taverna, exceto Vaga-lume Solar. Entrega na próxima taverna.",
       "keywords": [],
       "effect": "insectSupply",
-      "token": false,
       "skills": [
         "end"
       ],
+      "token": false,
+      "body": 5,
       "new": false,
-      "body": 6,
       "support": false,
       "audit": null
     },
@@ -502,19 +506,18 @@
       "name": "Orca dos Mares",
       "family": "aquaticos",
       "tier": 4,
-      "attack": 4,
-      "health": 5,
-      "text": "Ao jogar: escolha outro Aquático para receber +6 de vida.",
+      "attack": 3,
+      "health": 4,
+      "text": "Ao jogar: suas Marés concedem +1 de vida adicional pelo resto da partida, até cinco de vida por Maré.",
       "keywords": [],
-      "effect": "orca",
-      "token": false,
+      "effect": "tideOrca",
       "skills": [
-        "play",
-        "target"
+        "play"
       ],
+      "token": false,
+      "body": 7,
       "new": false,
-      "body": 9,
-      "support": false,
+      "support": true,
       "audit": null
     },
     {
@@ -522,19 +525,20 @@
       "name": "Águia Real",
       "family": "aves",
       "tier": 4,
-      "attack": 5,
-      "health": 5,
-      "text": "Ataque duplo: ataca duas vezes em sua vez.",
+      "attack": 4,
+      "health": 4,
+      "text": "Ataque duplo. Depois que você jogar outra Ave, recebe +2/+1 permanente, até três vezes por turno.",
       "keywords": [
         "windfury"
       ],
-      "effect": null,
-      "token": false,
+      "effect": "eagleFlock",
       "skills": [
-        "windfury"
+        "windfury",
+        "onPlay"
       ],
+      "token": false,
+      "body": 8,
       "new": false,
-      "body": 10,
       "support": false,
       "audit": null
     },
@@ -550,13 +554,13 @@
         "shield"
       ],
       "effect": "coral",
-      "token": false,
       "skills": [
         "shield",
         "end"
       ],
-      "new": false,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -572,14 +576,14 @@
         "taunt"
       ],
       "effect": "elephant",
-      "token": false,
       "skills": [
         "taunt",
         "play",
         "target"
       ],
-      "new": false,
+      "token": false,
       "body": 10,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -593,12 +597,12 @@
       "text": "Último suspiro: seus Felinos recebem +3/+3 neste combate.",
       "keywords": [],
       "effect": "lion",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": false,
+      "token": false,
       "body": 9,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -612,12 +616,12 @@
       "text": "Início do combate: seus vizinhos canídeos recebem +4/+4.",
       "keywords": [],
       "effect": "cerberus",
-      "token": false,
       "skills": [
         "start"
       ],
-      "new": false,
+      "token": false,
       "body": 11,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -633,12 +637,12 @@
         "poisonous"
       ],
       "effect": null,
-      "token": false,
       "skills": [
         "poisonous"
       ],
-      "new": false,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -647,17 +651,17 @@
       "name": "Baleia Estelar",
       "family": "aquaticos",
       "tier": 5,
-      "attack": 5,
-      "health": 11,
+      "attack": 4,
+      "health": 8,
       "text": "Último suspiro: invoca dois Peixinhos 3/3.",
       "keywords": [],
       "effect": "whale",
-      "token": false,
       "skills": [
         "death"
       ],
+      "token": false,
+      "body": 12,
       "new": false,
-      "body": 16,
       "support": false,
       "audit": null
     },
@@ -666,19 +670,21 @@
       "name": "Fênix do Alvorecer",
       "family": "aves",
       "tier": 5,
-      "attack": 6,
-      "health": 5,
-      "text": "Renascer: retorna uma vez com 1 de vida.",
+      "attack": 3,
+      "health": 4,
+      "text": "Renascer. Ao jogar: escolha outra Ave para receber +2/+2 e Renascer permanentes. Renascer não acumula cargas.",
       "keywords": [
         "reborn"
       ],
-      "effect": null,
-      "token": false,
+      "effect": "phoenixGift",
       "skills": [
-        "reborn"
+        "reborn",
+        "play",
+        "target"
       ],
+      "token": false,
+      "body": 7,
       "new": false,
-      "body": 11,
       "support": false,
       "audit": null
     },
@@ -692,12 +698,12 @@
       "text": "Fim do turno: receba 1 dragão aleatório de até o nível da sua taverna na próxima rodada.",
       "keywords": [],
       "effect": "dragonSupply",
-      "token": false,
       "skills": [
         "end"
       ],
-      "new": false,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -711,12 +717,12 @@
       "text": "Seus efeitos de fim do turno ativam duas vezes. Apenas o maior multiplicador se aplica.",
       "keywords": [],
       "effect": "echoEnd",
-      "token": false,
       "skills": [
         "echoEnd"
       ],
-      "new": false,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -733,14 +739,14 @@
         "cleave"
       ],
       "effect": "catDiscovery",
-      "token": false,
       "skills": [
         "shield",
         "cleave",
         "play"
       ],
-      "new": false,
+      "token": false,
       "body": 11,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -751,16 +757,16 @@
       "tier": 6,
       "attack": 3,
       "health": 5,
-      "text": "Ao jogar: descubra um Canídeo de nível três a seis, exceto Fenrir. Fim do turno: prepare a mesma descoberta para a próxima taverna.",
+      "text": "Ao jogar: descubra um Canídeo de nível três até o nível da taverna (ou inferior se obtido cedo), exceto Fenrir. Fim do turno: prepare a mesma descoberta para a próxima taverna.",
       "keywords": [],
       "effect": "wolfDiscovery",
-      "token": false,
       "skills": [
         "play",
         "end"
       ],
-      "new": false,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -774,12 +780,12 @@
       "text": "Último suspiro: invoca três Soldados 4/4.",
       "keywords": [],
       "effect": "queen",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": false,
+      "token": false,
       "body": 12,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -795,13 +801,13 @@
         "taunt"
       ],
       "effect": "leviathan",
-      "token": false,
       "skills": [
         "taunt",
         "death"
       ],
-      "new": false,
+      "token": false,
       "body": 12,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -810,20 +816,21 @@
       "name": "Roc Celestial",
       "family": "aves",
       "tier": 6,
-      "attack": 4,
-      "health": 6,
-      "text": "Ataque duplo. Início do combate: as duas primeiras outras Aves, da esquerda para a direita, recebem Escudo, +3/+3 e Ataque duplo neste combate.",
+      "attack": 3,
+      "health": 5,
+      "text": "Ataque duplo. Ao jogar: descubra uma Ave de nível três até sua taverna, sem ultrapassá-la, exceto Roc. Início do combate: as duas primeiras outras Aves recebem Escudo, +3/+3 e Ataque duplo neste combate.",
       "keywords": [
         "windfury"
       ],
       "effect": "roc",
-      "token": false,
       "skills": [
         "windfury",
+        "play",
         "start"
       ],
+      "token": false,
+      "body": 8,
       "new": false,
-      "body": 10,
       "support": false,
       "audit": null
     },
@@ -837,13 +844,13 @@
       "text": "Ao jogar: seus outros Dragões recebem +2/+2. Fim do turno: seus outros Dragões recebem +1/+1.",
       "keywords": [],
       "effect": "ancient",
-      "token": false,
       "skills": [
         "play",
         "end"
       ],
-      "new": false,
+      "token": false,
       "body": 9,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -857,12 +864,12 @@
       "text": "Seus efeitos de início do combate ativam duas vezes. Apenas o maior multiplicador se aplica.",
       "keywords": [],
       "effect": "echoStart",
-      "token": false,
       "skills": [
         "echoStart"
       ],
-      "new": false,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -876,13 +883,13 @@
       "text": "Ao jogar: escolha um aliado de outra família para receber +1/+1.",
       "keywords": [],
       "effect": "desertCat",
-      "token": false,
       "skills": [
         "play",
         "target"
       ],
-      "new": true,
+      "token": false,
       "body": 5,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -896,12 +903,12 @@
       "text": "Último suspiro: o primeiro aliado sobrevivente à sua direita recebe +2/+2 neste combate.",
       "keywords": [],
       "effect": "ocelot",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": true,
+      "token": false,
       "body": 5,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -917,12 +924,12 @@
         "windfury"
       ],
       "effect": null,
-      "token": false,
       "skills": [
         "windfury"
       ],
-      "new": true,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -936,12 +943,12 @@
       "text": "Depois que você jogar um Felino, dê +1/+1 aos dois outros Felinos com menor vida que já estavam no campo.",
       "keywords": [],
       "effect": "catMentor",
-      "token": false,
       "skills": [
         "onPlay"
       ],
-      "new": true,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -955,12 +962,12 @@
       "text": "Último suspiro: dois aliados de famílias diferentes recebem +4/+4 neste combate.",
       "keywords": [],
       "effect": "jaguar",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": true,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -974,12 +981,12 @@
       "text": "Quando outro aliado morre, três outros felinos recebem um sexto do ataque e da vida de recrutamento desta Leoa, arredondado para cima.",
       "keywords": [],
       "effect": "lioness",
-      "token": false,
       "skills": [
         "allyDeath"
       ],
-      "new": true,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -993,12 +1000,12 @@
       "text": "Último suspiro: invoca um Lobinho 2/2.",
       "keywords": [],
       "effect": "pup",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": true,
+      "token": false,
       "body": 3,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1012,12 +1019,12 @@
       "text": "Último suspiro: seus canídeos recebem +2 de ataque neste combate.",
       "keywords": [],
       "effect": "jackal",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": true,
+      "token": false,
       "body": 5,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1031,12 +1038,12 @@
       "text": "Seus canídeos invocados recebem +4/+4 neste combate.",
       "keywords": [],
       "effect": "dingo",
-      "token": false,
       "skills": [
         "summon"
       ],
-      "new": true,
+      "token": false,
       "body": 5,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1050,12 +1057,12 @@
       "text": "Último suspiro: invoca dois Lobinhos 3/3.",
       "keywords": [],
       "effect": "coyote",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": true,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1069,12 +1076,12 @@
       "text": "Quando outro canídeo morre, outros canídeos recebem um quarto do ataque e da vida de recrutamento desta Raposa, arredondado para cima.",
       "keywords": [],
       "effect": "arcticFox",
-      "token": false,
       "skills": [
         "allyDeath"
       ],
-      "new": true,
+      "token": false,
       "body": 10,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1088,12 +1095,12 @@
       "text": "Último suspiro: invoca dois Lobos Espirituais 7/7 com Provocar.",
       "keywords": [],
       "effect": "spiritWolf",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": true,
+      "token": false,
       "body": 12,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1107,13 +1114,13 @@
       "text": "Ao jogar: escolha um Inseto para receber +1/+1. Pode escolher este animal.",
       "keywords": [],
       "effect": "termite",
-      "token": false,
       "skills": [
         "play",
         "target"
       ],
-      "new": true,
+      "token": false,
       "body": 3,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1124,15 +1131,15 @@
       "tier": 2,
       "attack": 1,
       "health": 1,
-      "text": "Ao jogar: descubra um Inseto de até nível dois, exceto Libélula das Pontes.",
+      "text": "Ao jogar: descubra um Inseto até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Libélula das Pontes.",
       "keywords": [],
       "effect": "dragonfly",
-      "token": false,
       "skills": [
         "play"
       ],
-      "new": true,
+      "token": false,
       "body": 2,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1149,13 +1156,13 @@
         "reborn"
       ],
       "effect": null,
-      "token": false,
       "skills": [
         "taunt",
         "reborn"
       ],
-      "new": true,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1169,12 +1176,12 @@
       "text": "Seus insetos invocados recebem +7/+7 e Escudo neste combate.",
       "keywords": [],
       "effect": "scarab",
-      "token": false,
       "skills": [
         "summon"
       ],
-      "new": true,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1188,12 +1195,12 @@
       "text": "Início do combate: o inseto à sua direita recebe Escudo e Peçonha.",
       "keywords": [],
       "effect": "spider",
-      "token": false,
       "skills": [
         "start"
       ],
-      "new": true,
+      "token": false,
       "body": 10,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1207,12 +1214,12 @@
       "text": "Início do combate: seus outros Insetos recebem +6/+6. Os que tiverem Escudo ou Peçonha também recebem Renascer.",
       "keywords": [],
       "effect": "moth",
-      "token": false,
       "skills": [
         "start"
       ],
-      "new": true,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1226,12 +1233,12 @@
       "text": "Ao vender: adicione um Alevino 2/2 sem habilidade à sua mão.",
       "keywords": [],
       "effect": "sellFry",
-      "token": false,
       "skills": [
         "sell"
       ],
-      "new": true,
+      "token": false,
       "body": 3,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1240,18 +1247,18 @@
       "name": "Água-Viva Luminosa",
       "family": "aquaticos",
       "tier": 2,
-      "attack": 2,
-      "health": 2,
-      "text": "Último suspiro: na próxima taverna, descubra um Aquático de até nível dois, exceto Água-Viva Luminosa.",
+      "attack": 1,
+      "health": 3,
+      "text": "Último suspiro: prepare uma Maré para a próxima taverna.",
       "keywords": [],
-      "effect": "jellyfish",
-      "token": false,
+      "effect": "tideJelly",
       "skills": [
         "death"
       ],
-      "new": true,
+      "token": false,
       "body": 4,
-      "support": false,
+      "new": false,
+      "support": true,
       "audit": null
     },
     {
@@ -1259,18 +1266,18 @@
       "name": "Arraia da Maré",
       "family": "aquaticos",
       "tier": 3,
-      "attack": 3,
+      "attack": 2,
       "health": 4,
-      "text": "Sempre que jogar outro aquático, recebe +1/+2.",
+      "text": "Nas primeiras três Marés usadas em outros Aquáticos por turno, recebe +1/+1 permanente.",
       "keywords": [],
-      "effect": "ray",
-      "token": false,
+      "effect": "tideRay",
       "skills": [
-        "onPlay"
+        "tide"
       ],
-      "new": true,
-      "body": 7,
-      "support": false,
+      "token": false,
+      "body": 6,
+      "new": false,
+      "support": true,
       "audit": null
     },
     {
@@ -1278,18 +1285,18 @@
       "name": "Polvo dos Abismos",
       "family": "aquaticos",
       "tier": 4,
-      "attack": 3,
-      "health": 6,
-      "text": "Último suspiro: seus aquáticos recebem +2/+3 neste combate.",
+      "attack": 2,
+      "health": 5,
+      "text": "Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida, até cinco de ataque por Maré.",
       "keywords": [],
-      "effect": "octopus",
-      "token": false,
+      "effect": "tideOctopus",
       "skills": [
-        "death"
+        "end"
       ],
-      "new": true,
-      "body": 9,
-      "support": false,
+      "token": false,
+      "body": 7,
+      "new": false,
+      "support": true,
       "audit": null
     },
     {
@@ -1297,18 +1304,19 @@
       "name": "Moreia das Profundezas",
       "family": "aquaticos",
       "tier": 5,
-      "attack": 4,
-      "health": 6,
-      "text": "Quando outro aliado morre, causa 2 de dano a um inimigo aleatório.",
+      "attack": 3,
+      "health": 5,
+      "text": "Ao jogar: receba uma Maré. Fim do turno: prepare uma Maré para a próxima taverna.",
       "keywords": [],
-      "effect": "moray",
-      "token": false,
+      "effect": "tideMoray",
       "skills": [
-        "allyDeath"
+        "play",
+        "end"
       ],
-      "new": true,
-      "body": 10,
-      "support": false,
+      "token": false,
+      "body": 8,
+      "new": false,
+      "support": true,
       "audit": null
     },
     {
@@ -1318,15 +1326,16 @@
       "tier": 6,
       "attack": 3,
       "health": 5,
-      "text": "Depois que você jogar um Aquático, seus Aquáticos que já estavam no campo recebem +1/+1.",
+      "text": "Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, seus outros Aquáticos recebem +1/+1. Apenas o Kraken mais forte reage.",
       "keywords": [],
-      "effect": "kraken",
-      "token": false,
+      "effect": "tideKraken",
       "skills": [
-        "onPlay"
+        "play",
+        "tide"
       ],
-      "new": true,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1335,17 +1344,17 @@
       "name": "Pica-Pau Ritmista",
       "family": "aves",
       "tier": 1,
-      "attack": 3,
+      "attack": 2,
       "health": 2,
-      "text": "Ao jogar: outro aliado recebe +1 de ataque.",
+      "text": "Ao jogar: o custo da sua evolução atual diminui em 1. Não acumula para o próximo nível.",
       "keywords": [],
-      "effect": "woodpecker",
-      "token": false,
+      "effect": "upgradeDiscount",
       "skills": [
         "play"
       ],
-      "new": true,
-      "body": 5,
+      "token": false,
+      "body": 4,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1359,12 +1368,12 @@
       "text": "Ao jogar: receba uma renovação gratuita. Se houver pelo menos três famílias no seu campo, um aliado de cada outra família recebe +1 de ataque.",
       "keywords": [],
       "effect": "hummingbird",
-      "token": false,
       "skills": [
         "play"
       ],
-      "new": true,
+      "token": false,
       "body": 5,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1378,12 +1387,12 @@
       "text": "Último suspiro: invoca duas Plumas 3/2.",
       "keywords": [],
       "effect": "flamingo",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": true,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1393,16 +1402,16 @@
       "family": "aves",
       "tier": 4,
       "attack": 2,
-      "health": 3,
-      "text": "Depois que você jogar outra Ave, o aliado com menor vida que já estava no campo e tem Escudo ou Ataque duplo recebe +2/+2.",
+      "health": 4,
+      "text": "Nas primeiras três outras Aves jogadas por turno, sua outra Ave de menor vida que já estava no campo recebe +2/+2. Se ela tiver Escudo ou Ataque duplo, também recebe +1 de ataque. Empates seguem a ordem do campo.",
       "keywords": [],
       "effect": "peacock",
-      "token": false,
       "skills": [
         "onPlay"
       ],
-      "new": true,
-      "body": 5,
+      "token": false,
+      "body": 6,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1416,12 +1425,12 @@
       "text": "Quando outro aliado é invocado ou renasce, ele e este recebem +6/+4 neste combate.",
       "keywords": [],
       "effect": "vulture",
-      "token": false,
       "skills": [
         "summon"
       ],
-      "new": true,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1435,12 +1444,12 @@
       "text": "Início do combate: dois aliados de outras famílias diferentes recebem Renascer e +5/+5.",
       "keywords": [],
       "effect": "heron",
-      "token": false,
       "skills": [
         "start"
       ],
-      "new": true,
+      "token": false,
       "body": 10,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1454,12 +1463,12 @@
       "text": "Ao jogar: receba uma renovação gratuita.",
       "keywords": [],
       "effect": "moss",
-      "token": false,
       "skills": [
         "play"
       ],
-      "new": true,
+      "token": false,
       "body": 4,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1470,15 +1479,15 @@
       "tier": 2,
       "attack": 2,
       "health": 2,
-      "text": "Último suspiro: na próxima taverna, descubra um Dragão de até nível dois, exceto Dragão de Areia.",
+      "text": "Último suspiro: na próxima taverna, descubra um Dragão até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Dragão de Areia.",
       "keywords": [],
       "effect": "sand",
-      "token": false,
       "skills": [
         "death"
       ],
-      "new": true,
+      "token": false,
       "body": 4,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1492,13 +1501,13 @@
       "text": "Ao jogar: escolha um aliado de outra família para receber +2/+2.",
       "keywords": [],
       "effect": "mist",
-      "token": false,
       "skills": [
         "play",
         "target"
       ],
-      "new": true,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1512,12 +1521,12 @@
       "text": "Sempre que jogar um animal de outra família, recebe +2/+2.",
       "keywords": [],
       "effect": "storm",
-      "token": false,
       "skills": [
         "onPlay"
       ],
-      "new": true,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1531,12 +1540,12 @@
       "text": "Início do combate: causa 1 de dano a todos os inimigos por família diferente no grupo, até cinco famílias.",
       "keywords": [],
       "effect": "ruby",
-      "token": false,
       "skills": [
         "start"
       ],
-      "new": true,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1550,12 +1559,12 @@
       "text": "Depois que você jogar um animal de outra família, dê +1/+1 a um aliado que já estava no campo de cada família diferente, até cinco aliados.",
       "keywords": [],
       "effect": "prismatic",
-      "token": false,
       "skills": [
         "onPlay"
       ],
-      "new": true,
+      "token": false,
       "body": 8,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1571,12 +1580,12 @@
         "allFamilies"
       ],
       "effect": null,
-      "token": false,
       "skills": [
         "allFamilies"
       ],
-      "new": true,
+      "token": false,
       "body": 2,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1590,12 +1599,12 @@
       "text": "Quando outro aliado morre, um aliado de outra família recebe +2/+1 neste combate.",
       "keywords": [],
       "effect": "boar",
-      "token": false,
       "skills": [
         "allyDeath"
       ],
-      "new": true,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1612,13 +1621,13 @@
         "taunt"
       ],
       "effect": null,
-      "token": false,
       "skills": [
         "allFamilies",
         "taunt"
       ],
-      "new": true,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1632,12 +1641,12 @@
       "text": "Seus efeitos Ao jogar ativam duas vezes. Apenas o maior multiplicador se aplica.",
       "keywords": [],
       "effect": "echoPlay",
-      "token": false,
       "skills": [
         "echoPlay"
       ],
-      "new": true,
+      "token": false,
       "body": 6,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1651,12 +1660,12 @@
       "text": "Seus Últimos suspiros ativam duas vezes enquanto este aliado vive. Apenas o maior multiplicador se aplica.",
       "keywords": [],
       "effect": "echoDeath",
-      "token": false,
       "skills": [
         "echoDeath"
       ],
-      "new": true,
+      "token": false,
       "body": 7,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1670,12 +1679,12 @@
       "text": "Quando outro aliado morre, um aliado de cada outra família recebe +3/+4 neste combate.",
       "keywords": [],
       "effect": "bison",
-      "token": false,
       "skills": [
         "allyDeath"
       ],
-      "new": true,
+      "token": false,
       "body": 9,
+      "new": false,
       "support": true,
       "audit": null
     },
@@ -1693,8 +1702,8 @@
       "skills": [
         "none"
       ],
-      "new": false,
       "body": 2,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1712,8 +1721,8 @@
       "skills": [
         "none"
       ],
-      "new": false,
       "body": 6,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1731,8 +1740,8 @@
       "skills": [
         "none"
       ],
-      "new": false,
       "body": 8,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1750,8 +1759,8 @@
       "skills": [
         "none"
       ],
-      "new": true,
       "body": 4,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1771,8 +1780,8 @@
       "skills": [
         "taunt"
       ],
-      "new": true,
       "body": 14,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1790,8 +1799,8 @@
       "skills": [
         "none"
       ],
-      "new": true,
       "body": 5,
+      "new": false,
       "support": false,
       "audit": null
     },
@@ -1809,9 +1818,29 @@
       "skills": [
         "none"
       ],
-      "new": true,
       "body": 4,
+      "new": false,
       "support": false,
+      "audit": null
+    },
+    {
+      "id": "spell-mare",
+      "name": "Maré",
+      "family": "aquaticos",
+      "tier": 0,
+      "attack": 0,
+      "health": 1,
+      "keywords": [],
+      "effect": "tideSpell",
+      "type": "spell",
+      "token": true,
+      "text": "Habilidade de custo zero. Escolha um aliado de qualquer família para receber atributos permanentes. Começa em +1/+1; Orca e Polvo aprimoram suas Marés até +5/+5. Não é animal, não forma tripla e descartar não concede ouro.",
+      "skills": [
+        "spell"
+      ],
+      "body": 1,
+      "new": true,
+      "support": true,
       "audit": null
     }
   ],
@@ -1838,7 +1867,7 @@
       "id": "aquaticos",
       "name": "Aquáticos",
       "color": "#79bade",
-      "description": "Crescimento ao jogar e efeitos ao morrer. Os efeitos vêm das cartas; a quantidade de aquáticos não concede bônus automático."
+      "description": "Produza Marés, aprimore suas magias e escolha os alvos. Crescimento coletivo e invocações/efeitos ao morrer; sem bônus automático pela quantidade de aquáticos."
     },
     {
       "id": "aves",
@@ -1865,15 +1894,15 @@
       "count": 13,
       "min": 3,
       "max": 6,
-      "mean": 4.076923076923077,
+      "mean": 3.8461538461538463,
       "median": 4
     },
     {
       "tier": 2,
       "count": 14,
       "min": 2,
-      "max": 7,
-      "mean": 4.571428571428571,
+      "max": 6,
+      "mean": 4.428571428571429,
       "median": 5
     },
     {
@@ -1881,7 +1910,7 @@
       "count": 14,
       "min": 5,
       "max": 9,
-      "mean": 6.857142857142857,
+      "mean": 6.642857142857143,
       "median": 7
     },
     {
@@ -1889,23 +1918,23 @@
       "count": 14,
       "min": 5,
       "max": 10,
-      "mean": 7.714285714285714,
-      "median": 8
+      "mean": 7.285714285714286,
+      "median": 7.5
     },
     {
       "tier": 5,
       "count": 16,
       "min": 6,
-      "max": 16,
-      "mean": 8.75,
-      "median": 8
+      "max": 12,
+      "mean": 8.125,
+      "median": 7.5
     },
     {
       "tier": 6,
       "count": 13,
       "min": 6,
       "max": 12,
-      "mean": 9.461538461538462,
+      "mean": 9.307692307692308,
       "median": 9
     }
   ],
@@ -1913,75 +1942,47 @@
     {
       "label": "Atributos para outros aliados",
       "count": 2,
-      "before": 8
+      "before": 2
     },
     {
       "label": "Atributos para si",
       "count": 2,
-      "before": 3
+      "before": 2
     },
     {
       "label": "Limite de ouro",
       "count": 1,
-      "before": 0
+      "before": 1
     },
     {
-      "label": "Geração de cartas",
+      "label": "Geração de animais",
       "count": 3,
-      "before": 0
+      "before": 3
     },
     {
       "label": "Descoberta",
       "count": 1,
+      "before": 1
+    },
+    {
+      "label": "Geração de Marés",
+      "count": 1,
+      "before": 0
+    },
+    {
+      "label": "Melhoria global das Marés",
+      "count": 1,
       "before": 0
     }
   ],
-  "games": {
-    "date": "2026-11-30",
-    "engineSha256": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
-    "samples": 64,
-    "seedStart": 8600001,
-    "games": 64,
-    "rounds": 738,
-    "tiebreaks": 0,
-    "invalidStates": 0,
-    "method": "Partidas desde a rodada 1 com ofertas e economia reais. O jogador focal usa a mesma busca adaptativa dos sete bots, com descoberta e posicionamento. Uma política, sementes distintas; não repetir seeds sob 14 preferências que já não controlam compras. Encerramento na colocação do focal. IC95 normal da colocação média. Não mede jogadores humanos.",
-    "strategies": [
-      {
-        "id": "adaptativa",
-        "name": "Busca adaptativa",
-        "games": 64,
-        "placement": {
-          "mean": 3.984375,
-          "ci95": [
-            3.433084492229067,
-            4.535665507770933
-          ]
-        },
-        "wins": 9,
-        "top4": 43,
-        "meanFinalLevel": 5.40625,
-        "meanCoreFraction": null,
-        "placements": {
-          "1": 9,
-          "2": 10,
-          "3": 12,
-          "4": 12,
-          "5": 5,
-          "6": 1,
-          "7": 9,
-          "8": 6
-        }
-      }
-    ]
-  },
+  "games": null,
   "counts": {
     "all": {
-      "play": 23,
-      "death": 16,
-      "end": 9,
-      "onPlay": 6,
-      "allyDeath": 6,
+      "play": 27,
+      "death": 15,
+      "end": 11,
+      "onPlay": 5,
+      "allyDeath": 4,
       "start": 6,
       "summon": 3,
       "taunt": 7,
@@ -1997,14 +1998,16 @@
       "echoStart": 1,
       "target": 11,
       "sell": 2,
-      "none": 7
+      "none": 7,
+      "tide": 4,
+      "spell": 1
     },
     "recruits": {
-      "play": 23,
-      "death": 16,
-      "end": 9,
-      "onPlay": 6,
-      "allyDeath": 6,
+      "play": 27,
+      "death": 15,
+      "end": 11,
+      "onPlay": 5,
+      "allyDeath": 4,
       "start": 6,
       "summon": 3,
       "taunt": 6,
@@ -2020,7 +2023,9 @@
       "echoStart": 1,
       "target": 11,
       "sell": 2,
-      "none": 1
+      "none": 1,
+      "tide": 4,
+      "spell": 0
     },
     "tokens": {
       "play": 0,
@@ -2043,53 +2048,59 @@
       "echoStart": 0,
       "target": 0,
       "sell": 0,
-      "none": 6
+      "none": 6,
+      "tide": 0,
+      "spell": 1
     },
     "before": {
-      "play": 20,
+      "play": 23,
       "death": 16,
-      "end": 11,
+      "end": 9,
       "onPlay": 6,
       "allyDeath": 6,
-      "start": 4,
+      "start": 6,
       "summon": 3,
-      "taunt": 6,
-      "shield": 5,
-      "cleave": 3,
+      "taunt": 7,
+      "shield": 4,
+      "cleave": 1,
       "windfury": 3,
       "reborn": 2,
       "poisonous": 1,
       "allFamilies": 2,
       "echoPlay": 1,
       "echoDeath": 1,
-      "echoEnd": 0,
-      "echoStart": 0,
-      "target": 0,
-      "sell": 1,
-      "none": 6
+      "echoEnd": 1,
+      "echoStart": 1,
+      "target": 11,
+      "sell": 2,
+      "none": 7,
+      "tide": 0,
+      "spell": 0
     },
     "beforeRecruits": {
-      "play": 20,
+      "play": 23,
       "death": 16,
-      "end": 11,
+      "end": 9,
       "onPlay": 6,
       "allyDeath": 6,
-      "start": 4,
+      "start": 6,
       "summon": 3,
-      "taunt": 5,
-      "shield": 5,
-      "cleave": 3,
+      "taunt": 6,
+      "shield": 4,
+      "cleave": 1,
       "windfury": 3,
       "reborn": 2,
       "poisonous": 1,
       "allFamilies": 2,
       "echoPlay": 1,
       "echoDeath": 1,
-      "echoEnd": 0,
-      "echoStart": 0,
-      "target": 0,
-      "sell": 1,
-      "none": 1
+      "echoEnd": 1,
+      "echoStart": 1,
+      "target": 11,
+      "sell": 2,
+      "none": 1,
+      "tide": 0,
+      "spell": 0
     }
   }
 }

@@ -1,5 +1,7 @@
 # Interface, cartas e sons
 
+**Atualização 3.1.0 · 02/12/2026:** Maré fica na mão durante a seleção, funciona com campo cheio e é consumida apenas ao clicar em um aliado. Escape/botão direito cancelam; a imagem é um SVG próprio. Descritivo mostra origem Maré e reações; a seção Marés no dicionário explica as melhorias do jogador. Pardal e Fênix usam a mesma seta de escolha de alvo dos animais.
+
 Resumo autoral da interface 2.9.1, revisado em 01/12/2026. Fontes: [apresentação](../src/app.js), [áudio](../src/audio.js), [contornos](../src/card-ui.js), [motor](../src/engine.js) e [estilos](../src/style.css). As versões revisadas constam no [manifesto](manifest.json); as verificações estão em [telas](reports/verificacao-ui.json), [feedback](reports/verificacao-feedback.json) e [áudio](reports/verificacao-audio.json).
 
 ## Efeitos sonoros

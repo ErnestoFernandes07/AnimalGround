@@ -1,0 +1,524 @@
+{
+  "status": "implemented",
+  "version": "3.0.0",
+  "previous": "2.8.0",
+  "entries": [
+    {
+      "number": 1,
+      "id": "peixe",
+      "before": {
+        "id": "peixe",
+        "name": "Peixe-Palhaço",
+        "family": "aquaticos",
+        "tier": 1,
+        "attack": 1,
+        "health": 3,
+        "text": "Ao jogar: escolha um Aquático para receber +1/+1. Pode escolher este animal.",
+        "keywords": [],
+        "effect": "fishSmall"
+      },
+      "after": {
+        "id": "peixe",
+        "name": "Peixe-Palhaço",
+        "family": "aquaticos",
+        "tier": 1,
+        "attack": 1,
+        "health": 2,
+        "text": "Ao jogar: receba uma Maré.",
+        "keywords": [],
+        "effect": "tideFish"
+      }
+    },
+    {
+      "number": 2,
+      "id": "cavalo-marinho",
+      "before": {
+        "id": "cavalo-marinho",
+        "name": "Cavalo-Marinho",
+        "family": "aquaticos",
+        "tier": 1,
+        "attack": 2,
+        "health": 1,
+        "text": "Ao vender: adicione um Alevino 2/2 sem habilidade à sua mão.",
+        "keywords": [],
+        "effect": "sellFry"
+      },
+      "after": {
+        "id": "cavalo-marinho",
+        "name": "Cavalo-Marinho",
+        "family": "aquaticos",
+        "tier": 1,
+        "attack": 2,
+        "health": 1,
+        "text": "Ao vender: adicione um Alevino 2/2 sem habilidade à sua mão.",
+        "keywords": [],
+        "effect": "sellFry"
+      }
+    },
+    {
+      "number": 3,
+      "id": "caranguejo",
+      "before": {
+        "id": "caranguejo",
+        "name": "Caranguejo de Coral",
+        "family": "aquaticos",
+        "tier": 2,
+        "attack": 2,
+        "health": 5,
+        "text": "Provocar.",
+        "keywords": [
+          "taunt"
+        ],
+        "effect": null
+      },
+      "after": {
+        "id": "caranguejo",
+        "name": "Caranguejo de Coral",
+        "family": "aquaticos",
+        "tier": 2,
+        "attack": 2,
+        "health": 4,
+        "text": "Provocar. A primeira Maré recebida por turno também concede +2 de vida permanente.",
+        "keywords": [
+          "taunt"
+        ],
+        "effect": "tideCrab"
+      }
+    },
+    {
+      "number": 4,
+      "id": "agua-viva",
+      "before": {
+        "id": "agua-viva",
+        "name": "Água-Viva Luminosa",
+        "family": "aquaticos",
+        "tier": 2,
+        "attack": 2,
+        "health": 2,
+        "text": "Último suspiro: na próxima taverna, descubra um Aquático de até nível dois, exceto Água-Viva Luminosa.",
+        "keywords": [],
+        "effect": "jellyfish"
+      },
+      "after": {
+        "id": "agua-viva",
+        "name": "Água-Viva Luminosa",
+        "family": "aquaticos",
+        "tier": 2,
+        "attack": 1,
+        "health": 3,
+        "text": "Último suspiro: prepare uma Maré para a próxima taverna.",
+        "keywords": [],
+        "effect": "tideJelly"
+      }
+    },
+    {
+      "number": 5,
+      "id": "arraia",
+      "before": {
+        "id": "arraia",
+        "name": "Arraia da Maré",
+        "family": "aquaticos",
+        "tier": 3,
+        "attack": 3,
+        "health": 4,
+        "text": "Sempre que jogar outro aquático, recebe +1/+2.",
+        "keywords": [],
+        "effect": "ray"
+      },
+      "after": {
+        "id": "arraia",
+        "name": "Arraia da Maré",
+        "family": "aquaticos",
+        "tier": 3,
+        "attack": 2,
+        "health": 4,
+        "text": "Nas primeiras três Marés usadas em outros Aquáticos por turno, recebe +1/+1 permanente.",
+        "keywords": [],
+        "effect": "tideRay"
+      }
+    },
+    {
+      "number": 6,
+      "id": "tubarao",
+      "before": {
+        "id": "tubarao",
+        "name": "Tubarão de Recife",
+        "family": "aquaticos",
+        "tier": 3,
+        "attack": 5,
+        "health": 4,
+        "text": "Quando outro aliado morre em combate, recebe +2 de ataque.",
+        "keywords": [],
+        "effect": "shark"
+      },
+      "after": {
+        "id": "tubarao",
+        "name": "Tubarão de Recife",
+        "family": "aquaticos",
+        "tier": 3,
+        "attack": 4,
+        "health": 3,
+        "text": "Ao receber uma Maré, ganha também +2 de ataque permanente, até três vezes por turno.",
+        "keywords": [],
+        "effect": "tideShark"
+      }
+    },
+    {
+      "number": 7,
+      "id": "orca",
+      "before": {
+        "id": "orca",
+        "name": "Orca dos Mares",
+        "family": "aquaticos",
+        "tier": 4,
+        "attack": 4,
+        "health": 5,
+        "text": "Ao jogar: escolha outro Aquático para receber +6 de vida.",
+        "keywords": [],
+        "effect": "orca"
+      },
+      "after": {
+        "id": "orca",
+        "name": "Orca dos Mares",
+        "family": "aquaticos",
+        "tier": 4,
+        "attack": 3,
+        "health": 4,
+        "text": "Ao jogar: suas Marés concedem +1 de vida adicional pelo resto da partida, até cinco de vida por Maré.",
+        "keywords": [],
+        "effect": "tideOrca"
+      }
+    },
+    {
+      "number": 8,
+      "id": "polvo",
+      "before": {
+        "id": "polvo",
+        "name": "Polvo dos Abismos",
+        "family": "aquaticos",
+        "tier": 4,
+        "attack": 3,
+        "health": 6,
+        "text": "Último suspiro: seus aquáticos recebem +2/+3 neste combate.",
+        "keywords": [],
+        "effect": "octopus"
+      },
+      "after": {
+        "id": "polvo",
+        "name": "Polvo dos Abismos",
+        "family": "aquaticos",
+        "tier": 4,
+        "attack": 2,
+        "health": 5,
+        "text": "Fim do turno: suas Marés concedem +1 de ataque adicional pelo resto da partida, até cinco de ataque por Maré.",
+        "keywords": [],
+        "effect": "tideOctopus"
+      }
+    },
+    {
+      "number": 9,
+      "id": "baleia",
+      "before": {
+        "id": "baleia",
+        "name": "Baleia Estelar",
+        "family": "aquaticos",
+        "tier": 5,
+        "attack": 5,
+        "health": 11,
+        "text": "Último suspiro: invoca dois Peixinhos 3/3.",
+        "keywords": [],
+        "effect": "whale"
+      },
+      "after": {
+        "id": "baleia",
+        "name": "Baleia Estelar",
+        "family": "aquaticos",
+        "tier": 5,
+        "attack": 4,
+        "health": 8,
+        "text": "Último suspiro: invoca dois Peixinhos 3/3.",
+        "keywords": [],
+        "effect": "whale"
+      }
+    },
+    {
+      "number": 10,
+      "id": "moreia",
+      "before": {
+        "id": "moreia",
+        "name": "Moreia das Profundezas",
+        "family": "aquaticos",
+        "tier": 5,
+        "attack": 4,
+        "health": 6,
+        "text": "Quando outro aliado morre, causa 2 de dano a um inimigo aleatório.",
+        "keywords": [],
+        "effect": "moray"
+      },
+      "after": {
+        "id": "moreia",
+        "name": "Moreia das Profundezas",
+        "family": "aquaticos",
+        "tier": 5,
+        "attack": 3,
+        "health": 5,
+        "text": "Ao jogar: receba uma Maré. Fim do turno: prepare uma Maré para a próxima taverna.",
+        "keywords": [],
+        "effect": "tideMoray"
+      }
+    },
+    {
+      "number": 11,
+      "id": "leviata",
+      "before": {
+        "id": "leviata",
+        "name": "Leviatã Abissal",
+        "family": "aquaticos",
+        "tier": 6,
+        "attack": 3,
+        "health": 9,
+        "text": "Provocar. Último suspiro: causa a todos os inimigos dano igual a um quarto da sua vida de recrutamento, arredondado para cima.",
+        "keywords": [
+          "taunt"
+        ],
+        "effect": "leviathan"
+      },
+      "after": {
+        "id": "leviata",
+        "name": "Leviatã Abissal",
+        "family": "aquaticos",
+        "tier": 6,
+        "attack": 3,
+        "health": 9,
+        "text": "Provocar. Último suspiro: causa a todos os inimigos dano igual a um quarto da sua vida de recrutamento, arredondado para cima.",
+        "keywords": [
+          "taunt"
+        ],
+        "effect": "leviathan"
+      }
+    },
+    {
+      "number": 12,
+      "id": "kraken",
+      "before": {
+        "id": "kraken",
+        "name": "Kraken das Marés",
+        "family": "aquaticos",
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Depois que você jogar um Aquático, seus Aquáticos que já estavam no campo recebem +1/+1.",
+        "keywords": [],
+        "effect": "kraken"
+      },
+      "after": {
+        "id": "kraken",
+        "name": "Kraken das Marés",
+        "family": "aquaticos",
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Ao jogar: receba duas Marés. Nas primeiras três Marés usadas em Aquáticos por turno, seus outros Aquáticos recebem +1/+1. Apenas o Kraken mais forte reage.",
+        "keywords": [],
+        "effect": "tideKraken"
+      }
+    },
+    {
+      "number": 13,
+      "id": "lobo",
+      "before": {
+        "id": "lobo",
+        "name": "Lobo Cinzento",
+        "family": "canideos",
+        "tier": 2,
+        "attack": 2,
+        "health": 3,
+        "text": "Fim do turno: receba um Canídeo aleatório de nível um na próxima taverna.",
+        "keywords": [],
+        "effect": "wolfSupply"
+      },
+      "after": {
+        "id": "lobo",
+        "name": "Lobo Cinzento",
+        "family": "canideos",
+        "tier": 2,
+        "attack": 1,
+        "health": 3,
+        "text": "Fim do turno: receba um Canídeo aleatório de até um nível abaixo da taverna, mínimo um, exceto Lobo Cinzento. Entrega na próxima taverna.",
+        "keywords": [],
+        "effect": "wolfSupply"
+      }
+    },
+    {
+      "number": 14,
+      "id": "vaga-lume",
+      "before": {
+        "id": "vaga-lume",
+        "name": "Vaga-lume Solar",
+        "family": "insetos",
+        "tier": 4,
+        "attack": 2,
+        "health": 4,
+        "text": "Fim do turno: receba 1 inseto aleatório de até nível três na próxima taverna.",
+        "keywords": [],
+        "effect": "insectSupply"
+      },
+      "after": {
+        "id": "vaga-lume",
+        "name": "Vaga-lume Solar",
+        "family": "insetos",
+        "tier": 4,
+        "attack": 2,
+        "health": 3,
+        "text": "Fim do turno: receba um Inseto aleatório de até o nível da taverna, exceto Vaga-lume Solar. Entrega na próxima taverna.",
+        "keywords": [],
+        "effect": "insectSupply"
+      }
+    },
+    {
+      "number": 15,
+      "id": "coruja",
+      "before": {
+        "id": "coruja",
+        "name": "Coruja Sábia",
+        "family": "aves",
+        "tier": 2,
+        "attack": 1,
+        "health": 2,
+        "text": "Ao jogar: descubra uma Ave de até nível dois, exceto Coruja Sábia.",
+        "keywords": [],
+        "effect": "owl"
+      },
+      "after": {
+        "id": "coruja",
+        "name": "Coruja Sábia",
+        "family": "aves",
+        "tier": 2,
+        "attack": 1,
+        "health": 2,
+        "text": "Ao jogar: descubra uma Ave até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Coruja Sábia.",
+        "keywords": [],
+        "effect": "owl"
+      }
+    },
+    {
+      "number": 15,
+      "id": "libelula",
+      "before": {
+        "id": "libelula",
+        "name": "Libélula das Pontes",
+        "family": "insetos",
+        "tier": 2,
+        "attack": 1,
+        "health": 1,
+        "text": "Ao jogar: descubra um Inseto de até nível dois, exceto Libélula das Pontes.",
+        "keywords": [],
+        "effect": "dragonfly"
+      },
+      "after": {
+        "id": "libelula",
+        "name": "Libélula das Pontes",
+        "family": "insetos",
+        "tier": 2,
+        "attack": 1,
+        "health": 1,
+        "text": "Ao jogar: descubra um Inseto até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Libélula das Pontes.",
+        "keywords": [],
+        "effect": "dragonfly"
+      }
+    },
+    {
+      "number": 16,
+      "id": "dragon-areia",
+      "before": {
+        "id": "dragon-areia",
+        "name": "Dragão de Areia",
+        "family": "dragoes",
+        "tier": 2,
+        "attack": 2,
+        "health": 2,
+        "text": "Último suspiro: na próxima taverna, descubra um Dragão de até nível dois, exceto Dragão de Areia.",
+        "keywords": [],
+        "effect": "sand"
+      },
+      "after": {
+        "id": "dragon-areia",
+        "name": "Dragão de Areia",
+        "family": "dragoes",
+        "tier": 2,
+        "attack": 2,
+        "health": 2,
+        "text": "Último suspiro: na próxima taverna, descubra um Dragão até o teto econômico: nível dois nas tavernas dois e três; depois um nível abaixo da taverna, sem ultrapassá-la, exceto Dragão de Areia.",
+        "keywords": [],
+        "effect": "sand"
+      }
+    },
+    {
+      "number": 17,
+      "id": "dragon-esmeralda",
+      "before": {
+        "id": "dragon-esmeralda",
+        "name": "Dragão de Esmeralda",
+        "family": "dragoes",
+        "tier": 5,
+        "attack": 3,
+        "health": 5,
+        "text": "Fim do turno: receba 1 dragão aleatório de até o nível da sua taverna na próxima rodada.",
+        "keywords": [],
+        "effect": "dragonSupply"
+      },
+      "after": {
+        "id": "dragon-esmeralda",
+        "name": "Dragão de Esmeralda",
+        "family": "dragoes",
+        "tier": 5,
+        "attack": 3,
+        "health": 5,
+        "text": "Fim do turno: receba 1 dragão aleatório de até o nível da sua taverna na próxima rodada.",
+        "keywords": [],
+        "effect": "dragonSupply"
+      }
+    },
+    {
+      "number": 18,
+      "id": "fenrir",
+      "before": {
+        "id": "fenrir",
+        "name": "Fenrir da Lua",
+        "family": "canideos",
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Ao jogar: descubra um Canídeo de nível três a seis, exceto Fenrir. Fim do turno: prepare a mesma descoberta para a próxima taverna.",
+        "keywords": [],
+        "effect": "wolfDiscovery"
+      },
+      "after": {
+        "id": "fenrir",
+        "name": "Fenrir da Lua",
+        "family": "canideos",
+        "tier": 6,
+        "attack": 3,
+        "health": 5,
+        "text": "Ao jogar: descubra um Canídeo de nível três até o nível da taverna (ou inferior se obtido cedo), exceto Fenrir. Fim do turno: prepare a mesma descoberta para a próxima taverna.",
+        "keywords": [],
+        "effect": "wolfDiscovery"
+      }
+    }
+  ],
+  "spells": [
+    {
+      "id": "spell-mare",
+      "name": "Maré",
+      "family": "aquaticos",
+      "tier": 0,
+      "attack": 0,
+      "health": 1,
+      "keywords": [],
+      "effect": "tideSpell",
+      "type": "spell",
+      "token": true,
+      "text": "Habilidade de custo zero. Escolha um aliado de qualquer família para receber atributos permanentes. Começa em +1/+1; Orca e Polvo aprimoram suas Marés até +5/+5. Não é animal, não forma tripla e descartar não concede ouro."
+    }
+  ]
+}

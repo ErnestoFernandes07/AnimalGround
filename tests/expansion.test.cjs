@@ -31,11 +31,11 @@ test('a wildcard gets a menagerie buff once and is eligible as another family',(
 });
 test('play multiplier uses maximum, golden is triple, watchers react only once',()=>{
   for(const [auras,times] of [[[],1],[[unit('sagui')],2],[[unit('sagui','a'),unit('sagui','b')],2],[[unit('sagui','a'),unit('sagui','b',true)],3]]){
-    const target=unit('cao'),{s,p}=setup([target,...auras]);p.hand=[unit('pardal')];E.play(s,0);
+    const target=unit('cao'),{s,p}=setup([target,...auras]);p.hand=[unit('pardal')];E.play(s,0,undefined,target.uid);
     const total=p.board.reduce((n,u)=>n+u.health-E.getCard(u).health*(u.golden?2:1),0);assert.equal(total,times);
   }
-  const ray=unit('arraia'),{s,p}=setup([ray,unit('sagui','echo',true)]);p.hand=[unit('peixe')];E.play(s,0,undefined,ray.uid);
-  assert.equal(ray.attack,7);assert.equal(ray.health,9); // fish +3/+3, watcher +1/+2 once
+  const ray=unit('arraia'),{s,p}=setup([ray,unit('sagui','echo',true)]);p.hand=[unit('peixe')];E.play(s,0);
+  assert.equal(ray.attack,2);assert.equal(ray.health,4);assert.equal(p.hand.length,3); // echoes generate spells, no animal-play reaction
   assert.deepEqual(E.getCardSkills('sagui'),['echoPlay']);assert.deepEqual(E.getCardSkills('tatu'),['echoDeath']);
 });
 test('death echo repeats the deathrattle but not rebirth and creates no family larvae',()=>{

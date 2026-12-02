@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "status": "historical",
-  "reason": "Referência PPO 2.4.3 preservada. A versão 2.8.0 altera descobertas econômicas e oferece campos de 5 a 10 animais. Pesos históricos não foram retreinados; resultados antigos não representam estas regras.",
-  "currentEngineSha256": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
+  "reason": "Referência PPO 2.4.3 preservada. Regras 3.1.0 adicionam Marés, reformulam Aves e alteram geração econômica. Pesos antigos não são compatíveis com novas regras e features; nenhum novo treinamento.",
+  "currentEngineSha256": "f01da6bce0480e8104274c47dc01ba76d1f568ad64b907cd5ac7153f40749873",
   "engineSha256": "2da21ba37c4e460bd218a96bceedda187c843da24f549e03b52e0172ebc8207b",
   "sourceSnapshots": {
     "src/engine.js": "balance/baselines/2.4.3.cjs",

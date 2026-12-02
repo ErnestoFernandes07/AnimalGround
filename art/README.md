@@ -1,5 +1,7 @@
 # Direção e revisão da coleção
 
+**Atualização 3.1.0 · 02/12/2026:** Nenhum retrato de animal foi alterado na 3.1.0. Maré usa o ícone vetorial autoral assets/mare.svg, separado das 91 artes de animais e sem PNG original. Não adicionar essa habilidade ao inventário de retratos WebP.
+
 As 91 cartas usam imagens individuais geradas com a ferramenta integrada `image_gen`, pelo fluxo da skill `imagegen`. O jogo referencia os WebP em `assets/portraits`; os PNGs em `art/originals` preservam os originais em maior resolução e ficam fora do pacote GitHub. Não há dependência de imagens remotas.
 
 O conjunto adota fantasia com texturas realistas de pelagem, escamas, penas e quitina. Predadores e criaturas de fim de jogo têm postura mais ameaçadora; animais de apoio mantêm aparência compatível com sua função. Fenrir segue a direção de um lobisomem agressivo inspirada na referência do usuário.

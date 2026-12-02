@@ -1,0 +1,17 @@
+✔ GUI validates eight compatible policies and exact settings (296.6053ms)
+✔ CSV quotes delimiters/newlines and prevents spreadsheet formula evaluation without changing numbers (4.4744ms)
+✔ mixed lobby archive, parallel stop/resume, exact purchases and uninstrumented equivalence (25279.1273ms)
+✔ v2 conserva regras e recusa contrato incompatível (14.3917ms)
+✔ busca preserva estado real, RNG e Maré; compras seguintes são visíveis (17.3335ms)
+✔ ciclo não remove peças existentes nem vende Marés geradas (6.7532ms)
+✔ substituição compara combate antes de vender peça importante (30.5096ms)
+✔ Estrategista preserva regras e nao depende de receitas para construir politica (32.5996ms)
+✔ planejamento e puro, usa ofertas visiveis e aceita catalogo com atributos alterados (69.0347ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 25803.2856

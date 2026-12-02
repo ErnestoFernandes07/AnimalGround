@@ -32,7 +32,7 @@ test('adaptive bots fill a legal variable-size board and keep real RNG determini
 });
 test('economic battlecries choose one of three distinct same-family low-tier options; gold and echoes repeat discoveries',()=>{
  for(const id of ['coruja','libelula'])for(const golden of [false,true]){
-  const{s,p}=game();p.board=[u('sagui',true)];p.hand=[u(id,golden)];assert.ok(E.play(s,0).ok);
+  const{s,p}=game();p.level=2;p.board=[u('sagui',true)];p.hand=[u(id,golden)];assert.ok(E.play(s,0).ok);
   assert.equal(s.pendingRewards,(golden?2:1)*3);assert.equal(new Set(s.discovery.map(c=>c.cardId)).size,3);
   assert.ok(s.discovery.every(c=>E.hasFamily(c,E.getCard(id).family)&&E.getCard(c).tier<=2&&c.cardId!==id));
   const choices=s.pendingRewards;for(let n=0;n<choices;n++)assert.ok(E.discover(s,0).ok);
@@ -45,7 +45,7 @@ test('death discoveries persist only from the real fight, repeat with death echo
  const before=JSON.stringify(s),fight=E.simulateCombat(p,foe,11);
  assert.equal(JSON.stringify(s),before);assert.ok(fight.rewardsA.length>=2);assert.ok(fight.rewardsA.length<=4);
  assert.ok(E.endTurn(s,{recruit:false}).ok);assert.equal(s.discovery.length,0);assert.ok(p.turnRewards.length>=2);assert.ok(E.validateState(s).ok);
- assert.ok(E.nextRound(s).ok);assert.equal(s.discovery.length,3);assert.ok(s.discovery.every(c=>E.hasFamily(c,'aquaticos')&&c.cardId!=='agua-viva'));assert.ok(E.validateState(s).ok);
+ assert.ok(E.nextRound(s).ok);assert.equal(s.discovery.length,0);assert.ok(p.hand.length>=2);assert.ok(p.hand.every(E.isSpell));assert.ok(E.validateState(s).ok);
 });
 test('death discovery hand reservations cap at ten and a ghost cannot earn cards',()=>{
  const{s,p}=game();p.board=[u('dragon-areia',true),u('tatu',true)];p.hand=Array.from({length:9},()=>u('cao',true));
@@ -65,6 +65,6 @@ test('mobilized accounting includes opening buffs, rebirth and inherited buffs e
  const bug=u('formiga');bug.attack+=3;bug.health+=4;
  const foe={board:[Object.assign(u('cao'),{attack:999,health:9999})]};
  const r=E.simulateCombat({board:[bug]},foe,2,{measure:true,record:false});assert.deepEqual(r.mobilized[0],{attack:8,health:11});
- const bird=u('fenix');const reborn=E.simulateCombat({board:[bird]},foe,2,{measure:true,record:false});assert.deepEqual(reborn.mobilized[0],{attack:12,health:6});
+ const bird=u('fenix');const reborn=E.simulateCombat({board:[bird]},foe,2,{measure:true,record:false});assert.deepEqual(reborn.mobilized[0],{attack:6,health:5});
  const a=E.simulateCombat({board:[u('cupim'),u('mariposa')]},foe,2,{measure:true,record:false});assert.deepEqual(a.mobilized[0],{attack:9,health:12});
 });

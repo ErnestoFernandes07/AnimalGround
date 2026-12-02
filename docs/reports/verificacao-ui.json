@@ -2,15 +2,15 @@
   "date": "2026-11-30",
   "sourceHashes": {
     "index.html": "772b9f37e3a2cac0cc73ce2815b5f48461e2e119c36f415a72bba85085242aa9",
-    "src/app.js": "209d35fd42d7db519458f93259d00bb59222f1932148ae3e64b7175236a0f579",
+    "src/app.js": "c1f65e273c7e6840538d01582dbf7754381d1f7ba1be82e1b4293a66a1036cee",
     "src/audio.js": "e4ce205a0ecdbded16f170865eb09c3c6392ffbbf2c2631cd9a0a71ded20499d",
     "src/aura-layer.js": "ade14a3388e963b1bcfde42eec56115ddbacc14219a800a70f65c6a19ea52caf",
     "src/card-ui.js": "cb79d7b6599d8b404bcbed0d22206cae2034792645ff90037ab5b391c6106bae",
     "src/combat-analysis.js": "11c1dc9fb9f81ac2273c2ae2ffa618ff6ccc70ccf463e53aa725c7290efd9e8f",
     "src/controls.js": "5caa9babc10e34429455c70323c06b5d7564d2c782961e8a4d708de511d0f69a",
-    "src/engine.js": "54f2678415cd553bce5a0be190da3d783966e882cfe6cb959dc060a443860b89",
+    "src/engine.js": "f01da6bce0480e8104274c47dc01ba76d1f568ad64b907cd5ac7153f40749873",
     "src/online.js": "26dda030fd94b803ac1ca7024b4fb25a9fe47e9c6088a946ab88a83b6e7d26ac",
-    "src/style.css": "ecd7a64534dab5e2a5130b09ff60be98d217a3103f8fa7ffda1b9dc258f3f868",
+    "src/style.css": "83b26c083fd8c4838919640f5827b9d46adf9cd4388a26753547d29d82fbb92c",
     "src/tactics.js": "a388e362dac7c98969fa59933e5103b8689e2b60ac934a443446e610b2b9c634",
     "assets/aquaticos.svg": "25945fc4467f1ab79c6a35d976db26c7c4433a683f90320daa8963425dadd7b4",
     "assets/aves.svg": "a06ed45b121f9cc60df51ae24475440ef4080992736d337c23c2a491a76450dc",
@@ -19,6 +19,7 @@
     "assets/dragoes.svg": "e696d9f14fae6fc59a467507d96e297ca66b39504b151d53676bc38636000f73",
     "assets/felinos.svg": "6110fdd93dbee5cd99c753a081989100a073969431f40f442f27d5d890504918",
     "assets/insetos.svg": "488a64cdf8b61a7398e4dd2cd72ac5f5aa1859c6b410a1e291ffe959f7ae1078",
+    "assets/mare.svg": "584a798dbb51d281fba919dd7643663a804629dfdc3293151c66509ce4ee2c50",
     "assets/neutros.svg": "fdaef412e35abbc3785ab19fc38a76823298ae157c64669407a87bd7cffd014e",
     "assets/portraits/abelha.webp": "70d6be7423f4111f796673b72ff607717b222adf86a20926692ac16209b25cef",
     "assets/portraits/abutre.webp": "ff2ed098e2851ae88f65f76968fd153cc08620bd7a05d4d9c69c3eae0239d872",
@@ -215,9 +216,9 @@
       "freeRefreshAtZeroGold": true
     },
     {
-      "catalog": 91,
+      "catalog": 92,
       "dragonFilter": 14,
-      "endTurnFilter": 9,
+      "endTurnFilter": 11,
       "cleaveFilter": 1,
       "targetFilter": 11,
       "consoleErrors": 0
